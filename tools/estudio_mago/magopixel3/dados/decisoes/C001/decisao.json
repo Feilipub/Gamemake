@@ -2,7 +2,7 @@
  "ciclo": "C001",
  "status": "COMPLETA",
  "faltas": [],
- "rodadas": 1,
+ "rodadas": 2,
  "resultados": [
   {
    "id": "I1",
@@ -123,6 +123,130 @@
    "ultima_rodada": 1
   },
   {
+   "id": "I2",
+   "titulo": "Esse rosa é maquiagem (e eu dou ele pro meu filho)",
+   "status": "aprovada",
+   "media": 85,
+   "desvio": 1.6,
+   "aprovacao": 1.0,
+   "criterios": {
+    "viralizacao": 19.8,
+    "gancho": 17.5,
+    "retencao": 17.5,
+    "originalidade": 12.8,
+    "execucao": 8.5,
+    "compartilhamento": 9
+   },
+   "motivo": "todas as regras atendidas",
+   "votos": {
+    "estrategista": {
+     "total": 82,
+     "notas": {
+      "viralizacao": 19,
+      "gancho": 17,
+      "retencao": 17,
+      "originalidade": 12,
+      "execucao": 8,
+      "compartilhamento": 9
+     },
+     "voto": "aprovo",
+     "justificativa": "Sou coautor, então minha nota não entra na média. Corrigi o que eu mesmo critiquei na rodada 1. O fato batido ('rosa por causa da comida') agora é usado de propósito: o espectador acha que já sabe e leva a virada 'é maquiagem' na segunda fala. A perna saiu, e o vídeo segue um fio só (comida, maquiagem, sol que apaga, entrega ao filhote), com perda real no clímax: o pai fica quase branco. 'Flamingo desbotado não é doença, é pai' é frase citável, e 'quem perdeu a cor pra cuidar de você?' convida a marcar mãe ou avó em dezembro. Fiquei em 82, não mais. Não há notícia quente: o ângulo de família no fim de ano é contexto, não um 'por que agora' confirmado. E nenhum dos fatos novos foi lido em texto completo.",
+     "pontos_fracos": [
+      "Timing continua sendo hipótese: nenhuma fonte datada mostra o tema em alta em dezembro de 2026. O teto de viralização é de tema perene.",
+      "Execução depende de verificação ainda não feita. Três afirmações (maquiagem uropigial em Amat 2011, desbotamento pelo sol em Chiale 2021 e 'os dois pais ficam quase brancos') foram vistas só em resumos de busca. Se uma cair, o clímax cai junto.",
+      "'Leite de papo do flamingo' já circula como curiosidade em inglês. A originalidade é maior em pt-BR, mas não medi isso, porque o YouTube estava bloqueado.",
+      "O gancho 'É maquiagem. E sou eu que passo.' depende de o espectador reconhecer o flamingo em menos de 1 s. Sem 'flamingo' falado ou na tela, parte do público não entende de quem é o rosa.",
+      "Nenhuma trilha da biblioteca combina com o tom leve e colorido. É risco de execução, não de ideia."
+     ],
+     "rodada": 2
+    },
+    "narrativa": {
+     "total": 87,
+     "notas": {
+      "viralizacao": 20,
+      "gancho": 18,
+      "retencao": 18,
+      "originalidade": 13,
+      "execucao": 9,
+      "compartilhamento": 9
+     },
+     "voto": "aprovo",
+     "justificativa": "Agora existe história, e não lista. O FLÁVIO tem arco de vaidade para sacrifício: ele se maquia para conquistar par e depois entrega esse mesmo rosa ao filhote, ficando desbotado. A perda é real porque a cor é o que o torna atraente (Amat 2011). O hook 'Esse rosa aqui? É maquiagem. E sou eu que passo.' tem 10 palavras, é confissão em 1ª pessoa e contradiz o que o público acha que sabe. O fato batido do camarão virou degrau ('isso todo mundo sabe') em vez de revelação. Minhas três críticas da rodada 1 foram respondidas: (1) a perna, que era fato solto, saiu e os passos comida, maquiagem e filhote respondem à mesma pergunta; (2) o 'rosa do camarão' aparece em uma frase e é logo superado; (3) o conflito agora é perder a cor pelo filho. Aviso de independência: sou coautor da revisao1 junto com o VS, e por isso as notas abaixo descontam o que ainda não foi verificado.",
+     "pontos_fracos": [
+      "O clímax depende do fato menos confirmado. Na minha busca de hoje, a ligação entre cantaxantina e leite de papo vermelho e a produção pelos dois pais aparecem em várias fontes. Já a frase 'os pais ficam quase brancos' só apareceu com clareza em página popular (A-Z Animals). O artigo da Wikipedia sobre leite de papo fala do leite desbotando com o tempo, não da plumagem. Se as páginas do SeaWorld e do San Diego Zoo não sustentarem isso quando forem lidas inteiras, a história perde o payoff.",
+      "São seis batidas (comida, maquiagem, conquista, sol, leite, cor volta) para 35–50 s. O passo 'o sol apaga' pode embolar a progressão e empurrar o clímax para depois de 80%.",
+      "'Glândula uropigial', 'cantaxantina' e 'leite de papo' são termos difíceis de falar. Se aparecerem na fala, quebram o ritmo e o humor.",
+      "O final 'Quem já perdeu a cor pra cuidar de você?' é bom para marcar alguém, mas não fecha o loop com o hook."
+     ],
+     "rodada": 2
+    },
+    "animacao": {
+     "total": 86,
+     "notas": {
+      "viralizacao": 20,
+      "gancho": 18,
+      "retencao": 18,
+      "originalidade": 12,
+      "execucao": 9,
+      "compartilhamento": 9
+     },
+     "voto": "aprovo",
+     "justificativa": "Minhas três críticas da rodada 1 foram respondidas. (1) Sprite rosa fixo: agora ele é coerente com a história, porque o FLÁVIO está rosa por estar 'maquiado'. O 'nasci cinza' saiu do gancho e o desbotar é contado, não mostrado. Nada no vídeo exige um sprite que não existe. (2) Meio parado entre 50% e 80%: a estrutura em quatro degraus (comida, maquiagem, sol apaga, leite para o filhote) dá uma virada visual a cada 5-8 s, e o clímax cai entre 60% e 75%. (3) Paleta única: agora há variação real, com rosa na maquiagem (particulas rosa + brilho [255,110,200]), amarelo no sol (flash [255,230,120] + tinta quente curta), vermelho no leite de papo (brilho [220,40,60] com dy negativo, na altura do papo) e branco no 'fico quase branco' (tinta [240,240,240] com intensidade ~0.5 por 1,2 s, que lava o quadro inteiro e lê como desbotamento sem mexer no sprite). Hook: zoom 0.12 + card 'MAQUIAGEM?' no topo em 0 s. A frase tem 10 palavras e o visual segura sozinho os 2 s.",
+     "pontos_fracos": [
+      "O filhote, a glândula perto da cauda e o leite de papo não têm sprite nem efeito próprio. Os três momentos mais concretos ficam na fala e em cards. O brilho vermelho no papo é aproximação: _guest_cam aponta um ponto fixo, e o dy precisa ser testado no quadro para não cair no rosto nem no vazio.",
+      "Não há número para contador: o ritmo do meio depende de cards e efeitos de cor. Se houver mais de 2 cards seguidos, vira slide; precisa alternar card com brilho/particulas/zoom.",
+      "A tinta branca no clímax é forte e cobre o quadro inteiro. Junto com holofote e brilho, empilharia 3 efeitos. Precisa escalonar: holofote na pausa, depois tinta branca, e o brilho vermelho antes, não junto.",
+      "O 'desbotar' pela tinta branca é metáfora de quadro. O sprite continua rosa por baixo, então o efeito não pode durar a ponto de o espectador ver que o FLÁVIO não mudou."
+     ],
+     "rodada": 2
+    },
+    "audio": {
+     "total": 84,
+     "notas": {
+      "viralizacao": 19,
+      "gancho": 17,
+      "retencao": 17,
+      "originalidade": 13,
+      "execucao": 9,
+      "compartilhamento": 9
+     },
+     "voto": "aprovo",
+     "justificativa": "Minha crítica principal da rodada 1 (não havia evento de impacto nem de suspense) foi respondida. A versão nova tem um arco com três momentos sonoros distintos e em escada. 'Maquiagem' pede s_brilho. 'O sol apaga' pede um s_swell que desce. O clímax 'quando eu viro pai, eu fico branco' agora é uma perda de verdade, e só por isso o silêncio de 0,5 s antes da revelação fica justificado. O s_coracao entra ali como afeto, não como susto. A virada que eu pedi deixa de ser um susto e vira um nó na garganta, e isso também segura a atenção. A crítica da trilha foi respondida só em parte. Nenhuma trilha da casa é 'colorida', mas a ideia agora vai do humor (maquiagem) para a ternura (pai), e orbita baixa (brilhante, maravilha) serve a esse arco sem pesar. Abismo deixaria o tom triste. O trecho do flamingo morto, que me preocupava, saiu.",
+     "pontos_fracos": [
+      "Ainda não há um impacto físico (s_impacto/s_pedra) que caiba na história; o pico é emocional. Se o silêncio e o coração forem mal cronometrados, o clímax passa despercebido.",
+      "Risco de leitura errada: s_coracao colado na palavra 'vermelho' do leite de papo reforça a associação com sangue que a própria revisão quer evitar.",
+      "Orbita é tema de espaço e descoberta. Num flamingo, a trilha só funciona como cama baixa, sem ser reconhecida como 'música de espaço'. É um ajuste de mixagem, não uma solução de identidade."
+     ],
+     "rodada": 2
+    },
+    "analista": {
+     "total": 83,
+     "notas": {
+      "viralizacao": 20,
+      "gancho": 17,
+      "retencao": 17,
+      "originalidade": 13,
+      "execucao": 7,
+      "compartilhamento": 9
+     },
+     "voto": "aprovo",
+     "justificativa": "A condição factual da rodada 1 foi cumprida: saíram o 'quase sem músculo' e a promessa 'por que dorme numa perna'. A nova estrutura (comida, maquiagem uropigial, desbote, leite de papo) é um fio só, com perda real no clímax, e o gancho de 9 palavras cria pergunta ('maquiagem?'). Os fatos centrais são da literatura (Amat et al. 2011 é o paper 'flamingos use uropygial secretions as make-up', e a palidez dos pais é relatada por zoológicos), mas ninguém leu o texto completo, e três frases da nova versão exageram. Aprovo com condições que vou cobrar na revisão do roteiro. Se não forem cumpridas, o roteiro é reprovado.",
+     "pontos_fracos": [
+      "Exagero no final: 'se você vir um flamingo desbotado, não é doença. É pai.' é falso como regra. Flamingo pálido pode ser jovem, estar em muda, ter dieta pobre em carotenoides (caso clássico de cativeiro) ou estar doente. É generalização factual errada na frase que deve ser a mais citada.",
+      "'Quase brancos' e a pausa 'quando eu viro pai, eu fico branco': as fontes citadas (SeaWorld, San Diego Zoo, Smithsonian, só por resumo de busca) falam em pais pálidos ou desbotados, não brancos. 'Branco' é mais forte do que o que foi conferido.",
+      "'Eu dou meu rosa pro meu filho' pode fazer o espectador entender que o filhote fica rosa. Não fica: ele continua cinza por anos. A metáfora precisa deixar isso claro, senão contradiz o próprio fato base ('nasce cinza').",
+      "'O sol apaga a cor' resume Amat 2011 e Chiale 2021 sem que o texto completo tenha sido lido. O mecanismo (degradação dos carotenoides pela luz e pela exposição) e a força do efeito não foram conferidos. O roteiro deve dizer 'desbota com o tempo e com o sol', sem prazo e sem 'some'.",
+      "Fontes conferidas só por resumo de busca. O WebFetch falhou justamente nas páginas de zoológico que sustentam o clímax (pais que perdem cor). Hoje o clímax depende de fonte secundária não lida, e por isso a execução leva 7.",
+      "A cantaxantina na secreção é detalhe técnico que o roteiro não precisa: dizer o nome do pigmento sem ter lido o paper só aumenta o risco sem ganhar retenção.",
+      "Sem timing de notícia: 'mês de família' e 'verão' são contexto, não 'por que agora'. Desempenho é hipótese, como os autores assumem."
+     ],
+     "rodada": 2
+    }
+   },
+   "revisoes": 1,
+   "ultima_rodada": 2
+  },
+  {
    "id": "I4",
    "titulo": "Formigas que fazem curativo nas colegas",
    "status": "aprovada",
@@ -239,487 +363,30 @@
    "ultima_rodada": 1
   },
   {
-   "id": "I2",
-   "titulo": "Eu nasci cinza (o segredo do flamingo)",
-   "status": "revisar",
-   "media": 79.5,
-   "desvio": 2.7,
-   "aprovacao": 0.75,
-   "criterios": {
-    "viralizacao": 18.5,
-    "gancho": 17.2,
-    "retencao": 15.5,
-    "originalidade": 10.8,
-    "execucao": 9,
-    "compartilhamento": 8.5
-   },
-   "motivo": "média 79.5 < 80",
-   "votos": {
-    "estrategista": {
-     "total": 75,
-     "notas": {
-      "viralizacao": 17,
-      "gancho": 17,
-      "retencao": 15,
-      "originalidade": 9,
-      "execucao": 9,
-      "compartilhamento": 8
-     },
-     "voto": "rejeito",
-     "justificativa": "Como autor, reconheço que o gancho em 1ª pessoa ('Eu nasci cinza. Esse rosa aqui? Eu comi.') é dos melhores do lote e que FLÁVIO é o único convidado inédito, fácil de produzir. Mas 'o flamingo é rosa porque come camarão' é das curiosidades de animal mais repetidas da internet: parte do público pula achando que já sabe. Não há timing de dezembro. A ideia fica abaixo de 80 enquanto a reviravolta não for nova para quem já conhece o fato da cor.",
-     "pontos_fracos": [
-      "Fato principal muito conhecido: originalidade baixa.",
-      "Sem motivo para ser agora; desempenho é só hipótese.",
-      "Dois fatos (cor + perna) podem dividir o vídeo em duas metades sem clímax único."
-     ],
-     "rodada": 1
-    },
-    "narrativa": {
-     "total": 82,
-     "notas": {
-      "viralizacao": 19,
-      "gancho": 18,
-      "retencao": 16,
-      "originalidade": 11,
-      "execucao": 9,
-      "compartilhamento": 9
-     },
-     "voto": "aprovo",
-     "justificativa": "Melhor hook do lote: 'Eu nasci cinza. Esse rosa aqui? Eu comi.' tem 8 palavras, é confissão em 1ª pessoa e é contradição visual. O arco de identidade ('sou o que eu como') dá humor fácil ao FLÁVIO, e a pergunta final é de resposta imediata. Execução simples, e é o único convidado inédito.",
-     "pontos_fracos": [
-      "A virada da perna não tem relação com a cor: são dois fatos colados, com risco de virar lista em vez de história.",
-      "'Rosa por causa do camarão' já é conhecido; se o desenvolvimento repetir isso, a retenção cai entre 8 e 15 s.",
-      "Sem conflito real: falta algo que o flamingo perde ou arrisca."
-     ],
-     "rodada": 1
-    },
-    "animacao": {
-     "total": 81,
-     "notas": {
-      "viralizacao": 19,
-      "gancho": 18,
-      "retencao": 16,
-      "originalidade": 11,
-      "execucao": 9,
-      "compartilhamento": 8
-     },
-     "voto": "aprovo",
-     "justificativa": "A cor é o assunto, e a cor é o que a biblioteca controla melhor. 'Eu nasci cinza' pede tinta cinza no frame inteiro. 'Esse rosa aqui? Eu comi' troca para brilho rosa no FLÁVIO + particulas rosa: uma transformação legível em 2 s. O 'flamingo morto equilibrado' rende um gag visual com escurecer rápido seguido de zoom. Execução simples e barata, com o tempo de produção mais curto das seis.",
-     "pontos_fracos": [
-      "O sprite do FLÁVIO é rosa fixo: não dá para mostrá-lo cinza de verdade. A tinta cinza cobre o quadro todo e lê como 'flashback', não como 'filhote cinza'.",
-      "Do meio para a frente (a pose numa perna) faltam números para contador ou um efeito-assinatura; corre risco de trecho parado entre 50% e 80%.",
-      "Mesma paleta do começo ao fim: precisa de variação para não cansar."
-     ],
-     "rodada": 1
-    },
-    "audio": {
-     "total": 75,
-     "notas": {
-      "viralizacao": 17,
-      "gancho": 16,
-      "retencao": 14,
-      "originalidade": 11,
-      "execucao": 9,
-      "compartilhamento": 8
-     },
-     "voto": "rejeito",
-     "justificativa": "Do lado sonoro, falta um evento de impacto ou suspense: a virada de cor só rende um s_brilho/s_pop e a pose numa perna é estática, sem som natural que a represente. Nenhuma das três trilhas casa bem (abismo e magma são escuras demais, orbita é 'espaço'), então a dinâmica fica plana do começo ao fim. É fácil de produzir, mas o som não teria como ajudar a segurar a retenção entre o gancho e a pergunta final.",
-     "pontos_fracos": [
-      "Sem momento de suspense que justifique um silêncio antes da revelação.",
-      "Trilha da casa mal ajustada ao tom leve e colorido do flamingo.",
-      "O detalhe do 'flamingo morto equilibrado' pede um som cômico, e um som cômico pode puxar o tom para o mórbido."
-     ],
-     "rodada": 1
-    },
-    "analista": {
-     "total": 80,
-     "notas": {
-      "viralizacao": 19,
-      "gancho": 17,
-      "retencao": 16,
-      "originalidade": 10,
-      "execucao": 9,
-      "compartilhamento": 9
-     },
-     "voto": "aprovo",
-     "justificativa": "O gancho 'Eu nasci cinza. Esse rosa aqui? Eu comi.' é curto, em 1ª pessoa e cria contradição visual imediata com o personagem rosa. Flávio é o único convidado inédito, os fatos são perenes e têm boas fontes, e a pergunta final é fácil de responder. Aprovo no limite: o 'rosa vem da comida' é muito conhecido, e quem já sabe arrasta para cima.",
-     "pontos_fracos": [
-      "Originalidade baixa: 'flamingo é rosa por causa do que come' circula muito em Shorts e listas de curiosidade. A reviravolta da perna tem que salvar o vídeo, e só funciona se vier antes de 80%.",
-      "São dois fatos sem ligação entre si (cor e perna). Sem uma ponte, o vídeo parece lista e perde tensão no meio.",
-      "'Gasta quase nenhum músculo' é a interpretação dos autores de 2017: eles mediram a estabilidade passiva (inclusive em cadáveres), não a atividade muscular. Afirmar como fato medido é exagero.",
-      "A promessa diz 'por que ele dorme numa perna só'. O estudo explica como ele se equilibra, não por que escolhe a pose, que continua sem resposta fechada. A promessa não pode ser maior que o fato.",
-      "Não tem timing de dezembro: o desempenho é hipótese pura."
-     ],
-     "rodada": 1
-    }
-   },
-   "revisoes": 0,
-   "ultima_rodada": 1
+   "id": "I3",
+   "titulo": "O maior iceberg do mundo morreu este ano",
+   "status": "retirada",
+   "motivo": "retirada na revisão"
   },
   {
    "id": "I5",
    "titulo": "Iam me ressuscitar em 2028. Atrasou.",
-   "status": "revisar",
-   "media": 79.2,
-   "desvio": 1.8,
-   "aprovacao": 0.5,
-   "criterios": {
-    "viralizacao": 18.8,
-    "gancho": 18,
-    "retencao": 15.2,
-    "originalidade": 10.5,
-    "execucao": 8,
-    "compartilhamento": 8.8
-   },
-   "motivo": "média 79.2 < 80; aprovação 50%; Quality Analyst rejeitou (veto de qualidade)",
-   "votos": {
-    "estrategista": {
-     "total": 70,
-     "notas": {
-      "viralizacao": 16,
-      "gancho": 16,
-      "retencao": 14,
-      "originalidade": 9,
-      "execucao": 8,
-      "compartilhamento": 7
-     },
-     "voto": "rejeito",
-     "justificativa": "O humor do MANECO reclamando do atraso funciona e o debate sim ou não gera comentários. Porém a base é fraca: os prazos são declarações de uma empresa, a notícia é de agosto, e o camundongo peludo é de março de 2025, já muito explorado. A fonte da Bloomberg entrou nas ideias sem estar na pesquisa, e a dexerto não é fonte científica. Com um 'atrasou' sem data firme, o vídeo depende de prometer e desmentir hype, que é exatamente o que o canal não deve fazer.",
-     "pontos_fracos": [
-      "Fontes fracas ou secundárias (site de entretenimento, matéria sem data exata confirmada).",
-      "Fato central é promessa corporativa, não descoberta.",
-      "Segundo vídeo do MANECO; o camundongo peludo é um tema antigo."
-     ],
-     "rodada": 1
-    },
-    "narrativa": {
-     "total": 81,
-     "notas": {
-      "viralizacao": 19,
-      "gancho": 18,
-      "retencao": 16,
-      "originalidade": 12,
-      "execucao": 7,
-      "compartilhamento": 9
-     },
-     "voto": "aprovo",
-     "justificativa": "O conflito é cômico e pessoal: prometeram ressuscitar o MANECO e atrasou. Isso dá humor em 1ª pessoa natural, com ele reclamando como cliente de entrega atrasada. A virada do camundongo peludo é engraçada e verdadeira, e o sim/não final gera comentário. O hook tem 9 palavras e cria pergunta imediata.",
-     "pontos_fracos": [
-      "As fontes do prazo são fracas (Dexerto, agregador de bioética) e se baseiam em declarações da empresa; o fato central do hook é uma promessa, não um dado.",
-      "Muitos números (dois mil e vinte e oito, anos 2030, sessenta e cento e cinquenta genes, vinte e dois meses) podem atropelar o ritmo.",
-      "O MANECO já foi usado (Wrangel)."
-     ],
-     "rodada": 1
-    },
-    "animacao": {
-     "total": 78,
-     "notas": {
-      "viralizacao": 18,
-      "gancho": 18,
-      "retencao": 15,
-      "originalidade": 10,
-      "execucao": 8,
-      "compartilhamento": 9
-     },
-     "voto": "rejeito",
-     "justificativa": "O gancho 'atrasou' é engraçado e o MANECO reclamando rende cara e gesto. Mas a revelação central, o camundongo peludo, não tem sprite nem efeito que a mostre: fica só no card. O contador de 60 para 150 genes funciona; '22 meses' é outro contador. Fora isso, o visual repete o vídeo de Wrangel (neve, mamute, frio), e o 2028 no contador sai '2.028'. É produzível, mas o momento mais forte da história é invisível.",
-     "pontos_fracos": [
-      "Revelação-chave (camundongo peludo) sem representação visual na biblioteca.",
-      "Mesmo convidado e mesma estética de neve do vídeo da ilha de Wrangel: pouca novidade visual para quem já viu.",
-      "Ano no contador sai formatado com separador de milhar ('2.028')."
-     ],
-     "rodada": 1
-    },
-    "audio": {
-     "total": 81,
-     "notas": {
-      "viralizacao": 19,
-      "gancho": 18,
-      "retencao": 15,
-      "originalidade": 11,
-      "execucao": 9,
-      "compartilhamento": 9
-     },
-     "voto": "aprovo",
-     "justificativa": "O 'atrasou' é piada de timing e o som segura isso: s_tique como relógio impaciente durante a promessa de 2028, corte seco e s_clang na palavra 'Atrasou'. O camundongo peludo pede s_pop agudo (contraste cômico com a voz grave do MANECO), e os 22 meses de gestação pedem s_coracao. O vídeo tem três momentos sonoros bem marcados num roteiro curto.",
-     "pontos_fracos": [
-      "Tema de laboratório/genes tende a virar explicação falada sem eventos; o meio (60 para 150 genes) é o ponto fraco de retenção.",
-      "magma combina com o peso do mamute, mas não com o humor; o vídeo pode ficar sério demais."
-     ],
-     "rodada": 1
-    },
-    "analista": {
-     "total": 77,
-     "notas": {
-      "viralizacao": 19,
-      "gancho": 18,
-      "retencao": 15,
-      "originalidade": 9,
-      "execucao": 8,
-      "compartilhamento": 8
-     },
-     "voto": "rejeito",
-     "justificativa": "O gancho é o melhor do ciclo em humor ('Prometeram me trazer de volta em 2028. Adivinha? Atrasou.'), mas a premissa inteira, que é o próprio atraso, depende de um site de entretenimento (Dexerto) e de um agregador (bioethics.com), sem data confirmada e sem declaração primária da empresa. Se o atraso ou o salto de ~60 para ~150 genes estiver errado, o vídeo inteiro está errado. Rejeito até haver fonte primária.",
-     "pontos_fracos": [
-      "A afirmação central (meta mudou para o início dos anos 2030; 60 para 150 genes) não tem fonte primária nem data confirmada. É hipótese tratada como fato no gancho.",
-      "MANECO repete convidado e o tema de mamute já está no catálogo (Wrangel). Originalidade baixa, e de-extinção do mamute é assunto muito coberto.",
-      "Sem 'agora': a notícia é de agosto.",
-      "O camundongo peludo é de março de 2025 e já foi muito viral. Como 'reviravolta', é velho para parte do público.",
-      "Na prática a empresa é identificável. Sem citar o nome, o roteiro fica vago; citando, entra marca de terceiros."
-     ],
-     "rodada": 1
-    }
-   },
-   "revisoes": 0,
-   "ultima_rodada": 1
-  },
-  {
-   "id": "I3",
-   "titulo": "O maior iceberg do mundo morreu este ano",
-   "status": "revisar",
-   "media": 79,
-   "desvio": 7.1,
-   "aprovacao": 0.75,
-   "criterios": {
-    "viralizacao": 18.2,
-    "gancho": 16.2,
-    "retencao": 16,
-    "originalidade": 12.8,
-    "execucao": 8.2,
-    "compartilhamento": 7.5
-   },
-   "motivo": "média 79.0 < 80; Quality Analyst rejeitou (veto de qualidade)",
-   "votos": {
-    "estrategista": {
-     "total": 68,
-     "notas": {
-      "viralizacao": 15,
-      "gancho": 15,
-      "retencao": 14,
-      "originalidade": 11,
-      "execucao": 7,
-      "compartilhamento": 6
-     },
-     "voto": "rejeito",
-     "justificativa": "O tom de obituário é diferente e o A23a tem uma boa história (preso por mais de 30 anos, lagos azuis, vida microscópica). Mas o fim foi noticiado em abril de 2026 e o gancho de 'retrospectiva' ou de solstício é forçado: ninguém procura iceberg em dezembro no Brasil. Também não vejo o gesto de compartilhar: é um vídeo que se assiste, não um que se manda. BERG já foi usado e o 'primo' ainda é preciso explicar. As fontes divergem sobre as áreas e uma fonte-chave é em francês e não foi conferida.",
-     "pontos_fracos": [
-      "Timing fraco: notícia de oito meses atrás.",
-      "Compartilhamento baixo: emoção triste sem gatilho de 'olha isso'.",
-      "Números do iceberg divergem entre fontes; a fonte da vida microscópica não foi conferida."
-     ],
-     "rodada": 1
-    },
-    "narrativa": {
-     "total": 83,
-     "notas": {
-      "viralizacao": 19,
-      "gancho": 17,
-      "retencao": 18,
-      "originalidade": 13,
-      "execucao": 8,
-      "compartilhamento": 8
-     },
-     "voto": "aprovo",
-     "justificativa": "É a ideia com o arco mais completo: nascimento (1986), prisão de mais de 30 anos, libertação, viagem, morte e um payoff que muda o sentido da morte (o derretimento alimenta vida microscópica). Cada etapa é uma revelação nova a cada 5-8 s. O tom de obituário com humor do BERG é diferente de tudo no catálogo.",
-     "pontos_fracos": [
-      "A emoção triste pode reduzir o compartilhamento se o final não virar para o alívio ou o humor.",
-      "O final 'quanto tempo você acha que eu duro?' conflita com o BERG do vídeo do Titanic (aquele iceberg derreteu há mais de cem anos); a lógica do personagem precisa fechar.",
-      "O dado da vida microscópica depende de fonte em francês ainda não conferida, e ele é justamente o payoff."
-     ],
-     "rodada": 1
-    },
-    "animacao": {
-     "total": 81,
-     "notas": {
-      "viralizacao": 19,
-      "gancho": 17,
-      "retencao": 16,
-      "originalidade": 13,
-      "execucao": 8,
-      "compartilhamento": 8
-     },
-     "voto": "aprovo",
-     "justificativa": "O tom de 'obituário' casa com efeitos de clima que a biblioteca faz bem: neve contínua de fundo, holofote no BERG no 'ele morreu este ano' e escurecer no luto. A virada para a 'explosão de vida microscópica' tem contraste visual forte: particulas verdes/azuis + brilho saindo do escuro. É o único arco que vai do triste ao maravilhoso e dá para encenar inteiro no estúdio.",
-     "pontos_fracos": [
-      "Os lagos azuis de degelo e a deriva pelo oceano não têm representação: só tinta azul genérica. A 'viagem' de 40 anos fica toda verbal.",
-      "Contador com ano dá '1.986' (separador de milhar no código). Usar '40 ANOS' (contador 0 até 40 com sufixo) ou card com o ano.",
-      "Neve + escurecer por muito tempo pode deixar a imagem lenta. O QA mede trechos parados, e efeito de clima sozinho talvez não conte como acontecimento novo."
-     ],
-     "rodada": 1
-    },
-    "audio": {
-     "total": 85,
-     "notas": {
-      "viralizacao": 20,
-      "gancho": 18,
-      "retencao": 17,
-      "originalidade": 13,
-      "execucao": 9,
-      "compartilhamento": 8
-     },
-     "voto": "aprovo",
-     "justificativa": "É a ideia com mais material sonoro da casa: s_rangido é literalmente o gelo estalando, s_splash é o bloco se partindo, e o tom de obituário pede s_coro baixo e um silêncio real antes de 'ele morreu'. A trilha abismo (escura, lenta) é feita para isso. O arco emocional (morte, depois a explosão de vida microscópica) dá uma subida de dinâmica com s_brilho no final, o que é raro e memorável.",
-     "pontos_fracos": [
-      "O tom sad/mystic com trilha lenta pode derrubar a retenção no meio se não houver pulso; é preciso um evento sonoro a cada poucos segundos.",
-      "s_coro longo (4 s) compete com a voz média do BERG se ficar acima de 0,04."
-     ],
-     "rodada": 1
-    },
-    "analista": {
-     "total": 67,
-     "notas": {
-      "viralizacao": 15,
-      "gancho": 13,
-      "retencao": 13,
-      "originalidade": 12,
-      "execucao": 8,
-      "compartilhamento": 6
-     },
-     "voto": "rejeito",
-     "justificativa": "Rejeito por três defeitos concretos. (1) Os fatos centrais não foram lidos na fonte: a página da NASA falhou no WebFetch e o dado da vida microscópica vem de uma página em francês que a pesquisa não conferiu; a própria pesquisa diz que as áreas divergem. (2) Não há 'agora': a notícia é de abril, e ligar ao solstício é forçado. (3) BERG repete convidado, e o gancho 'meu primo' só faz sentido para quem viu o vídeo do Titanic.",
-     "pontos_fracos": [
-      "Fatos centrais sem verificação primária (NASA não carregou, BELSPO não lido). Isso basta para reprovar na fase de ideia.",
-      "Gancho fraco para quem não conhece BERG: 'meu primo' gasta a frase em parentesco em vez de mostrar o gigantismo. Falta a escala (tamanho de uma cidade?) que faria parar o dedo.",
-      "O tom de obituário (sad/mystic) sem um acontecimento forte a cada 3 s tende a parecer lento. A curva emocional é descendente e o final é morno ('quanto tempo eu duro?').",
-      "O solstício de 21/12 não tem relação causal com o A23a. Usar como gancho temporal soa artificial.",
-      "Risco de leitura climática errada: o A23a se soltou em 1986 por desprendimento natural. Se o roteiro insinuar 'morreu por aquecimento global' sem fonte, é erro factual.",
-      "Baixo motivo para compartilhar: ninguém marca amigo num obituário de gelo."
-     ],
-     "rodada": 1
-    }
-   },
-   "revisoes": 0,
-   "ultima_rodada": 1
+   "status": "retirada",
+   "motivo": "retirada na revisão"
   },
   {
    "id": "I6",
    "titulo": "As baleias têm música viral",
-   "status": "revisar",
-   "media": 76.5,
-   "desvio": 2.7,
-   "aprovacao": 0.25,
-   "criterios": {
-    "viralizacao": 19,
-    "gancho": 15.2,
-    "retencao": 14.2,
-    "originalidade": 12.2,
-    "execucao": 6.8,
-    "compartilhamento": 9
-   },
-   "motivo": "média 76.5 < 80; aprovação 25%; Quality Analyst rejeitou (veto de qualidade)",
-   "votos": {
-    "estrategista": {
-     "total": 78,
-     "notas": {
-      "viralizacao": 19,
-      "gancho": 16,
-      "retencao": 15,
-      "originalidade": 12,
-      "execucao": 7,
-      "compartilhamento": 9
-     },
-     "voto": "rejeito",
-     "justificativa": "A metáfora de 'hit que viraliza' fala direto com quem está no Shorts e no TikTok. A pergunta 'qual música você não aguenta mais' é das mais fáceis de comentar do lote, e com o fim de ano chegam as músicas repetidas de Natal, o que dá um pouco de timing. Ainda assim, o fato central ('abandonam a canção antiga inteira') não foi conferido no paper. O vídeo depende de som: sem canto real de baleia, só com os sons da casa, a execução fica mais difícil e a promessa 'música' pode decepcionar.",
-     "pontos_fracos": [
-      "Fato da troca total de canção ainda não verificado.",
-      "Execução sonora: falar de música sem poder tocar a música.",
-      "MARINA precisa virar jubarte; outra explicação de 'prima'."
-     ],
-     "rodada": 1
-    },
-    "narrativa": {
-     "total": 73,
-     "notas": {
-      "viralizacao": 17,
-      "gancho": 15,
-      "retencao": 14,
-      "originalidade": 11,
-      "execucao": 7,
-      "compartilhamento": 9
-     },
-     "voto": "rejeito",
-     "justificativa": "A metáfora do 'hit viral' é boa para o público de Shorts, mas a ideia é um fato só (a canção se espalha para leste) sem conflito nem payoff. Além disso, o hook 'fui eu que lancei' é falso na boca da MARINA, que é baleia-azul: quem faz isso é a jubarte.",
-     "pontos_fracos": [
-      "Estrutura de lista: a canção se espalha, depois substitui a antiga, depois segue para leste; não há virada.",
-      "O hook em 1ª pessoa contradiz o fato: a convidada é baleia-azul e não lança esses hits.",
-      "Sem som real de baleia (regra de terceiros), o vídeo sobre música fica sem a 'música', e a execução sofre.",
-      "'Abandonam a antiga inteira' ainda não foi conferido no paper."
-     ],
-     "rodada": 1
-    },
-    "animacao": {
-     "total": 78,
-     "notas": {
-      "viralizacao": 19,
-      "gancho": 17,
-      "retencao": 14,
-      "originalidade": 12,
-      "execucao": 7,
-      "compartilhamento": 9
-     },
-     "voto": "rejeito",
-     "justificativa": "A metáfora 'hit viral' é boa, mas o assunto é som e espaço (a canção atravessando o Pacífico para leste), e nenhum dos dois a biblioteca visual mostra. Não há mapa nem notas musicais; meteoro em trajeto da esquerda para a direita como 'onda indo para leste' é o máximo possível e é abstrato. Sem canto real de baleia, o áudio também fica limitado (sonar/swell). Corre risco de trechos parados no meio.",
-     "pontos_fracos": [
-      "A viagem da canção entre populações (o coração da ideia) não tem representação visual na biblioteca atual.",
-      "Não há número forte para contador: o estudo fala em populações e anos, não num valor impactante.",
-      "Música é o tema, mas só dá para usar sons da casa. O espectador espera ouvir o 'hit' e não ouve."
-     ],
-     "rodada": 1
-    },
-    "audio": {
-     "total": 80,
-     "notas": {
-      "viralizacao": 20,
-      "gancho": 17,
-      "retencao": 15,
-      "originalidade": 13,
-      "execucao": 6,
-      "compartilhamento": 9
-     },
-     "voto": "aprovo",
-     "justificativa": "O tema é o mais sonoro de todos, mas é também o que mais expõe a limitação da casa: o espectador vai querer ouvir a canção da jubarte e não podemos usar gravação real. Com os sons sintetizados dá para fazer: s_coro com raiz diferente para o 'hit antigo' e o 'hit novo' (ex. raiz 64 vs 69), s_sonar marcando cada população que adota a canção rumo a leste. Aprovo no limite e condiciono a isso; sem o contraste audível, a promessa não se cumpre.",
-     "pontos_fracos": [
-      "Promessa sonora (música viral) sem poder tocar a música real: risco de frustração.",
-      "Canção sintetizada + trilha abismo + voz podem embolar; o coro precisa de espaço próprio (trilha abaixada).",
-      "Se o coro soar artificial demais, compromete a credibilidade do fato."
-     ],
-     "rodada": 1
-    },
-    "analista": {
-     "total": 75,
-     "notas": {
-      "viralizacao": 20,
-      "gancho": 12,
-      "retencao": 14,
-      "originalidade": 13,
-      "execucao": 7,
-      "compartilhamento": 9
-     },
-     "voto": "rejeito",
-     "justificativa": "A metáfora 'música viral das baleias' é forte e o fato é sólido (as 'revoluções' de canto da jubarte se espalham para leste no Pacífico Sul). Rejeito porque o gancho tem erro factual: MARINA (voz feminina, já apresentada como baleia-azul) diz 'fui eu que lancei', mas na jubarte quem canta são os machos, e a baleia-azul não tem esse fenômeno documentado. Erro factual na primeira frase é reprovação.",
-     "pontos_fracos": [
-      "Erro no gancho: fêmea de baleia não 'lança' a canção da jubarte (só os machos cantam), e MARINA é baleia-azul no catálogo.",
-      "Execução fraca para um vídeo sobre música: sem gravação real de canto (regra de terceiros), o espectador nunca ouve o 'hit'. A promessa sonora fica sem entrega, e isso pode fazer o público sair.",
-      "'Abandonam a antiga inteira' e 'sempre para leste' precisam de confirmação no paper (o próprio risco admite). O padrão de leste vem sobretudo de Garland et al. 2011 e foi reforçado em 2022.",
-      "MARINA repete convidada, e a troca de espécie no meio confunde quem viu o vídeo da baleia-azul."
-     ],
-     "rodada": 1
-    }
-   },
-   "revisoes": 0,
-   "ultima_rodada": 1
+   "status": "retirada",
+   "motivo": "retirada na revisão"
   }
  ],
  "selecionadas": [
   "I1",
+  "I2",
   "I4"
  ],
- "a_revisar": [
-  "I2",
-  "I5",
-  "I3",
-  "I6"
- ],
+ "a_revisar": [],
  "independencia": [],
  "ocorrencias": [],
  "regras": {
@@ -738,6 +405,6 @@
   "rodadas_maximas_de_revisao": 2,
   "analista_tem_veto": true
  },
- "decidido_em": "2026-12-02T13:13:24",
- "decisao_final": "em revisão"
+ "decidido_em": "2026-12-02T13:17:04",
+ "decisao_final": "3 selecionada(s) para produção; demais rejeitadas ou retiradas com motivo registrado"
 }

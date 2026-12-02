@@ -1,0 +1,21 @@
+{
+ "id": "P3-003",
+ "ciclo": "C001",
+ "ideia": "I2",
+ "titulo": "Esse rosa é maquiagem (e eu dou ele pro meu filho)",
+ "nota_consenso": 85,
+ "etapa": "roteiro",
+ "estado": "aguardando_agente",
+ "tentativas": {},
+ "revisoes": {},
+ "historico": [
+  {
+   "quando": "2026-12-02T13:17:04",
+   "tipo": "criado",
+   "etapa": "roteiro",
+   "ideia": "I2"
+  }
+ ],
+ "criado": "2026-12-02T13:17:04",
+ "atualizado": "2026-12-02T13:17:04"
+}
