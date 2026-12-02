@@ -1,0 +1,97 @@
+{
+  "agente": "trend",
+  "propostas": [
+    {
+      "id": "TH-1",
+      "titulo": "Entrevista Impossível: o asteroide que faz chover estrelas cadentes (3200 Phaethon)",
+      "formato": "Podcast do Mago / Entrevistas Impossíveis (motor 3/7: convidado-personagem, loop), com gancho de data: as Geminídeas, cujo pico é na noite de 13 para 14/12/2026",
+      "gancho_2s": "Essa pedra pegando fogo é a culpada pelas estrelas cadentes.",
+      "roteiro_resumido": [
+        "0–2 s: o Mago no estúdio neon. Entra o convidado, uma rocha pixel art de ~5 km com a borda incandescente, suando e soltando faísca. Legenda: 'ELE faz as estrelas cadentes'.",
+        "2–8 s: Mago: 'Estrela cadente não é estrela?' Phaethon: 'Não. É poeira minha batendo no ar de vocês.'",
+        "8–16 s: a virada. 'Quase toda chuva de meteoros vem de cometa. A minha vem de um ASTEROIDE.' A tela marca 'asteroide ≠ cometa'.",
+        "16–24 s: o número que choca. 'Eu passo tão perto do Sol que a minha superfície chega a uns 750 °C' (dito como estimativa). O Mago assopra e o pixel do convidado derrete um pouco, pela física de partículas.",
+        "24–32 s: a chamada útil. 'Noite de 13 para 14 de dezembro. Até 75 a 150 por hora em céu escuro, e a Lua não atrapalha este ano.'",
+        "32–38 s: o loop. Phaethon: 'Faz um pedido.' Mago: 'Quero que você pare de pegar fogo.' Phaethon: 'Pedido negado.' Corte seco de volta para a primeira frase."
+      ],
+      "duracao_s": 38,
+      "audio": "Trilha original synth calma de 'céu noturno', com o padrão do podcast do Mago. A voz do Phaethon é uma Chatterbox grave e 'chiada', com estalo de brasa no fundo. Efeito de 'whoosh' de meteoro a cada número. Pausa seca de 0,4 s antes do '750 °C'. Um 'ding' de desejo no pedido final.",
+      "por_que_viraliza": "A data é a tendência: as Geminídeas aparecem todo ano nas buscas de dezembro, e em 2026 o pico (13–14/12) cai sem Lua forte, então a notícia 'dá para ver' vai circular. Postado entre 5 e 11/12, o vídeo chega ANTES do pico, quando a curiosidade sobe, e não depois, quando o assunto satura. O fato contraintuitivo 'a estrela cadente vem de uma pedra pegando fogo, e não de um cometa' é o tipo de correção que gera comentário ('eu achava que era estrela') e compartilhamento útil ('vamos ver dia 13?'). Não há métricas reais do canal, então tudo isso é hipótese estratégica.",
+      "titulo_publicacao": "Essa pedra a 750 °C é quem faz as estrelas cadentes ☄️ #geminideas",
+      "descricao": "Entrevista Impossível com o asteroide 3200 Phaethon, o 'pai' da chuva de meteoros Geminídeas. O pico é na noite de 13 para 14 de dezembro de 2026 e a Lua não atrapalha. A temperatura é uma estimativa científica para quando ele passa mais perto do Sol. Fontes: EarthSky, Star Walk, Farmers' Almanac, Wikipedia/3200 Phaethon (Ohtsuka et al. 2009). #MagoPixel #estrelacadente #astronomia",
+      "evidencias": [
+        {
+          "tipo": "fato",
+          "texto": "As Geminídeas de 2026 têm o pico previsto para 05:44 UTC de 14/12/2026, e a Lua crescente não atrapalha. Elas vêm do asteroide 3200 Phaethon, e não de um cometa.",
+          "fonte": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/ (guia de 2026, consultado em 2026-12-02)"
+        },
+        {
+          "tipo": "fato",
+          "texto": "As fontes divergem sobre a taxa no pico: o Star Walk fala em até 150 meteoros/h e o Farmers' Almanac, em até 75/h. O roteiro diz '75 a 150 em céu escuro' para não exagerar.",
+          "fonte": "https://starwalk.space/en/news/december-meteor-showers ; https://www.farmersalmanac.com/geminid-meteor-shower (guias de dezembro de 2026, consultados em 2026-12-02)"
+        },
+        {
+          "tipo": "fato",
+          "texto": "O Phaethon passa a cerca de 0,14 UA do Sol no periélio. A temperatura da superfície ali chega a ~1.000–1.025 K (~750 °C), segundo uma estimativa da literatura. O diâmetro é de ~5–6 km.",
+          "fonte": "https://en.wikipedia.org/wiki/3200_Phaethon ; https://arxiv.org/pdf/2208.12089 (WISE/NEOWISE, 2022) ; Ohtsuka et al. 2009 citado em https://arxiv.org/pdf/1304.1430"
+        },
+        {
+          "tipo": "hipotese",
+          "texto": "Estado da tendência: SUBINDO. É um evento sazonal com data marcada, e o interesse cresce na semana anterior ao pico e despenca depois do dia 15. Não tenho dados de busca (Google Trends) que comprovem a curva deste ano; é a lógica do calendário.",
+          "fonte": ""
+        },
+        {
+          "tipo": "hipotese",
+          "texto": "O catálogo tem 'O Eclipse do Século' e 'Em Vênus o dia dura mais que o ano', mas nenhum vídeo sobre meteoros ou asteroides, então o tema não repete o canal. Não verifiquei quantos Shorts em pt-BR já usam o ângulo 'Geminídeas vêm de asteroide'.",
+          "fonte": "contexto.json (catálogo)"
+        }
+      ]
+    },
+    {
+      "id": "TH-2",
+      "titulo": "Portal do Mago #4: fui até a rachadura de Marte que está soltando gás",
+      "formato": "Portal do Mago (motor 8: viagem narrada em tela cheia, ~60 s, série), mais um quadro final opcional com uma imagem real licenciada da ESA/NASA, com crédito",
+      "gancho_2s": "Marte deveria estar morto. Então por que está soltando gás?",
+      "roteiro_resumido": [
+        "0–2 s: tela cheia, Marte em pixel art 'parado'. Do nada, uma fumacinha sai de uma rachadura. O Mago aparece com o portal aberto: 'Marte deveria estar morto.'",
+        "2–12 s: a viagem. O portal lança o Mago da Terra até a órbita de Marte, com a câmera descendo. Ele passa por uma sonda em pixel art (sem logo) e narra: 'Uma sonda em órbita farejou um gás que não devia estar aqui: ácido clorídrico.'",
+        "12–25 s: o pouso no planalto de Tharsis, perto do vulcão Alba Mons. Rachaduras estreitas e 'frescas', algumas com centenas de metros, com cor diferente no chão. O Mago encosta o ouvido no chão: 'sssss'.",
+        "25–38 s: a hipótese explicada como hipótese. 'Os cientistas suspeitam de magma dormindo lá embaixo. Outros acham que é água. Talvez as duas coisas.' Um corte transversal mostra uma câmara de magma em pixel, com um ponto de interrogação piscando.",
+        "38–50 s: o limite honesto. 'Ninguém viu lava. Só o gás.' Detalhe cômico: o Mago tenta tampar a rachadura com o chapéu, e o chapéu infla.",
+        "50–58 s: o gancho de série e o loop. 'Se tem calor lá embaixo… pode ter água. E onde tem água…' Corte para Marte parado com a fumacinha, de volta ao frame inicial."
+      ],
+      "duracao_s": 58,
+      "audio": "Trilha original ambiente grave de 'deserto vermelho' (drone + arpejo lento), coerente com os Portais #1–#3. Foley de vento fino, chiado de gás saindo e um 'tum' de batimento subterrâneo quando aparece a câmara de magma. Silêncio total de 0,5 s antes de 'Ninguém viu lava'. Narração Chatterbox do Mago.",
+      "por_que_viraliza": "É uma descoberta recente e conferível: o estudo na Science Advances (4/11/2026) e a cobertura da National Geographic, da Smithsonian e de outros veículos colocam 'Marte pode estar vulcanicamente vivo' em circulação agora. A frase 'o planeta morto está respirando' tem o choque de crença que faz comentar ('então tem vida?'). O formato Portal já é uma série do canal, e um #4 em Marte continua a sequência mar → espaço → centro da Terra com o primeiro destino fora da Terra. Não há métricas reais do canal; o potencial é hipótese.",
+      "titulo_publicacao": "Marte deveria estar MORTO… mas está soltando gás 🔴 Portal do Mago #4",
+      "descricao": "O Mago abriu o portal até as rachaduras perto do vulcão Alba Mons, em Marte, onde uma sonda em órbita detectou ácido clorídrico (HCl). A suspeita é de magma adormecido, mas NINGUÉM viu lava: é uma hipótese que os cientistas ainda vão investigar. Estudo: Trokhimovskiy et al., Science Advances, novembro de 2026. #MagoPixel #Marte #espaço",
+      "evidencias": [
+        {
+          "tipo": "fato",
+          "texto": "O estudo na Science Advances, liderado por Alexander Trokhimovskiy, foi publicado por volta de 4/11/2026. O ExoMars Trace Gas Orbiter detectou HCl repetidamente no mesmo lugar, sobre fissuras vulcânicas no norte do planalto de Tharsis, perto de Alba Mons. As fissuras são estreitas, relativamente 'frescas' e algumas têm centenas de metros.",
+          "fonte": "https://www.nationalgeographic.com/science/article/mars-volcano-gas-hydrogen-chloride ; https://www.natureworldnews.com/articles/73755/20261106/mars-volcanically-alive-hydrogen-chloride-spikes-over-alba-mons-point-hidden-magma-source.htm (6/11/2026)"
+        },
+        {
+          "tipo": "fato",
+          "texto": "Ninguém observou erupção nem lava. Colin Wilson, da ESA, disse que os resultados apontam só para emissão de gás. Um cientista externo disse que 'uns acham que é magma, outros que é água, talvez os dois'.",
+          "fonte": "https://www.nationalgeographic.com/science/article/mars-volcano-gas-hydrogen-chloride ; https://www.smithsonianmag.com/smart-news/strange-gas-in-mars-atmosphere-hints-the-red-planet-is-still-volcanically-active-and-points-to-places-to-search-for-alien-life-180989817/"
+        },
+        {
+          "tipo": "fato",
+          "texto": "A listagem do ScienceDaily de 7/11/2026 traz a manchete sobre emissões de gás e novas fissuras sugerindo magma ativo em Marte. Não consegui abrir a página completa: o domínio sciencedaily.com está bloqueado na rede desta sessão.",
+          "fonte": "https://sciencedaily.com/releases/2026/11/261106174525.htm (só o resumo da busca; WebFetch falhou)"
+        },
+        {
+          "tipo": "hipotese",
+          "texto": "Estado da tendência: NO PICO, indo para o fim do ciclo de notícia. O estudo tem ~4 semanas, então o pico da imprensa já passou, mas o tema 'Marte está vivo' é semi-perene e volta a cada nova observação. Por isso a ideia deve ser produzida logo ou enquadrada como perene ('o planeta que deveria estar morto'). Não tenho dados de busca que meçam a curva.",
+          "fonte": ""
+        },
+        {
+          "tipo": "hipotese",
+          "texto": "A sonda deve aparecer genérica, em pixel art, sem logotipo da ESA. Uma imagem real só entra se tiver licença livre e crédito, conforme os limites de produção. Ainda não verifiquei se há imagem das fissuras de Alba Mons com licença compatível.",
+          "fonte": "contexto.json (limites_de_producao)"
+        }
+      ]
+    }
+  ]
+}
