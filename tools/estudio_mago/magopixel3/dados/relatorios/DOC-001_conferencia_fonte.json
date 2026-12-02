@@ -1,10 +1,41 @@
-{
- "feito_por": "orquestrador (WebSearch)",
- "quando": "2026-12-02T15:33:56",
- "afirmacao": "Willis Tower ~442 m; 800 m de gelo ≈ quase o dobro",
- "resultado": "CONFIRMADA: altura arquitetônica 442,1 m (Skyscraper Center); Britannica registra que 443 m foi divulgado por engano",
- "fontes": [
-  "https://www.skyscrapercenter.com/building/willis-tower/169",
-  "https://www.britannica.com/topic/Willis-Tower"
- ]
-}
+[
+ {
+  "feito_por": "orquestrador (WebSearch)",
+  "quando": "2026-12-02T15:33:56",
+  "afirmacao": "Willis Tower ~442 m; 800 m de gelo ≈ quase o dobro",
+  "resultado": "CONFIRMADA: altura arquitetônica 442,1 m (Skyscraper Center); Britannica registra que 443 m foi divulgado por engano",
+  "fontes": [
+   "https://www.skyscrapercenter.com/building/willis-tower/169",
+   "https://www.britannica.com/topic/Willis-Tower"
+  ]
+ },
+ {
+  "feito_por": "orquestrador (WebSearch)",
+  "quando": "2026-12-02T16:41:28",
+  "cards": [
+   {
+    "card": "ÓRBITA QUASE REDONDA",
+    "resultado": "CONFIRMADO: baixa excentricidade orbital (Ganopolski et al. 2016, Nature 529)",
+    "fontes": [
+     "https://doi.org/10.1038/NATURE16494",
+     "https://meetingorganizer.copernicus.org/EGU2016/EGU2016-13850.pdf?pdf"
+    ]
+   },
+   {
+    "card": "TROMBA E PRESAS",
+    "resultado": "CONFIRMADO: Notiomastodon, gonfotério com presas e tromba",
+    "fontes": [
+     "https://www.britannica.com/animal/gomphothere",
+     "https://EN.wikipedia.com/wiki/Notiomastodon"
+    ]
+   },
+   {
+    "card": "MEDIDO EM BOLHAS NO GELO",
+    "resultado": "CONFIRMADO: registro de CO2 de 800 mil anos do testemunho de gelo EPICA Dome C (Lüthi et al. 2008)",
+    "fontes": [
+     "https://pubmed.ncbi.nlm.nih.gov/18480821/"
+    ]
+   }
+  ]
+ }
+]
