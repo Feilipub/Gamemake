@@ -17,6 +17,7 @@ Este arquivo NÃO tem opinião sobre ideias: quem propõe, critica e vota são o
 uso:
   python3 war_room.py nova "pedido do planejamento"            -> cria dados/reunioes/RNNN/ e contexto.json
   python3 war_room.py validar RNNN                              -> confere os arquivos das fases
+  python3 war_room.py revisadas RNNN                            -> propostas_revisadas.json (versão atual de cada ideia ativa)
   python3 war_room.py consenso RNNN                             -> calcula e grava consenso.json (diz se precisa nova rodada)
   python3 war_room.py relatorio RNNN                            -> relatorio.md
   python3 war_room.py painel                                    -> painel/index.html (VIRAL WAR ROOM)
@@ -403,6 +404,10 @@ if __name__ == '__main__':
     elif cmd == 'consenso':
         C = consenso(carregar(a[1])); print(json.dumps({k: C[k] for k in ('status_reuniao', 'faltas', 'aprovadas', 'disputadas', 'nova_rodada', 'rodadas')}, ensure_ascii=False))
         for r in C['resultados']: print(f"{r['id']:6s} {r['status']:10s} {r.get('media', '—')!s:5s} {r['motivo']}")
+    elif cmd == 'revisadas':                                                             # versão atual de cada ideia ativa, para a fase de voto
+        P = propostas(carregar(a[1])); ativas = {k: v for k, v in P.items() if not v['retirada']}
+        gravar(os.path.join(dir_reuniao(a[1]), 'propostas_revisadas.json'), dict(ativas=ativas, retiradas=[k for k, v in P.items() if v['retirada']]))
+        print('ativas:', ', '.join(ativas), '| retiradas:', ', '.join(k for k, v in P.items() if v['retirada']) or '—')
     elif cmd == 'relatorio': relatorio(carregar(a[1])); print(os.path.join(dir_reuniao(a[1]), 'relatorio.md'))
     elif cmd == 'painel': print(painel())
     elif cmd == 'metricas': print(importar_metricas(a[1]), 'linhas importadas')
