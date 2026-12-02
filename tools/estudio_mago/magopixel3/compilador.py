@@ -15,6 +15,13 @@ def validar_storyboard(S, R, bib):
         if not 0 <= int(s.get('fala', -1)) < n: E.append(f'som {k}: fala {s.get("fala")} fora do roteiro')
     return E
 
+def proximo_episodio(pid, pasta):
+    """episode number = last hand-made episode (EP in podcast scripts other than p3_*) + this job's sequence number"""
+    import glob
+    eps = [int(m) for f in glob.glob(os.path.join(pasta, '*.py')) if not os.path.basename(f).startswith('p3_')
+           for m in re.findall(r'^EP = (\d+)', open(f, encoding='utf-8').read(), re.M)]
+    return (max(eps) if eps else 0) + int(re.findall(r'(\d+)$', pid)[0] if re.findall(r'(\d+)$', pid) else 1)
+
 def compilar(pid, ep=None):
     c = N.cfg(); bib = N.biblioteca()
     R = N.ler(N.dados('roteiros', f'{pid}.json')); S = N.ler(N.dados('storyboards', f'{pid}.json'), {'eventos': [], 'sons': [], 'silencios': []})
@@ -34,7 +41,7 @@ def compilar(pid, ep=None):
         if f.get('foto'): fl['img'] = f['foto']
         quem = 'M' if f['quem'] == 'M' else p['letra']
         L.append((quem, f['texto'], f['emocao'], f['gesto'], fl))
-    ep = ep or R.get('episodio') or 100
+    ep = ep or R.get('episodio') or proximo_episodio(pid, os.path.join(c['pasta_reels'], 'podcast'))
     src = [f'"""MAGOPIXEL 3.0 · {pid} — gerado pelo compilador a partir de dados/roteiros/{pid}.json e dados/storyboards/{pid}.json. NÃO edite à mão: edite o roteiro/storyboard e recompile."""',
            f"GUEST = {p['letra']!r}; GUEST_FN = {R['convidado']!r}; OUT = {mod!r}; OUT7 = {mod!r}; VOZ = {'dub_' + mod!r}; MUSIC = {'tr:' + R.get('trilha', 'orbita')!r}; HALF = True; TIGHT = True",
            f"EP = {int(ep)}; NEXT = {R.get('proximo', 'COMENTA QUEM VOCÊ QUER AQUI!').upper()!r}",

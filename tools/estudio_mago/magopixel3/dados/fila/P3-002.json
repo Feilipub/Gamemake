@@ -4,8 +4,8 @@
  "ideia": "I4",
  "titulo": "Formigas que fazem curativo nas colegas",
  "nota_consenso": 80.2,
- "etapa": "storyboard",
- "estado": "aguardando_agente",
+ "etapa": "dublagem",
+ "estado": "executando",
  "tentativas": {},
  "revisoes": {
   "revisao_roteiro": 1
@@ -58,10 +58,40 @@
    "etapa": "revisao_roteiro",
    "para": "storyboard",
    "motivo": "Quality Analyst aprovou"
+  },
+  {
+   "quando": "2026-12-02T13:47:19",
+   "tipo": "transicao",
+   "etapa": "storyboard",
+   "para": "compilar",
+   "motivo": "storyboard entregue (visual + som)"
+  },
+  {
+   "quando": "2026-12-02T13:47:19",
+   "tipo": "inicio",
+   "etapa": "compilar"
+  },
+  {
+   "quando": "2026-12-02T13:47:19",
+   "tipo": "ok",
+   "etapa": "compilar",
+   "segundos": 0.0
+  },
+  {
+   "quando": "2026-12-02T13:47:19",
+   "tipo": "transicao",
+   "etapa": "compilar",
+   "para": "dublagem",
+   "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T13:47:19",
+   "tipo": "inicio",
+   "etapa": "dublagem"
   }
  ],
  "criado": "2026-12-02T13:13:36",
- "atualizado": "2026-12-02T13:23:06",
+ "atualizado": "2026-12-02T13:47:19",
  "retencao_estimada": {
   "duracao_estimada_s": 44.2,
   "hook_s": 2.0,
@@ -176,7 +206,6 @@
   ]
  },
  "aguardando_nova_versao": {},
- "pendencia": [
-  "storyboard sem \"sons\""
- ]
+ "modulo": "p3_p3_002",
+ "avisos": []
 }

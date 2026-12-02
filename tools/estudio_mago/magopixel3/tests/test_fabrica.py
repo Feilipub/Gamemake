@@ -37,6 +37,14 @@ class Storyboard(unittest.TestCase):
         E = CP.validar_storyboard(S_, roteiro_valido(), BIB); self.assertEqual(len(E), 2)
     def test_storyboard_valido(self): self.assertEqual(CP.validar_storyboard(dict(eventos=[dict(fala=4, efeito='zoom')], sons=[dict(fala=0, som='pop')]), roteiro_valido(), BIB), [])
 
+class Episodio(unittest.TestCase):
+    def test_numero_continua_a_serie_feita_a_mao(self):
+        d = tempfile.mkdtemp()
+        try:
+            open(os.path.join(d, 'r001_x.py'), 'w').write('EP = 27\n'); open(os.path.join(d, 'p3_p3_001.py'), 'w').write('EP = 100\n')
+            self.assertEqual(CP.proximo_episodio('P3-001', d), 28); self.assertEqual(CP.proximo_episodio('P3-003', d), 30)
+        finally: shutil.rmtree(d)
+
 class Lab(Tmp):
     def criar(self): return LB.criar('X1', 'Hook com número por extenso segura mais que pergunta', 'gancho', 'viewed_vs_swiped_pct', {'A': dict(video_id='a'), 'B': dict(video_id='b')}, minimo=1000)
     def test_sem_metricas_nao_declara_vencedor(self): self.criar(); self.assertEqual(LB.avaliar('X1', {})['decisao'], 'SEM DADOS SUFICIENTES')
