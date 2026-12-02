@@ -22,7 +22,7 @@
     {"quem": "M", "texto": "E o filhote fica rosa?", "emocao": "curious", "gesto": "think", "bloco": "climax"},
     {"quem": "convidado", "texto": "Nada, continua cinzinha por anos. Pai e mãe terminam pálidos.", "legenda": "Filhote: cinza por 2 a 3 anos. Pais: pálidos no fim da temporada", "emocao": "sad", "gesto": "facepalm", "bloco": "climax"},
     {"quem": "M", "texto": "Pálido pra sempre?", "emocao": "curious", "gesto": "think", "bloco": "recompensa"},
-    {"quem": "convidado", "texto": "Não, a cor volta. Flamingo desbotado nem sempre tá doente. Às vezes é pai.", "legenda": "Nem todo flamingo pálido é pai (pode ser dieta, idade, muda ou doença)", "emocao": "happy", "gesto": "shrug", "bloco": "recompensa", "risada": "both"},
+    {"quem": "convidado", "texto": "Não, a cor volta. Flamingo desbotado nem sempre tá doente. Às vezes é pai.", "legenda": "Nem todo flamingo pálido é pai: pode ser dieta, idade, muda ou doença", "emocao": "happy", "gesto": "shrug", "bloco": "recompensa", "risada": "both"},
     {"quem": "M", "texto": "Comenta e marca: quem perdeu a cor pra cuidar de você?", "emocao": "happy", "gesto": "point", "bloco": "recompensa"}
   ],
   "fotos": {},
