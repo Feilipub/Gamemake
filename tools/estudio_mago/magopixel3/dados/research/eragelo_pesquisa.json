@@ -1,0 +1,274 @@
+{
+  "feita_em": "2026-12-02",
+  "pedido": "Super produção 16:9 (4-5 min): 'Como seria se a gente passasse por uma nova era do gelo?' — convidado MANECO (mamute)",
+  "nota_de_classe": "Nesta pesquisa, por pedido do orquestrador, 'confirmada' = fato científico bem estabelecido com fonte confiável (não 'em alta agora'). O que está em alta agora vem marcado no campo 'em_alta'. 'hipotese' = debatido, modelado ou especulação nossa.",
+  "achados": [
+    {
+      "tema": "Era do gelo vs. glaciação vs. interglacial: já estamos numa era do gelo",
+      "classe": "confirmada",
+      "evidencia": "A glaciação do Quaternário começou há cerca de 2,58 milhões de anos e continua até hoje: uma alternância de períodos glaciais (frios, com mantos de gelo gigantes) e interglaciais (quentes). Glaciólogos definem 'era do gelo' pela presença de grandes mantos de gelo nos dois hemisférios; por isso o Holoceno (os últimos ~11,7 mil anos) é um INTERGLACIAL dentro de uma era do gelo. Dos mantos da última glaciação, só sobraram Groenlândia e Antártida; o Laurentide (América do Norte) derreteu por completo.",
+      "fontes": [
+        "https://en.wikipedia.org/wiki/Quaternary_glaciation",
+        "https://britannica.com/science/Quaternary/The-Quaternary-environment"
+      ],
+      "data_da_fonte": "sem data fixa (verbetes de referência consultados em 2026-12-02)",
+      "por_que_agora": "Reviravolta de abertura: 'você está vivendo numa era do gelo agora mesmo'. Desmonta a premissa do título e prende.",
+      "uso_no_video": "Bloco hook/desenvolvimento. Mago: 'nova era do gelo?' Maneco: 'vocês nunca saíram dela'.",
+      "risco": "Os 11,7 mil anos do Holoceno não foram conferidos nesta busca (valor padrão da escala geológica) — conferir antes do roteiro ou dizer 'cerca de doze mil anos'. Wikipedia é fonte secundária; se o QA exigir, trocar por Britannica/USGS.",
+      "em_alta": false
+    },
+    {
+      "tema": "Como uma glaciação começa: ciclos de Milankovitch",
+      "classe": "confirmada",
+      "evidencia": "NASA: excentricidade (forma da órbita) varia num ciclo de ~100 mil anos; inclinação do eixo (hoje 23,4°, mais ou menos no meio dos extremos) num ciclo de ~41 mil anos; a precessão combinada tem ciclo médio de ~23 mil anos (precessão axial ~25.771 anos; apsidal ~112 mil). Entre 1 e 3 milhões de anos atrás as glaciações vinham a cada ~41 mil anos; há ~800 mil anos passaram a vir a cada ~100 mil anos — e a NASA diz que a ciência ainda não sabe por quê.",
+      "fontes": [
+        "https://science.nasa.gov/science-research/earth-science/climate-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/"
+      ],
+      "data_da_fonte": "2020-02-27 (data original do artigo da NASA, republicado no science.nasa.gov)",
+      "por_que_agora": "Perene. O 'mistério dos 800 mil anos' é ótimo gancho de retenção (algo que nem a NASA sabe).",
+      "uso_no_video": "Desenvolvimento: a Terra 'balança' como pião — Mago faz gesto 'count' para os três ciclos.",
+      "risco": "Data exata do artigo NASA não confirmada nesta busca (lembrança, não verificada) — citar só a URL. Simplificar sem dizer que 'só' a órbita causa glaciações (precisa das retroalimentações abaixo).",
+      "em_alta": false
+    },
+    {
+      "tema": "Retroalimentação do gelo (albedo): gelo chama mais gelo",
+      "classe": "confirmada",
+      "evidencia": "NASA: neve fresca reflete tipicamente 80 a 90% da luz do Sol; a superfície do oceano reflete menos de 20%. NOAA: gelo marinho reflete até 85% da radiação solar; oceano aberto reflete menos de 10% (cerca de 7%). Mais gelo -> mais luz refletida -> mais frio -> mais gelo (e o contrário no degelo).",
+      "fontes": [
+        "https://science.nasa.gov/science-research/earth-science/climate-science/sea-ice/nasa-satellites-see-arctic-surface-darkening-faster/",
+        "https://arctic.noaa.gov/?p=1152",
+        "https://pmel.noaa.gov/arctic-zone/essay_serreze.html"
+      ],
+      "data_da_fonte": "sem data confirmada nesta busca",
+      "por_que_agora": "Perene; visual fortíssimo (espelho branco vs. tapete escuro).",
+      "uso_no_video": "Efeito 'brilho'/'flash' quando o gelo 'rebate' o Sol; contador 7% -> 85%.",
+      "risco": "Números variam por fonte (oceano 7% a <20%); usar faixa 'menos de um quinto'.",
+      "em_alta": false
+    },
+    {
+      "tema": "CO2: o termostato das glaciações — e onde estamos hoje",
+      "classe": "confirmada",
+      "evidencia": "Testemunhos de gelo da Antártida (800 mil anos, 8 ciclos glaciais): CO2 oscilou entre ~180 ppm nas glaciações e ~280 ppm nos interglaciais, acompanhando a temperatura antártica. Hoje: média mensal recorde de 432,3 ppm em Mauna Loa em maio de 2026 (NOAA, via Climate Central); NOAA registra 429,12 ppm em julho de 2026. Previsão do Met Office para a média de 2026: 429,4 ± 0,6 ppm. Concentração atual é a mais alta dos últimos 800 mil anos.",
+      "fontes": [
+        "https://pubmed.ncbi.nlm.nih.gov/18480821/",
+        "https://climatechange.umaine.edu/icecores/GHGs.html",
+        "https://www.climatecentral.org/climate-briefings/may-2026",
+        "https://gml.noaa.gov/ccgg/trends/",
+        "https://www.metoffice.gov.uk/research/climate/seasonal-to-decadal/seasonal-forecast/forecasts/co2-forecast-for-2026",
+        "https://www.open.edu/openlearn/nature-environment/environment-understanding-atmospheric-and-ocean-flows/content-section-3.9"
+      ],
+      "data_da_fonte": "2008-05-15 (Lüthi et al., Nature, registro de 800 mil anos); 2026-06 (recorde de maio/2026); 2026-08-05 (página NOAA atualizada)",
+      "por_que_agora": "Recorde de CO2 de 2026 é dado deste ano; conecta 'era do gelo' ao assunto atual (clima).",
+      "uso_no_video": "Virada final: 'na era do gelo era 180; hoje passa de 430'. Contador 180 -> 432.",
+      "risco": "Data do artigo Lüthi 2008 é lembrança (PubMed 18480821) — conferir. Não dizer 'CO2 causou as glaciações sozinho': ele amplifica o empurrão orbital.",
+      "em_alta": true
+    },
+    {
+      "tema": "Último Máximo Glacial: quão frio ficou o planeta",
+      "classe": "confirmada",
+      "evidencia": "Tierney et al. 2020 (Nature 584): no Último Máximo Glacial (~19-23 mil anos atrás) a Terra era em média 6,1 °C mais fria que no período pré-industrial (intervalo de 95%: 5,7 a 6,5 °C). Coautor Chris Poulsen: 'seis graus de resfriamento médio global é enorme'. O mesmo estudo deriva sensibilidade climática de 3,4 °C por dobra de CO2 (2,4-4,5).",
+      "fontes": [
+        "https://www.nature.com/articles/s41586-020-2617-x",
+        "https://news.arizona.edu/story/how-cold-was-ice-age-researchers-now-know",
+        "https://www.sciencedaily.com/releases/2020/08/200826141405.htm"
+      ],
+      "data_da_fonte": "2020-08-26",
+      "por_que_agora": "Número-choque e contraintuitivo: 'só' 6 graus bastaram para enterrar o Canadá sob gelo.",
+      "uso_no_video": "Clímax de escala: Maneco 'só seis graus?' — card '-6 °C'.",
+      "risco": "A janela '19-23 mil anos' é a do estudo segundo lembrança; a press release fala em ~20 mil anos. Cuidado: '6,1 °F' na press release é a sensibilidade, não o resfriamento.",
+      "em_alta": false
+    },
+    {
+      "tema": "Manto Laurentide: gelo de quilômetros sobre a América do Norte (Nova York e Chicago)",
+      "classe": "confirmada",
+      "evidencia": "Espessura: estimada em 3 a 4 km no centro, perto da Baía de Hudson (AntarcticGlaciers.org); a espessura é de modelo, não medida, e reconstruções divergem (abaixo de 2 km ao sul de 56°N em algumas). Extensão: USGS — a morena terminal Ronkonkoma/Long Island marca o avanço máximo do Laurentide há ~20 mil anos (Long Island, Nova York, é praticamente feita de entulho do glaciar). Chicago: o lobo do Lago Michigan cobriu toda a região de Chicago, com gelo de 'mais de meia milha' (>800 m) de espessura (Encyclopedia of Chicago).",
+      "fontes": [
+        "https://www.antarcticglaciers.org/?p=18347",
+        "https://pubs.usgs.gov/of/2010/1005/html/setting.html",
+        "https://pubs.usgs.gov/of/2011/1149/html/fig2.html",
+        "https://www.usgs.gov/media/images/maximum-extent-north-american-ice-sheets",
+        "https://encyclopedia.chicagohistory.org/pages/702.html"
+      ],
+      "data_da_fonte": "sem data fixa (páginas de referência USGS/enciclopédia); consultadas em 2026-12-02",
+      "por_que_agora": "Imagem que o brasileiro conhece: arranha-céus de Chicago/Nova York vs. gelo mais alto que eles.",
+      "uso_no_video": "Comparação: 3 km = mais de 3,5 Burj Khalifa empilhados (Burj ~828 m, conhecimento geral — conferir) ; Chicago sob ~800 m de gelo.",
+      "risco": "Dizer 'até cerca de três quilômetros' e 'estimado'. Não dizer que Nova York inteira tinha 3 km de gelo: na borda era bem mais fino. Burj Khalifa 828 m não foi verificado nesta pesquisa.",
+      "em_alta": false
+    },
+    {
+      "tema": "Mar mais baixo e a ponte de Beringia",
+      "classe": "confirmada",
+      "evidencia": "Nível do mar no Último Máximo Glacial ~120 a 130 m abaixo do atual (NASA/JPL ~120 m; outros ~125-130 m). Com isso surgiu Beringia, ligando Sibéria e Alasca: ~1.000 km de largura no auge (algumas fontes ~1.600 km norte-sul, Britannica), área de ~1,6 milhão de km²; auge ~20 mil anos atrás. Estudo de 2022 (UCSC/Princeton) indica que a ponte só emergiu há ~35,7 mil anos. Primeiros humanos chegaram às Américas por essa região (datas debatidas).",
+      "fontes": [
+        "https://vesl.jpl.nasa.gov/solid-earth/gia/",
+        "https://www.britannica.com/place/Beringia",
+        "https://www.nps.gov/subjects/beringia/about.htm",
+        "https://news.ucsc.edu/2022/12/bering-strait/",
+        "https://international.princeton.edu/news/research-offers-unexpected-insights-emergence-bering-land-bridge"
+      ],
+      "data_da_fonte": "2022-12 (estudo da emergência da ponte); demais sem data fixa",
+      "por_que_agora": "Ponte com o Maneco: mamutes cruzavam a pé entre continentes.",
+      "uso_no_video": "Maneco: 'eu atravessei da Ásia para a América a pé'. Card '-120 m'.",
+      "risco": "Data de chegada humana às Américas é debatida (antes de 21-23 mil vs. depois de 16,5 mil anos) — marcar como debate, não cravar número.",
+      "em_alta": false
+    },
+    {
+      "tema": "Brasil na glaciação: litoral dezenas de km mais longe, plataforma continental exposta",
+      "classe": "confirmada",
+      "evidencia": "Na plataforma brasileira, o nível relativo do mar no Último Máximo Glacial (~18 mil anos) estava ~130 m abaixo do atual (Brazilian Journal of Oceanography); escarpas submersas a ~130 m e ~110 m de profundidade foram associadas ao máximo glacial e a pausas na subida do mar (Rev. Bras. Geomorfologia, interpretação revista depois). Pesquisa FAPESP: a plataforma hoje submersa pode ter abrigado Mata Atlântica há ~21 mil anos ('Quando o mar era floresta').",
+      "fontes": [
+        "https://scielo.br/j/bjoce/a/CTCxKJLqyPvJwWS8R9CrXfr/?lang=en",
+        "https://doaj.org/article/f8c224d53fee4367842a0a657b1a343e",
+        "https://revistapesquisa.fapesp.br/quando-o-mar-era-floresta/"
+      ],
+      "data_da_fonte": "2009-11 (Rev. Bras. Geomorfologia); demais sem data confirmada nesta busca",
+      "por_que_agora": "Ponto de identificação brasileiro: 'as praias do Rio ficavam no meio do mato'.",
+      "uso_no_video": "Hipótese de cena: Mago mostra a praia 'andando' para longe; floresta onde hoje é mar.",
+      "risco": "A distância exata que o litoral recuou varia por região e NÃO foi levantada — não dizer quantos km. O '270 km²' da versão em espanhol da FAPESP parece erro/tradução: NÃO usar. 'Floresta na plataforma' é 'pode ter' (hipótese do estudo).",
+      "em_alta": false
+    },
+    {
+      "tema": "Brasil na glaciação: mais frio e seco? Campos no Sul/Sudeste e o debate dos 'refúgios' da Amazônia",
+      "classe": "hipotese",
+      "evidencia": "Pólen do Sudeste (Behling & Lichte 1997; Behling 2002): condições frias e secas, paisagem dominada por campos, quase sem árvores, araucárias em vales protegidos. A teoria dos refúgios (Haffer) diz que a Amazônia se fragmentou em ilhas de floresta cercadas de savana — modelos de 2021 e 2024 apoiam fragmentação; pólen de Colinvaux (2000) indica que a maior parte da Amazônia continuou floresta; estudo UFMG 2023 diz que o clima até impediu a expansão de biomas sazonais no máximo glacial; turfeira no Cerrado (2020) indica umidade mantida pela ZCAS. Debate aberto.",
+      "fontes": [
+        "https://resolve.cambridge.org/core/journals/quaternary-research/article/evidence-of-dry-and-cold-climatic-conditions-at-glacial-times-in-tropical-southeastern-brazil/9B047EBE38FE264436C66D34FF6F2C2A",
+        "https://antigo.inpa.gov.br/cpca/charles/pdf/QuaternarySciRev_Colinvaux_2000.pdf",
+        "https://repositorio.ufmg.br/items/214cafca-07b0-411f-8861-8683d24af75e",
+        "https://escholarship.org/uc/item/1n12z17n",
+        "https://periodicos.usp.br/eav/article/download/171730/161622/417108"
+      ],
+      "data_da_fonte": "1997 (Behling & Lichte); 2000 (Colinvaux); 2020 (Arruda & Schaefer); 2023 (UFMG)",
+      "por_que_agora": "Perene; o 'cientistas ainda brigam sobre isso' gera comentário.",
+      "uso_no_video": "Fala honesta: 'o Sul e o Sudeste viraram campo frio; a Amazônia… ainda tem cientista discutindo'.",
+      "risco": "Não há número consolidado de quanto esfriou o Brasil — não citar graus para o Brasil. Não afirmar 'Amazônia virou savana'.",
+      "em_alta": false
+    },
+    {
+      "tema": "Megafauna brasileira da era do gelo",
+      "classe": "confirmada",
+      "evidencia": "Fósseis do Pleistoceno tardio no Brasil incluem: preguiça-gigante Eremotherium laurillardi (3 a 5 m de altura e 3 a 5 toneladas, segundo o Serviço Geológico do Brasil); o gonfotério Notiomastodon platensis (parente dos mastodontes; um espécime de Caetanos, BA, datado de ~25 mil anos; é o gênero com mais localidades no levantamento continental: 95); gliptodontes (Glyptotherium, Panochthus — os 'tatus gigantes' de carapaça), Holmesina, Toxodon, Palaeolama. Megafauna registrada em quase todos os estados.",
+      "fontes": [
+        "https://sgbeduca.sgb.gov.br/media/professores/3d_eremotherium.pdf",
+        "https://www.ufmg.br/espacodoconhecimento/conheca-a-preguica-gigante-brasileira/",
+        "https://ui.adsabs.harvard.edu/abs/2021JSAES.11203576L",
+        "https://ui.adsabs.harvard.edu/abs/2021JSAES.11203552A",
+        "https://olhardigital.com.br/2024/05/17/ciencia-e-espaco/ossos-de-preguica-gigante-que-habitava-o-brasil-sao-catalogados-em-sp/"
+      ],
+      "data_da_fonte": "2021 (J. South American Earth Sciences); 2024-05-17 (Olhar Digital)",
+      "por_que_agora": "Orgulho/surpresa nacional: 'o Brasil tinha preguiça do tamanho de um ônibus de dois andares'.",
+      "uso_no_video": "Maneco cita os 'primos' brasileiros: o Notiomastodon era parente dele (ambos proboscídeos).",
+      "risco": "Não usar '6 metros' (Correio Braziliense, sem fonte científica). Mamute-lanoso NUNCA viveu no Brasil — deixar claro. 'Parente' = mesma ordem (Proboscidea), não mesma espécie.",
+      "em_alta": false
+    },
+    {
+      "tema": "Como os humanos sobreviveram à última glaciação",
+      "classe": "confirmada",
+      "evidencia": "Na Europa houve forte contração populacional no Último Máximo Glacial, e os grupos ficaram confinados a refúgios, como a Península Ibérica (norte cantábrico/Aquitânia e sul da Andaluzia); genoma de um indivíduo de 23 mil anos de Malalmuerzo (Andaluzia) mostra continuidade de ancestralidade através do máximo glacial (Nature Ecology & Evolution 2023). Estudo PLOS One 2019: populações do oeste europeu restritas a refúgios pela severidade do clima.",
+      "fontes": [
+        "https://link.springer.com/10.1038/s41559-023-01987-0",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10089921/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6478856"
+      ],
+      "data_da_fonte": "2023-03 (Villalba-Mouco et al., Nat. Ecol. Evol.); 2019 (PLOS One)",
+      "por_que_agora": "Perene; responde 'a gente aguentaria?'.",
+      "uso_no_video": "Mago: 'nossos tataravós de 23 mil anos se espremeram no sul da Europa e aguentaram'.",
+      "risco": "Roupas costuradas/agulhas com buraco NÃO foram verificadas nesta pesquisa — não usar sem nova fonte. Refúgio exato (norte vs. sul ibérico) é debatido.",
+      "em_alta": false
+    },
+    {
+      "tema": "E se acontecesse hoje? Civilização moderna numa glaciação",
+      "classe": "hipotese",
+      "evidencia": "Extrapolação NOSSA a partir dos fatos acima: com o mesmo gelo do Último Máximo Glacial, Chicago e o norte dos EUA, Canadá e norte da Europa ficariam sob gelo (Chicago teve >800 m); mar ~120 m mais baixo deixaria portos atuais (Santos, Rio, Roterdã) a quilômetros do mar; sul/sudeste do Brasil mais frio e seco, com campos no lugar de floresta, afetaria a agricultura. Nenhuma fonte estudada modela uma civilização moderna numa glaciação.",
+      "fontes": [
+        "https://encyclopedia.chicagohistory.org/pages/702.html",
+        "https://vesl.jpl.nasa.gov/solid-earth/gia/",
+        "https://resolve.cambridge.org/core/journals/quaternary-research/article/evidence-of-dry-and-cold-climatic-conditions-at-glacial-times-in-tropical-southeastern-brazil/9B047EBE38FE264436C66D34FF6F2C2A"
+      ],
+      "data_da_fonte": "n/a (raciocínio sobre fontes acima)",
+      "por_que_agora": "É o pedido do dono do canal; o bloco 'e se' é o coração compartilhável.",
+      "uso_no_video": "Bloco progressão: Mago e Maneco imaginam, com marcação clara de 'imagina' / 'seria'.",
+      "risco": "No roteiro, falar no condicional e sem números novos; não dizer quantas pessoas morreriam nem afirmar fome em massa. A glaciação leva milhares de anos para se formar — nada de 'congelou em uma semana' (estilo filme).",
+      "em_alta": false
+    },
+    {
+      "tema": "A próxima glaciação: só daqui a ~50 mil anos — e o CO2 humano empurra para 100 mil+",
+      "classe": "confirmada",
+      "evidencia": "Ganopolski, Winkelmann & Schellnhuber 2016 (Nature 529, 200-203): por pouco uma glaciação NÃO começou antes da Revolução Industrial (escapamos por combinação de CO2 do fim do Holoceno e baixa excentricidade). Sem influência humana, a próxima começaria não antes de ~50 mil anos. Emissões moderadas acumuladas de 1.000 a 1.500 bilhões de toneladas de carbono adiam a próxima glaciação em pelo menos 100 mil anos.",
+      "fontes": [
+        "https://doi.org/10.1038/NATURE16494",
+        "https://www.carbonbrief.org/human-emissions-will-delay-next-ice-age-by-50000-years-study-says/",
+        "https://m.phys.org/news/2016-01-human-made-climate-suppresses-ice-age.html"
+      ],
+      "data_da_fonte": "2016-01 (Nature, janeiro de 2016)",
+      "por_que_agora": "Reviravolta central do vídeo: a resposta honesta ao título é 'não vai acontecer tão cedo — o risco hoje é o contrário'.",
+      "uso_no_video": "Clímax: Maneco fica 'sad' — 'então nunca mais vai ter frio pra mim?'.",
+      "risco": "É resultado de MODELO (classe confirmada como publicação de referência, mas o número é projeção). Dizer 'segundo um estudo' e 'pelo menos'.",
+      "em_alta": false
+    },
+    {
+      "tema": "Mini Era do Gelo (c. 1300-1850): o 'trailer' histórico",
+      "classe": "confirmada",
+      "evidencia": "Período frio de c. 1300 a 1850, mais marcado no Atlântico Norte; NASA Earth Observatory descreve três picos frios por volta de 1650, 1770 e 1850 (citado por fonte secundária). Causas debatidas: erupções vulcânicas (Miller et al., CU Boulder, ligam o início em 1275-1300 a vulcões, com o gelo marinho mantendo o frio), menor atividade solar e circulação atmosférica.",
+      "fontes": [
+        "https://physicstoday.aip.org/news/the-triggering-and-persistence-of-the-little-ice-age",
+        "https://www.space.com/14415-ice-age-volcanoes-sea-ice.html",
+        "https://www.scientificamerican.com/article/volcanoes-may-have-sparked/"
+      ],
+      "data_da_fonte": "2012-01 (estudo Miller et al., cobertura Space.com) — data por lembrança, conferir",
+      "por_que_agora": "Mostra que um resfriamento pequeno já mexeu com a vida das pessoas (rios congelados na Europa).",
+      "uso_no_video": "Inserção curta (10-15 s) ou cortar se o tempo apertar.",
+      "risco": "NÃO foi uma glaciação de verdade (resfriamento regional, frações de grau a ~1 °C, número não verificado aqui — não citar). Não citar a página NASA diretamente: não foi aberta.",
+      "em_alta": false
+    },
+    {
+      "tema": "Mamute-lanoso: onde viveu e até quando (convidado MANECO)",
+      "classe": "confirmada",
+      "evidencia": "Os últimos mamutes-lanosos viveram na Ilha Wrangel (Ártico russo) até ~4 mil anos atrás — depois das pirâmides de Gizé. Dehasque et al. 2024 (Cell, 27/06/2024): 21 genomas (14 de Wrangel, 7 do continente) mostram que a população da ilha começou com no máximo 8 indivíduos, cresceu para 200-300 em ~20 gerações e ficou isolada ~6 mil anos; a endogamia NÃO explica a extinção, que parece ter sido algo súbito e ainda sem causa conhecida ('talvez só tenham tido azar', Love Dalén). Ilha St. Paul (Alasca): mamutes até 5.600 ± 100 anos atrás, extintos por falta de água doce. Humanos só chegaram a Wrangel ~3.650-3.350 anos atrás, depois dos mamutes.",
+      "fontes": [
+        "https://su.se/english/news/new-genetic-study-reveals-the-woolly-mammoths-journey-towards-extinction-1.746552",
+        "https://www.eurekalert.org/news-releases/1048810",
+        "https://sciencenews.org/article/last-woolly-mammoths-species-extinct",
+        "https://www.psu.edu/news/research/story/st-paul-island-mammoths-most-accurately-dated-prehistoric-extinction-ever",
+        "https://www.pbs.org/wgbh/nova/article/woolly-mammoths-probably-died-off-by-themselves-alone-on-an-isolated-arctic-island"
+      ],
+      "data_da_fonte": "2024-06-27 (Cell); 2016 (PNAS, St. Paul)",
+      "por_que_agora": "Fato-bomba compartilhável: 'ainda tinha mamute quando as pirâmides já estavam prontas'.",
+      "uso_no_video": "Apresentação do Maneco e recompensa final.",
+      "risco": "Comparação com as pirâmides: a Grande Pirâmide é de ~4,5 mil anos (conhecimento geral, não verificado nesta pesquisa; Business Insider usa a comparação) — conferir. Data exata da extinção no continente (~10 mil anos) NÃO verificada aqui: não citar número.",
+      "em_alta": false
+    },
+    {
+      "tema": "EM ALTA 2026: risco de colapso da AMOC (corrente do Atlântico) e 'frio na Europa mesmo com aquecimento'",
+      "classe": "confirmada",
+      "evidencia": "Estudos de 2026 (KNMI/Utrecht; resumos EGU26) indicam que um enfraquecimento/colapso da AMOC traria resfriamento forte no inverno do noroeste da Europa; com ~4 °C de aquecimento global, o calor venceria o resfriamento (René van Westen). Irish Times (16/04/2026) relata estudo que considera mais realistas os modelos com desaceleração de 42-58% até 2100 (contestado). IPCC considera colapso antes de 2100 improvável.",
+      "fontes": [
+        "https://www.uu.nl/en/publication/what-will-happen-to-europe-if-the-gulf-stream-weakens-significantly",
+        "https://meetingorganizer.copernicus.org/EGU26/EGU26-11518.html",
+        "https://www.irishtimes.com/world/2026/04/16/scientists-sound-alarm-as-atlantic-current-system-much-more-likely-to-collapse-than-thought/",
+        "https://interactive.carbonbrief.org/amoc-explainer/"
+      ],
+      "data_da_fonte": "2026-02 (Utrecht, atualizado); 2026-03-14 (EGU26); 2026-04-16 (Irish Times)",
+      "por_que_agora": "É o assunto de 2026 que mais aproxima 'era do gelo' das manchetes; responde a quem associa colapso da AMOC a 'nova era do gelo' (tipo filme).",
+      "uso_no_video": "Opcional, 15-20 s: 'não é era do gelo — é inverno europeu mais duro num planeta mais quente'.",
+      "risco": "Fácil virar alarmismo ou confundir com glaciação. O número 42-58% é de cobertura de imprensa, não verificado no artigo original. Não é efeméride de dezembro; está em alta desde o primeiro semestre de 2026.",
+      "em_alta": true
+    },
+    {
+      "tema": "EM ALTA 2026: 'desextinção' do mamute atrasou",
+      "classe": "confirmada",
+      "evidencia": "Reportagem da TIME (agosto de 2026, republicada no DNYUZ): a Colossal descobriu que o trabalho genético é mais pesado do que esperava; o prazo do 'mamute' escorregou — 'não 2036, mas também não 2030'. Em 2025, a empresa apresentou 'camundongos lanosos'; em nov/2025 pesquisadores recuperaram o RNA mais antigo já achado, do mamute Yuka (~40 mil anos).",
+      "fontes": [
+        "https://dnyuz.com/?p=252216",
+        "https://www.nationalgeographic.com/animals/article/woolly-mammoth-rna-discovery",
+        "https://ceh.ku.dk/news/2025/the-worlds-oldest-rna-extracted-from-woolly-mammoth/"
+      ],
+      "data_da_fonte": "2026-08 (TIME/DNYUZ); 2025-11-17 (RNA do Yuka)",
+      "por_que_agora": "Gancho de fechamento para o Maneco: 'querem me trazer de volta… mas pra que frio?'.",
+      "uso_no_video": "Piada final ou pergunta de comentário: 'você traria o mamute de volta?'.",
+      "risco": "Citação 'Not 2036, but not 2030 either' veio de resumo da busca, não lida na íntegra — conferir. Não mencionar a marca Colossal como parceira; só como notícia. Nenhuma notícia de mamute datada de nov/2026 foi encontrada.",
+      "em_alta": true
+    }
+  ],
+  "observacoes": "1) Não há efeméride ou evento de dezembro de 2026 diretamente sobre eras do gelo; o 'por que agora' é o recorde de CO2 de 2026 (432,3 ppm em maio), o debate sobre a AMOC (2026) e o atraso da desextinção do mamute (ago/2026) — use como virada, não como motivo do vídeo. 2) Espessura do Laurentide (3-4 km) é estimativa de modelo; nenhuma página de NOAA/USGS/NSIDC com esse número foi encontrada — falar 'até uns três quilômetros, estimam os cientistas'. 3) Não foi encontrado número consolidado de quanto o Brasil esfriou, nem de quantos km o litoral recuou — não citar. 4) Refúgios amazônicos e campos no Sudeste: debate aberto, tratar como hipótese no roteiro. 5) Datas: algumas fontes sem data visível; marcadas como 'sem data' ou 'por lembrança, conferir'. 6) Não verificados e NÃO usar sem nova fonte: agulhas/roupas costuradas, extinção do mamute no continente (~10 mil anos), magnitude da Mini Era do Gelo em °C, Burj Khalifa 828 m, Grande Pirâmide ~4,5 mil anos, Holoceno 11,7 mil anos (este é valor padrão, mas não foi aberto aqui). 7) Sem métricas reais do canal: qualquer previsão de desempenho do vídeo longo é hipótese. 8) Formato: o pedido é vídeo longo 16:9 de 4-5 min, fora do padrão do protocolo (podcast 35-50 s, 9:16); se a fábrica não suportar, o orquestrador deve tratar como 'formato_futuro' ou adaptação explícita. Convidado sugerido: MANECO (mamute) — conferir se a chave existe em contexto.json/biblioteca (não verifiquei a biblioteca nesta fase)."
+}
