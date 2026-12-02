@@ -20,6 +20,7 @@ Todos os comandos rodam a partir de `tools/estudio_mago/magopixel3/`.
 - **`painel`**: `python3 studio.py`, que gera `dados/studio.html` e informa o caminho.
 - **`status`**: `python3 fabrica.py status`.
 - **`metricas <csv>`**: `python3 analytics.py importar <csv>`, depois `python3 studio.py`.
+- **Correção de motor:** `python3 fabrica.py refazer P3-NNN "motivo"` recompila e renderiza de novo com o mesmo roteiro e storyboard (o vídeo passa pelo QA e pela revisão final de novo). Use só para bug de motor/compilador, nunca para pular revisão.
 - **`aprovar` / `rejeitar`**: são decisões do **usuário**. Rode `python3 fabrica.py aprovar|rejeitar ...` só quando ele pedir com essas palavras.
 
 ## Ciclo completo

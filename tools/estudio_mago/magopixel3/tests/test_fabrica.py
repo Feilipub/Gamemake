@@ -99,6 +99,14 @@ class Fabrica(Tmp):
     def test_revisao_final_aprovada_vai_para_humano_nunca_publica(self):
         j = self.job('revisao_final'); N.gravar(N.dados('relatorios', 'P3-001_revisao_final.json'), dict(veredito='aprovado', rodada=1))
         F.conferir_agentes(j); self.assertEqual(j['etapa'], 'aguardando_aprovacao'); self.assertEqual(j['estado'], 'aguardando_humano')
+    def test_refazer_volta_para_compilar_e_registra_motivo(self):
+        self.job('revisao_final'); j = F.refazer('P3-001', 'número do episódio corrigido no compilador')
+        self.assertEqual(j['etapa'], 'compilar'); self.assertEqual(j['historico'][-2]['tipo'], 'refazer')
+    def test_refazer_sem_motivo_ou_antes_de_compilar_e_recusado(self):
+        self.job('revisao_final')
+        with self.assertRaises(SystemExit): F.refazer('P3-001', '')
+        self.job('storyboard')
+        with self.assertRaises(SystemExit): F.refazer('P3-001', 'motivo suficiente aqui')
     def test_aprovar_fora_da_etapa_e_recusado(self):
         self.job('render')
         with self.assertRaises(SystemExit): F.decidir_humano('P3-001', True)
@@ -106,6 +114,16 @@ class Fabrica(Tmp):
         j = self.job('compilar'); j['estado'] = 'pronto'; F.salvar(j)
         F.rodar(); j = N.ler(F.job_path('P3-001'))                                             # no script → compile fails every try
         self.assertEqual(j['estado'], 'falhou'); self.assertEqual(j['tentativas']['compilar'], N.cfg()['producao']['tentativas_por_etapa'])
+    def test_mudanca_externa_durante_execucao_nao_e_sobrescrita(self):
+        a = self.job('compilar'); a['estado'] = 'pronto'; F.salvar(a)
+        b = dict(a, id='P3-002', etapa='revisao_final', estado='aguardando_agente', historico=[]); F.salvar(b)   # stale copy would be re-saved
+        old = F.executar_etapa
+        def etapa(j):
+            if j['id'] == 'P3-001' and j['etapa'] == 'compilar': F.refazer('P3-002', 'correção feita enquanto P3-001 rodava')
+        F.executar_etapa = etapa
+        try: F.rodar(max_jobs=2)
+        finally: F.executar_etapa = old
+        self.assertIn('refazer', [h['tipo'] for h in N.ler(F.job_path('P3-002'))['historico']])
     def test_disco_cheio_adia_dublagem(self):
         j = self.job('dublagem'); old = F.espaco_livre_mb; F.espaco_livre_mb = lambda p: 10
         try:

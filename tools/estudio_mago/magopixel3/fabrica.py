@@ -18,6 +18,7 @@ uso:
   python3 fabrica.py enfileirar CNNN             -> cria um trabalho por ideia selecionada
   python3 fabrica.py rodar [--max N]             -> avança etapas de máquina e confere entregas dos agentes
   python3 fabrica.py status                      -> fila
+  python3 fabrica.py refazer P3-NNN "motivo"     -> correção de motor: recompila e renderiza de novo (passa pelo QA outra vez)
   python3 fabrica.py aprovar P3-NNN | rejeitar P3-NNN "motivo"   (decisão humana)"""
 import os, sys, json, glob, shutil, fcntl, subprocess, time
 import nucleo as N, consenso as K, roteiro as RT
@@ -137,8 +138,9 @@ def rodar(max_jobs=99):
     try: fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
     except BlockingIOError: print('outro executor já está rodando — saindo'); return
     feitos = 0
-    for j in jobs():
+    for jid in [x['id'] for x in jobs() if x]:
         if feitos >= max_jobs: break
+        j = N.ler(job_path(jid))                                                               # fresh read: a human decision or 'refazer' made while an earlier job ran is never overwritten
         progresso = True
         while progresso and j['estado'] not in ('falhou', 'concluido', 'aguardando_humano'):
             progresso = False; antes = j['etapa']
@@ -157,6 +159,15 @@ def rodar(max_jobs=99):
             salvar(j)
         feitos += 1
     return [dict(id=j['id'], etapa=j['etapa'], estado=j['estado']) for j in jobs()]
+
+def refazer(jid, motivo):
+    """orchestrator correction (engine/compiler fix): recompile and re-render with the SAME approved script and storyboard.
+    Logged with the reason; never used to skip an agent review — the job goes through QA and final review again."""
+    if not motivo or len(motivo) < 10: raise SystemExit('refazer exige motivo (≥ 10 caracteres)')
+    j = N.ler(job_path(jid))
+    if j['etapa'] in ('roteiro', 'revisao_roteiro', 'storyboard'): raise SystemExit(f'{jid} ainda não foi compilado ({j["etapa"]})')
+    evento(j, 'refazer', motivo=motivo)
+    avancar_para(j, 'compilar', 'correção do orquestrador: ' + motivo); j['tentativas'] = {}; j.pop('erro', None); salvar(j); return j
 
 def decidir_humano(jid, aprovar, motivo=''):
     j = N.ler(job_path(jid))
@@ -178,6 +189,7 @@ if __name__ == '__main__':
     elif a[0] == 'rodar': print(json.dumps(rodar(int(a[a.index('--max') + 1]) if '--max' in a else 99), ensure_ascii=False, indent=1))
     elif a[0] == 'status':
         for j in jobs(): print(f"{j['id']}  {j['etapa']:22s} {j['estado']:18s} {j.get('titulo', '')[:60]}" + (f"  ERRO: {j['erro'][:80]}" if j.get('erro') else ''))
+    elif a[0] == 'refazer': print(refazer(a[1], ' '.join(a[2:]))['etapa'])
     elif a[0] == 'aprovar': print(decidir_humano(a[1], True)['estado'])
     elif a[0] == 'rejeitar': print(decidir_humano(a[1], False, ' '.join(a[2:]))['estado'])
     else: print(__doc__)

@@ -1,0 +1,139 @@
+{
+ "video": "/tmp/claude-0/-home-user-Gamemake/c7fa80bb-2f1a-52d8-8917-ca913c38c19e/scratchpad/reels/MAGOPIXEL_3/P3-003/P3-003.mp4",
+ "veredito": "APROVADO",
+ "itens": [
+  {
+   "item": "resolucao",
+   "status": "APROVADO",
+   "detalhe": "1080x1920 (esperado 1080x1920, 9:16)",
+   "valor": null
+  },
+  {
+   "item": "codec",
+   "status": "APROVADO",
+   "detalhe": "h264 / yuv420p",
+   "valor": null
+  },
+  {
+   "item": "fps",
+   "status": "APROVADO",
+   "detalhe": "30.00 fps",
+   "valor": 30.0
+  },
+  {
+   "item": "duracao",
+   "status": "APROVADO",
+   "detalhe": "50.0 s (máximo do Shorts 180 s; Ajuda do YouTube 15424877 (Shorts até 3 min desde 15/10/2024), conferida via trechos de busca pela equipe da R001; acesso direto a support.google.com bloqueado neste ambiente)",
+   "valor": 49.97
+  },
+  {
+   "item": "audio",
+   "status": "APROVADO",
+   "detalhe": "aac",
+   "valor": null
+  },
+  {
+   "item": "sincronia_duracoes",
+   "status": "APROVADO",
+   "detalhe": "diferença áudio/vídeo 0.02 s",
+   "valor": 0.021
+  },
+  {
+   "item": "integridade",
+   "status": "APROVADO",
+   "detalhe": "decodificação completa sem erros",
+   "valor": null
+  },
+  {
+   "item": "quadros_pretos",
+   "status": "APROVADO",
+   "detalhe": "0 trecho(s) preto(s) ≥ 0,3 s",
+   "valor": 0
+  },
+  {
+   "item": "loudness",
+   "status": "APROVADO",
+   "detalhe": "-14.1 LUFS (alvo -14)",
+   "valor": -14.1
+  },
+  {
+   "item": "pico",
+   "status": "APROVADO",
+   "detalhe": "-1.4 dBTP (máx -1.0)",
+   "valor": -1.4
+  },
+  {
+   "item": "trechos_parados",
+   "status": "APROVADO",
+   "detalhe": "0 trecho(s) ≥ 3 s quase sem mudança visual",
+   "valor": []
+  },
+  {
+   "item": "silencio_total",
+   "status": "APROVADO",
+   "detalhe": "maior silêncio total: 0.2 s (pausas dramáticas de até 1,5 s são intencionais)",
+   "valor": 0.2
+  },
+  {
+   "item": "fala_reconhecida",
+   "status": "APROVADO",
+   "detalhe": "98.3% das palavras do roteiro reconhecidas na mixagem final (mínimo 90%)",
+   "valor": 0.983
+  }
+ ],
+ "extra": {
+  "mudanca_por_segundo": [
+   6.51,
+   3.78,
+   11.37,
+   3.42,
+   9.05,
+   3.92,
+   2.93,
+   3.29,
+   2.3,
+   2.6,
+   11.1,
+   3.15,
+   9.75,
+   4.32,
+   3.06,
+   4.61,
+   7.43,
+   12.42,
+   4.3,
+   8.08,
+   8.9,
+   2.06,
+   8.37,
+   4.77,
+   2.28,
+   8.73,
+   6.13,
+   8.4,
+   2.59,
+   12.56,
+   5.51,
+   3.82,
+   2.8,
+   9.11,
+   6.74,
+   7.99,
+   2.83,
+   13.07,
+   15.54,
+   8.27,
+   11.97,
+   4.23,
+   4.73,
+   2.91,
+   2.41,
+   15.11,
+   7.35,
+   2.58,
+   1.73,
+   14.36
+  ]
+ },
+ "avaliado_em": "2026-12-02T14:14:49"
+}

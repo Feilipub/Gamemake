@@ -4,8 +4,8 @@
  "ideia": "I2",
  "titulo": "Esse rosa é maquiagem (e eu dou ele pro meu filho)",
  "nota_consenso": 85,
- "etapa": "qa",
- "estado": "executando",
+ "etapa": "revisao_final",
+ "estado": "aguardando_agente",
  "tentativas": {},
  "revisoes": {
   "revisao_roteiro": 1
@@ -110,10 +110,23 @@
    "quando": "2026-12-02T14:14:22",
    "tipo": "inicio",
    "etapa": "qa"
+  },
+  {
+   "quando": "2026-12-02T14:14:49",
+   "tipo": "ok",
+   "etapa": "qa",
+   "segundos": 27.3
+  },
+  {
+   "quando": "2026-12-02T14:14:49",
+   "tipo": "transicao",
+   "etapa": "qa",
+   "para": "revisao_final",
+   "motivo": ""
   }
  ],
  "criado": "2026-12-02T13:17:04",
- "atualizado": "2026-12-02T14:14:22",
+ "atualizado": "2026-12-02T14:14:49",
  "retencao_estimada": {
   "duracao_estimada_s": 48.6,
   "hook_s": 1.6,
@@ -243,5 +256,6 @@
  "video": "/tmp/claude-0/-home-user-Gamemake/c7fa80bb-2f1a-52d8-8917-ca913c38c19e/scratchpad/reels/MAGOPIXEL_3/P3-003/P3-003.mp4",
  "qa_audio": [
   "QA áudio: voz -20.0 dB | música sob a fala -34.0 dB (voz 14.0 dB acima) | efeitos sob a fala -36.8 dB"
- ]
+ ],
+ "qa": "APROVADO"
 }
