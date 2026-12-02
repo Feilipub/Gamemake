@@ -81,7 +81,7 @@ class Plano:
         self.tomadas = []; cur = None
         for i, f in enumerate(F_):
             c = f.get('cena') or {'tipo': 'estudio'}
-            if cur is None or c['tipo'] != cur['tipo']:
+            if cur is None or c['tipo'] != cur['tipo'] or (c.get('ciclo') and c.get('ciclo') != cur['p'].get('ciclo')):   # a new orbital cycle is a new shot
                 cur = dict(tipo=c['tipo'], p=dict(c), falas=[i]); self.tomadas.append(cur)
             else:
                 cur['falas'].append(i)
@@ -151,7 +151,7 @@ def bolha(img, sub, cx, cy, R=150, cor=(140, 110, 255), nome='MAGO', t=0.0):
 ROTULOS = {                                                                                               # on-screen labels per scene (world px coords)
     'beringia': [('ÁSIA', 70, 58), ('AMÉRICA', 318, 58)],
     'mar': [('NÍVEL DO MAR HOJE', 300, 84)],
-    'linha_tempo': [('ESQUEMA (NÃO É ESCALA EXATA)', 192, 200), ('HOJE', 326, 30)],
+    'linha_tempo': [('ESQUEMA (NÃO É ESCALA EXATA)', 150, 16), ('HOJE', 326, 30)],
     'orbita': [('SOL', 0, 0)],
     'megafauna_br': [('PREGUIÇA-GIGANTE', 170, 108), ('GLIPTODONTE', 270, 150)],
     'estepe': [], 'cidade': [], 'globo': [], 'floresta': [('HIPÓTESE EM DEBATE', 192, 22)], 'geleira': [], 'titulo': []}
