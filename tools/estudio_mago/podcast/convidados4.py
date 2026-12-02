@@ -114,3 +114,86 @@ def tamarutaca(C, t, talk, gest, emo, blink, nod=0.0, laugh=False, look=-1):
 
 
 GUESTS = {'agua_viva': agua_viva, 'preguica': preguica, 'tamarutaca': tamarutaca}
+
+
+# ------------------------------------------------------------------ DONA MEL, um pote de mel de 3 mil anos (tumba egípcia): pote de barro, tampa-chapéu, mel escorrendo
+ML = ['#8a4a1a', '#c07a2a', '#e8a838', '#ffd060', '#fff0a0']
+def mel(C, t, talk, gest, emo, blink, nod=0.0, laugh=False, look=-1):
+    L = Layer(108, 192); x, y = 54, 150; y += _bob(t, nod, laugh, 12); jaw = _jaw(t, talk, laugh)
+    l, r = _limbs(gest, t, x, y, 20, 46)                                                                             # little clay arms
+    for a in (l, r):
+        L.line([a[0:2], a[2:4], a[4:6]], '#9a5a2a', 5); L.line([a[0:2], a[2:4], a[4:6]], '#c08050', 3); L.ell(a[4], a[5], 3, 3, '#c08050')
+    L.ell(x, y - 34, 27, 34, '#9a5a2a'); L.ell(x - 4, y - 38, 20, 26, '#b8743a'); L.ell(x - 10, y - 46, 6, 10, '#d8955a')   # round clay jar
+    L.rect(x - 15, y - 72, 30, 8, '#8a4a20'); L.rect(x - 13, y - 71, 26, 2, '#b06a34')                                # neck
+    for k in range(6): L.px(x - 18 + k * 7, y - 30 + (k % 2) * 2, '#e8c070'); L.px(x - 15 + k * 6, y - 18, '#3a7ab0')   # painted egyptian band
+    L.line([(x - 22, y - 26), (x + 22, y - 26)], '#3a7ab0'); L.line([(x - 20, y - 14), (x + 20, y - 14)], '#e8c070')
+    drip = (t * 0.5) % 1.0                                                                                           # honey dripping from the rim
+    L.ell(x + 10, y - 66, 7, 3, ML[2]); L.line([(x + 14, y - 66), (x + 15, y - 60 + round(drip * 12))], ML[2], 3); L.ell(x + 15, y - 59 + round(drip * 12), 2, 2, ML[3])
+    hx, hy = x - 2, y - 44
+    for ex in (-8, 8):
+        if blink: L.line([(hx + ex - 3, hy), (hx + ex + 3, hy)], '#2a1006'); continue
+        L.ell(hx + ex, hy, 3, 3 + (emo == 'wide'), '#fff6e0'); L.rect(hx + ex - 1, hy - 1, 2, 3, '#1a0a04'); L.px(hx + ex, hy - 1, '#ffffff')
+        L.line([(hx + ex - 4, hy - 1), (hx + ex - 6, hy + 1)], '#1a0a04')                                          # egyptian eyeliner
+        if emo in ('sad', 'scared'): L.line([(hx + ex - 3, hy - 6), (hx + ex + 3, hy - 5)], '#5a2a10')
+    _mouth(L, hx, hy + 9, jaw, col='#4a1808', line='#4a2010', w=5, sad=emo == 'sad')
+    L.ell(hx - 13, hy + 5, 3, 1, '#e88a6a'); L.ell(hx + 13, hy + 5, 3, 1, '#e88a6a')
+    L.ell(x, y - 75, 18, 5, '#7a3a14'); L.ell(x, y - 78, 13, 4, '#a0582a'); L.ell(x, y - 82, 4, 3, '#c07a3a')         # lid worn like a hat
+    for k in range(5): L.px(x - 10 + k * 5, y - 77, '#e8c070')
+    _stamp(C, L)
+
+
+# ------------------------------------------------------------------ VÊNUS, o planeta: bola amarelada com nuvens girando AO CONTRÁRIO, calor saindo
+VN = ['#9a6a2a', '#d0a050', '#ecc878', '#fbe6b0']
+def venus(C, t, talk, gest, emo, blink, nod=0.0, laugh=False, look=-1):
+    L = Layer(108, 192); x = 54; y = 130 + round(math.sin(t * 1.2) * 2) + _bob(t, nod, laugh, 10); jaw = _jaw(t, talk, laugh)
+    for k in range(5):                                                                                               # heat shimmer rising
+        hx_ = x - 24 + k * 12; ph = (t * 0.8 + k * 0.23) % 1.0
+        L.line([(hx_ + round(math.sin(t * 5 + k) * 2), y - 66 - round(ph * 22)), (hx_ + round(math.sin(t * 5 + k + 1) * 2), y - 62 - round(ph * 22))], '#ff8a3a' if k % 2 else '#ffb050')
+    l, r = _limbs(gest, t, x, y + 6, 30, 30)
+    for a in (l, r): L.line([a[0:2], a[2:4], a[4:6]], VN[1], 4); L.ell(a[4], a[5], 3, 3, VN[2])
+    R = 32; L.ell(x, y - 26, R, R, VN[1]); L.ell(x - 4, y - 30, R - 5, R - 5, VN[2])
+    sh = (t * 9) % 64                                                                                                # cloud bands drifting right-to-left (retrograde)
+    for k, (yy, w) in enumerate(((-46, 18), (-36, 26), (-16, 28), (-6, 22), (4, 14))):
+        for q in range(3):
+            cx_ = x + 40 - round((sh + q * 22 + k * 9) % 66) ; 
+            if abs(cx_ - x) < w: L.line([(cx_ - 5, y + yy), (cx_ + 5, y + yy)], VN[3] if (k + q) % 2 else VN[0])
+    L.ell(x - 14, y - 46, 6, 3, '#fff6d8')
+    hy = y - 28
+    for ex in (-10, 10):
+        if blink: L.line([(x + ex - 3, hy), (x + ex + 3, hy)], '#5a3a10'); continue
+        L.ell(x + ex, hy, 3, 3 + (emo == 'wide'), '#fffaf0'); L.rect(x + ex - 1, hy - 1, 2, 3, '#2a1606'); L.px(x + ex, hy - 1, '#ffffff')
+        if emo in ('sad', 'scared'): L.line([(x + ex - 3, hy - 6), (x + ex + 3, hy - 5)], VN[0])
+    _mouth(L, x, hy + 10, jaw, col='#6a1a08', line='#6a3a10', w=6, sad=emo == 'sad')
+    for s in (-1, 1): L.ell(x + s * 16, hy + 7, 3, 1, '#ff8a5a')
+    for k in range(3): L.px(x + 22 + k * 2, hy - 2 + k * 3, '#7ad0ff')                                               # sweat drops (it's hot)
+    _stamp(C, L)
+
+
+# ------------------------------------------------------------------ LIA, a lontra-marinha: pelo denso, cara clara, bigodes, pedra favorita no bolso
+LT = ['#3a2416', '#5a3a24', '#7a5236', '#a07a58', '#e8dcc8']
+def lontra(C, t, talk, gest, emo, blink, nod=0.0, laugh=False, look=-1):
+    L = Layer(108, 192); x, y = 54, 164; y += _bob(t, nod, laugh, 14); jaw = _jaw(t, talk, laugh)
+    L.ell(x, y - 28, 20, 30, LT[1]); L.ell(x - 2, y - 26, 13, 22, LT[2])
+    for k in range(10): L.px(x - 14 + (k * 7) % 28, y - 50 + (k * 9) % 40, LT[3])                                  # fur sheen
+    holding = gest in ('chest', 'cast', 'hand', 'count')
+    l, r = _limbs('chest' if gest == 'rest' else gest, t, x, y, 15, 48)
+    for a in (l, r): L.line([a[0:2], a[2:4], a[4:6]], LT[1], 5); L.ell(a[4], a[5], 3, 3, LT[0])
+    if holding: L.ell(r[4] - 2, r[5] - 2, 5, 4, '#8a8a94'); L.ell(r[4] - 4, r[5] - 4, 2, 1, '#c0c0ca')               # favourite rock
+    hx, hy = x, y - 64 + (-2 if laugh else 0)
+    for s in (-1, 1): L.ell(hx + s * 14, hy - 10, 4, 4, LT[1]); L.px(hx + s * 14, hy - 10, LT[3])                     # small round ears
+    L.ell(hx, hy, 17, 14, LT[2]); L.ell(hx, hy + 3, 13, 10, LT[4]); L.ell(hx - 4, hy - 6, 6, 3, LT[3])               # pale face
+    for ex in (-7, 7):
+        if blink or (laugh and emo == 'happy'): L.line([(hx + ex - 2, hy - 1), (hx + ex + 2, hy - 1)], '#120a06'); continue
+        L.ell(hx + ex, hy - 1, 2, 2 + (emo == 'wide'), '#0a0604'); L.px(hx + ex - 1, hy - 2, '#ffffff')
+        if emo in ('sad', 'scared'): L.line([(hx + ex - 3, hy - 6), (hx + ex + 3, hy - 5)], LT[1])
+    L.ell(hx, hy + 4, 4, 3, '#2a1a14'); L.px(hx - 1, hy + 3, '#6a5a54')                                              # big nose
+    my = hy + 9
+    if jaw: L.ell(hx, my + jaw // 2, 4, max(1, jaw // 2 + 1), '#5a1a18')
+    else: L.line([(hx - 4, my), (hx, my + 1), (hx + 4, my)], '#3a2016')
+    for s in (-1, 1):                                                                                                # whiskers
+        for k in (-1, 1): L.line([(hx + s * 6, hy + 6 + k), (hx + s * 17, hy + 4 + k * 3)], '#f8f4ec')
+    L.ell(hx - 11, hy + 7, 2, 1, '#e0a0a0'); L.ell(hx + 11, hy + 7, 2, 1, '#e0a0a0')
+    _stamp(C, L)
+
+
+GUESTS.update({'mel': mel, 'venus': venus, 'lontra': lontra})

@@ -56,5 +56,8 @@ CAST = {
     'K': dict(name='KIKA', voice='pf_dora', pitch=1.08, speed=1.05, color=(150, 170, 255)),
     'H': dict(name='SERAFIM', voice='pm_alex', pitch=0.95, speed=0.85, color=(200, 170, 120)),
     'Z': dict(name='ZECA', voice='pm_alex', pitch=1.08, speed=1.12, color=(90, 220, 150)),
+    'A': dict(name='DONA MEL', voice='pf_dora', pitch=0.92, speed=0.95, color=(255, 200, 80)),
+    'E': dict(name='VÊNUS', voice='pf_dora', pitch=1.0, speed=1.05, color=(255, 190, 110)),
+    'L': dict(name='LIA', voice='pf_dora', pitch=1.06, speed=1.05, color=(200, 150, 110)),
     'I': dict(name='BERG', voice={'pm_alex': 0.7, 'bm_daniel': 0.3}, pitch=0.92, speed=0.94, color=(150, 220, 255)),
 }
