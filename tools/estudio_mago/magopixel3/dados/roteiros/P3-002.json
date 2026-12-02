@@ -8,19 +8,19 @@
   "proximo": "FLÁVIO FLAMINGO",
   "trilha": "abismo",
   "falas": [
-    {"quem": "convidado", "texto": "Minha prima diagnostica infecção pelo cheiro.", "emocao": "mystic", "gesto": "chest", "bloco": "hook"},
+    {"quem": "convidado", "texto": "Minha prima fareja infecção.", "emocao": "mystic", "gesto": "chest", "bloco": "hook"},
     {"quem": "M", "texto": "Formiga médica, FÁTIMA?", "emocao": "curious", "gesto": "think", "bloco": "desenvolvimento"},
-    {"quem": "convidado", "texto": "Minhas primas africanas, as Matabele. Elas vivem de caçar cupim.", "legenda": "Formiga Matabele (Megaponera analis), África", "emocao": "happy", "gesto": "point", "bloco": "desenvolvimento"},
+    {"quem": "convidado", "texto": "Minhas primas Matabele, da África. Vivem de caçar cupim.", "legenda": "Formiga Matabele (Megaponera analis), África", "emocao": "happy", "gesto": "point", "bloco": "desenvolvimento"},
     {"quem": "M", "texto": "E cupim reage?", "emocao": "curious", "gesto": "shrug", "bloco": "progressao"},
-    {"quem": "convidado", "texto": "Tem cupim soldado, de mandíbula afiada! Arranca pata no meio da briga.", "emocao": "angry", "gesto": "slap", "bloco": "progressao"},
+    {"quem": "convidado", "texto": "Cupim soldado tem mandíbula afiada. Arranca pata na briga!", "emocao": "angry", "gesto": "slap", "bloco": "progressao"},
     {"quem": "M", "texto": "E se a ferida infeccionar?", "emocao": "scared", "gesto": "hand", "bloco": "progressao"},
-    {"quem": "convidado", "texto": "A infecção muda o cheiro da casca. E as colegas sentem a diferença.", "emocao": "serious", "gesto": "point", "bloco": "progressao"},
+    {"quem": "convidado", "texto": "A infecção muda o cheiro da casca. E as colegas sentem.", "emocao": "serious", "gesto": "point", "bloco": "progressao"},
     {"quem": "M", "texto": "E o remédio?", "emocao": "curious", "gesto": "think", "bloco": "progressao"},
-    {"quem": "convidado", "texto": "Sai do próprio corpo, de uma glândula. Cento e doze substâncias.", "legenda": "112 substâncias na secreção", "emocao": "wide", "gesto": "count", "bloco": "progressao"},
+    {"quem": "convidado", "texto": "Sai de uma glândula do corpo. Cento e doze substâncias.", "legenda": "112 substâncias na secreção", "emocao": "wide", "gesto": "count", "bloco": "progressao"},
     {"quem": "M", "texto": "E funciona?", "emocao": "serious", "gesto": "hand", "bloco": "climax"},
-    {"quem": "convidado", "texto": "Sozinhas, noventa por cento das infectadas morreram em trinta e seis horas.", "legenda": "SOZINHAS: 90% morreram em 36 h", "emocao": "sad", "gesto": "count", "bloco": "climax"},
+    {"quem": "convidado", "texto": "No teste, sozinhas, noventa por cento morreram em trinta e seis horas.", "legenda": "SOZINHAS: 90% morreram em 36 h", "emocao": "sad", "gesto": "count", "bloco": "climax"},
     {"quem": "M", "texto": "E tratadas pelas colegas?", "emocao": "scared", "gesto": "hand", "bloco": "climax", "pausa": 0.5},
-    {"quem": "convidado", "texto": "Só vinte e dois por cento.", "legenda": "COM AS COLEGAS: 22%", "emocao": "happy", "gesto": "cast", "bloco": "climax"},
+    {"quem": "convidado", "texto": "Só vinte e dois por cento morreram.", "legenda": "COM AS COLEGAS: 22% morreram", "emocao": "happy", "gesto": "cast", "bloco": "climax"},
     {"quem": "convidado", "texto": "E vocês humanos ainda brigam pra tomar remédio...", "emocao": "happy", "gesto": "facepalm", "bloco": "recompensa", "risada": "both"},
     {"quem": "M", "texto": "Comenta aí: quem é a enfermeira do seu grupo de amigos?", "emocao": "happy", "gesto": "point", "bloco": "recompensa"}
   ],
@@ -34,5 +34,5 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5829198"
   ],
   "titulo_publicacao": "Formiga que diagnostica infecção pelo cheiro #shorts",
-  "descricao": "A FÁTIMA conta da prima africana, a formiga Matabele (Megaponera analis): ela caça cupins, se fere na briga com os cupins soldados, e as colegas reconhecem pelo cheiro quando a ferida infeccionou. Depois tratam com uma secreção do próprio corpo. Em 36 horas, 90% das formigas infectadas deixadas sozinhas morreram; com as colegas, só 22%. Fonte: Frank et al., Nature Communications, 29/12/2023 (https://www.nature.com/articles/s41467-023-43885-w). Isso é comportamento de formiga, não tratamento para gente. Quem é a enfermeira do seu grupo? #formiga #ciencia #natureza #curiosidades"
+  "descricao": "A FÁTIMA conta da prima africana, a formiga Matabele (Megaponera analis): ela caça cupins, se fere na briga com os cupins soldados, e as colegas reconhecem pelo cheiro quando a ferida infeccionou. Depois tratam com uma secreção do próprio corpo. No experimento, em 36 horas, 90% das formigas infectadas deixadas sozinhas morreram; com as colegas, só 22%. Fonte: Frank et al., Nature Communications, 29/12/2023 (https://www.nature.com/articles/s41467-023-43885-w). Isso é comportamento de formiga, não tratamento para gente. Quem é a enfermeira do seu grupo? #formiga #ciencia #natureza #curiosidades"
 }
