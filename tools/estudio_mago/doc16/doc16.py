@@ -180,7 +180,8 @@ class Motor:
     def tomada_img(self, k, t, est):
         P = self.P; s = P.tomadas[k]; u = (t - s['t0']) / max(0.1, s['t1'] - s['t0'])
         if s['tipo'] == 'estudio':
-            im = est; z = 1.0 + 0.04 * u                                                                      # slow push-in
+            im = est.copy(); dd = ImageDraw.Draw(im); col = im.getpixel((60, 128)); dd.rectangle([100, 106, 140, 135], fill=col)   # hide desk badge under captions
+            z = 1.0 + 0.04 * u                                                                      # slow push-in
             cw, ch = 240 / z, 135 / z; spk = self.estado(t)[0]; cx = 120 + (-14 if spk == 'M' else 14 if spk else 0) * min(1, u * 3) * 0.6
             im = im.crop((cx - cw / 2, 67.5 - ch / 2, cx + cw / 2, 67.5 + ch / 2)).resize((WW, WH), Image.NEAREST)
         else:
@@ -220,7 +221,8 @@ class Motor:
                 dd.rounded_rectangle([WW / 2 - fw / 2 - 50, 250 - 105, WW / 2 + fw / 2 + 50, 250 + 95], radius=36, fill=(8, 10, 28, 190))
                 texto(d, (WW / 2, 250), txt, 150, (255, 255, 255), stroke=10)
             if f.get('card'):
-                a = min(1, max(0, (t - e['a']) / 0.25), max(0, (e['b'] + 0.3 - t) / 0.3)); pilula(im, WW / 2, 120, f['card'].upper(), 74, (255, 215, 30), a)
+                a = min(1, max(0, (t - e['a']) / 0.25), max(0, (e['b'] + 0.3 - t) / 0.3)); cx = 1560 if s['tipo'] == 'estudio' else WW / 2
+                pilula(im, cx, 120, f['card'].upper(), 74 if s['tipo'] != 'estudio' else 60, (255, 215, 30), a)
             self.legenda(im, f, e, t)
         for c in P.caps:                                                                                         # chapter card
             if c['a'] <= t < c['b']:

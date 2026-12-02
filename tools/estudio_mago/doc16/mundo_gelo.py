@@ -64,6 +64,11 @@ def cidade(t, u, p):
     sx, sy = 300, 100 + g * 30; sun = mix('#ffd08a', '#e8eef4', g)                                             # sun sinks and goes pale
     for rr, a in ((22, 0.12), (14, 0.25), (9, 1.0)): d.ellipse([sx - rr, sy - rr, sx + rr, sy + rr], fill=mix(mix('#2a3c78', '#5a6070', g), sun, a))
     far = ridge(5, W, 14, 120); [d.line([(x, far[x]), (x, 150)], fill=mix('#3a4a80', '#8a96aa', g)) for x in range(W)]
+    muro = ease(min(1, u * 3.0 + 0.25)) * 110; fr = ridge(6, W, 4, 0)                                             # the ice sheet towers behind the city (the hook)
+    for x in range(W):
+        top = 150 - muro - fr[x] - 6 * math.sin(x * 0.02)
+        d.line([(x, top), (x, 150)], fill=mix('#b8d8f0', '#e8f6ff', 0.5 + 0.3 * math.sin(x * 0.15)))
+        d.point((x, top), fill='#ffffff')
     for (x, w, h, col, s) in cached('predios', _predios):                                                     # skyline
         top = 168 - h; c = mix(col, '#5a6478', g * 0.5); d.rectangle([x, top, x + w, 168], fill=c)
         if g > 0.15: d.rectangle([x, top, x + w, top + 1 + int(g * 3)], fill=mix('#c8d8ea', '#f4faff', g))    # snow on roofs
@@ -320,7 +325,7 @@ def megafauna_br(t, u, p):
 
 # ------------------------------------------------------------------ 9. FLORESTA RECUANDO
 def floresta(t, u, p):
-    rc = lerp(p.get('recuo_de', 0.0), p.get('recuo_ate', 0.7), ease(u)); img = Image.new('RGB', (W, H)); grad(img, '#7aa8d8', '#dce8ec', 0, 90); d = ImageDraw.Draw(img)
+    rc = max(0.5, lerp(p.get('recuo_de', 0.0), p.get('recuo_ate', 0.7), ease(u))); img = Image.new('RGB', (W, H)); grad(img, '#7aa8d8', '#dce8ec', 0, 90); d = ImageDraw.Draw(img)
     for y in range(90, H):                                                                                           # aerial landscape
         d.line([(0, y), (W, y)], fill=mix('#c8b070', '#b0a060', (y - 90) / 126))
     r = random.Random(12); trees = [(r.uniform(0, W), r.uniform(92, H), r.uniform(0, 1)) for _ in range(900)]
