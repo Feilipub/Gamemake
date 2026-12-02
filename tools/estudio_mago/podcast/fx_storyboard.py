@@ -117,7 +117,15 @@ def cam(img, t, M):
     for fn, u, d, p in _ativos(M, t, 'cam'): img = fn(img, u, d, p, M)
     return img
 def overlay(img, t, M):
-    for fn, u, d, p in _ativos(M, t, 'tela'): fn(img, u, d, p, M)
+    ativos = list(_ativos(M, t, 'tela')); ultimo = {}
+    for k, (fn, u, d, p) in enumerate(ativos):                                                 # two cards in the same slot never overlap: the newest (latest start) replaces the older one
+        if fn is v_card:
+            pos = p.get('posicao', 'base'); ini = t - u * d
+            if pos not in ultimo or ini >= ultimo[pos][1]: ultimo[pos] = (k, ini)
+    ultimo = {pos: k for pos, (k, _) in ultimo.items()}
+    for k, (fn, u, d, p) in enumerate(ativos):
+        if fn is v_card and ultimo.get(p.get('posicao', 'base')) != k: continue
+        fn(img, u, d, p, M)
 def sfx(buf, M):
     for ev in sb(M).get('sons', []):
         fn = globals().get('s_' + ev['som'])

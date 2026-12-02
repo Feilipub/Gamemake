@@ -163,3 +163,19 @@ class EfeitosStoryboard(unittest.TestCase):
         tt = np.arange(0, 6, 1 / 44100); g = self.FX.music_gain(tt, self.M)
         self.assertLess(g[int(2.75 * 44100)], 0.2); self.assertGreater(g[int(1.0 * 44100)], 0.99)
 if __name__ == '__main__': unittest.main()
+
+class CardsSemSobreposicao(unittest.TestCase):
+    def test_card_mais_novo_substitui_o_antigo_na_mesma_posicao(self):
+        sys.path.insert(0, os.path.join(N.ESTUDIO, 'podcast')); import fx_storyboard as FX
+        d = tempfile.mkdtemp(); p = os.path.join(d, 'sb.json')
+        try:
+            json.dump(dict(eventos=[dict(fala=1, efeito='card', dur=3.0, params=dict(texto='NOVO')), dict(fala=0, efeito='card', dur=3.0, params=dict(texto='ANTIGO'))]), open(p, 'w'))
+            M = types.SimpleNamespace(E=types.SimpleNamespace(STORYBOARD=p), main=[dict(a=0.0, b=1.0), dict(a=1.0, b=2.0)])
+            vistos = []; old = FX.v_card
+            def espiao(img, u, dd, prm, MM): vistos.append(prm['texto'])
+            espiao.alvo = 'tela'; FX.v_card = espiao
+            try: FX.overlay(None, 1.5, M)
+            finally: FX.v_card = old
+            self.assertEqual(vistos, ['NOVO'])
+        finally: shutil.rmtree(d)
+

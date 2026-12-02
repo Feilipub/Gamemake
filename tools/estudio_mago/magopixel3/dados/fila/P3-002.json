@@ -4,8 +4,8 @@
  "ideia": "I4",
  "titulo": "Formigas que fazem curativo nas colegas",
  "nota_consenso": 80.2,
- "etapa": "storyboard",
- "estado": "aguardando_agente",
+ "etapa": "render",
+ "estado": "executando",
  "tentativas": {},
  "revisoes": {
   "revisao_roteiro": 1,
@@ -145,10 +145,58 @@
    "etapa": "revisao_final",
    "para": "storyboard",
    "motivo": "Quality Analyst pediu revisão: A parte técnica passou e os cards ficaram bons: 84 na base, legíveis no celular, sem cobrir olhos ou boca nem a legenda, e sem repetir a legenda. Faltam dois defeitos de storyboard, os dois baratos de corrigir. (1) Os três contadores, com y 560, caem sobre as antenas da FÁTIMA. No quadro de 23,5 s, o '78' cobre a antena esquerda. Em 31,1 s ('90% MORRERAM') e 35,0 s ('41% MORRERAM'), o texto fica sobre as duas antenas e encosta no topo do capacete. É justamente no clímax, o momento em que o personagem mais precisa ser lido inteiro, e a silhueta de formiga perde a sua marca. (2) O card da fala 13, 'VERGONHA, HUMANOS!', passa da piada para a bronca: chama o público de vergonhoso 2 s antes de o Mago pedir que ele comente. A fala já é a piada (humanos brigam pra tomar remédio); o card deve rir junto, não acusar. O resto está aprovado. O clímax 90% → 22% fica claro: o par SEM/COM TRATAMENTO aparece no mesmo lugar, a cor passa de vermelho para verde e o sufixo 'MORRERAM' está nos dois. Os primeiros 2 s prendem: o gancho_tela e a fala 'Minha prima fareja infecção' abrem uma pergunta. O ritmo tem 0 trechos parados, e o final traz CTA de comentário mais o próximo convidado. Os fatos batem com Frank et al. 2023 (Nature Communications): 112 substâncias, 90% contra 22% em 36 h."
+  },
+  {
+   "quando": "2026-12-02T14:19:20",
+   "tipo": "transicao",
+   "etapa": "storyboard",
+   "para": "compilar",
+   "motivo": "storyboard entregue (visual + som)"
+  },
+  {
+   "quando": "2026-12-02T14:19:20",
+   "tipo": "inicio",
+   "etapa": "compilar"
+  },
+  {
+   "quando": "2026-12-02T14:19:20",
+   "tipo": "ok",
+   "etapa": "compilar",
+   "segundos": 0.0
+  },
+  {
+   "quando": "2026-12-02T14:19:20",
+   "tipo": "transicao",
+   "etapa": "compilar",
+   "para": "dublagem",
+   "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T14:19:20",
+   "tipo": "inicio",
+   "etapa": "dublagem"
+  },
+  {
+   "quando": "2026-12-02T14:19:24",
+   "tipo": "ok",
+   "etapa": "dublagem",
+   "segundos": 4.1
+  },
+  {
+   "quando": "2026-12-02T14:19:24",
+   "tipo": "transicao",
+   "etapa": "dublagem",
+   "para": "render",
+   "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T14:19:24",
+   "tipo": "inicio",
+   "etapa": "render"
   }
  ],
  "criado": "2026-12-02T13:13:36",
- "atualizado": "2026-12-02T14:03:22",
+ "atualizado": "2026-12-02T14:19:24",
  "retencao_estimada": {
   "duracao_estimada_s": 44.2,
   "hook_s": 2.0,
@@ -262,9 +310,7 @@
    }
   ]
  },
- "aguardando_nova_versao": {
-  "storyboard": "19313a1608d4a8abcfd608b173eb294f6ae1d472"
- },
+ "aguardando_nova_versao": {},
  "modulo": "p3_p3_002",
  "avisos": [],
  "dublagem": [
