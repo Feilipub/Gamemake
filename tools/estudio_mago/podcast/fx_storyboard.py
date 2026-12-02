@@ -70,9 +70,10 @@ def v_neve(img, u, d, p, M):
         dd.rectangle([x, y, x + s, y + s], fill=col + (int(170 * a),))
     return img
 v_neve.alvo = 'cam'
+CARD_MIN = 80                                                                                  # legibility floor: below this a card is ~2 mm tall on a phone (QA P3-001 final review)
 def v_card(img, u, d, p, M):
     a = min(1, u * d / 0.25, (1 - u) * d / 0.25); y = {'topo': 470, 'base': 1200}.get(p.get('posicao', 'base'), 1200)
-    U.card(img, p.get('texto', '').upper(), y, col=tuple(p.get('cor', [255, 215, 30])), size=p.get('tamanho', 48), a=max(0, a)); return img
+    U.card(img, p.get('texto', '').upper(), y, col=tuple(p.get('cor', [255, 215, 30])), size=max(CARD_MIN, p.get('tamanho', 84)), a=max(0, a)); return img
 v_card.alvo = 'tela'
 def v_contador(img, u, d, p, M):
     """big number counting up to the value being revealed"""

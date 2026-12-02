@@ -1,0 +1,32 @@
+{
+ "agente": "analista",
+ "video": "P3-001",
+ "veredito": "revisar",
+ "rodada": 1,
+ "motivo": "A parte técnica está limpa: 1080x1920, 45,2 s, -14,1 LUFS, pico -1,4 dBTP, 0 trechos parados, 92,9% da fala reconhecida e voz 14 dB acima da trilha. O hook também funciona: aos 0,5 s o Mago aparece de boca aberta, apontando, com 'SANGUE DE DINO? / NO CEARÁ!' e 'SINAL DE SANGUE'. O defeito está nos cards. Nos quadros 540x960, todos os cards saem como pílulas pequenas, com letra de mais ou menos 12 px. No celular isso dá uns 2 mm de altura e não se lê nos 1,5–2,4 s em que ficam na tela. A legenda de baixo tem uns 35 px. Pior: três deles repetem a legenda palavra por palavra no mesmo instante: 'CIENTISTAS CONTESTAM' (23 s), 'ANEXO POUPADO' com a legenda 'NUM ANEXO POUPADO' (31 s) e 'SÓ RASTRO DE MOLÉCULA' com a legenda 'RASTRO DE MOLÉCULA,' (41 s). Esses cards poluem a tela sem acrescentar informação. Os cards do topo ficam colados na crista do REX: 'SANGUE OU NÃO?' (44,5 s) já cobre a crista com transparência. Basta aumentá-los no lugar atual para cobrirem o olho e a boca dele. Para quem assiste sem som, que é o motivo declarado dos cards, eles hoje não entregam nada. A correção é só de storyboard e é barata; roteiro e áudio não mudam.",
+ "voltar_para": "storyboard",
+ "mudancas_pedidas": [
+  "1. Tamanho: todo efeito 'card' passa de tamanho 44–60 para tamanho 84 (o card de payoff 'NASCIDO DO FOGO' fica em 96). O texto precisa ter altura parecida com a da legenda de baixo.",
+  "2. Posição: com o REX na tela (falas 1, 3, 5, 7, 9 e 11), todo card vai para posicao 'base'. Assim ele fica sobre o peito, a mesa e o microfone, e não sobre a cabeça. No topo, num tamanho maior, o card cobriria o olho e a boca do REX. Nas falas do Mago (6, 8 e 10), 'base' também, porque o rosto dele fica no meio do quadro.",
+  "3. Fala 5, card offset 3.0: troque o texto 'CIENTISTAS CONTESTAM' (idêntico à legenda) por 'PODE NÃO SER SANGUE'. Mantenha a cor [255,120,40] e o clang junto.",
+  "4. Fala 7, card offset 3.2: troque 'ANEXO POUPADO' (repete a legenda 'NUM ANEXO POUPADO') por 'O FÓSSIL ESCAPOU'.",
+  "5. Fala 11, card offset 0.5: troque 'SÓ RASTRO DE MOLÉCULA' (repete a legenda) por 'NADA DE CLONE'. O texto fica mais curto, cabe no tamanho 84 e responde ao 'CLONAR?' da fala anterior.",
+  "6. Fala 1, card 'ARATASAURUS, DO CEARÁ': quebre em 2 linhas ('ARATASAURUS' / 'DO CEARÁ'), se o compilador aceitar. Se não aceitar, deixe só 'ARATASAURUS' no tamanho 84, porque o Ceará já está no gancho_tela fixo.",
+  "7. Conferência no próximo render: extraia também quadros em ~20 s (contador '115 MI ANOS', tamanho 120 em y 560, que nenhum quadro desta rodada mostrou), ~26 s (card '2018?' e escurecer, que não aparecem aos 27 s) e ~35 s (card 'NASCIDO DO FOGO' com as brasas, que não aparecem aos 37 s). Sem esses quadros não dá para atestar o clímax visual."
+ ],
+ "observacoes_nao_bloqueantes": [
+  "Legenda da fala 3: o parêntese de '(PNAS, NOV/2026)' nessa fonte parece um 'C' ('CPNAS'). Se o orquestrador puder, troque por 'PNAS · NOV/2026'. O campo é do roteiro, por isso não bloqueia.",
+  "Efeitos sonoros 18 dB abaixo da voz: estão a serviço da fala, mas o impacto em 'No Brasil!' (vol 0.09) provavelmente some no alto-falante do celular. Não muda o veredito.",
+  "O selo '#100' já foi apontado pelo orquestrador e não entra no motivo."
+ ],
+ "notas_rubrica": {
+  "viralizacao": 19,
+  "gancho": 16,
+  "retencao": 16,
+  "originalidade": 12,
+  "execucao": 5,
+  "compartilhamento": 7
+ },
+ "justificativa_notas": "Viralização 19: o tema 'sangue de dino no Brasil' com o Museu Nacional tem apelo nacional, mas é ciência contestada e a curiosidade é de nicho. Gancho 16: o hook falado e o texto fixo no topo prendem nos primeiros 2 s, embora o quadro de abertura seja um plano parado do Mago, sem imagem de sangue nem de osso. Retenção 16: alterna vozes em falas curtas, não tem trecho parado medido e a virada do incêndio aos ~60% do vídeo segura bem; a fala 3 (heme, hemácia mineralizada) é o ponto de abandono mais provável. Originalidade 12: o duplo sentido de 'nascido do fogo' com o incêndio de 2018 é achado próprio e não óbvio. Execução 5: a parte técnica está impecável, mas os cards, a principal camada para quem vê sem som, ficam ilegíveis no celular e três deles duplicam a legenda. Compartilhamento 7: a pergunta final 'é sangue ou não é?' convida a comentar e o fato do Museu Nacional é compartilhável, mas falta uma frase-resumo que alguém repetiria para um amigo.",
+ "previsao": "Hipótese, sem métricas reais importadas. Corrigidos os cards, a hipótese é que o público brasileiro interessado em ciência e museus assista até a revelação do incêndio e do nome 'nascido do fogo', e que a pergunta final gere comentários de opinião ('é sangue'/'não é'). O risco é a explicação química da fala 3 fazer o espectador casual arrastar antes do clímax. Sem dado do canal, não há como estimar views nem retenção."
+}

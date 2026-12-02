@@ -138,6 +138,12 @@ Parâmetros úteis de cada efeito:
 | `brilho` | `raio`, `cor`, `dy` |
 | `tinta` | `cor`, `intensidade` |
 
+Regras de legibilidade (aprendidas na revisão final do P3-001):
+- `card` com `tamanho` entre 80 e 96 — a biblioteca impõe mínimo de 80 (abaixo disso o texto fica com ~2 mm no celular).
+- Prefira `posicao: "base"`; no "topo", cards grandes cobrem olhos e boca do convidado.
+- Um card **não repete a legenda** do mesmo instante: ele acrescenta (o número, o nome, a virada).
+- Mínimo de ~1,8 s na tela por card de até 4 palavras.
+
 Regras de ritmo:
 - Pelo menos um acontecimento visual **a cada 3 s**: os blocos estáticos de 3 s ou mais são medidos no QA.
 - Som sempre **a serviço** da fala: volume de 0,03 a 0,12 (escala do mixer; 0,06 é um whoosh normal) e nada encobrindo a voz.

@@ -4,11 +4,12 @@
  "ideia": "I1",
  "titulo": "Acharam sinais de sangue de dinossauro… no Brasil",
  "nota_consenso": 85.2,
- "etapa": "revisao_final",
+ "etapa": "storyboard",
  "estado": "aguardando_agente",
  "tentativas": {},
  "revisoes": {
-  "revisao_roteiro": 1
+  "revisao_roteiro": 1,
+  "revisao_final": 1
  },
  "historico": [
   {
@@ -137,10 +138,17 @@
    "etapa": "qa",
    "para": "revisao_final",
    "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T13:50:30",
+   "tipo": "transicao",
+   "etapa": "revisao_final",
+   "para": "storyboard",
+   "motivo": "Quality Analyst pediu revisão: A parte técnica está limpa: 1080x1920, 45,2 s, -14,1 LUFS, pico -1,4 dBTP, 0 trechos parados, 92,9% da fala reconhecida e voz 14 dB acima da trilha. O hook também funciona: aos 0,5 s o Mago aparece de boca aberta, apontando, com 'SANGUE DE DINO? / NO CEARÁ!' e 'SINAL DE SANGUE'. O defeito está nos cards. Nos quadros 540x960, todos os cards saem como pílulas pequenas, com letra de mais ou menos 12 px. No celular isso dá uns 2 mm de altura e não se lê nos 1,5–2,4 s em que ficam na tela. A legenda de baixo tem uns 35 px. Pior: três deles repetem a legenda palavra por palavra no mesmo instante: 'CIENTISTAS CONTESTAM' (23 s), 'ANEXO POUPADO' com a legenda 'NUM ANEXO POUPADO' (31 s) e 'SÓ RASTRO DE MOLÉCULA' com a legenda 'RASTRO DE MOLÉCULA,' (41 s). Esses cards poluem a tela sem acrescentar informação. Os cards do topo ficam colados na crista do REX: 'SANGUE OU NÃO?' (44,5 s) já cobre a crista com transparência. Basta aumentá-los no lugar atual para cobrirem o olho e a boca dele. Para quem assiste sem som, que é o motivo declarado dos cards, eles hoje não entregam nada. A correção é só de storyboard e é barata; roteiro e áudio não mudam."
   }
  ],
  "criado": "2026-12-02T13:13:36",
- "atualizado": "2026-12-02T13:47:19",
+ "atualizado": "2026-12-02T13:50:30",
  "retencao_estimada": {
   "duracao_estimada_s": 45.9,
   "hook_s": 2.5,
@@ -233,7 +241,9 @@
    }
   ]
  },
- "aguardando_nova_versao": {},
+ "aguardando_nova_versao": {
+  "storyboard": "07548102a1c440812f0dcdd197c8ab27c7113e60"
+ },
  "modulo": "p3_p3_001",
  "avisos": [],
  "dublagem": [
