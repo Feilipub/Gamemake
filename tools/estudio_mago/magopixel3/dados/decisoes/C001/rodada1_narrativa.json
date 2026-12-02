@@ -1,0 +1,109 @@
+{
+ "agente": "narrativa",
+ "rodada": 1,
+ "avaliacoes": [
+  {
+   "ideia": "I1",
+   "notas": {"viralizacao": 21, "gancho": 17, "retencao": 17, "originalidade": 13, "execucao": 8, "compartilhamento": 9},
+   "voto": "aprovo",
+   "justificativa": "Tem história completa: o conflito é a ciência discutindo se aquilo é sangue, a virada é o osso que sobreviveu ao incêndio do Museu Nacional e por isso ganhou o nome de 'nascido do fogo', e o payoff é o 'não dá pra clonar'. O hook (11 palavras) gera pergunta na hora, e o orgulho nacional dá motivo para compartilhar.",
+   "pontos_fracos": [
+    "O protagonista da história é o Aratasaurus, mas quem fala é o REX: a emoção do sobrevivente do incêndio fica em terceira pessoa e perde força.",
+    "Tensão entre o hook ('sangue') e a ressalva obrigatória ('sinais químicos, contestados'): se a ressalva vier tarde, soa como isca; se vier cedo, esvazia o hook.",
+    "A comparação com o T. rex de 2005 pode virar um segundo fato solto que dilui a progressão."
+   ],
+   "sugestoes": [
+    "Contar com o REX como 'primo que estava lá no museu' ou 'que torceu pelo primo': ciúme na abertura e orgulho no clímax, para o personagem ter arco.",
+    "Clímax (antes de 80%) = incêndio de 2018 + nome 'lagarto nascido do fogo'; a ressalva científica entra no desenvolvimento como 'é sinal químico, não sangue líquido', dita com humor pelo REX.",
+    "Números falados por extenso: 'cento e quinze milhões de anos', 'dois mil e dezoito'; algarismos só na legenda.",
+    "Usar o T. rex de 2005 numa fala só, como gancho do ciúme ('eu fui o primeiro, tá?')."
+   ]
+  },
+  {
+   "ideia": "I2",
+   "notas": {"viralizacao": 19, "gancho": 18, "retencao": 16, "originalidade": 11, "execucao": 9, "compartilhamento": 9},
+   "voto": "aprovo",
+   "justificativa": "Melhor hook do lote: 'Eu nasci cinza. Esse rosa aqui? Eu comi.' tem 8 palavras, é confissão em 1ª pessoa e é contradição visual. O arco de identidade ('sou o que eu como') dá humor fácil ao FLÁVIO, e a pergunta final é de resposta imediata. Execução simples, e é o único convidado inédito.",
+   "pontos_fracos": [
+    "A virada da perna não tem relação com a cor: são dois fatos colados, com risco de virar lista em vez de história.",
+    "'Rosa por causa do camarão' já é conhecido; se o desenvolvimento repetir isso, a retenção cai entre 8 e 15 s.",
+    "Sem conflito real: falta algo que o flamingo perde ou arrisca."
+   ],
+   "sugestoes": [
+    "Criar conflito com a dieta: 'se eu parar de comer direito, as penas novas nascem pálidas, eu desboto' (medo de perder a cor = tensão).",
+    "Amarrar a perna como contraste no clímax: 'ser rosa me custa comida a vida inteira; ficar numa perna não me custa nada, nem morto eu caio' (leve, sem tom mórbido).",
+    "Usar 'alguns anos' em vez de 2-3 anos, como o risco já aponta.",
+    "Fechar em loop: a última fala volta ao 'eu comi' do hook antes da pergunta."
+   ]
+  },
+  {
+   "ideia": "I3",
+   "notas": {"viralizacao": 19, "gancho": 17, "retencao": 18, "originalidade": 13, "execucao": 8, "compartilhamento": 8},
+   "voto": "aprovo",
+   "justificativa": "É a ideia com o arco mais completo: nascimento (1986), prisão de mais de 30 anos, libertação, viagem, morte e um payoff que muda o sentido da morte (o derretimento alimenta vida microscópica). Cada etapa é uma revelação nova a cada 5-8 s. O tom de obituário com humor do BERG é diferente de tudo no catálogo.",
+   "pontos_fracos": [
+    "A emoção triste pode reduzir o compartilhamento se o final não virar para o alívio ou o humor.",
+    "O final 'quanto tempo você acha que eu duro?' conflita com o BERG do vídeo do Titanic (aquele iceberg derreteu há mais de cem anos); a lógica do personagem precisa fechar.",
+    "O dado da vida microscópica depende de fonte em francês ainda não conferida, e ele é justamente o payoff."
+   ],
+   "sugestoes": [
+    "Estrutura: hook (obituário) > 'ficou preso mais de trinta anos' > 'finalmente livre' > lagos azuis (doença) > clímax: 'ele morreu dando de comer pro mar' > pergunta.",
+    "Ajustar o final para combinar com o BERG: tratá-lo como 'espírito de iceberg' que já conhece o fim ('eu sei como é, eu afundei um navio') e perguntar 'que legado você deixaria?'.",
+    "Números por extenso e de uma só fonte (NASA); evitar áreas em km², que divergem, e preferir comparação qualitativa.",
+    "Conferir o artigo da BELSPO antes do roteiro; se não confirmar, o payoff troca para a viagem em si."
+   ]
+  },
+  {
+   "ideia": "I4",
+   "notas": {"viralizacao": 18, "gancho": 14, "retencao": 17, "originalidade": 13, "execucao": 8, "compartilhamento": 8},
+   "voto": "rejeito",
+   "justificativa": "O miolo tem ótima história (diagnóstico pelo cheiro, remédio do próprio corpo e o clímax numérico 'noventa contra vinte e dois por cento'), mas o hook de 13 palavras é descritivo: anuncia o tema sem contradição nem confissão. Além disso, falta a origem do conflito, que é a ferida vinda de uma batalha.",
+   "pontos_fracos": [
+    "O hook 'tem enfermeira' explica em vez de provocar, e a segunda frase é longa demais para 2 s.",
+    "A história começa no tratamento: falta mostrar de onde vem a ferida (as Matabele se ferem atacando cupins), que é o conflito.",
+    "A FÁTIMA já foi 'formiga forte'; sem explicar a prima Matabele, o público acha que é a mesma espécie."
+   ],
+   "sugestoes": [
+    "Hook em 1ª pessoa e com contradição, por exemplo: 'Minha prima é formiga e já salvou vida com curativo.' ou 'Formiga também faz curativo. E acerta o diagnóstico.'",
+    "Abrir o desenvolvimento com a guerra contra os cupins (conferir no paper da Nature Communications) para criar tensão antes da cura.",
+    "Clímax com o contraste falado por extenso, 'noventa por cento' contra 'vinte e dois', e algarismos na legenda.",
+    "Eu mudo o voto se o hook for reescrito e a batalha entrar como conflito."
+   ]
+  },
+  {
+   "ideia": "I5",
+   "notas": {"viralizacao": 19, "gancho": 18, "retencao": 16, "originalidade": 12, "execucao": 7, "compartilhamento": 9},
+   "voto": "aprovo",
+   "justificativa": "O conflito é cômico e pessoal: prometeram ressuscitar o MANECO e atrasou. Isso dá humor em 1ª pessoa natural, com ele reclamando como cliente de entrega atrasada. A virada do camundongo peludo é engraçada e verdadeira, e o sim/não final gera comentário. O hook tem 9 palavras e cria pergunta imediata.",
+   "pontos_fracos": [
+    "As fontes do prazo são fracas (Dexerto, agregador de bioética) e se baseiam em declarações da empresa; o fato central do hook é uma promessa, não um dado.",
+    "Muitos números (dois mil e vinte e oito, anos 2030, sessenta e cento e cinquenta genes, vinte e dois meses) podem atropelar o ritmo.",
+    "O MANECO já foi usado (Wrangel)."
+   ],
+   "sugestoes": [
+    "Falar 'uma empresa prometeu' sem citar a marca e trocar a fonte do prazo por veículo primário ou de imprensa científica antes do roteiro.",
+    "Manter só dois números falados: o ano prometido e os vinte e dois meses de gestação; o salto de genes vai para a legenda.",
+    "Ligar com o vídeo de Wrangel numa fala: 'eu já fui o último da minha espécie, agora querem que eu seja o primeiro de novo'.",
+    "Clímax = camundongo peludo ('mandaram um rato com o meu cabelo')."
+   ]
+  },
+  {
+   "ideia": "I6",
+   "notas": {"viralizacao": 17, "gancho": 15, "retencao": 14, "originalidade": 11, "execucao": 7, "compartilhamento": 9},
+   "voto": "rejeito",
+   "justificativa": "A metáfora do 'hit viral' é boa para o público de Shorts, mas a ideia é um fato só (a canção se espalha para leste) sem conflito nem payoff. Além disso, o hook 'fui eu que lancei' é falso na boca da MARINA, que é baleia-azul: quem faz isso é a jubarte.",
+   "pontos_fracos": [
+    "Estrutura de lista: a canção se espalha, depois substitui a antiga, depois segue para leste; não há virada.",
+    "O hook em 1ª pessoa contradiz o fato: a convidada é baleia-azul e não lança esses hits.",
+    "Sem som real de baleia (regra de terceiros), o vídeo sobre música fica sem a 'música', e a execução sofre.",
+    "'Abandonam a antiga inteira' ainda não foi conferido no paper."
+   ],
+   "sugestoes": [
+    "Criar conflito de personagem: MARINA, a baleia-azul, com inveja porque a prima jubarte só canta o hit do momento e ela 'ficou fora de moda'.",
+    "Hook alternativo: 'Minha prima jubarte trocou de música. O oceano inteiro copiou.'",
+    "Payoff: ninguém sabe por que elas jogam fora a canção antiga; isso vira a pergunta final.",
+    "Conferir no paper o detalhe da troca completa antes de qualquer revisão."
+   ]
+  }
+ ]
+}
