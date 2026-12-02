@@ -1,0 +1,77 @@
+{
+  "veredito": "revisar",
+  "rodada": 1,
+  "motivo": "Na parte técnica o render está aprovado (loudness, picos, 0 quadros pretos, 96,2% da fala reconhecida). O que reprova é a imagem contradizer a fala em pontos de conteúdo. (1) Em 137 s a legenda diz 'Beringia: ponte de terra de ~1.000 km', mas o mapa mostra MAR azul entre a Ásia e a América, com o card 'BERINGIA' em cima da água. Quem vê aprende que Beringia é um mar. (2) Em 160 s a fala diz 'frio e seco: muito campo e pouca árvore' e a tela mostra floresta fechada. O rótulo 'HIPÓTESE EM DEBATE' aparece justamente na fala do Sudeste, que tem evidência de pólen, e não na da Amazônia, que é a parte em debate. Além disso o rótulo é minúsculo, branco sem caixa sobre céu claro. (3) Em 240 s o card 'ESCAPAMOS POR POUCO' (glaciação quase começou pouco antes da Revolução Industrial) aparece com a linha do tempo quase vazia e o marcador no canto esquerdo, longe de 'HOJE'. A imagem diz 'muito tempo atrás' e a fala diz 'agora há pouco'. (4) O último quadro (289 s) tem o avatar do Mago duplicado: um fantasma esmaecido ao lado do avatar ativo. É defeito visível na tela final. Tudo isso se corrige no storyboard e na cena, sem mexer no roteiro.",
+  "voltar_para": "storyboard",
+  "itens": [
+    {
+      "criterio": "abertura 0–10 s",
+      "ok": true,
+      "nota": "1 s: skyline noturno + card 'JÁ ACONTECEU' na base de cor amarela, legível no celular; a legenda já planta 'Chicago debaixo de 800 m'. 8 s: corte para o estúdio com Mago e Maneco, troca de cenário que segura. Ressalva: o skyline em 1 s ainda não tem gelo e nada o identifica como Chicago; a imagem-promessa (cidade soterrada) depende da animação gelo 0→0,9 nos primeiros segundos. NÃO AVALIADO se o gelo aparece antes de ~3 s (não há quadro entre 1 s e 8 s)."
+    },
+    {
+      "criterio": "fatos na tela — Beringia",
+      "ok": false,
+      "nota": "137 s (perto do fim da fala, legenda já em '~1.000 km'): mapa com mar azul pontilhado separando ÁSIA e AMÉRICA, card BERINGIA sobre a água. Contradiz 'ponte de terra'. Corrigir: a terra emersa (verde/bege) tem que ligar os continentes enquanto a fala diz 'ponte de terra', e o card fica sobre a ponte, não sobre o mar. Se a animação expõe a ponte antes de 137 s e volta a cobri-la, o problema continua: a frase termina com a imagem errada."
+    },
+    {
+      "criterio": "fatos na tela — vegetação do Brasil / rótulo de hipótese",
+      "ok": false,
+      "nota": "160 s: fala do Sudeste ('muito campo e pouca árvore') sobre floresta densa de ponta a ponta. A imagem contradiz o fato. O rótulo 'HIPÓTESE EM DEBATE' aparece nessa fala, mas o debate do roteiro é o da Amazônia (ilhas de mata x floresta contínua). Corrigir: no Sudeste mostrar campo aberto com pouca árvore. Colocar o rótulo só na fala da Amazônia, em formato card (tamanho ≥ 80, caixa com contraste). Hoje ele tem ~1/3 da altura de uma legenda e fica branco sobre o céu azul-claro, ilegível no celular."
+    },
+    {
+      "criterio": "fatos na tela — card 'FLORESTA ONDE HOJE É MAR'",
+      "ok": false,
+      "nota": "Não aparece nos quadros extraídos: NÃO AVALIADO visualmente. Mas o texto do card (roteiro/storyboard) é categórico e a fala diz 'um estudo sugere que ... pode ter tido'. O card afirma mais que a pesquisa. Trocar para 'FLORESTA ONDE HOJE É MAR?' ou 'PODE TER SIDO FLORESTA'."
+    },
+    {
+      "criterio": "fatos na tela — 'ESCAPAMOS POR POUCO'",
+      "ok": false,
+      "nota": "240 s: linha do tempo quase vazia, um traço curto com marcador no topo à esquerda e 'HOJE' na extrema direita. O evento é 'pouco antes da Revolução Industrial', então o marcador precisa estar colado em HOJE. Como está, a tela diz o contrário da fala. É também o trecho de menor variação visual do vídeo: mudança por segundo entre ~0,2 e 1,9 de 238 s a 253 s, com um único pico. Não passou o limite de trecho parado, mas abre o último capítulo com tela praticamente vazia."
+    },
+    {
+      "criterio": "final",
+      "ok": false,
+      "nota": "278 s: card 'GELO OU CALORÃO?' + manada na estepe, pergunta clara para comentar (bom). 289 s: tela 'MAGO PIXEL / INSCREVA-SE E ATIVE O SININHO' legível, mas com DOIS avatares do Mago no canto inferior esquerdo: um esmaecido em x≈70 e o ativo em x≈145. Isso é defeito de transição. Remover o avatar duplicado da tela final."
+    },
+    {
+      "criterio": "legibilidade de legendas",
+      "ok": true,
+      "nota": "Legendas em caixa escura com destaque amarelo por palavra, legíveis a 640x360, portanto legíveis no celular e na TV. Ressalvas: em 215 s a legenda é só 'VEZ.', uma palavra órfã no fim da fala. Em 101 s o mamute da frente encosta na borda direita da caixa de legenda (ainda legível)."
+    },
+    {
+      "criterio": "cards e contadores (tamanho, posição, repetição)",
+      "ok": false,
+      "nota": "Bons: '800 M DE GELO' (120 s), '130 M A MENOS DE MAR' (148 s), '100 MIL ANOS'/'41 MIL ANOS', 'INTERGLACIAL', 'REFÚGIOS NA EUROPA', 'HIPÓTESE' (215 s) são grandes e de alto contraste. Problemas: (a) 90 s: o contador '180 PPM DE CO2' fica no topo, em cima da placa 'PODCAST DO MAGO' (cobre 'DO MAGO'), e repete a legenda do mesmo instante ('CO2 nas glaciações: ~180 ppm'), contra a regra 'card não repete a legenda'. (b) 186 s: 'PARENTE DO TATU' repete a legenda ('um parente gigante do tatu'). (c) 252 s: o contador '425 PPM' (ainda contando até 432, conforme o orquestrador) cobre o topo do globo. Aceitável, mas esconde a calota polar que a cena quer mostrar. Valores intermediários dos contadores não foram tratados como erro."
+    },
+    {
+      "criterio": "sobreposições",
+      "ok": false,
+      "nota": "120 s: o avatar do Mago cobre a base da Willis Tower. A comparação de escala (442 m x 800 m, conferida pela régua: topo da torre ~440–460 m) funciona, mas o prédio aparece cortado. Mover o avatar ou deslocar a torre para a direita. Nos planos de estúdio (8, 129, 170, 230, 268 s) aparece um semicírculo roxo do anel do avatar atrás da legenda, no centro inferior. Em 198 s ele mostra as letras 'PM'. Parece um resto do avatar, não um elemento de design. Remover."
+    },
+    {
+      "criterio": "ritmo visual pelos 6 capítulos",
+      "ok": true,
+      "nota": "Boa variedade: estúdio, linha do tempo, órbita, globo com raios de albedo, estepe com manada, geleira x torre, mapa, perfil do mar, floresta, megafauna, cidade e globo de CO2. Cada capítulo traz um cenário novo e os cartões de capítulo (27 s e 198 s) são legíveis. Pontos fracos: a linha do tempo é reutilizada 3 vezes (35, 207, 240 s) com o mesmo vazio à direita, e as janelas de baixa variação mais longas (~30–41 s e ~238–253 s) caem justamente nela. 0 trechos parados ≥ 3 s, segundo o QA técnico."
+    },
+    {
+      "criterio": "esquemas e escala",
+      "ok": true,
+      "nota": "Os gráficos de linha do tempo trazem 'ESQUEMA (NÃO É ESCALA EXATA)', legível. A Willis Tower está em escala verdadeira, como o orquestrador informou e a régua confirma. Perfil do mar: a linha 'NÍVEL DO MAR HOJE' e o nível rebaixado estão claros. Megafauna (186 s): preguiça-gigante e gliptodonte rotulados, com silhuetas toscas mas identificáveis pelo rótulo."
+    },
+    {
+      "criterio": "não avaliado pelos quadros",
+      "ok": true,
+      "nota": "NÃO AVALIADO: sincronia de boca e gestos com a fala; o corte para quem fala ~0,15 s antes da troca de legenda; o tempo de tela de cada card (≥ 1,8 s); a mixagem percebida (o QA técnico mede voz 14 dB acima da trilha, sem quadro que permita julgar); se os contadores terminam nos valores finais (432, 800, 130, 5); os cards 'VOCÊ ESTÁ NELA', 'NEM A NASA SABE', 'QUASE O DOBRO', 'DEBATE ABERTO', 'NOTIOMASTODON', '50 MIL ANOS', 'MAIOR EM 800 MIL ANOS', '+100 MIL ANOS' e 'O RISCO É O CONTRÁRIO', nenhum presente nos 25 quadros."
+    }
+  ],
+  "notas_rubrica": {
+    "viralizacao": 19,
+    "gancho": 15,
+    "retencao": 14,
+    "originalidade": 12,
+    "execucao": 6,
+    "compartilhamento": 7
+  },
+  "previsao": "Hipótese, sem métrica real: o tema ('e se viesse uma nova era do gelo' + 'você já está nela') e o mamute narrador têm apelo de curiosidade para vídeo longo de divulgação. O gancho visual de 1 s é mais fraco que o falado, porque o skyline não mostra gelo nem é reconhecível como Chicago, e isso pode pesar na taxa de clique e nos primeiros segundos. Como está, o risco maior é de credibilidade: comentários apontando a 'ponte de terra' desenhada como mar e a 'pouca árvore' sobre floresta densa, num vídeo que se vende como rigoroso ('o que o vídeo chama de hipótese é hipótese'). Corrigidos os 4 pontos bloqueantes, espero que a retenção dependa sobretudo do capítulo 6, que hoje abre com a tela quase vazia."
+}

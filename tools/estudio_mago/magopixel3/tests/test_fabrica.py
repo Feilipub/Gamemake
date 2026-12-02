@@ -194,3 +194,14 @@ class CardsSemSobreposicao(unittest.TestCase):
             self.assertEqual(vistos, ['NOVO'])
         finally: shutil.rmtree(d)
 
+
+class PerfilQA(unittest.TestCase):
+    """the same 16:9 file passes the 'longo' profile and fails the Shorts profile (resolution is checked against the profile)"""
+    def test_perfil_longo_aceita_16x9_e_shorts_recusa(self):
+        import qa as Q, subprocess
+        d = tempfile.mkdtemp(); p = os.path.join(d, 'v.mp4')
+        try:
+            subprocess.run(['ffmpeg', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc=size=1920x1080:rate=30:d=1', '-f', 'lavfi', '-i', 'sine=d=1', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-shortest', p], check=True)
+            res = lambda perfil: next(i['status'] for i in Q.tecnico(p, perfil) if i['item'] == 'resolucao')
+            self.assertEqual(res('longo'), Q.OK); self.assertEqual(res('shorts'), Q.FALHA)
+        finally: shutil.rmtree(d)

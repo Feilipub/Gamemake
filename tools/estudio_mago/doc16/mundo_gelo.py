@@ -139,7 +139,7 @@ def geleira(t, u, p):
     for i in range(9):                                                                                          # tiny generic town at its foot (no size claim)
         bx = 18 + i * 11; bh = 4 + (i * 5) % 7; d.rectangle([bx, chao - bh, bx + 7, chao], fill='#3a4660'); d.point((bx + 3, chao - bh + 2), fill='#ffd27a')
     if p.get('predio_m'):                                                                                       # a real building at TRUE scale (height from the script, with source)
-        hb = p['predio_m'] * esc; bx = 70
+        hb = p['predio_m'] * esc; bx = 104
         d.rectangle([bx, chao - hb, bx + 14, chao], fill='#2a3450'); d.rectangle([bx + 4, chao - hb - 3, bx + 10, chao - hb], fill='#2a3450')
         for wy in range(int(chao - hb) + 3, chao - 2, 4):
             for wx in (bx + 2, bx + 6, bx + 10): d.point((wx, wy), fill='#ffd27a' if (wx + wy) % 3 else '#3a4660')
@@ -258,7 +258,7 @@ def _mapa_ber():
     plat = 0.75 - np.abs(xx - 193) / 48 - np.abs(yy - 112) / 62 + 0.25 * n                                       # the shallow shelf between them
     return base, plat, n
 def beringia(t, u, p):
-    k = ease(min(1, u * 1.4)); base, plat, n = cached('ber', _mapa_ber)
+    k = ease(min(1, u * 4.0)); base, plat, n = cached('ber', _mapa_ber)
     terra = base > 0; ponte = (plat > (1 - k) * 0.9 - 0.15) & ~terra
     prof = np.clip(-base, 0, 2) / 2
     a = np.zeros((H, W, 3), np.float32)
@@ -275,7 +275,7 @@ def beringia(t, u, p):
         for x in range((y * 5) % 11, W, 11):
             if not (terra[y, x] or ponte[y, x]): d.point((x + int(2 * math.sin(t * 1.5 + y)), y), fill='#6a9ad0')   # sea shimmer
     if k > 0.55:                                                                                                    # crossing: mammoths and people walk east
-        f = (u - 0.4) / 0.6
+        f = t * 0.05
         for i in range(4): mamute(d, int(lerp(150, 236, (f + i * 0.21) % 1)), 104 + i * 7, t, s=0.42, ph=i)
         for i in range(5): gente(d, int(lerp(145, 240, (f * 1.1 + 0.05 + i * 0.17) % 1)), 120 + (i % 2) * 5, t, ph=i)
     return vinheta(img, 0.35)
@@ -307,7 +307,14 @@ def megafauna_br(t, u, p):
     for x in range(0, W, 3): d.line([(x, 170), (x + math.sin(t * 2 + x) * 1, 166 - (x * 7) % 5)], fill='#9a8a50')   # dry grass
     for tx in (40, 120, 330):                                                                                       # twisted cerrado trees
         d.line([(tx, 172), (tx + 3, 150)], fill='#5a4030', width=2); d.ellipse([tx - 12, 136, tx + 16, 154], fill='#5a7a40')
-    preguica(d, 170 + math.sin(u * 3) * 4, 186, t, s=1.6); gliptodonte(d, int(250 + u * 30), 190, t, s=1.3)
+    for k in range(3):                                                                                              # birds circling (constant motion)
+        bx = (t * 22 + k * 130) % (W + 40) - 20; by = 40 + k * 14 + math.sin(t * 2 + k) * 6; fl = int(math.sin(t * 9 + k) * 2)
+        d.line([(bx - 4, by - fl), (bx, by), (bx + 4, by - fl)], fill='#3a3a44')
+    preguica(d, 160 + math.sin(t * 0.6) * 10, 186, t * 1.6, s=1.6); gliptodonte(d, int(-40 + ((t * 14) % (W + 80))), 192, t * 1.5, s=1.3)
+    r = random.Random(17)
+    for k in range(40):                                                                                             # cold wind carrying dust and dry leaves
+        x0, y0, sp = r.uniform(0, W), r.uniform(120, 200), r.uniform(30, 60)
+        x = (x0 + t * sp) % W; y = y0 + math.sin(t * 3 + k) * 3; d.point((x, y), fill='#8a7a50' if k % 3 else '#c8b890')
     neve(img, t, 0.06, vento=0.2, seed=9, cor=(240, 240, 250), big=False)
     return vinheta(img, 0.4)
 
@@ -321,7 +328,7 @@ def floresta(t, u, p):
     ilhas = [(80, 150), (230, 130), (320, 190), (160, 200)]
     for x, y, q in trees:
         dmin = min(math.hypot(x - ix, (y - iy) * 1.6) for ix, iy in ilhas) / 140
-        if dmin > (1 - rc) * 1.6 + 0.12: continue                                                                   # retreated to refugia
+        if dmin > (1 - rc) * 0.62 - 0.1: continue                                                                  # retreated to refugia (open grassland between)
         sz = 3 + (y - 90) / 30; c = mix('#1f6a2a', '#3a8a3a', q)
         d.ellipse([x - sz, y - sz, x + sz, y + sz * 0.7], fill=c); d.point((x - 1, y - sz + 1), fill='#5aaa5a')
     rio = [(0, 120), (90, 140), (180, 132), (270, 160), (W, 150)]; d.line(rio, fill='#4a7aa0', width=3)
@@ -338,14 +345,19 @@ def linha_tempo(t, u, p):
     img = Image.new('RGB', (W, H)); grad(img, '#0c1426', '#182640', 0, H); d = ImageDraw.Draw(img)
     xs, y = cached('serra', _serra); x0, x1, ytop, ybot = 20, 364, 50, 170
     for gx in range(int(x0), int(x1), 43): d.line([(gx, ytop - 10), (gx, ybot + 6)], fill='#22304e')
-    mk = p.get('marca', 'agora'); fim = {'passado': -20, 'agora': 0, 'futuro': 60}[mk]
-    vis = lerp(-800, fim, ease(min(1, u * 1.2)))
+    mk = p.get('marca', 'agora'); fim = {'passado': -20, 'agora': 0, 'futuro': 0}[mk]                                                     # never draw a 'future curve': the future is unknown
+    ini = {'passado': -800, 'agora': -800, 'futuro': -60}[mk]                                                     # the future discussion starts with the past already drawn
+    vis = lerp(ini, fim, ease(min(1, u * (1.2 if mk != 'futuro' else 2.0))))
     pts = [(lerp(x0, x1, (xx + 800) / 900), lerp(ytop, ybot, -yy)) for xx, yy in zip(xs, y) if xx <= vis]
     for a, b in zip(pts, pts[1:]): d.line([a, b], fill=mix('#ff8a50', '#60c0ff', (b[1] - ytop) / (ybot - ytop)), width=2)
     if pts: px, py = pts[-1]; d.ellipse([px - 3, py - 3, px + 3, py + 3], fill='#ffffff')
-    if mk == 'futuro' and u > 0.6:
-        nx = lerp(x0, x1, 800 / 900); fx = lerp(x0, x1, 850 / 900)
-        for yy in range(ytop, ybot, 4): d.point((fx, yy), fill='#ffd860')
+    if mk == 'futuro':                                                                                               # future: shaded '?' band, pulsing marker, CO2 pushing the next glacial away
+        hx0 = lerp(x0, x1, 800 / 900)
+        for yy in range(ytop, ybot, 3):
+            for xx in range(int(hx0) + 2, int(x1), 5): d.point((xx + (yy // 3) % 5 * 0, yy), fill='#3a2a1a' if (xx + yy) % 2 else '#24324e')
+        pul = 3 + 2 * math.sin(t * 5); d.ellipse([hx0 - pul, ybot - 40 - pul, hx0 + pul, ybot - 40 + pul], outline='#ffd860')
+        push = lerp(820, 880, ease(u)); fx_ = lerp(x0, x1, (push + 800) / 900 * 0 + (push) / 900)
+        fxp = lerp(x0, x1, push / 900); d.line([(fxp, ytop), (fxp, ybot)], fill='#60c0ff'); d.polygon([(fxp + 6, ytop + 10), (fxp, ytop + 4), (fxp, ytop + 16)], fill='#60c0ff')
     hx = lerp(x0, x1, 800 / 900); d.line([(hx, ytop - 12), (hx, ybot + 8)], fill='#ffffff')
     return img
 

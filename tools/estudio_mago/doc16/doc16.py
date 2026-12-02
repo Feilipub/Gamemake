@@ -151,10 +151,11 @@ def bolha(img, sub, cx, cy, R=150, cor=(140, 110, 255), nome='MAGO', t=0.0):
 ROTULOS = {                                                                                               # on-screen labels per scene (world px coords)
     'beringia': [('ÁSIA', 70, 58), ('AMÉRICA', 318, 58)],
     'mar': [('NÍVEL DO MAR HOJE', 300, 84)],
-    'linha_tempo': [('ESQUEMA (NÃO É ESCALA EXATA)', 150, 16), ('HOJE', 326, 30)],
+    'linha_tempo': [('ESQUEMA (NÃO É ESCALA EXATA)', 300, 176), ('HOJE', 326, 30)],
+    'linha_tempo_futuro': [('PRÓXIMA GLACIAÇÃO?', 296, 92)],
     'orbita': [('SOL', 0, 0)],
-    'megafauna_br': [('PREGUIÇA-GIGANTE', 170, 108), ('GLIPTODONTE', 270, 150)],
-    'estepe': [], 'cidade': [], 'globo': [], 'floresta': [('HIPÓTESE EM DEBATE', 192, 22)], 'geleira': [], 'titulo': []}
+    'megafauna_br': [],
+    'estepe': [], 'cidade': [], 'globo': [], 'floresta': [], 'geleira': [], 'titulo': []}
 
 # ---------------------------------------------------------------- render one frame
 class Motor:
@@ -185,10 +186,13 @@ class Motor:
         else:
             w = MG.CENAS[s['tipo']](t, u, s['p']); z = 1.0 + 0.06 * MG.ease(u); cw, ch = 384 / z, 216 / z
             im = w.crop((192 - cw / 2, 108 - ch / 2, 192 + cw / 2, 108 + ch / 2)).resize((WW, WH), Image.NEAREST)
-            self._p = s['p']; self.rotulos(im, s['tipo'], z)
+            self._p = s['p']; self._t = t; self.rotulos(im, s['tipo'], z)
         return im, u
     def rotulos(self, im, tipo, z):
         d = ImageDraw.Draw(im); rot = list(ROTULOS.get(tipo, []))
+        if tipo == 'linha_tempo' and self._p.get('marca') == 'futuro': rot += ROTULOS['linha_tempo_futuro']
+        if tipo == 'megafauna_br':                                                                         # labels follow the animals (same motion as mundo_gelo)
+            t = self._t; rot += [('PREGUIÇA-GIGANTE', 160 + math.sin(t * 0.6) * 10, 104), ('GLIPTODONTE', -40 + ((t * 14) % (MG.W + 80)), 152)]
         if tipo == 'geleira':
             alt = self._p.get('altura_m', 800); esc = MG.geleira_esc(alt)
             rot += [(f'{m:,} M'.replace(',', '.'), 340, MG.CHAO_G - m * esc) for m in MG.geleira_marcas(alt)]
@@ -202,7 +206,7 @@ class Motor:
         if k > 0 and t - s['t0'] < 0.4:                                                                        # crossfade from previous shot
             prev, _ = self.tomada_img(k - 1, t, est); im = Image.blend(prev, im, (t - s['t0']) / 0.4)
         im = im.convert('RGBA')
-        if s['tipo'] != 'estudio':                                                                              # narrator bubbles
+        if s['tipo'] != 'estudio' and t <= P.fim_fala + 0.3:                                                     # narrator bubbles (not on the end card)
             mag = est.crop((40, 40, 108, 108)); bolha(im, mag, 210, 820, 150, (140, 110, 255), 'MAGO', t)
             if spk == P.g and not (s['tipo'] == 'estepe' and s['p'].get('maneco')):
                 gu = est.crop((132, 40, 200, 108)); bolha(im, gu, WW - 210, 820, 150, (255, 150, 80), self.nome_g, t)
@@ -212,7 +216,9 @@ class Motor:
             if f.get('numero'):                                                                                 # counter (eases to value in 60% of the line)
                 n = f['numero']; kk = 1 - (1 - min(1, max(0, v) / 0.6)) ** 3; val = n.get('de', 0) + (n['ate'] - n.get('de', 0)) * kk
                 txt = f"{val:,.{n.get('casas', 0)}f}".replace(',', 'X').replace('.', ',').replace('X', '.') + n.get('sufixo', '')
-                texto(d, (WW / 2, 250), txt, 170, (255, 255, 255), stroke=12)
+                fw = F(150).getlength(txt); dd = ImageDraw.Draw(im, 'RGBA')
+                dd.rounded_rectangle([WW / 2 - fw / 2 - 50, 250 - 105, WW / 2 + fw / 2 + 50, 250 + 95], radius=36, fill=(8, 10, 28, 190))
+                texto(d, (WW / 2, 250), txt, 150, (255, 255, 255), stroke=10)
             if f.get('card'):
                 a = min(1, max(0, (t - e['a']) / 0.25), max(0, (e['b'] + 0.3 - t) / 0.3)); pilula(im, WW / 2, 120, f['card'].upper(), 74, (255, 215, 30), a)
             self.legenda(im, f, e, t)
@@ -224,8 +230,14 @@ class Motor:
                 sl = 30 * (1 - a); texto(d, (WW / 2, 560 + sl), c['titulo'].upper(), 140, (255, 255, 255) + (int(255 * a),), stroke=10)
         if t > P.fim_fala + 0.3:                                                                                  # end card
             a = min(1, (t - P.fim_fala - 0.3) / 0.5); ov = Image.new('RGBA', (WW, WH), (6, 10, 24, int(225 * a))); im.alpha_composite(ov); d = ImageDraw.Draw(im)
-            texto(d, (WW / 2, 400), 'MAGO PIXEL', 170, (255, 215, 30) + (int(255 * a),), stroke=12)
-            pilula(im, WW / 2, 640, 'INSCREVA-SE E ATIVE O SININHO', 80, (255, 90, 160), a)
+            rr = random.Random(21); te = t - P.fim_fala
+            for k in range(220):                                                                                     # living end card: snow over everything
+                x0, y0, sp = rr.uniform(0, WW), rr.uniform(0, WH), rr.uniform(60, 160); y = (y0 + te * sp) % WH; x = (x0 + math.sin(te * 1.5 + k) * 30) % WW
+                sz = 3 + (k % 3) * 2; d.rectangle([x, y, x + sz, y + sz], fill=(235, 245, 255, int(200 * a)))
+            pulso = 1 + 0.06 * math.sin(te * 5)
+            texto(d, (WW / 2, 400 - 12 * math.sin(te * 2)), 'MAGO PIXEL', int(170 * pulso), (255, 215, 30) + (int(255 * a),), stroke=12)
+            pilula(im, WW / 2, 640, 'INSCREVA-SE E ATIVE O SININHO', int(80 * pulso), (255, 90, 160), a)
+            mag = est.crop((40, 40, 108, 108)); bolha(im, mag, int(WW / 2 + 520 * math.cos(te * 0.9)), 880, 110, (140, 110, 255), 'MAGO', t)
         d = ImageDraw.Draw(im); d.text((WW - 40, 40), 'MAGO PIXEL', font=F(40), fill=(255, 255, 255, 150), anchor='ra')   # watermark
         return im.convert('RGB')
     def legenda(self, im, f, e, t):
@@ -234,9 +246,10 @@ class Motor:
         tot = sum(len(w) + 1 for w in words); acc = 0; times = []
         for w in words: times.append(e['a'] + dur * acc / tot); acc += len(w) + 1
         cur = max([i for i, tw in enumerate(times) if tw <= t] or [0])
-        ch0 = (cur // 7) * 7; chunk = words[ch0:ch0 + 7]
+        nch = math.ceil(len(words) / 7); per = math.ceil(len(words) / max(1, nch))                                   # balanced chunks: 9 words -> 5+4, never 7+2 or 8+1
+        ch0 = (cur // per) * per; chunk = words[ch0:ch0 + per]
         d = ImageDraw.Draw(im); f_ = F(66); xs = sum(f_.getlength(w + ' ') for w in chunk); x = WW / 2 - xs / 2; y = WH - 120
-        d.rounded_rectangle([x - 30, y - 50, x + xs + 10, y + 44], radius=24, fill=(10, 8, 24, 170))
+        d.rounded_rectangle([x - 30, y - 50, x + xs + 10, y + 44], radius=24, fill=(10, 8, 24, 215))
         for i, w in enumerate(chunk):
             col = (255, 215, 30) if ch0 + i == cur else (255, 255, 255)
             d.text((x, y), w, font=f_, fill=col, anchor='lm', stroke_width=6, stroke_fill=(10, 8, 24)); x += f_.getlength(w + ' ')

@@ -16,19 +16,20 @@ def probe(mp4):
     return json.loads(r.stdout) if r.returncode == 0 else None
 def item(nome, status, detalhe, valor=None): return dict(item=nome, status=status, detalhe=detalhe, valor=valor)
 
-def tecnico(mp4):
-    S = N.cfg()['shorts']; out = []
+def tecnico(mp4, perfil='shorts'):
+    S = N.cfg()[perfil]; out = []
     if not os.path.exists(mp4): return [item('arquivo', FALHA, 'arquivo não existe')]
     p = probe(mp4)
     if not p: return [item('arquivo', FALHA, 'ffprobe não conseguiu ler o arquivo')]
     v = next((s for s in p['streams'] if s['codec_type'] == 'video'), None); a = next((s for s in p['streams'] if s['codec_type'] == 'audio'), None)
     dur = float(p['format']['duration'])
-    out.append(item('resolucao', OK if v and (v['width'], v['height']) == (S['largura'], S['altura']) else FALHA, f"{v and v['width']}x{v and v['height']} (esperado {S['largura']}x{S['altura']}, 9:16)"))
+    out.append(item('resolucao', OK if v and (v['width'], v['height']) == (S['largura'], S['altura']) else FALHA, f"{v and v['width']}x{v and v['height']} (esperado {S['largura']}x{S['altura']}, {'9:16' if S['altura'] > S['largura'] else '16:9'})"))
     out.append(item('codec', OK if v and v['codec_name'] == 'h264' and v.get('pix_fmt') == 'yuv420p' else FALHA, f"{v and v['codec_name']} / {v and v.get('pix_fmt')}"))
     fps = eval(v['r_frame_rate']) if v else 0
     out.append(item('fps', OK if 23.9 <= fps <= 60 else FALHA, f'{fps:.2f} fps', round(fps, 2)))
-    out.append(item('duracao', OK if dur <= S['duracao_maxima_s'] else FALHA, f'{dur:.1f} s (máximo do Shorts {S["duracao_maxima_s"]} s; {S["fonte_duracao"]})', round(dur, 2)))
-    if dur > S['duracao_alerta_content_id_s']: out.append(item('duracao_content_id', FALHA, f'{dur:.1f} s > {S["duracao_alerta_content_id_s"]} s: com qualquer reivindicação do Content ID o Short é bloqueado'))
+    if S['duracao_maxima_s'] is None: out.append(item('duracao', OK, f'{dur:.1f} s ({S["fonte_duracao"]})', round(dur, 2)))
+    else: out.append(item('duracao', OK if dur <= S['duracao_maxima_s'] else FALHA, f'{dur:.1f} s (máximo do Shorts {S["duracao_maxima_s"]} s; {S["fonte_duracao"]})', round(dur, 2)))
+    if S['duracao_alerta_content_id_s'] is not None and dur > S['duracao_alerta_content_id_s']: out.append(item('duracao_content_id', FALHA, f'{dur:.1f} s > {S["duracao_alerta_content_id_s"]} s: com qualquer reivindicação do Content ID o Short é bloqueado'))
     out.append(item('audio', OK if a and a['codec_name'] == 'aac' else FALHA, f"{a and a['codec_name']}"))
     if a and v and a.get('duration') and v.get('duration'):
         dd = abs(float(a['duration']) - float(v['duration'])); out.append(item('sincronia_duracoes', OK if dd < 0.25 else FALHA, f'diferença áudio/vídeo {dd:.2f} s', round(dd, 3)))
@@ -89,8 +90,8 @@ def fala(mp4, texto_roteiro):
     mn = c['shorts']['fala_minima_reconhecida']
     return item('fala_reconhecida', OK if val >= mn else FALHA, f'{val * 100:.1f}% das palavras do roteiro reconhecidas na mixagem final (mínimo {mn * 100:.0f}%)', round(val, 3))
 
-def avaliar(mp4, texto_roteiro=None, saida=None):
-    itens = tecnico(mp4); ret, extra = retencao_render(mp4) if os.path.exists(mp4) else ([], {})
+def avaliar(mp4, texto_roteiro=None, saida=None, perfil='shorts'):
+    itens = tecnico(mp4, perfil); ret, extra = retencao_render(mp4) if os.path.exists(mp4) else ([], {})
     itens += ret
     if texto_roteiro is not None: itens.append(fala(mp4, texto_roteiro))
     else: itens.append(item('fala_reconhecida', NA, 'roteiro não informado'))
