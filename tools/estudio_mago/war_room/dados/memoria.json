@@ -20,7 +20,8 @@
     "criativo": 85,
     "concorrencia": 82
    },
-   "video_id": null
+   "video_id": "2_lula_colossal_as_cegas",
+   "status": "produzido (2026-12-02), aguardando publicação e métricas"
   },
   {
    "proposta": "R001:CD-2",
@@ -41,7 +42,8 @@
     "algoritmo": 78,
     "concorrencia": 82
    },
-   "video_id": null
+   "video_id": "3_lua_fez_as_malas",
+   "status": "produzido (2026-12-02), aguardando publicação e métricas"
   },
   {
    "proposta": "R001:CI-2",
@@ -62,7 +64,8 @@
     "algoritmo": 80,
     "criativo": 82
    },
-   "video_id": null
+   "video_id": "4_bendego_meteorito",
+   "status": "produzido (2026-12-02), aguardando publicação e métricas"
   },
   {
    "proposta": "R001:TH-1",
@@ -83,7 +86,8 @@
     "criativo": 82,
     "concorrencia": 81
    },
-   "video_id": null
+   "video_id": "1_phaethon_geminideas",
+   "status": "produzido (2026-12-02), aguardando publicação e métricas"
   },
   {
    "proposta": "R001:CD-1",
@@ -104,7 +108,8 @@
     "algoritmo": 81,
     "concorrencia": 80
    },
-   "video_id": null
+   "video_id": "5_portal4_encolhi_no_dedo",
+   "status": "produzido (2026-12-02), aguardando publicação e métricas"
   }
  ]
 }
