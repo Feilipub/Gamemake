@@ -1,0 +1,111 @@
+{
+ "agente": "algoritmo",
+ "nota_metodologica": "Não há métricas reais do canal (contexto.json: metricas_reais = nenhuma). Nenhuma conclusão se apoia em vídeos do canal, e todas as notas são estimativa estratégica, não previsão de views. Fatos de plataforma usados, já citados nas fases anteriores (o support.google.com não abriu diretamente nesta sessão; os trechos vieram de busca): (1) Shorts de até 3 minutos desde 15/10/2024 (https://support.google.com/youtube/answer/15424877); (2) Shorts com mais de 1 minuto e reivindicação ativa do Content ID são bloqueados (https://support.google.com/youtube/answer/13053317); (3) 'Visualizados (x deslizados)' é a porcentagem de vezes em que o Short foi assistido em vez de deslizado (https://support.google.com/youtube/answer/12220281). O peso de qualquer métrica no ranking NÃO está documentado: não confirmado. Conflito de interesse declarado: a CD-2 absorveu partes da minha AL-1, que foi retirada (a pergunta 'de quem é a culpa' e a meta de duração). Por isso a avaliei com o mesmo rigor das outras e cobrei os pontos ainda não conferidos. Meu critério de 'aprovo' foi: eu produziria agora, com a duração coerente com o gancho e com um motivo concreto para compartilhar e para comentar.",
+ "votos": [
+  {
+   "proposta": "TH-1",
+   "notas": {
+    "gancho": 16,
+    "retencao": 16,
+    "compartilhamento": 12,
+    "originalidade": 12,
+    "interesse": 9,
+    "reassistir": 6,
+    "comentarios": 9
+   },
+   "voto": "aprovo",
+   "justificativa": "A revisão atendeu às minhas três objeções. A taxa '75 a 150 por hora', do hemisfério norte, saiu. Entraram a frase honesta 'do Brasil dá pra ver menos, mas dá' e o horário de meia-noite às 3h, com fonte (Star Walk). Com isso, a pessoa tem um motivo concreto para mandar o vídeo a alguém ('vamos olhar dia 13 depois da meia-noite?') sem se frustrar no dia seguinte. A duração caiu de 38 para 34 s e ficou coerente com o gancho 'Essa pedra a 750 graus é quem faz chover estrelas cadentes'. O 750 °C aparece no segundo 3, com a borda escorrendo, e o espirro de poeira que vira mini-meteoro entrega a explicação em imagem, não em texto. O comentário tem um gatilho real e verificável fora do vídeo ('Quantas você contou?'), coisa rara na leva. Separar o núcleo perene do bloco removível de data resolve a validade curta: o vídeo continua republicável em dezembro de 2027. Que o YouTube distribua mais conteúdo sazonal NÃO está documentado (não confirmado), então o timing é só hipótese de demanda. Reassistir continua baixo: o loop 'pedido negado' é uma piada, não uma revelação que mude o sentido do início.",
+   "objecao": "Não impede o voto, mas é condição de produção. A direção 'lado norte do céu' ainda é hipótese e precisa ser conferida no Stellarium antes do render, caindo para 'procure Gêmeos num app de céu' se não confirmar. A publicação precisa sair até 10/12. Se o render passar de 12/12, publicar sem o bloco de data."
+  },
+  {
+   "proposta": "TH-2",
+   "notas": {
+    "gancho": 15,
+    "retencao": 13,
+    "compartilhamento": 9,
+    "originalidade": 12,
+    "interesse": 7,
+    "reassistir": 6,
+    "comentarios": 8
+   },
+   "voto": "rejeito",
+   "justificativa": "A revisão melhorou de verdade. A duração caiu de 58 para 42 s e ficou longe do limite de 1 min da regra do Content ID. O gás ganhou a legenda 'representação'. Entraram dois números: menos de 3 kg/s, dito como estimativa, e o contraste ppb x ppm. A pergunta 'magma ou gelo?', com 'ninguém achou vida', é um gatilho de comentário honesto. Mesmo assim, a recompensa principal continua sendo o contador travando em '? km' e a frase 'ninguém sabe'. Quem ficou até os 24–32 s para saber por que Marte solta gás recebe uma dúvida, e não uma revelação. Por hipótese, é aí que a curva cai, e não há métrica do canal para refutar isso. O motivo de compartilhamento segue fraco: 'partes por bilhão contra 5 por milhão' é um dado abstrato, não uma frase que alguém manda para um amigo, e o chapéu inflando é piada, não informação. O próprio autor rebaixou a tendência para pós-pico (estudo de 4/11/2026). Os números-chave (3 kg/s) vêm de um resumo de busca, porque o EurekAlert estava bloqueado, e ainda precisam ser conferidos no artigo. Some-se a isso o custo de paleta e cenários novos, e eu não produziria esta peça nesta leva.",
+   "objecao": "A recompensa central é um '?' que não paga a promessa do gancho, falta uma frase pronta para compartilhar, o '3 kg/s' não foi conferido em fonte primária, e a notícia já passou do pico."
+  },
+  {
+   "proposta": "PR-2",
+   "notas": {
+    "gancho": 17,
+    "retencao": 16,
+    "compartilhamento": 12,
+    "originalidade": 12,
+    "interesse": 8,
+    "reassistir": 8,
+    "comentarios": 9
+   },
+   "voto": "aprovo",
+   "justificativa": "As três objeções que fiz na fase 2 foram atendidas com mudanças concretas. O gancho agora tem uma comparação conferível ('maior que uma bola de futebol', com 27 cm na tela; ~27 cm contra ~22 cm da bola, fonte Te Papa/NBC). A pausa de 4 s com 'Comenta AGORA', que era um convite para sair no ponto de maior tensão, virou uma legenda fixa de palpite e 1 s de silêncio. E entrou uma frase explícita de compartilhamento ('Manda pra quem chutou lula-gigante'), apoiada na linha 'COLOSSAL: a mais pesada (~495 kg). GIGANTE: a mais comprida.'. Os 43 s combinam com a promessa: 3 pistas numeradas e uma revelação aos 29 s, sem enchimento. É o formato da leva com o gatilho de comentário mais natural (o palpite antes da resposta). A anti-pista 'NÃO sou a lula-gigante' aos 21–28 s é um bom motivo para ficar no meio, mas o efeito dela na retenção é hipótese até existir curva real do canal. A virada do filhote de 30 cm dá motivo para reassistir as pistas.",
+   "objecao": ""
+  },
+  {
+   "proposta": "CD-1",
+   "notas": {
+    "gancho": 17,
+    "retencao": 15,
+    "compartilhamento": 12,
+    "originalidade": 11,
+    "interesse": 8,
+    "reassistir": 9,
+    "comentarios": 8
+   },
+   "voto": "aprovo",
+   "justificativa": "A revisão fechou as duas objeções de distribuição que fiz. A duração caiu de 60 para 56 s, com o render a conferir abaixo de 58 s, o que dá margem à regra documentada que bloqueia Shorts com mais de 1 min e reivindicação ativa do Content ID (support.google.com/youtube/answer/13053317). E entrou um gatilho de comentário com resposta científica ('Se você é quase só vazio, por que não atravessa a parede?'), que convida correções em vez do 'já sabia'. O novo gancho 'Isso não é um deserto. É um dedo.' tem uma virada própria e deixa aberta a pergunta 'de quem é?' até a moldura de celular com 'O SEU' aos 47–53 s. Essa é a imagem mais compartilhável da leva, e o quadro final idêntico ao quadro 0 favorece reassistir. A fusão com a PR-1 eliminou a duplicata. Também saiu o fio de cabelo, que era um erro factual na ponta do dedo. O risco é de retenção: 56 s é a peça mais longa da leva, e as paradas de 5 a 6 s precisam manter o ritmo até o átomo. Esse risco é hipótese, sem curva do canal para medir.",
+   "objecao": "Não impede o voto, mas é condição: render final abaixo de 58 s e valores do poro e da escama com '~' até serem conferidos em fonte. O custo do mundo 'micro' é o mais alto da leva, então a produção deve confirmar que o trilha.py consegue desligar faixas antes de começar."
+  },
+  {
+   "proposta": "CD-2",
+   "notas": {
+    "gancho": 17,
+    "retencao": 15,
+    "compartilhamento": 12,
+    "originalidade": 10,
+    "interesse": 8,
+    "reassistir": 8,
+    "comentarios": 8
+   },
+   "voto": "aprovo",
+   "justificativa": "Declaro de novo o conflito de interesse: esta versão absorveu a pergunta e a meta de duração da minha AL-1, que foi retirada. Por isso dei a originalidade mais baixa entre as aprovadas, porque o '3,8 cm por ano' é um fato batido em pt-BR, e cobrei abaixo o que ainda não foi conferido. O que a revisão resolveu do meu ponto de vista: a trilha Mixkit do music_lib saiu e entrou uma balada original de trilha.py, o que elimina o risco de reivindicação indevida e devolve a identidade de 'trilhas originais'. A duração caiu de 42 para 36 s, e a batida dos 372 dias, que eu pedi para cortar, virou 3 s sem fala com o T-rex e o relógio em 23:30, o que mantém o meio enxuto. A pergunta de dois lados 'De quem é a culpa: da Terra ou da Lua?' tem resposta científica (as marés) e gera correções. O motivo de compartilhamento ('a Lua fez as malas') é concreto. O mini-eclipse com a luminária do estúdio é a imagem final que favorece reassistir. Que esse enquadramento de 'término' gere mais comentários que um fato seco é hipótese, sem métrica do canal.",
+   "objecao": "Não impede o voto, mas é condição: conferir em fonte a comparação com a unha antes de gravar (ou trocá-la) e confirmar que o motor 7 aceita a trilha do trilha.py sem mudar o código."
+  },
+  {
+   "proposta": "CI-1",
+   "notas": {
+    "gancho": 15,
+    "retencao": 14,
+    "compartilhamento": 11,
+    "originalidade": 12,
+    "interesse": 8,
+    "reassistir": 6,
+    "comentarios": 8
+   },
+   "voto": "rejeito",
+   "justificativa": "A revisão atendeu às objeções de duração: o trecho represa → estação → cano virou um corte de 2 s, e o vídeo caiu de 58 para 44 s. A evidência do The Deep Sea foi reclassificada como hipótese, como pedi. 'Comenta sua cidade' é um gatilho de comentário de uma palavra, melhor que o debate polarizado da versão anterior. O defeito que continua é o descompasso entre a promessa e o dado. O título diz 'ele pode chover na sua cidade' e o fecho pergunta 'será que a sua chuva veio de lá?', mas o único número conferível que o vídeo tem é de UMIDADE ('~35 dias por ano; em Ribeirão Preto a umidade sobe 20–30%'). A própria fonte (Pesquisa FAPESP) diz que quanto disso vira chuva ainda estava sendo medido. Quem comentar a cidade não recebe resposta do vídeo, e o comentário provável é a correção 'isso é umidade, não chuva'. Além disso, a legenda de 26–34 s junta 35 dias, uma cidade e uma faixa percentual em cerca de 8 s, o que é denso demais para ler. Por hipótese, é o ponto de abandono depois da revelação do rio no céu aos 16–26 s. Reassistir é baixo, porque o loop torneira → torneira não muda o sentido do início. O texto completo da FAPESP ainda está marcado como 'conferir antes da gravação'.",
+   "objecao": "A promessa de chuva ('pode chover na sua cidade') não é paga pelo dado disponível, que é de umidade. Para eu aprovar, o título e o fecho precisam falar de umidade ou de 'ar da Amazônia', ou o vídeo precisa de um número de chuva com fonte, e a legenda dos 26–34 s precisa ser simplificada para um só dado."
+  },
+  {
+   "proposta": "CI-2",
+   "notas": {
+    "gancho": 17,
+    "retencao": 15,
+    "compartilhamento": 12,
+    "originalidade": 13,
+    "interesse": 8,
+    "reassistir": 6,
+    "comentarios": 9
+   },
+   "voto": "aprovo",
+   "justificativa": "As objeções que fiz foram resolvidas com fonte e com corte. O quadro 0 com o estúdio pegando fogo, que era um risco de reputação junto à tragédia do Museu Nacional, virou cinzas caindo e o Bendegó intacto, com tom sóbrio. O episódio da carreta e do riacho deixou de ser hipótese (Olhar Digital e trabalho da UFMG). A pesquisa da Adobe foi reclassificada como opinião. A ordem nova paga o gancho 'Caí do espaço. O museu queimou. Eu continuei inteiro.' já em 2–10 s, com os 1.500 °C, em vez de esperar até os 24 s. A viagem até o Rio virou uma linha, o que tira a densidade de 8–24 s que eu tinha apontado como ponto de abandono. Os 40 s cabem em uma promessa, duas reviravoltas e uma batida cômica. Para comentários, é o gatilho mais local da leva ('Você já viu o Bendegó de perto?'). Que isso gere mais comentários é hipótese, sem métrica do canal. Reassistir é baixo: o loop 'de onde eu vim, nem eu sei' fecha com uma imagem, mas não revela nada escondido no começo.",
+   "objecao": "Não impede o voto, mas é condição: conferir em fonte técnica o 'perto de 1.500 °C' e manter o 'pode ter sofrido pequenas alterações'. Publicar afastada da TH-1 no calendário, porque as duas têm uma rocha quente como convidada."
+  }
+ ]
+}
