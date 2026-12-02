@@ -40,6 +40,38 @@
     {"fala": 15, "efeito": "card", "ancora": "inicio", "offset": 0.3, "dur": 3.3, "params": {"texto": "QUEM PERDEU A COR?", "posicao": "base", "cor": [255, 215, 30], "tamanho": 50}, "motivo": "a pergunta de comentário fica na tela a fala inteira; fala sem legenda, base livre"},
     {"fala": 15, "efeito": "particulas", "ancora": "inicio", "offset": 2.0, "dur": 1.2, "params": {"semente": 7, "cores": [[255, 215, 30], [255, 255, 255], [255, 110, 200], [120, 230, 255]]}, "motivo": "fecha com cor depois do branco do clímax; semente diferente das partículas rosa, mantém movimento até o loop"}
   ],
-  "sons": [],
-  "silencios": []
+  "sons": [
+    {"fala": 0, "som": "whoosh", "ancora": "inicio", "offset": 0.0, "vol": 0.05, "params": {"dur": 0.35, "direcao": 1}, "motivo": "acompanha o zoom do quadro 0 e o gancho_tela: o vídeo abre já em movimento, sem impacto pesado (tom leve)"},
+    {"fala": 0, "som": "brilho", "ancora": "inicio", "offset": 0.7, "vol": 0.05, "params": {"notas": 6}, "motivo": "cintilar em 'É maquiagem.', junto da aura rosa: o som de 'maquiagem' vira a assinatura sonora do tema"},
+    {"fala": 1, "som": "pop", "ancora": "inicio", "offset": 0.1, "vol": 0.04, "params": {"nota": 5, "pan": 0.0}, "motivo": "pontua a entrada do card 'FLAMINGO MAQUIADO?': estalo cômico da premissa absurda"},
+    {"fala": 2, "som": "tique", "ancora": "inicio", "offset": 0.1, "vol": 0.03, "params": {"pan": -0.2}, "motivo": "tique discreto no card 'BASE: A COMIDA': primeiro degrau marcado sem disputar com a fala de legenda"},
+    {"fala": 2, "som": "whoosh", "ancora": "inicio", "offset": 2.0, "vol": 0.05, "params": {"dur": 0.3, "direcao": 1}, "motivo": "'Mas isso todo mundo sabe': corte de página junto do zoom leve, sinaliza que vem fato novo"},
+    {"fala": 3, "som": "pop", "ancora": "inicio", "offset": 0.0, "vol": 0.04, "params": {"nota": 4, "pan": 0.2}, "motivo": "'E a maquiagem?': pergunta-ponte curta, pop grave junto do zoom"},
+    {"fala": 4, "som": "brilho", "ancora": "inicio", "offset": 0.1, "vol": 0.04, "params": {"notas": 4}, "motivo": "o FLÁVIO 'acende' rosa: retoma a assinatura da maquiagem do gancho, mais curta e mais baixa (fala com legenda)"},
+    {"fala": 4, "som": "pop", "ancora": "inicio", "offset": 2.6, "vol": 0.04, "params": {"nota": 4, "pan": -0.3}, "motivo": "escada subindo 1/3: primeira 'passada' de óleo nas penas, junto das partículas rosa"},
+    {"fala": 4, "som": "pop", "ancora": "inicio", "offset": 2.85, "vol": 0.04, "params": {"nota": 5, "pan": 0.3}, "motivo": "escada subindo 2/3: segunda passada, pan alternado = pincel indo e voltando"},
+    {"fala": 4, "som": "pop", "ancora": "inicio", "offset": 3.1, "vol": 0.04, "params": {"nota": 6, "pan": -0.3}, "motivo": "escada subindo 3/3: a cor sendo construída; vai ser espelhada descendo na fala 10"},
+    {"fala": 5, "som": "tique", "ancora": "inicio", "offset": 0.0, "vol": 0.03, "params": {"pan": 0.0}, "motivo": "'Pra quê?' é curtinho: só um tique no zoom rápido, mantém o ping-pong sem pesar"},
+    {"fala": 6, "som": "swell", "ancora": "inicio", "offset": 1.7, "vol": 0.04, "params": {"dur": 1.1}, "motivo": "'porque o sol desbota': ondulação de luz junto do flash amarelo e do véu quente"},
+    {"fala": 6, "som": "tique", "ancora": "inicio", "offset": 3.0, "vol": 0.03, "params": {"pan": 0.2}, "motivo": "marca o card 'TEM QUE RETOCAR', mesmo tique do degrau 'BASE': cada degrau tem o mesmo carimbo"},
+    {"fala": 7, "som": "pop", "ancora": "inicio", "offset": 0.3, "vol": 0.04, "params": {"nota": 6, "pan": 0.0}, "motivo": "pop agudo e confiante no card 'ROSA GARANTIDO?': arma a falsa certeza"},
+    {"fala": 7, "som": "interruptor", "ancora": "fim", "offset": 0.0, "vol": 0.05, "params": {}, "motivo": "clique de interruptor quando a sala apaga no holofote: deixa a virada teatral e engraçada, não sombria; único som dentro do silêncio da trilha"},
+    {"fala": 8, "som": "coracao", "ancora": "inicio", "offset": 0.7, "vol": 0.05, "params": {"batidas": 2}, "motivo": "clímax afetivo em 'Meu filho.', junto do zoom e do card: coração como ternura de pai (decisão da rodada 2), entra depois do silêncio e longe da palavra 'vermelhinho'"},
+    {"fala": 9, "som": "whoosh", "ancora": "inicio", "offset": 0.0, "vol": 0.05, "params": {"dur": 0.25, "direcao": -1}, "motivo": "'Como assim?': whoosh curto ao contrário no tremor, susto cômico do Mago sem impacto pesado"},
+    {"fala": 10, "som": "brilho", "ancora": "inicio", "offset": 0.3, "vol": 0.04, "params": {"notas": 3}, "motivo": "leite de papo tratado como 'maquiagem que muda de dono': cintilar curto no brilho vermelho; nada de coração aqui para não sugerir sangue"},
+    {"fala": 10, "som": "pop", "ancora": "inicio", "offset": 3.4, "vol": 0.035, "params": {"nota": 6, "pan": 0.3}, "motivo": "escada descendo 1/3 em 'O meu rosa vai junto': espelho da escada da fala 4, a cor indo embora"},
+    {"fala": 10, "som": "pop", "ancora": "inicio", "offset": 3.6, "vol": 0.035, "params": {"nota": 5, "pan": -0.3}, "motivo": "escada descendo 2/3, junto das partículas saindo do FLÁVIO"},
+    {"fala": 10, "som": "pop", "ancora": "inicio", "offset": 3.8, "vol": 0.035, "params": {"nota": 4, "pan": 0.3}, "motivo": "escada descendo 3/3: termina grave, a perda contada só pelo som"},
+    {"fala": 11, "som": "pop", "ancora": "inicio", "offset": 0.2, "vol": 0.04, "params": {"nota": 6, "pan": 0.0}, "motivo": "card 'FILHOTE ROSA?': pop agudo de expectativa, para a resposta quebrar"},
+    {"fala": 12, "som": "tique", "ancora": "inicio", "offset": 0.1, "vol": 0.03, "params": {"pan": -0.2}, "motivo": "carimbo seco do card 'FILHOTE CINZA POR ANOS' logo após o silêncio: anticlímax cômico"},
+    {"fala": 12, "som": "whoosh", "ancora": "inicio", "offset": 2.3, "vol": 0.04, "params": {"dur": 0.6, "direcao": -1}, "motivo": "'Pai e mãe terminam pálidos': whoosh longo descendo junto do desbote branco do quadro"},
+    {"fala": 13, "som": "pop", "ancora": "inicio", "offset": 0.0, "vol": 0.035, "params": {"nota": 4, "pan": 0.2}, "motivo": "'Pálido pra sempre?': pop grave, pergunta que puxa a recompensa"},
+    {"fala": 14, "som": "brilho", "ancora": "inicio", "offset": 0.3, "vol": 0.05, "params": {"notas": 6}, "motivo": "'Não, a cor volta': volta a assinatura cheia do gancho (6 notas), o rosa reacende no som e na imagem"},
+    {"fala": 14, "som": "pop", "ancora": "inicio", "offset": 3.6, "vol": 0.04, "params": {"nota": 7, "pan": 0.0}, "motivo": "pontuação cômica no card 'ÀS VEZES É PAI'; depois disso a risada dupla fica limpa"},
+    {"fala": 15, "som": "whoosh", "ancora": "inicio", "offset": 0.0, "vol": 0.04, "params": {"dur": 0.3, "direcao": 1}, "motivo": "o Mago se vira para o público junto do zoom; a pergunta do CTA segue sem nenhum som por cima da voz"}
+  ],
+  "silencios": [
+    {"fala": 8, "antes": 0.6, "motivo": "a trilha some na pausa de 0,5 s antes de 'Tira sim. Meu filho.', junto do holofote: só o clique do interruptor e depois a voz; é o respiro que dá peso ao coração em 'Meu filho'"},
+    {"fala": 12, "antes": 0.4, "motivo": "respiro curto antes de 'Nada, continua cinzinha por anos': a expectativa 'FILHOTE ROSA?' fica no ar e a resposta cai como anticlímax cômico"}
+  ]
 }
