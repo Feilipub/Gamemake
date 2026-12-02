@@ -1,0 +1,52 @@
+{
+ "veredito": "revisar",
+ "rodada": 1,
+ "motivo": "O roteiro cumpre as três condições que impus na ideia. Não há 'primeiro tecido mole'. 'Sinal químico' entra na fala 3 (~10 s). A contestação vem na fala 5, antes do clímax. A estrutura é boa: 12 falas alternadas, nenhuma passa de ~16 palavras, ~47 s, e a revelação do incêndio fecha por volta de 70%. Peço uma rodada curta por quatro defeitos concretos. (1) O hook leva ~2,9 s, e a palavra que prende ('No Brasil!') chega depois de 2 s. (2) A legenda atribui a contestação a uma pessoa real (Mary Schweitzer) sem a frase dela conferida na fonte; os textos foram lidos só por resumo de busca. (3) 'Pedra de quantos anos?' contradiz 'osso' duas falas depois. (4) A pergunta final é sim/não e pressupõe que o osso está em exposição, o que nenhuma fonte diz. Corrigidos esses pontos, aprovo.",
+ "itens": [
+  {
+   "criterio": "hook 0–2s",
+   "ok": false,
+   "nota": "Hoje: 'Sinal de sangue de dinossauro. No Brasil!' (~41 caracteres, ~2,9 s). Até 2 s a pessoa só ouve 'sinal de sangue de dinossauro', e o fator surpresa ('no Brasil') cai fora da janela. O card 'SANGUE DE DINO? / NO CEARÁ!' ajuda, mas a fala precisa chegar lá sozinha. TROCAR a fala 0 (texto e legenda) por: 'Sinal de sangue de dino. No Brasil!' (~35 caracteres, ~2,4 s). Ela mantém 'sinal', que é o que impede o clickbait. Não tirar 'sinal' para ganhar tempo."
+  },
+  {
+   "criterio": "ritmo",
+   "ok": true,
+   "nota": "As vozes alternam nas 12 falas e as perguntas curtas do Mago (de 14 a 28 caracteres) cortam as explicações do REX a cada ~5 s. A fala mais longa (fala 3, ~93 caracteres, ~6,4 s) é o ponto de maior risco de abandono, mas cabe no limite e é a fala que desfaz o 'sangue líquido'. Não mexer. Duração de ~47 s dentro do alvo de 35–50 s."
+  },
+  {
+   "criterio": "clareza",
+   "ok": false,
+   "nota": "Fala 4: 'Pedra de quantos anos?' chama de pedra o que a fala 6 chama de osso, e quem acabou de ouvir 'viraram mineral' pode achar que é outra coisa. TROCAR por 'Osso de quantos anos?'. O resto está claro: 'bolinhas tipo hemácia que viraram mineral' traduz bem a mineralização, e 'primo distante' resolve a confusão REX/Aratasaurus em uma frase (os dois são terópodes celurossauros, então 'distante' é correto)."
+  },
+  {
+   "criterio": "fatos",
+   "ok": false,
+   "nota": "Batem com as fontes citadas: 115 milhões de anos, Ceará/Santana do Cariri, osso da perna, sinal químico de heme em estruturas mineralizadas tipo hemácia (PNAS, nov/2026, via CTV/Sci.News/Science News), o anexo do Museu Nacional poupado em 2018 (Agência Brasil/Wikipedia) e 'ara' + 'atá' do tupi = nascido do fogo (Wikipedia/Olhar Digital). Problema: a legenda da fala 5 ('Mary Schweitzer e outros contestam') e a descrição põem uma posição na boca de uma cientista real. Ela é justamente a principal defensora de tecido mole em dinossauro, e a frase dela não foi lida no original (Science News e Live Science estavam bloqueados). Se a fonte disser só 'pede cautela', 'contesta' é erro de atribuição. TROCAR a legenda por '115 milhões de anos · outros cientistas contestam' e, na descrição, 'outros paleontólogos contestam a interpretação'. O nome só volta se o orquestrador colar a citação dela com a URL."
+  },
+  {
+   "criterio": "contestação antes do clímax",
+   "ok": true,
+   "nota": "Condição da ideia atendida. 'Sangue líquido? Não.' aparece aos ~8 s e 'pode não ser sangue' aos ~19 s, ambos antes do bloco climax (fala 6). O hook vende 'sinal', e o vídeo cumpre a promessa sem esconder a dúvida."
+  },
+  {
+   "criterio": "clímax",
+   "ok": true,
+   "nota": "Boa virada em dois tempos: a pergunta 'onde esse osso tava em 2018?' abre uma lacuna (pausa de 0,3 s bem posta), o incêndio resolve aos ~70% e o nome 'nascido do fogo' fecha. A ligação entre o nome e o incêndio fica implícita, sem afirmar causa, e isso está certo. Não acrescentar 'deram o nome por causa do incêndio' sem fonte explícita."
+  },
+  {
+   "criterio": "humor do REX",
+   "ok": true,
+   "nota": "Três piadas que funcionam e são do personagem: 'Não é meu! Sou tiranossauro', 'meu primo é mais dramático que eu' e 'não dino de bolso'. A risada da fala 9 vem duas falas depois do incêndio e o alvo dela é o nome, não a tragédia; pode ficar. O AU tem de garantir o respiro sonoro entre o tom 'sad' da fala 7 e a risada."
+  },
+  {
+   "criterio": "final",
+   "ok": false,
+   "nota": "'Você iria ao museu ver esse osso?' tem dois problemas. Pede um sim/não de pouco esforço e pressupõe que o osso está em exposição, coisa que nenhuma das fontes afirma (o Museu Nacional ainda está em reconstrução). A melhor pergunta do vídeo é a própria controvérsia, que divide opiniões e rende resposta. TROCAR o fim da fala 11 (texto e legenda) por: 'Não! É rastro de molécula, não dino de bolso. E aí: é sangue ou não é?' Ajustar também o 'Comenta:' da descrição para a mesma pergunta."
+  },
+  {
+   "criterio": "título e descrição",
+   "ok": true,
+   "nota": "O título de publicação usa 'sinais' e '?!', o que é honesto. A descrição separa o que é sinal químico do que é sangue e lista as fontes. Ajustar só os dois trechos já indicados (Schweitzer e 'Comenta:')."
+  }
+ ]
+}

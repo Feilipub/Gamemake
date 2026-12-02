@@ -72,7 +72,21 @@ class Fabrica(Tmp):
         j = self.job('revisao_roteiro'); N.gravar(N.dados('relatorios', 'P3-001_revisao_roteiro.json'), dict(veredito='revisar', rodada=1, motivo='hook fraco'))
         F.conferir_agentes(j); self.assertEqual(j['etapa'], 'roteiro')
         j['etapa'] = 'revisao_roteiro'; N.gravar(N.dados('relatorios', 'P3-001_revisao_roteiro.json'), dict(veredito='revisar', rodada=2, motivo='ainda fraco'))
-        F.conferir_agentes(j); self.assertEqual(j['revisoes']['revisao_roteiro'], 2); self.assertIn('limite', j['historico'][-1]['motivo'])
+        F.conferir_agentes(j); self.assertEqual(j['revisoes']['revisao_roteiro'], 2); self.assertEqual(j['estado'], 'falhou'); self.assertIn('reprovado 2×', j['erro'])
+    def test_revisao_espera_nova_versao_do_roteiro(self):
+        j = self.job('roteiro'); N.gravar(N.dados('roteiros', 'P3-001.json'), roteiro_valido())
+        F.conferir_agentes(j); self.assertEqual(j['etapa'], 'revisao_roteiro')
+        N.gravar(N.dados('relatorios', 'P3-001_revisao_roteiro.json'), dict(veredito='revisar', rodada=1, motivo='hook'))
+        F.conferir_agentes(j); self.assertEqual(j['etapa'], 'roteiro')
+        F.conferir_agentes(j); self.assertEqual(j['etapa'], 'roteiro')                      # same script: must keep waiting
+        R = roteiro_valido(); R['falas'][0]['texto'] = 'Três corações. Sangue azul.'; N.gravar(N.dados('roteiros', 'P3-001.json'), R)
+        F.conferir_agentes(j); self.assertEqual(j['etapa'], 'revisao_roteiro')
+    def test_revisao_final_espera_novo_storyboard(self):
+        j = self.job('revisao_final'); N.gravar(N.dados('storyboards', 'P3-001.json'), dict(eventos=[]))
+        N.gravar(N.dados('relatorios', 'P3-001_revisao_final.json'), dict(veredito='revisar', rodada=1, motivo='parado', voltar_para='storyboard'))
+        F.conferir_agentes(j); self.assertEqual(j['etapa'], 'storyboard')
+        F.conferir_agentes(j); self.assertEqual(j['etapa'], 'storyboard')
+        N.gravar(N.dados('storyboards', 'P3-001.json'), dict(eventos=[dict(fala=0, efeito='zoom')])); F.conferir_agentes(j); self.assertEqual(j['etapa'], 'compilar')
     def test_revisao_final_aprovada_vai_para_humano_nunca_publica(self):
         j = self.job('revisao_final'); N.gravar(N.dados('relatorios', 'P3-001_revisao_final.json'), dict(veredito='aprovado', rodada=1))
         F.conferir_agentes(j); self.assertEqual(j['etapa'], 'aguardando_aprovacao'); self.assertEqual(j['estado'], 'aguardando_humano')

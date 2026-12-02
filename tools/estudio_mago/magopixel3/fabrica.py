@@ -89,12 +89,27 @@ def executar_etapa(j):
         if rel['veredito'] == Q.FALHA: raise RuntimeError('QA reprovou: ' + '; '.join(f"{i['item']}: {i['detalhe']}" for i in rel['itens'] if i['status'] == Q.FALHA))
         return
 
+def _hash(p):
+    import hashlib
+    return hashlib.sha1(open(p, 'rb').read()).hexdigest() if os.path.exists(p) else None
+ENTREGA = {'roteiro': ('roteiros', '{}.json'), 'storyboard': ('storyboards', '{}.json')}
+def _entrega(j, etapa): return N.dados(ENTREGA[etapa][0], ENTREGA[etapa][1].format(j['id']))
+def _devolver(j, etapa, motivo):
+    """send the job back to an agent stage and remember the current deliverable: only a NEW version advances it again"""
+    if etapa in ENTREGA: j.setdefault('aguardando_nova_versao', {})[etapa] = _hash(_entrega(j, etapa))
+    avancar_para(j, etapa, motivo)
+def _nova_versao(j, etapa):
+    h = _hash(_entrega(j, etapa)); antigo = (j.get('aguardando_nova_versao') or {}).get(etapa)
+    if h is None: return False
+    if antigo is not None and h == antigo: j['pendencia'] = [f'aguardando nova versão de {etapa} pedida na revisão']; return False
+    j.get('aguardando_nova_versao', {}).pop(etapa, None); j.pop('pendencia', None); return True
+
 def conferir_agentes(j):
     """etapas de agente avançam sozinhas quando a entrega existe e é válida"""
     jid = j['id']; max_rev = N.cfg()['consenso']['rodadas_maximas_de_revisao']
     if j['etapa'] == 'roteiro':
         R = N.ler(N.dados('roteiros', f'{jid}.json'))
-        if R:
+        if R and _nova_versao(j, 'roteiro'):
             erros, avisos = RT.validar(R)
             if erros: evento(j, 'roteiro_invalido', erros=erros); j['pendencia'] = erros; return
             j['retencao_estimada'] = RT.analise_retencao(R); avancar_para(j, 'revisao_roteiro', 'roteiro válido')
@@ -105,10 +120,13 @@ def conferir_agentes(j):
         if rv.get('veredito') == 'aprovado': avancar_para(j, 'storyboard' if nome == 'revisao_roteiro' else 'aguardando_aprovacao', 'Quality Analyst aprovou')
         else:
             j['revisoes'][nome] = rv.get('rodada', 1)
-            if j['revisoes'][nome] >= max_rev: avancar_para(j, 'aguardando_aprovacao' if nome == 'revisao_final' else 'roteiro', f'limite de revisões: decisão final documentada ({rv.get("motivo", "")})'); j['ressalva'] = rv.get('motivo')
-            else: avancar_para(j, 'roteiro' if nome == 'revisao_roteiro' else rv.get('voltar_para', 'storyboard'), 'Quality Analyst pediu revisão: ' + str(rv.get('motivo', '')))
+            if j['revisoes'][nome] >= max_rev:                                                  # limit reached: final decision, documented, never an endless loop
+                j['ressalva'] = rv.get('motivo')
+                if nome == 'revisao_final': avancar_para(j, 'aguardando_aprovacao', f'limite de revisões: decisão final documentada ({rv.get("motivo", "")})')
+                else: j['estado'] = 'falhou'; j['erro'] = f'roteiro reprovado {max_rev}× pelo Quality Analyst: {rv.get("motivo", "")}'; evento(j, 'reprovado_no_limite')
+            else: _devolver(j, 'roteiro' if nome == 'revisao_roteiro' else rv.get('voltar_para', 'storyboard'), 'Quality Analyst pediu revisão: ' + str(rv.get('motivo', '')))
     elif j['etapa'] == 'storyboard':
-        if N.ler(N.dados('storyboards', f'{jid}.json')): avancar_para(j, 'compilar', 'storyboard entregue')
+        if N.ler(N.dados('storyboards', f'{jid}.json')) and _nova_versao(j, 'storyboard'): avancar_para(j, 'compilar', 'storyboard entregue')
 
 def rodar(max_jobs=99):
     N.garantir_pastas(); lock = open(N.dados('fila', '.lock'), 'w')

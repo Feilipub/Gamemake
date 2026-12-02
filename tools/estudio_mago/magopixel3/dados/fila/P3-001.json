@@ -4,10 +4,12 @@
  "ideia": "I1",
  "titulo": "Acharam sinais de sangue de dinossauro… no Brasil",
  "nota_consenso": 85.2,
- "etapa": "revisao_roteiro",
+ "etapa": "roteiro",
  "estado": "aguardando_agente",
  "tentativas": {},
- "revisoes": {},
+ "revisoes": {
+  "revisao_roteiro": 1
+ },
  "historico": [
   {
    "quando": "2026-12-02T13:13:36",
@@ -21,10 +23,31 @@
    "etapa": "roteiro",
    "para": "revisao_roteiro",
    "motivo": "roteiro válido"
+  },
+  {
+   "quando": "2026-12-02T13:18:09",
+   "tipo": "transicao",
+   "etapa": "revisao_roteiro",
+   "para": "roteiro",
+   "motivo": "Quality Analyst pediu revisão: O roteiro cumpre as três condições que impus na ideia. Não há 'primeiro tecido mole'. 'Sinal químico' entra na fala 3 (~10 s). A contestação vem na fala 5, antes do clímax. A estrutura é boa: 12 falas alternadas, nenhuma passa de ~16 palavras, ~47 s, e a revelação do incêndio fecha por volta de 70%. Peço uma rodada curta por quatro defeitos concretos. (1) O hook leva ~2,9 s, e a palavra que prende ('No Brasil!') chega depois de 2 s. (2) A legenda atribui a contestação a uma pessoa real (Mary Schweitzer) sem a frase dela conferida na fonte; os textos foram lidos só por resumo de busca. (3) 'Pedra de quantos anos?' contradiz 'osso' duas falas depois. (4) A pergunta final é sim/não e pressupõe que o osso está em exposição, o que nenhuma fonte diz. Corrigidos esses pontos, aprovo."
+  },
+  {
+   "quando": "2026-12-02T13:18:09",
+   "tipo": "transicao",
+   "etapa": "roteiro",
+   "para": "revisao_roteiro",
+   "motivo": "roteiro válido"
+  },
+  {
+   "quando": "2026-12-02T13:18:47",
+   "tipo": "transicao",
+   "etapa": "revisao_roteiro",
+   "para": "roteiro",
+   "motivo": "correção: a versão revisada do roteiro ainda não foi entregue (bug do avanço imediato corrigido)"
   }
  ],
  "criado": "2026-12-02T13:13:36",
- "atualizado": "2026-12-02T13:17:04",
+ "atualizado": "2026-12-02T13:18:47",
  "retencao_estimada": {
   "duracao_estimada_s": 47.0,
   "hook_s": 2.9,
@@ -122,5 +145,11 @@
     "bloco": "recompensa"
    }
   ]
- }
+ },
+ "aguardando_nova_versao": {
+  "roteiro": "8235b412b5a0360759cc3586fe5133e654f1baf9"
+ },
+ "pendencia": [
+  "aguardando nova versão de roteiro pedida na revisão"
+ ]
 }

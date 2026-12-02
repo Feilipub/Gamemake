@@ -5,7 +5,7 @@
   "convidado": "formiga",
   "titulo": "Minha prima diagnostica infecção pelo cheiro",
   "gancho_tela": ["ELA SENTE A INFECÇÃO", "SÓ PELO CHEIRO"],
-  "proximo": "COMENTA QUEM VOCÊ QUER AQUI!",
+  "proximo": "FLÁVIO FLAMINGO",
   "trilha": "abismo",
   "falas": [
     {"quem": "convidado", "texto": "Minha prima diagnostica infecção pelo cheiro.", "emocao": "mystic", "gesto": "chest", "bloco": "hook"},

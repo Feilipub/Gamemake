@@ -1,0 +1,43 @@
+{
+  "id": "P3-003",
+  "ideia": "I2",
+  "formato": "podcast",
+  "convidado": "flamingo",
+  "titulo": "Esse rosa é maquiagem (e meu filho apaga ele)",
+  "gancho_tela": ["O ROSA DO FLAMINGO", "É MAQUIAGEM"],
+  "proximo": "COMENTA QUEM VOCÊ QUER AQUI!",
+  "trilha": "orbita",
+  "falas": [
+    {"quem": "convidado", "texto": "Esse rosa? É maquiagem.", "emocao": "mystic", "gesto": "chest", "bloco": "hook"},
+    {"quem": "M", "texto": "Flamingo se maquiando, FLÁVIO?", "emocao": "wide", "gesto": "point", "bloco": "desenvolvimento"},
+    {"quem": "convidado", "texto": "A base vem da comida. Mas isso todo mundo sabe.", "legenda": "A cor vem de algas e pequenos crustáceos", "emocao": "happy", "gesto": "shrug", "bloco": "desenvolvimento"},
+    {"quem": "M", "texto": "E a maquiagem?", "emocao": "curious", "gesto": "think", "bloco": "progressao"},
+    {"quem": "convidado", "texto": "Tenho uma glândula perto da cauda. Passo o óleo colorido dela nas penas.", "legenda": "Glândula uropigial: secreção com pigmento espalhada nas penas", "emocao": "happy", "gesto": "cast", "bloco": "progressao"},
+    {"quem": "M", "texto": "Pra quê?", "emocao": "curious", "gesto": "shrug", "bloco": "progressao"},
+    {"quem": "convidado", "texto": "Pra impressionar no namoro. E porque o sol desbota. Tem que retocar.", "legenda": "Mais retoques na época de exibição; sem retoque, o sol desbota a pena", "emocao": "serious", "gesto": "count", "bloco": "progressao"},
+    {"quem": "M", "texto": "Então ninguém tira esse rosa de você.", "emocao": "happy", "gesto": "hand", "bloco": "progressao", "pausa": 0.5},
+    {"quem": "convidado", "texto": "Tira sim. Meu filho.", "emocao": "sad", "gesto": "chest", "bloco": "climax"},
+    {"quem": "M", "texto": "Como assim?", "emocao": "scared", "gesto": "hand", "bloco": "climax"},
+    {"quem": "convidado", "texto": "Eu faço no papo um leite vermelhinho e dou pra ele. O meu rosa vai junto.", "legenda": "\"Leite de papo\": vermelho por pigmento, feito pelo pai E pela mãe", "emocao": "serious", "gesto": "point", "bloco": "climax"},
+    {"quem": "M", "texto": "E o filhote fica rosa?", "emocao": "curious", "gesto": "think", "bloco": "climax"},
+    {"quem": "convidado", "texto": "Nada, continua cinzinha por anos. Quem desbota sou eu. Pai e mãe terminam pálidos.", "legenda": "Filhote: cinza por 2 a 3 anos. Pais: pálidos no fim da temporada", "emocao": "sad", "gesto": "facepalm", "bloco": "climax"},
+    {"quem": "convidado", "texto": "Depois a cor volta. Flamingo desbotado nem sempre tá doente. Às vezes é pai.", "legenda": "Nem todo flamingo pálido é pai (pode ser dieta, idade, muda ou doença)", "emocao": "happy", "gesto": "shrug", "bloco": "recompensa", "risada": "both"},
+    {"quem": "M", "texto": "Comenta e marca: quem perdeu a cor pra cuidar de você?", "emocao": "happy", "gesto": "point", "bloco": "recompensa"}
+  ],
+  "fotos": {},
+  "fontes": [
+    "https://seaworld.org/animals/all-about/flamingos/care-of-young/",
+    "https://blogs.sandiegozoo.org/zoonooz/growing-up-flamingo/",
+    "https://animals.sandiegozoo.org/node/68",
+    "https://www.smithsonianmag.com/blogs/national-zoo-conservation-biology-institute/2026/07/17/practical-tips-for-anyone-currently-raising-nine-flamingo-chicks-at-the-same-time/",
+    "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+    "https://digital.csic.es/handle/10261/53491?mode=full",
+    "https://doi.org/10.1007/s00265-010-1068-z",
+    "https://www.eurekalert.org/news-releases/652248",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8525176",
+    "https://doi.org/10.1002/ece3.8041",
+    "https://tourduvalat.org/en/actualites-en/new-article-the-color-of-greater-flamingo-feathers-fades-when-no-cosmetics-are-applied/"
+  ],
+  "titulo_publicacao": "O rosa do flamingo é maquiagem (e o filho apaga) #shorts",
+  "descricao": "O FLÁVIO conta de onde vem o rosa dele. A base vem da comida. O flamingo-grande também espalha nas penas uma secreção com pigmento, tirada de uma glândula perto da cauda: é a 'maquiagem', e ele usa bem mais na época de exibição para o par (Amat et al., Behavioral Ecology and Sociobiology 65:665-673, 2011). Sem retoque, a pena exposta ao sol desbota (Chiale et al., Ecology and Evolution, 2021). Pai e mãe alimentam o filhote com o 'leite de papo', vermelho por pigmento, e terminam a temporada pálidos. O filhote continua cinza por 2 a 3 anos, e a cor dos pais volta quando ele passa a comer sozinho (SeaWorld; San Diego Zoo). Nem todo flamingo desbotado é pai: dieta, idade, muda e doença também deixam o flamingo pálido. Quem perdeu a cor pra cuidar de você? Marca aqui. #flamingo #ciencia #natureza #curiosidades"
+}
