@@ -1,0 +1,472 @@
+{
+ "ciclo": "C001",
+ "pedido": "Ciclo-piloto MAGOPIXEL 3.0: 3 Shorts novos de curiosidades com convidados da biblioteca, ganchos fortes e temas em alta em dezembro de 2026",
+ "criado": "2026-12-02T13:07:59",
+ "biblioteca": {
+  "personagens": {
+   "abelha": {
+    "letra": "B",
+    "nome": "MELISSA",
+    "voz": "jovem_f.wav",
+    "temperamento": 1.05
+   },
+   "agua_viva": {
+    "letra": "K",
+    "nome": "KIKA",
+    "voz": "jovem_f.wav",
+    "temperamento": 1.1
+   },
+   "axolote": {
+    "letra": "X",
+    "nome": "LOLO",
+    "voz": "jovem_f.wav",
+    "temperamento": 1.1
+   },
+   "baleia": {
+    "letra": "W",
+    "nome": "MARINA",
+    "voz": "madura_f.wav",
+    "temperamento": 0.9
+   },
+   "bendego": {
+    "letra": "g",
+    "nome": "BENDEGÓ",
+    "voz": "grave.wav",
+    "temperamento": 0.7
+   },
+   "flamingo": {
+    "letra": "Y",
+    "nome": "FLÁVIO FLAMINGO",
+    "voz": "flamingo.wav",
+    "temperamento": 1.15
+   },
+   "formiga": {
+    "letra": "F",
+    "nome": "FÁTIMA",
+    "voz": "jovem_f.wav",
+    "temperamento": 1.05
+   },
+   "girafa": {
+    "letra": "G",
+    "nome": "GIGI",
+    "voz": "madura_f.wav",
+    "temperamento": 1.0
+   },
+   "iceberg": {
+    "letra": "I",
+    "nome": "BERG",
+    "voz": "medio_m.wav",
+    "temperamento": 0.9
+   },
+   "lontra": {
+    "letra": "L",
+    "nome": "LIA",
+    "voz": "jovem_f.wav",
+    "temperamento": 1.05
+   },
+   "lua": {
+    "letra": "u",
+    "nome": "LUA",
+    "voz": "madura_f.wav",
+    "temperamento": 0.95
+   },
+   "lula": {
+    "letra": "q",
+    "nome": "???",
+    "voz": "grave.wav",
+    "temperamento": 0.8
+   },
+   "mamute": {
+    "letra": "U",
+    "nome": "MANECO",
+    "voz": "grave.wav",
+    "temperamento": 0.9
+   },
+   "mel": {
+    "letra": "A",
+    "nome": "DONA MEL",
+    "voz": "madura_f.wav",
+    "temperamento": 0.85
+   },
+   "mosquito": {
+    "letra": "Q",
+    "nome": "ZUZU",
+    "voz": "jovem_f.wav",
+    "temperamento": 1.1
+   },
+   "neferu": {
+    "letra": "N",
+    "nome": "NEFERU",
+    "voz": "madura_f.wav",
+    "temperamento": 1.0
+   },
+   "phaethon": {
+    "letra": "f",
+    "nome": "PHAETHON",
+    "voz": "grave.wav",
+    "temperamento": 1.05
+   },
+   "polvo": {
+    "letra": "O",
+    "nome": "OLGA",
+    "voz": "madura_f.wav",
+    "temperamento": 1.05
+   },
+   "pombo": {
+    "letra": "P",
+    "nome": "PEDRO POMBO",
+    "voz": "flamingo.wav",
+    "temperamento": 1.05
+   },
+   "preguica": {
+    "letra": "H",
+    "nome": "SERAFIM",
+    "voz": "medio_m.wav",
+    "temperamento": 0.75
+   },
+   "rex": {
+    "letra": "R",
+    "nome": "REX",
+    "voz": "grave.wav",
+    "temperamento": 1.0
+   },
+   "tamarutaca": {
+    "letra": "Z",
+    "nome": "ZECA",
+    "voz": "medio_m.wav",
+    "temperamento": 1.2
+   },
+   "tardigrado": {
+    "letra": "D",
+    "nome": "TARDI",
+    "voz": "flamingo.wav",
+    "temperamento": 1.1
+   },
+   "tonha": {
+    "letra": "T",
+    "nome": "TONHA",
+    "voz": "jovem_f.wav",
+    "temperamento": 1.15
+   },
+   "tubarao": {
+    "letra": "S",
+    "nome": "VOVÔ TUBARÃO",
+    "voz": "grave.wav",
+    "temperamento": 0.8
+   },
+   "venus": {
+    "letra": "E",
+    "nome": "VÊNUS",
+    "voz": "madura_f.wav",
+    "temperamento": 1.15
+   },
+   "viking": {
+    "letra": "V",
+    "nome": "BJORN",
+    "voz": "grave.wav",
+    "temperamento": 1.05
+   }
+  },
+  "mundos_portal": [
+   "oceano",
+   "espaco",
+   "micro",
+   "centro"
+  ],
+  "trilhas": [
+   "abismo",
+   "orbita",
+   "magma"
+  ],
+  "efeitos_visuais": [
+   "escurecer",
+   "holofote",
+   "flash",
+   "tremor",
+   "zoom",
+   "tinta",
+   "brilho",
+   "meteoro",
+   "particulas",
+   "neve",
+   "card",
+   "contador"
+  ],
+  "efeitos_sonoros": [
+   "pop",
+   "whoosh",
+   "impacto",
+   "brilho",
+   "logo",
+   "swell",
+   "tique",
+   "obturador",
+   "sonar",
+   "radio",
+   "rangido",
+   "coracao",
+   "coro",
+   "magnetico",
+   "pedra",
+   "clang",
+   "splash",
+   "interruptor",
+   "bipe"
+  ],
+  "apresentador": {
+   "letra": "M",
+   "nome": "MAGO"
+  },
+  "derivado_em": "2026-12-02T13:07:59"
+ },
+ "catalogo": [
+  {
+   "titulo": "Entrevista Impossível: T-rex dinossauro",
+   "tema": "T-rex dinossauro",
+   "formato": "podcast do mago (convidado personagem)",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Entrevista Impossível: múmia egípcia Neferu",
+   "tema": "múmia egípcia Neferu",
+   "formato": "podcast do mago (convidado personagem)",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Entrevista Impossível: pombo-correio herói de guerra Cher Ami",
+   "tema": "pombo-correio herói de guerra Cher Ami",
+   "formato": "podcast do mago (convidado personagem)",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Entrevista Impossível: polvo três corações sangue azul",
+   "tema": "polvo três corações sangue azul",
+   "formato": "podcast do mago (convidado personagem)",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Entrevista Impossível: tubarão-da-groenlândia vive 400 anos",
+   "tema": "tubarão-da-groenlândia vive 400 anos",
+   "formato": "podcast do mago (convidado personagem)",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Entrevista Impossível: mosquito animal mais mortal",
+   "tema": "mosquito animal mais mortal",
+   "formato": "podcast do mago (convidado personagem)",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Entrevista Impossível: abelha dança comunicação",
+   "tema": "abelha dança comunicação",
+   "formato": "podcast do mago (convidado personagem)",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Entrevista Impossível: viking",
+   "tema": "viking",
+   "formato": "podcast do mago (convidado personagem)",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Entrevista Impossível: mamute ilha de Wrangel",
+   "tema": "mamute ilha de Wrangel",
+   "formato": "podcast do mago (convidado personagem)",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Entrevista Impossível: formiga força",
+   "tema": "formiga força",
+   "formato": "podcast do mago (convidado personagem)",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Entrevista Impossível: girafa",
+   "tema": "girafa",
+   "formato": "podcast do mago (convidado personagem)",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Entrevista Impossível: iceberg do Titanic",
+   "tema": "iceberg do Titanic",
+   "formato": "podcast do mago (convidado personagem)",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Entrevista Impossível: barata sobrevive",
+   "tema": "barata sobrevive",
+   "formato": "podcast do mago (convidado personagem)",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Entrevista Impossível: tardígrado sobreviveu no espaço",
+   "tema": "tardígrado sobreviveu no espaço",
+   "formato": "podcast do mago (convidado personagem)",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Entrevista Impossível: axolote regenera coração",
+   "tema": "axolote regenera coração",
+   "formato": "podcast do mago (convidado personagem)",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Entrevista Impossível: baleia-azul língua de elefante",
+   "tema": "baleia-azul língua de elefante",
+   "formato": "podcast do mago (convidado personagem)",
+   "status": "produzido"
+  },
+  {
+   "titulo": "GTA 6 fez US$ 3,8 bi em um dia",
+   "tema": "GTA 6 vendas lançamento",
+   "formato": "podcast do mago + infográfico",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Ela nunca morre de velhice (água-viva imortal)",
+   "tema": "água-viva imortal Turritopsis",
+   "formato": "podcast do mago",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Ele só desce da árvore pra fazer cocô (preguiça)",
+   "tema": "bicho-preguiça cocô",
+   "formato": "podcast do mago",
+   "status": "produzido"
+  },
+  {
+   "titulo": "O soco mais rápido do mar solta luz (tamarutaca)",
+   "tema": "tamarutaca camarão soco",
+   "formato": "podcast do mago",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Esse mel tem 3 mil anos",
+   "tema": "mel egito não estraga",
+   "formato": "podcast do mago",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Em Vênus o dia dura mais que o ano",
+   "tema": "planeta Vênus dia ano",
+   "formato": "podcast do mago",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Lontras dormem de mãos dadas",
+   "tema": "lontra-marinha mãos dadas pedra",
+   "formato": "podcast do mago",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Portal do Mago #1: desci 11 km no fundo do mar",
+   "tema": "fossa das marianas profundidade oceano titanic",
+   "formato": "portal do mago (viagem narrada)",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Portal do Mago #2: subi do chão até o espaço",
+   "tema": "altitude espaço estação espacial linha de Kármán",
+   "formato": "portal do mago (viagem narrada)",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Portal do Mago #3: cavei até o centro da Terra",
+   "tema": "centro da Terra núcleo manto crosta",
+   "formato": "portal do mago (viagem narrada)",
+   "status": "produzido"
+  },
+  {
+   "titulo": "O Eclipse do Século",
+   "tema": "eclipse solar",
+   "formato": "vídeo longo 16:9",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Ciclones no Brasil",
+   "tema": "ciclones extratropicais Brasil",
+   "formato": "vídeo longo 16:9",
+   "status": "produzido"
+  },
+  {
+   "titulo": "E se a vida fosse um jogo de blocos",
+   "tema": "jogo de blocos mundo",
+   "formato": "vídeo longo + short",
+   "status": "produzido"
+  },
+  {
+   "titulo": "A Poção de Ouro",
+   "tema": "micro-novela poção do mago",
+   "formato": "micro-novela",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Short interativo: 6-7 #2",
+   "tema": "6-7 #2",
+   "formato": "short interativo",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Short interativo: Pare o vídeo",
+   "tema": "Pare o vídeo",
+   "formato": "short interativo",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Short interativo: Poções",
+   "tema": "Poções",
+   "formato": "short interativo",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Short interativo: Contar",
+   "tema": "Contar",
+   "formato": "short interativo",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Short interativo: Ache o diferente",
+   "tema": "Ache o diferente",
+   "formato": "short interativo",
+   "status": "produzido"
+  },
+  {
+   "titulo": "Shorts com vídeos da NASA",
+   "tema": "foguetes NASA Apollo",
+   "formato": "short com mídia real",
+   "status": "produzido"
+  }
+ ],
+ "rubrica": {
+  "viralizacao": 25,
+  "gancho": 20,
+  "retencao": 20,
+  "originalidade": 15,
+  "execucao": 10,
+  "compartilhamento": 10
+ },
+ "regras": {
+  "rubrica": {
+   "viralizacao": 25,
+   "gancho": 20,
+   "retencao": 20,
+   "originalidade": 15,
+   "execucao": 10,
+   "compartilhamento": 10
+  },
+  "nota_minima": 80,
+  "aprovacao_minima": 0.75,
+  "veto_abaixo_de": 60,
+  "desvio_maximo": 12,
+  "rodadas_maximas_de_revisao": 2,
+  "analista_tem_veto": true
+ },
+ "videos_por_ciclo": 3,
+ "metricas_reais": "nenhuma métrica real importada ainda — não presuma desempenho",
+ "limites": [
+  "formato automático: podcast do Mago com convidado da biblioteca",
+  "sem conteúdo de terceiros protegido",
+  "fatos conferíveis com fonte",
+  "até 60 s (Content ID)"
+ ]
+}
