@@ -2,31 +2,29 @@
  "agente": "analista",
  "video": "P3-001",
  "veredito": "revisar",
- "rodada": 1,
- "motivo": "A parte técnica está limpa: 1080x1920, 45,2 s, -14,1 LUFS, pico -1,4 dBTP, 0 trechos parados, 92,9% da fala reconhecida e voz 14 dB acima da trilha. O hook também funciona: aos 0,5 s o Mago aparece de boca aberta, apontando, com 'SANGUE DE DINO? / NO CEARÁ!' e 'SINAL DE SANGUE'. O defeito está nos cards. Nos quadros 540x960, todos os cards saem como pílulas pequenas, com letra de mais ou menos 12 px. No celular isso dá uns 2 mm de altura e não se lê nos 1,5–2,4 s em que ficam na tela. A legenda de baixo tem uns 35 px. Pior: três deles repetem a legenda palavra por palavra no mesmo instante: 'CIENTISTAS CONTESTAM' (23 s), 'ANEXO POUPADO' com a legenda 'NUM ANEXO POUPADO' (31 s) e 'SÓ RASTRO DE MOLÉCULA' com a legenda 'RASTRO DE MOLÉCULA,' (41 s). Esses cards poluem a tela sem acrescentar informação. Os cards do topo ficam colados na crista do REX: 'SANGUE OU NÃO?' (44,5 s) já cobre a crista com transparência. Basta aumentá-los no lugar atual para cobrirem o olho e a boca dele. Para quem assiste sem som, que é o motivo declarado dos cards, eles hoje não entregam nada. A correção é só de storyboard e é barata; roteiro e áudio não mudam.",
+ "rodada": 2,
+ "motivo": "Seis dos sete pedidos da rodada 1 foram atendidos. Os cards estão grandes, na base, com letra perto da altura da legenda, e se leem no quadro 540x960. 'PODE NÃO SER SANGUE' (23 s), 'NADA DE CLONE' (41 s) e 'ARATASAURUS' sozinho (4 s) deixaram de repetir a legenda. 'NASCIDO DO FOGO' (35 s) tem destaque de payoff, e o selo agora é #28. Só que o novo render quebrou uma coisa. Aos 32 s, já na fala do Mago, o card 'O FÓSSIL ESCAPOU' da fala 7 continua na tela e fica em cima do card 'CHUTA AÍ!' da fala 8, no mesmo lugar da base. O que aparece é 'O FOCHUTA AÍPOU', que não dá para ler. Isso acontece justo na virada do incêndio, a informação que o espectador sem som mais precisa ver. É o mesmo defeito que motivou a rodada 1 (card que não entrega nada sem som), só que agora causado pelo tempo do card. A correção é barata e só mexe no storyboard.",
  "voltar_para": "storyboard",
  "mudancas_pedidas": [
-  "1. Tamanho: todo efeito 'card' passa de tamanho 44–60 para tamanho 84 (o card de payoff 'NASCIDO DO FOGO' fica em 96). O texto precisa ter altura parecida com a da legenda de baixo.",
-  "2. Posição: com o REX na tela (falas 1, 3, 5, 7, 9 e 11), todo card vai para posicao 'base'. Assim ele fica sobre o peito, a mesa e o microfone, e não sobre a cabeça. No topo, num tamanho maior, o card cobriria o olho e a boca do REX. Nas falas do Mago (6, 8 e 10), 'base' também, porque o rosto dele fica no meio do quadro.",
-  "3. Fala 5, card offset 3.0: troque o texto 'CIENTISTAS CONTESTAM' (idêntico à legenda) por 'PODE NÃO SER SANGUE'. Mantenha a cor [255,120,40] e o clang junto.",
-  "4. Fala 7, card offset 3.2: troque 'ANEXO POUPADO' (repete a legenda 'NUM ANEXO POUPADO') por 'O FÓSSIL ESCAPOU'.",
-  "5. Fala 11, card offset 0.5: troque 'SÓ RASTRO DE MOLÉCULA' (repete a legenda) por 'NADA DE CLONE'. O texto fica mais curto, cabe no tamanho 84 e responde ao 'CLONAR?' da fala anterior.",
-  "6. Fala 1, card 'ARATASAURUS, DO CEARÁ': quebre em 2 linhas ('ARATASAURUS' / 'DO CEARÁ'), se o compilador aceitar. Se não aceitar, deixe só 'ARATASAURUS' no tamanho 84, porque o Ceará já está no gancho_tela fixo.",
-  "7. Conferência no próximo render: extraia também quadros em ~20 s (contador '115 MI ANOS', tamanho 120 em y 560, que nenhum quadro desta rodada mostrou), ~26 s (card '2018?' e escurecer, que não aparecem aos 27 s) e ~35 s (card 'NASCIDO DO FOGO' com as brasas, que não aparecem aos 37 s). Sem esses quadros não dá para atestar o clímax visual."
+  "1. Fala 7, card 'O FÓSSIL ESCAPOU' (offset 3.2): o card tem de sair antes de a fala 7 terminar. Antecipe o offset ou encurte a duração para que ele termine pelo menos 0,2 s antes de a fala 8 começar. Se o compilador não permitir limitar a duração, tire o card 'CHUTA AÍ!' da fala 8 ou passe o offset dele para depois do fim do card anterior. Regra geral para o storyboard: dois cards nunca ficam na tela ao mesmo tempo na mesma posição.",
+  "2. Fala do Mago aos ~26 s, card 'LEMBRA DESSE ANO?': o ano ainda não está na tela (a legenda diz 'OSSO ESTAVA EM' e '2018' só aparece aos ~29 s). Sem som, a pergunta fica sem referência. Troque por 'LEMBRA DE 2018?' no mesmo tamanho 84. É curto e se entende sozinho. Pedido barato; faça junto com o item 1.",
+  "3. Conferência no próximo render: extraia quadros em 31, 32 e 33 s para atestar que não há sobreposição. Extraia também um quadro em ~21–22 s para confirmar que o contador termina e fica parado em '115 MI ANOS', igual à legenda '115 MILHÕES'. Aos 20 s ele mostra '112 MI ANOS', o que bate com a contagem em andamento. Mas nenhum quadro mostra o valor final, e um contador que para em número diferente da fala seria erro de fato na tela."
  ],
  "observacoes_nao_bloqueantes": [
-  "Legenda da fala 3: o parêntese de '(PNAS, NOV/2026)' nessa fonte parece um 'C' ('CPNAS'). Se o orquestrador puder, troque por 'PNAS · NOV/2026'. O campo é do roteiro, por isso não bloqueia.",
-  "Efeitos sonoros 18 dB abaixo da voz: estão a serviço da fala, mas o impacto em 'No Brasil!' (vol 0.09) provavelmente some no alto-falante do celular. Não muda o veredito.",
-  "O selo '#100' já foi apontado pelo orquestrador e não entra no motivo."
+  "44,5 s: a caneca azul fica por cima da ponta esquerda do card 'VOTA NOS COMENTÁRIOS' e esconde a borda. O texto continua legível. Se for trivial, desloque o card uns 30 px para a direita ou ponha os cards numa camada acima do cenário.",
+  "16 s: a legenda '(PNAS, NOV/2026)' agora se lê bem. O problema do 'CPNAS' não aparece neste quadro.",
+  "35 s: as brasas de 'NASCIDO DO FOGO' estão visíveis, mas discretas (poucos pontos). O payoff funciona pelo card, não pelo efeito.",
+  "26 s: o escurecer funciona, o quadro está visivelmente mais escuro. O CTA 'SIGA: TODO DIA UM CONVIDADO IMPOSSÍVEL' fica na faixa de baixo e não colide com a legenda.",
+  "Teto de nota: mesmo corrigido, este vídeo fica perto de 78–79 na minha rubrica, abaixo de 80. O limite está no conteúdo (ciência contestada, química na fala 3), não na edição. Registro isso para a decisão humana; não é motivo do veredito."
  ],
  "notas_rubrica": {
   "viralizacao": 19,
   "gancho": 16,
   "retencao": 16,
   "originalidade": 12,
-  "execucao": 5,
-  "compartilhamento": 7
+  "execucao": 7,
+  "compartilhamento": 8
  },
- "justificativa_notas": "Viralização 19: o tema 'sangue de dino no Brasil' com o Museu Nacional tem apelo nacional, mas é ciência contestada e a curiosidade é de nicho. Gancho 16: o hook falado e o texto fixo no topo prendem nos primeiros 2 s, embora o quadro de abertura seja um plano parado do Mago, sem imagem de sangue nem de osso. Retenção 16: alterna vozes em falas curtas, não tem trecho parado medido e a virada do incêndio aos ~60% do vídeo segura bem; a fala 3 (heme, hemácia mineralizada) é o ponto de abandono mais provável. Originalidade 12: o duplo sentido de 'nascido do fogo' com o incêndio de 2018 é achado próprio e não óbvio. Execução 5: a parte técnica está impecável, mas os cards, a principal camada para quem vê sem som, ficam ilegíveis no celular e três deles duplicam a legenda. Compartilhamento 7: a pergunta final 'é sangue ou não é?' convida a comentar e o fato do Museu Nacional é compartilhável, mas falta uma frase-resumo que alguém repetiria para um amigo.",
- "previsao": "Hipótese, sem métricas reais importadas. Corrigidos os cards, a hipótese é que o público brasileiro interessado em ciência e museus assista até a revelação do incêndio e do nome 'nascido do fogo', e que a pergunta final gere comentários de opinião ('é sangue'/'não é'). O risco é a explicação química da fala 3 fazer o espectador casual arrastar antes do clímax. Sem dado do canal, não há como estimar views nem retenção."
+ "justificativa_notas": "Viralização 19, gancho 16, retenção 16 e originalidade 12 ficam iguais à rodada 1: roteiro e áudio não mudaram. O hook aos 0,5 s é o mesmo plano do Mago apontando, com 'SANGUE DE DINO? / NO CEARÁ!'. Execução sobe de 5 para 7: os cards agora se leem no celular, ficam na base sem cobrir os rostos e trazem informação nova. Não sobe mais porque aos 32 s dois cards se sobrepõem e ficam ilegíveis bem na virada, e a caneca invade o card final. Se a sobreposição for corrigida, a nota vira 8. Compartilhamento sobe de 7 para 8: 'NADA DE CLONE' é uma frase-resumo que dá para repetir a alguém, e 'VOTA NOS COMENTÁRIOS' junto da pergunta 'não é?' torna explícito o convite para comentar. Total: 78.",
+ "previsao": "Hipótese, sem métricas reais importadas. Com os cards legíveis, quem assiste sem som agora acompanha a história até o incêndio. Se a sobreposição dos 32 s ficar, é bem aí que esse público perde o fio, porque é o ponto de maior tensão. A pergunta final com o card de voto deve gerar comentários de opinião ('é sangue' ou 'não é'). O risco de abandono continua na explicação química da fala 3. Sem dado do canal, não há como estimar views nem retenção."
 }
