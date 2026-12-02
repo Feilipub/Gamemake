@@ -336,7 +336,7 @@ CTA_T = DUR * 0.55
 def footer(img, t):
     d = ImageDraw.Draw(img, 'RGBA'); u = t - CTA_T
     if 0 <= u < 3.2:
-        s = back(u / 0.3) if u < 0.3 else 1.0; a = smooth((3.2 - u) / 0.3); f = F(BEBAS, int(64 * s)); tx = 'SIGA: TODO DIA UM CONVIDADO IMPOSSÍVEL'
+        s = back(u / 0.3) if u < 0.3 else 1.0; a = smooth((3.2 - u) / 0.3); f = F(BEBAS, max(10, int(64 * s))); tx = 'SIGA: TODO DIA UM CONVIDADO IMPOSSÍVEL'
         while f.getlength(tx) > W - 140: f = F(BEBAS, f.size - 2)
         w = f.getlength(tx); y = 1710; wob = 6 * math.sin(u * 8) * (u < 1.2)
         d.rounded_rectangle([W / 2 - w / 2 - 40, y + wob, W / 2 + w / 2 + 40, y + f.size + 30 + wob], radius=26, fill=(255, 40, 80, int(240 * a)))

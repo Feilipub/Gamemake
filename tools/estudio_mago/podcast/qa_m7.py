@@ -10,7 +10,7 @@ for m in sys.argv[1:]:
     E = importlib.import_module('corte3_' + m); ref = norm(' '.join(l[1] for l in E.L))
     mp4 = f'm7_{m}.mp4'; wav = f'/tmp/qa_{m}.wav'
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', mp4, '-ac', '1', '-ar', '16000', wav], check=True)
-    segs, _ = W.transcribe(wav, language='pt', beam_size=5); hyp = norm(' '.join(s.text for s in segs))
+    import soundfile as sf_; aud, _ = sf_.read(wav, dtype='float32'); segs, _ = W.transcribe(aud, language='pt', beam_size=5); hyp = norm(' '.join(s.text for s in segs))
     acc = difflib.SequenceMatcher(None, ref, hyp).ratio()
     lo = subprocess.run(['ffmpeg', '-hide_banner', '-i', mp4, '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
     I = re.findall(r'I:\s+(-?[\d.]+) LUFS', lo)[-1]; P = re.findall(r'Peak:\s+(-?[\d.]+) dBFS', lo)[-1]
