@@ -86,7 +86,8 @@ class Fabrica(Tmp):
         N.gravar(N.dados('relatorios', 'P3-001_revisao_final.json'), dict(veredito='revisar', rodada=1, motivo='parado', voltar_para='storyboard'))
         F.conferir_agentes(j); self.assertEqual(j['etapa'], 'storyboard')
         F.conferir_agentes(j); self.assertEqual(j['etapa'], 'storyboard')
-        N.gravar(N.dados('storyboards', 'P3-001.json'), dict(eventos=[dict(fala=0, efeito='zoom')])); F.conferir_agentes(j); self.assertEqual(j['etapa'], 'compilar')
+        N.gravar(N.dados('storyboards', 'P3-001.json'), dict(eventos=[dict(fala=0, efeito='zoom')])); F.conferir_agentes(j); self.assertEqual(j['etapa'], 'storyboard')   # AD only: waits for AU
+        N.gravar(N.dados('storyboards', 'P3-001.json'), dict(eventos=[dict(fala=0, efeito='zoom')], sons=[dict(fala=0, som='pop')])); F.conferir_agentes(j); self.assertEqual(j['etapa'], 'compilar')
     def test_revisao_final_aprovada_vai_para_humano_nunca_publica(self):
         j = self.job('revisao_final'); N.gravar(N.dados('relatorios', 'P3-001_revisao_final.json'), dict(veredito='aprovado', rodada=1))
         F.conferir_agentes(j); self.assertEqual(j['etapa'], 'aguardando_aprovacao'); self.assertEqual(j['estado'], 'aguardando_humano')

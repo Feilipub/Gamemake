@@ -4,7 +4,7 @@
  "ideia": "I1",
  "titulo": "Acharam sinais de sangue de dinossauro… no Brasil",
  "nota_consenso": 85.2,
- "etapa": "revisao_roteiro",
+ "etapa": "storyboard",
  "estado": "aguardando_agente",
  "tentativas": {},
  "revisoes": {
@@ -51,10 +51,17 @@
    "etapa": "roteiro",
    "para": "revisao_roteiro",
    "motivo": "roteiro válido"
+  },
+  {
+   "quando": "2026-12-02T13:20:33",
+   "tipo": "transicao",
+   "etapa": "revisao_roteiro",
+   "para": "storyboard",
+   "motivo": "Quality Analyst aprovou"
   }
  ],
  "criado": "2026-12-02T13:13:36",
- "atualizado": "2026-12-02T13:19:52",
+ "atualizado": "2026-12-02T13:20:33",
  "retencao_estimada": {
   "duracao_estimada_s": 45.9,
   "hook_s": 2.5,

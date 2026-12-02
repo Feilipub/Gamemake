@@ -1,47 +1,42 @@
 {
- "veredito": "revisar",
- "rodada": 1,
- "motivo": "A estrutura está certa e atende às condições da ideia: o gancho usa o diagnóstico pelo cheiro, o conflito com os cupins aparece cedo e a ordem é cheiro, remédio e números. Três defeitos concretos, de correção barata, impedem a aprovação. (1) O hook leva 3,1 s e a palavra que prende ('cheiro') chega depois dos 2 s, porque 'diagnostica' gasta 5 sílabas. (2) No clímax, 'Só vinte e dois por cento.' (fala 12) e a legenda 'COM AS COLEGAS: 22%' não dizem se 22% morreram ou sobreviveram. Quem lê só a legenda pode entender o contrário. (3) O número é dito como regra geral, sem 'no teste', que era uma das minhas condições. A revelação dos 22% também cai por volta de 80% do texto, no limite da regra.",
+ "veredito": "aprovado",
+ "rodada": 2,
+ "motivo": "As três trocas obrigatórias e a opcional da rodada 1 estão no roteiro, com o texto que pedi. Medidas da fábrica: ~44,2 s, hook ~2,0 s, nenhum alerta, validação limpa. O clímax ganhou folga e o número final tem uma leitura só. Aprovo com uma condição que já estava registrada e não é defeito do roteiro: antes de renderizar, confirmar 90% e 22% e o rótulo dos grupos numa fonte legível da lista (Würzburg ou Smithsonian).",
  "itens": [
   {
    "criterio": "hook 0–2s",
-   "ok": false,
-   "nota": "Fala 0, 'Minha prima diagnostica infecção pelo cheiro.', tem 45 caracteres, cerca de 3,1 s (alerta hook_longo). Nos primeiros 2 s o espectador ouve só 'Minha prima diagnostica in...', e o que surpreende fica fora da janela. O gancho_tela ('ELA SENTE A INFECÇÃO / SÓ PELO CHEIRO') ajuda, mas não substitui a fala. TROCAR para 'Minha prima fareja infecção.' (28 caracteres, cerca de 1,9 s). Manter o gancho_tela e o título como estão."
+   "ok": true,
+   "nota": "A fala 0 virou 'Minha prima fareja infecção.' (28 caracteres) e foi medida em ~2,0 s, contra 3,1 s antes. O gancho_tela e o título continuam como estavam, como pedi."
   },
   {
    "criterio": "clareza",
-   "ok": false,
-   "nota": "Fala 12, 'Só vinte e dois por cento.', depende da fala 10 para ter sentido, e a legenda 'COM AS COLEGAS: 22%' fica ambígua (morrem ou sobrevivem?). É o número do clímax, então não pode ter duas leituras. TROCAR o texto para 'Só vinte e dois por cento morreram.' e a legenda para 'COM AS COLEGAS: 22% morreram'. Na fala 10, deixar a legenda como 'SOZINHAS: 90% morreram em 36 h', que já está clara."
+   "ok": true,
+   "nota": "A fala 12 agora diz 'Só vinte e dois por cento morreram.' e a legenda diz 'COM AS COLEGAS: 22% morreram'. A legenda da fala 10, 'SOZINHAS: 90% morreram em 36 h', ficou como estava. O número do clímax tem uma leitura só, e as duas legendas usam o mesmo verbo."
   },
   {
    "criterio": "fatos",
    "ok": true,
-   "nota": "Conferi com o que sei do artigo (Frank et al., Nature Communications, dez 2023, Megaponera analis). Batem: a infecção muda o perfil de hidrocarbonetos da cutícula (o 'cheiro da casca'); o tratamento vem da glândula metapleural; a secreção tem 112 componentes; cerca de 90% das infectadas isoladas morreram em 36 h, contra 22% das que ficaram com as colegas e receberam tratamento. O rótulo dos grupos está correto. O ferimento por cupim soldado, com perda de pata, tem fonte própria (Frank et al. 2017, PubMed 28439543). Ressalvas: (a) o texto completo não foi lido, os números vêm de resumos. Antes de renderizar, o orquestrador deve confirmar os dois números e o rótulo dos grupos em uma fonte legível da lista (notícia de Würzburg ou Smithsonian). Se não conseguir, o clímax fica sem verificação. (b) TROCAR a fala 10 para 'No teste, sozinhas, noventa por cento morreram em trinta e seis horas.' Isso inclui o 'no teste' exigido na condição e fica mais curto que a versão atual (69 contra 75 caracteres). Não há exagero nem sugestão de uso humano. A descrição já avisa que não é tratamento para gente."
+   "nota": "A fala 10 virou 'No teste, sozinhas, noventa por cento morreram em trinta e seis horas.' Isso atende à condição do 'no teste', e a descrição também fala 'No experimento'. Os dados batem com Frank et al., Nature Communications, dez/2023: cerca de 90% das isoladas morreram em 36 h, contra 22% das tratadas pelas colegas. Também batem a glândula, as 112 substâncias e o cheiro da cutícula. A condição de verificação continua em aberto: o pedido não diz se o orquestrador já conferiu os números numa fonte legível. Se não conferiu, tem de fazer isso antes do render."
   },
   {
    "criterio": "conflito com cupins",
    "ok": true,
-   "nota": "As falas 3 e 4 dão a origem da ferida ('cupim soldado, de mandíbula afiada! Arranca pata'), como o SM tinha pedido, com a emoção angry e o gesto slap. A ponte para a fala 5 ('E se a ferida infeccionar?') funciona, porque a pata arrancada já sugere a ferida. Opcional: enxugar a fala 4 para 'Cupim soldado tem mandíbula afiada. Arranca pata na briga!' (58 contra 70 caracteres) para adiantar o clímax."
-  },
-  {
-   "criterio": "ritmo",
-   "ok": true,
-   "nota": "O vídeo tem cerca de 47,9 s, dentro do alvo de 35–50 s. As vozes alternam em perguntas curtas do Mago, e nenhuma fala passa de cerca de 13 palavras. Não há 3 falas seguidas da mesma voz (as falas 12 e 13 são duas do convidado, aceitável porque a 13 é a piada). As falas 2, 4, 6, 8 e 10 da FÁTIMA têm 60–75 caracteres (4–5 s cada). Isso passa, mas o storyboard precisa de um evento dentro de cada uma delas."
+   "nota": "Também foi aplicada a troca opcional: a fala 4 virou 'Cupim soldado tem mandíbula afiada. Arranca pata na briga!' A ponte para 'E se a ferida infeccionar?' continua funcionando."
   },
   {
    "criterio": "clímax antes de 80%",
    "ok": true,
-   "nota": "O bloco climax começa por volta de 61% do texto (fala 9) e os 90% saem perto de 65–75%. A revelação dos 22% termina por volta de 80–83% do texto, contando os caracteres, que é o limite. Com as trocas das falas 0 e 10 (e a opcional da fala 4), o vídeo perde cerca de 20–30 caracteres antes do clímax e a revelação entra com folga. Mantenha a pausa de 0,5 s na fala 11."
-  },
-  {
-   "criterio": "final",
-   "ok": true,
-   "nota": "A fala 13 ('E vocês humanos ainda brigam pra tomar remédio...') é a piada de comparação com gente, com risada, e funciona como recompensa. A fala 14 ('Comenta aí: quem é a enfermeira do seu grupo de amigos?') é um gatilho de comentário e de marcar amigo fácil de responder. Atende à condição."
+   "nota": "Os cortes nas falas 0, 4 e 10 tiraram ~30 caracteres antes do clímax. A revelação dos 22% agora fecha abaixo de 80% do texto. A pausa de 0,5 s na fala 11 continua lá."
   },
   {
    "criterio": "metadados",
    "ok": true,
-   "nota": "As fontes estão completas, e a descrição cita o artigo com data e traz o aviso de que não é tratamento para gente. O campo 'proximo' é um convite genérico ('COMENTA QUEM VOCÊ QUER AQUI!'), não um convidado. Passou na validação, mas o protocolo pede o próximo convidado. Se já houver um definido para P3-003, prefira usá-lo."
+   "nota": "O campo 'proximo' agora traz um convidado definido (FLÁVIO FLAMINGO), não mais o convite genérico. As fontes, a data do artigo e o aviso 'não é tratamento para gente' continuam na descrição."
+  },
+  {
+   "criterio": "regressão",
+   "ok": true,
+   "nota": "Nada novo quebrou. A alternância de vozes se manteve: a única dupla seguida é 12–13 do convidado, já aceita. A passagem de 'minha prima' (fala 0) para 'minhas primas Matabele' (fala 2) é coerente, porque fala da espécie e não de uma formiga só. O final 'Comenta aí: quem é a enfermeira do seu grupo de amigos?' não mudou e bate com a descrição."
   }
  ]
 }

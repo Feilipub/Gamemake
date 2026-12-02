@@ -126,7 +126,11 @@ def conferir_agentes(j):
                 else: j['estado'] = 'falhou'; j['erro'] = f'roteiro reprovado {max_rev}× pelo Quality Analyst: {rv.get("motivo", "")}'; evento(j, 'reprovado_no_limite')
             else: _devolver(j, 'roteiro' if nome == 'revisao_roteiro' else rv.get('voltar_para', 'storyboard'), 'Quality Analyst pediu revisão: ' + str(rv.get('motivo', '')))
     elif j['etapa'] == 'storyboard':
-        if N.ler(N.dados('storyboards', f'{jid}.json')) and _nova_versao(j, 'storyboard'): avancar_para(j, 'compilar', 'storyboard entregue')
+        S = N.ler(N.dados('storyboards', f'{jid}.json'))
+        if not S: return
+        falta = [k for k, ag in (('eventos', 'Animation Director'), ('sons', 'Audio Master')) if not S.get(k)]
+        if falta: j['pendencia'] = [f'storyboard sem "{k}"' for k in falta]; return                 # both halves (AD + AU) must be delivered
+        if _nova_versao(j, 'storyboard'): avancar_para(j, 'compilar', 'storyboard entregue (visual + som)')
 
 def rodar(max_jobs=99):
     N.garantir_pastas(); lock = open(N.dados('fila', '.lock'), 'w')
