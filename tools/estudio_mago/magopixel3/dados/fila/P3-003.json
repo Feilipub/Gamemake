@@ -4,8 +4,8 @@
  "ideia": "I2",
  "titulo": "Esse rosa é maquiagem (e eu dou ele pro meu filho)",
  "nota_consenso": 85,
- "etapa": "render",
- "estado": "executando",
+ "etapa": "revisao_final",
+ "estado": "aguardando_agente",
  "tentativas": {},
  "revisoes": {
   "revisao_roteiro": 1,
@@ -179,10 +179,41 @@
    "quando": "2026-12-02T14:29:08",
    "tipo": "inicio",
    "etapa": "render"
+  },
+  {
+   "quando": "2026-12-02T14:34:06",
+   "tipo": "ok",
+   "etapa": "render",
+   "segundos": 298.4
+  },
+  {
+   "quando": "2026-12-02T14:34:06",
+   "tipo": "transicao",
+   "etapa": "render",
+   "para": "qa",
+   "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T14:34:06",
+   "tipo": "inicio",
+   "etapa": "qa"
+  },
+  {
+   "quando": "2026-12-02T14:34:34",
+   "tipo": "ok",
+   "etapa": "qa",
+   "segundos": 27.8
+  },
+  {
+   "quando": "2026-12-02T14:34:34",
+   "tipo": "transicao",
+   "etapa": "qa",
+   "para": "revisao_final",
+   "motivo": ""
   }
  ],
  "criado": "2026-12-02T13:17:04",
- "atualizado": "2026-12-02T14:29:08",
+ "atualizado": "2026-12-02T14:34:34",
  "retencao_estimada": {
   "duracao_estimada_s": 48.6,
   "hook_s": 1.6,
