@@ -1,0 +1,29 @@
+{
+ "agente": "analista",
+ "rodada": 2,
+ "avaliacoes": [
+  {
+   "ideia": "I2",
+   "notas": {"viralizacao": 20, "gancho": 17, "retencao": 17, "originalidade": 13, "execucao": 7, "compartilhamento": 9},
+   "voto": "aprovo",
+   "justificativa": "A condição factual da rodada 1 foi cumprida: saíram o 'quase sem músculo' e a promessa 'por que dorme numa perna'. A nova estrutura (comida, maquiagem uropigial, desbote, leite de papo) é um fio só, com perda real no clímax, e o gancho de 9 palavras cria pergunta ('maquiagem?'). Os fatos centrais são da literatura (Amat et al. 2011 é o paper 'flamingos use uropygial secretions as make-up', e a palidez dos pais é relatada por zoológicos), mas ninguém leu o texto completo, e três frases da nova versão exageram. Aprovo com condições que vou cobrar na revisão do roteiro. Se não forem cumpridas, o roteiro é reprovado.",
+   "pontos_fracos": [
+    "Exagero no final: 'se você vir um flamingo desbotado, não é doença. É pai.' é falso como regra. Flamingo pálido pode ser jovem, estar em muda, ter dieta pobre em carotenoides (caso clássico de cativeiro) ou estar doente. É generalização factual errada na frase que deve ser a mais citada.",
+    "'Quase brancos' e a pausa 'quando eu viro pai, eu fico branco': as fontes citadas (SeaWorld, San Diego Zoo, Smithsonian, só por resumo de busca) falam em pais pálidos ou desbotados, não brancos. 'Branco' é mais forte do que o que foi conferido.",
+    "'Eu dou meu rosa pro meu filho' pode fazer o espectador entender que o filhote fica rosa. Não fica: ele continua cinza por anos. A metáfora precisa deixar isso claro, senão contradiz o próprio fato base ('nasce cinza').",
+    "'O sol apaga a cor' resume Amat 2011 e Chiale 2021 sem que o texto completo tenha sido lido. O mecanismo (degradação dos carotenoides pela luz e pela exposição) e a força do efeito não foram conferidos. O roteiro deve dizer 'desbota com o tempo e com o sol', sem prazo e sem 'some'.",
+    "Fontes conferidas só por resumo de busca. O WebFetch falhou justamente nas páginas de zoológico que sustentam o clímax (pais que perdem cor). Hoje o clímax depende de fonte secundária não lida, e por isso a execução leva 7.",
+    "A cantaxantina na secreção é detalhe técnico que o roteiro não precisa: dizer o nome do pigmento sem ter lido o paper só aumenta o risco sem ganhar retenção.",
+    "Sem timing de notícia: 'mês de família' e 'verão' são contexto, não 'por que agora'. Desempenho é hipótese, como os autores assumem."
+   ],
+   "sugestoes": [
+    "Trocar o final por 'Se você vir um flamingo desbotado, pode ser pai cansado.' ou 'Nem todo flamingo desbotado tá doente. Às vezes é pai.'. Mantém a graça sem afirmar regra falsa.",
+    "Usar 'pálido' ou 'desbotado' no lugar de 'branco' em todas as falas, cards e legendas.",
+    "Na fala do clímax, deixar claro que o filhote recebe o pigmento mas continua cinza ('ele continua cinzinha, mas o rosa da família tá ali'), ou dizer só 'eu gasto o meu rosa alimentando ele'.",
+    "Antes do roteiro, alguém precisa abrir o texto completo de Amat 2011 (digital.csic.es) e de uma página de zoológico (SeaWorld, care-of-young) e citar nas fontes do roteiro o trecho exato de: aplicação da secreção, aumento no período de exibição, desbote sem reaplicação e palidez dos pais. Sem essa leitura, a revisão do roteiro reprova no critério 'fatos'.",
+    "Não citar o nome do pigmento nem de 'leite com sangue'. Dizer só 'um leite vermelhinho que eu faço no papo'.",
+    "Falar 'quando quero impressionar' no lugar de 'na época de acasalamento sempre': Amat descreve aumento de frequência, não exclusividade."
+   ]
+  }
+ ]
+}

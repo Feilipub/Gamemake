@@ -1,0 +1,38 @@
+{
+ "id": "P3-001",
+ "ideia": "I1",
+ "formato": "podcast",
+ "convidado": "rex",
+ "titulo": "Acharam sinais de sangue de dinossauro… no Brasil",
+ "gancho_tela": ["SANGUE DE DINO?", "NO CEARÁ!"],
+ "proximo": "FÁTIMA",
+ "trilha": "magma",
+ "falas": [
+  {"quem": "M", "texto": "Sinal de sangue de dinossauro. No Brasil!", "legenda": "Sinal de sangue de dinossauro. No Brasil!", "emocao": "wide", "gesto": "point", "bloco": "hook"},
+  {"quem": "convidado", "texto": "Não é meu! Sou tiranossauro. É do primo distante, o Aratasaurus, do Ceará.", "legenda": "Não é meu! É do primo distante: Aratasaurus (Ceará)", "emocao": "happy", "gesto": "chest", "bloco": "desenvolvimento"},
+  {"quem": "M", "texto": "Sangue líquido?", "emocao": "curious", "gesto": "think", "bloco": "desenvolvimento"},
+  {"quem": "convidado", "texto": "Não. Sinal químico de heme, molécula do sangue, em bolinhas tipo hemácia que viraram mineral.", "legenda": "Sinais químicos de HEME em estruturas tipo hemácia mineralizadas (PNAS, nov/2026)", "emocao": "serious", "gesto": "count", "bloco": "progressao"},
+  {"quem": "M", "texto": "Pedra de quantos anos?", "emocao": "curious", "gesto": "hand", "bloco": "progressao"},
+  {"quem": "convidado", "texto": "Cento e quinze milhões. E outros paleontólogos contestam: pode não ser sangue.", "legenda": "115 milhões de anos · Mary Schweitzer e outros contestam", "emocao": "serious", "gesto": "shrug", "bloco": "progressao"},
+  {"quem": "M", "texto": "E onde esse osso tava em dois mil e dezoito?", "legenda": "E onde esse osso estava em 2018?", "emocao": "mystic", "gesto": "think", "bloco": "climax", "pausa": 0.3},
+  {"quem": "convidado", "texto": "Tava no Museu Nacional quando pegou fogo. Num anexo que o fogo poupou.", "legenda": "Museu Nacional, incêndio de 2018: o fóssil estava num anexo poupado", "emocao": "sad", "gesto": "hand", "bloco": "climax"},
+  {"quem": "M", "texto": "E Aratasaurus quer dizer...?", "emocao": "curious", "gesto": "point", "bloco": "climax"},
+  {"quem": "convidado", "texto": "Arata é nascido do fogo, em tupi. Meu primo é mais dramático que eu.", "legenda": "ARA + ATA (tupi) = nascido do fogo", "emocao": "happy", "gesto": "facepalm", "bloco": "climax", "risada": "both"},
+  {"quem": "M", "texto": "Dá pra clonar?", "emocao": "happy", "gesto": "cast", "bloco": "recompensa"},
+  {"quem": "convidado", "texto": "Não! É rastro de molécula, não dino de bolso. Você iria ao museu ver esse osso?", "legenda": "Rastro de molécula, não dino de bolso. Você iria ao museu ver esse osso?", "emocao": "wide", "gesto": "slap", "bloco": "recompensa"}
+ ],
+ "fotos": {},
+ "fontes": [
+  "https://www.sciencenews.org/article/evidence-dinosaur-blood-fossilize",
+  "https://www.ctvnews.ca/sci-tech/article/scientists-say-theyve-found-the-strongest-evidence-yet-of-red-blood-cells-in-a-dinosaur-bone/",
+  "https://www.sci.news/paleontology/cretaceous-dinosaur-red-blood-cells-15169.html",
+  "https://connectsci.au/news/news-parent/10348/Red-blood-cells-preserved-in-115-million-year-old",
+  "https://www.livescience.com/animals/dinosaurs/traces-of-ancient-blood-found-in-115-million-year-old-dinosaur-fossil-new-study-claims",
+  "https://olhardigital.com.br/noticia/dinossauro-carnivoro-nascido-do-fogo-e-descoberto-no-ceara/103381",
+  "https://agenciabrasil.ebc.com.br/geral/noticia/2020-07/pesquisadores-apresentam-fossil-de-dinossauro-encontrado-no-ceara",
+  "https://canaltech.com.br/ciencia/dinossauro-encontrado-no-ceara-recebe-nome-em-homenagem-ao-museu-nacional-167994/",
+  "https://en.wikipedia.org/wiki/Aratasaurus"
+ ],
+ "titulo_publicacao": "Acharam sinais de sangue de dinossauro no Brasil?! #shorts",
+ "descricao": "O REX (um tiranossauro) conta do primo distante Aratasaurus museunacionali, terópode de cerca de 115 milhões de anos achado em Santana do Cariri (CE). Um estudo publicado na PNAS em novembro de 2026 relata sinais químicos de heme dentro de estruturas mineralizadas com formato de hemácia, num osso da perna. Não é sangue líquido, e outros paleontólogos (como Mary Schweitzer) contestam a interpretação. O fóssil estava num anexo do Museu Nacional que o incêndio de 2018 não atingiu; o nome, do tupi, quer dizer 'nascido do fogo'. Fontes: Science News, PNAS (via CTV/Sci.News), Agência Brasil, Olhar Digital. Comenta: você iria ao museu só pra ver esse osso? #dinossauro #ciencia #MuseuNacional #Ceara"
+}

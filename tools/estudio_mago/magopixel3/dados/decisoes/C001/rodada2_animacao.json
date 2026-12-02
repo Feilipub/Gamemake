@@ -1,0 +1,24 @@
+{
+ "agente": "animacao",
+ "rodada": 2,
+ "avaliacoes": [
+  {
+   "ideia": "I2",
+   "notas": {"viralizacao": 20, "gancho": 18, "retencao": 18, "originalidade": 12, "execucao": 9, "compartilhamento": 9},
+   "voto": "aprovo",
+   "justificativa": "Minhas três críticas da rodada 1 foram respondidas. (1) Sprite rosa fixo: agora ele é coerente com a história, porque o FLÁVIO está rosa por estar 'maquiado'. O 'nasci cinza' saiu do gancho e o desbotar é contado, não mostrado. Nada no vídeo exige um sprite que não existe. (2) Meio parado entre 50% e 80%: a estrutura em quatro degraus (comida, maquiagem, sol apaga, leite para o filhote) dá uma virada visual a cada 5-8 s, e o clímax cai entre 60% e 75%. (3) Paleta única: agora há variação real, com rosa na maquiagem (particulas rosa + brilho [255,110,200]), amarelo no sol (flash [255,230,120] + tinta quente curta), vermelho no leite de papo (brilho [220,40,60] com dy negativo, na altura do papo) e branco no 'fico quase branco' (tinta [240,240,240] com intensidade ~0.5 por 1,2 s, que lava o quadro inteiro e lê como desbotamento sem mexer no sprite). Hook: zoom 0.12 + card 'MAQUIAGEM?' no topo em 0 s. A frase tem 10 palavras e o visual segura sozinho os 2 s.",
+   "pontos_fracos": [
+    "O filhote, a glândula perto da cauda e o leite de papo não têm sprite nem efeito próprio. Os três momentos mais concretos ficam na fala e em cards. O brilho vermelho no papo é aproximação: _guest_cam aponta um ponto fixo, e o dy precisa ser testado no quadro para não cair no rosto nem no vazio.",
+    "Não há número para contador: o ritmo do meio depende de cards e efeitos de cor. Se houver mais de 2 cards seguidos, vira slide; precisa alternar card com brilho/particulas/zoom.",
+    "A tinta branca no clímax é forte e cobre o quadro inteiro. Junto com holofote e brilho, empilharia 3 efeitos. Precisa escalonar: holofote na pausa, depois tinta branca, e o brilho vermelho antes, não junto.",
+    "O 'desbotar' pela tinta branca é metáfora de quadro. O sprite continua rosa por baixo, então o efeito não pode durar a ponto de o espectador ver que o FLÁVIO não mudou."
+   ],
+   "sugestoes": [
+    "Maquiagem: brilho rosa [255,110,200] raio 160 + particulas com cores [[255,110,200],[255,170,220],[255,255,255]], e card 'MAQUIAGEM' na base 0,4 s depois (não junto com as particulas).",
+    "'O sol apaga': flash [255,230,120] seguido de tinta [255,240,200] com intensidade 0.3 por 0.8 s, e card 'TEM QUE RETOCAR' no topo.",
+    "Clímax: holofote (intensidade 0.85, raio 220) durante a pausa de 0,5 s do AU. Na fala 'fico quase branco', tinta [240,240,240] com intensidade 0.5 e duração 1.2 s, com card 'PAI DESBOTADO' no topo. O brilho vermelho do leite fica na fala anterior.",
+    "Final: card 'MARCA QUEM' na base + particulas multicoloridas (semente diferente das da maquiagem) na pergunta, para fechar com cor depois do branco do clímax."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "agente": "estrategista",
+ "rodada": 2,
+ "avaliacoes": [
+  {
+   "ideia": "I2",
+   "notas": {"viralizacao": 19, "gancho": 17, "retencao": 17, "originalidade": 12, "execucao": 8, "compartilhamento": 9},
+   "voto": "aprovo",
+   "justificativa": "Sou coautor, então minha nota não entra na média. Corrigi o que eu mesmo critiquei na rodada 1. O fato batido ('rosa por causa da comida') agora é usado de propósito: o espectador acha que já sabe e leva a virada 'é maquiagem' na segunda fala. A perna saiu, e o vídeo segue um fio só (comida, maquiagem, sol que apaga, entrega ao filhote), com perda real no clímax: o pai fica quase branco. 'Flamingo desbotado não é doença, é pai' é frase citável, e 'quem perdeu a cor pra cuidar de você?' convida a marcar mãe ou avó em dezembro. Fiquei em 82, não mais. Não há notícia quente: o ângulo de família no fim de ano é contexto, não um 'por que agora' confirmado. E nenhum dos fatos novos foi lido em texto completo.",
+   "pontos_fracos": [
+    "Timing continua sendo hipótese: nenhuma fonte datada mostra o tema em alta em dezembro de 2026. O teto de viralização é de tema perene.",
+    "Execução depende de verificação ainda não feita. Três afirmações (maquiagem uropigial em Amat 2011, desbotamento pelo sol em Chiale 2021 e 'os dois pais ficam quase brancos') foram vistas só em resumos de busca. Se uma cair, o clímax cai junto.",
+    "'Leite de papo do flamingo' já circula como curiosidade em inglês. A originalidade é maior em pt-BR, mas não medi isso, porque o YouTube estava bloqueado.",
+    "O gancho 'É maquiagem. E sou eu que passo.' depende de o espectador reconhecer o flamingo em menos de 1 s. Sem 'flamingo' falado ou na tela, parte do público não entende de quem é o rosa.",
+    "Nenhuma trilha da biblioteca combina com o tom leve e colorido. É risco de execução, não de ideia."
+   ],
+   "sugestoes": [
+    "Condição do meu 'aprovo': antes do roteiro, ler em texto completo Amat 2011 (registro CSIC), Chiale 2021 (PubMed 34707816) e pelo menos uma página de zoológico (SeaWorld ou San Diego Zoo) sobre os pais desbotando. Se 'os dois pais ficam quase brancos' não se sustentar, trocar por 'ficam bem mais pálidos'.",
+    "Pôr um card 'FLAMINGO' (ou a palavra falada pelo Mago) dentro dos primeiros 2 s, para o gancho ter dono.",
+    "Manter o 'mas isso todo mundo sabe' em no máximo uma fala: é a armadilha, não pode virar explicação.",
+    "Na descrição e no título de publicação, usar a frase 'flamingo desbotado é pai', a mais compartilhável, e não 'glândula uropigial'.",
+    "Publicar perto do meio de dezembro, quando o tema de família está mais presente. É hipótese de calendário, sem dado."
+   ]
+  }
+ ]
+}

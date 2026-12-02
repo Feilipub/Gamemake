@@ -4,7 +4,7 @@
  "ideia": "I1",
  "titulo": "Acharam sinais de sangue de dinossauro… no Brasil",
  "nota_consenso": 85.2,
- "etapa": "roteiro",
+ "etapa": "revisao_roteiro",
  "estado": "aguardando_agente",
  "tentativas": {},
  "revisoes": {},
@@ -14,8 +14,113 @@
    "tipo": "criado",
    "etapa": "roteiro",
    "ideia": "I1"
+  },
+  {
+   "quando": "2026-12-02T13:16:30",
+   "tipo": "transicao",
+   "etapa": "roteiro",
+   "para": "revisao_roteiro",
+   "motivo": "roteiro válido"
   }
  ],
  "criado": "2026-12-02T13:13:36",
- "atualizado": "2026-12-02T13:13:36"
+ "atualizado": "2026-12-02T13:16:30",
+ "retencao_estimada": {
+  "duracao_estimada_s": 47.0,
+  "hook_s": 2.9,
+  "falas": 12,
+  "achados": [
+   {
+    "tipo": "hook_longo",
+    "em": 0,
+    "detalhe": "o hook leva ~2.9 s para ser dito"
+   }
+  ],
+  "linha_do_tempo": [
+   {
+    "i": 0,
+    "a": 0.05,
+    "b": 2.88,
+    "quem": "M",
+    "bloco": "hook"
+   },
+   {
+    "i": 1,
+    "a": 3.13,
+    "b": 8.23,
+    "quem": "convidado",
+    "bloco": "desenvolvimento"
+   },
+   {
+    "i": 2,
+    "a": 8.48,
+    "b": 9.52,
+    "quem": "M",
+    "bloco": "desenvolvimento"
+   },
+   {
+    "i": 3,
+    "a": 9.77,
+    "b": 16.18,
+    "quem": "convidado",
+    "bloco": "progressao"
+   },
+   {
+    "i": 4,
+    "a": 16.43,
+    "b": 17.95,
+    "quem": "M",
+    "bloco": "progressao"
+   },
+   {
+    "i": 5,
+    "a": 18.2,
+    "b": 23.58,
+    "quem": "convidado",
+    "bloco": "progressao"
+   },
+   {
+    "i": 6,
+    "a": 23.83,
+    "b": 26.86,
+    "quem": "M",
+    "bloco": "climax"
+   },
+   {
+    "i": 7,
+    "a": 27.41,
+    "b": 32.24,
+    "quem": "convidado",
+    "bloco": "climax"
+   },
+   {
+    "i": 8,
+    "a": 32.49,
+    "b": 34.42,
+    "quem": "M",
+    "bloco": "climax"
+   },
+   {
+    "i": 9,
+    "a": 34.67,
+    "b": 39.36,
+    "quem": "convidado",
+    "bloco": "climax"
+   },
+   {
+    "i": 10,
+    "a": 40.06,
+    "b": 41.02,
+    "quem": "M",
+    "bloco": "recompensa"
+   },
+   {
+    "i": 11,
+    "a": 41.27,
+    "b": 46.72,
+    "quem": "convidado",
+    "bloco": "recompensa"
+   }
+  ]
+ }
 }
