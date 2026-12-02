@@ -4,11 +4,12 @@
  "ideia": "I2",
  "titulo": "Esse rosa é maquiagem (e eu dou ele pro meu filho)",
  "nota_consenso": 85,
- "etapa": "revisao_final",
+ "etapa": "storyboard",
  "estado": "aguardando_agente",
  "tentativas": {},
  "revisoes": {
-  "revisao_roteiro": 1
+  "revisao_roteiro": 1,
+  "revisao_final": 1
  },
  "historico": [
   {
@@ -123,10 +124,17 @@
    "etapa": "qa",
    "para": "revisao_final",
    "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T14:24:11",
+   "tipo": "transicao",
+   "etapa": "revisao_final",
+   "para": "storyboard",
+   "motivo": "Quality Analyst pediu revisão: A parte técnica passou: 50,0 s, -14,1 LUFS, 0 trechos parados e 98,3% da fala reconhecida. Os cards seguem as regras do P3-002: tamanho 84 na base, legíveis em 540 px, sem cobrir o rosto do FLÁVIO (no máximo cobrem pés e pernas, em 13,9 s e 36,1 s) e sem repetir a legenda. O tom está certo: nenhum card dá bronca no público e 'LADRÃO DE ROSA' acusa o filhote de brincadeira. Os primeiros 2 s funcionam. No quadro 0 já estão o flamingo de óculos, o gancho 'O ROSA DO FLAMINGO / É MAQUIAGEM' e a fala 'Esse rosa?'. A pergunta abre antes de 1 s. Há um defeito que bloqueia, e ele cai na virada do vídeo. (1) No quadro de 27,2 s, o FLÁVIO diz 'Meu filho.' (legenda 'MEU FILHO.', etiqueta 'FLÁVIO FLAMINGO'), mas a imagem mostra o MAGO em zoom pixelado. O card 'LADRÃO DE ROSA' fica sobre a barba e a boca dele, e não se vê o FLÁVIO iluminado. A frase que vira o vídeo aparece no rosto errado, e o card fica no lugar errado. A causa mais provável é o holofote: ele está ancorado no 'fim' da fala 7, que é do MAGO, dura 2,2 s e não tem parâmetro de posição. Por isso pode estar segurando ou iluminando o plano do MAGO durante a fala 8. Isso é hipótese: tenho só 1 quadro desse trecho. (2) Também não foi possível conferir o clímax visual. Nenhum quadro da folha cai entre 'fala 12 + 2,3 s' e '+ 3,5 s', que é o trecho do véu branco 'tinta' 0,5 com o card 'O PREÇO DE CRIAR' em texto branco. Há risco de texto branco sobre um quadro embranquecido. A clareza do clímax está aceitável no texto: a fala diz 'Pai e mãe terminam pálidos', a legenda diz 'Pais: pálidos no fim da temporada' e o card cinza 'NADA DE ROSA' marca o filhote. Na imagem, porém, o desbote depende só desses 1,2 s, porque o sprite continua rosa. Um defeito pequeno, de roteiro e barato: a legenda da fala 14 usa parênteses, e o quebrador deixa um 'DOENÇA)' solto (quadro de 45,0 s). Os fatos batem com as fontes do roteiro: glândula uropigial (Amat et al. 2011), desbote pelo sol sem retoque (Chiale et al. 2021), leite de papo dado pelos dois pais, pais pálidos, cor que volta e filhote cinza por 2 a 3 anos (San Diego Zoo; Smithsonian's National Zoo). A ressalva 'nem todo pálido é pai' está na legenda. O selo #100 já é conhecido e não entra aqui."
   }
  ],
  "criado": "2026-12-02T13:17:04",
- "atualizado": "2026-12-02T14:14:49",
+ "atualizado": "2026-12-02T14:24:11",
  "retencao_estimada": {
   "duracao_estimada_s": 48.6,
   "hook_s": 1.6,
@@ -247,7 +255,9 @@
    }
   ]
  },
- "aguardando_nova_versao": {},
+ "aguardando_nova_versao": {
+  "storyboard": "70d22622bb50122f0ccf2ae129a29e0802703908"
+ },
  "modulo": "p3_p3_003",
  "avisos": [],
  "dublagem": [
@@ -257,5 +267,8 @@
  "qa_audio": [
   "QA áudio: voz -20.0 dB | música sob a fala -34.0 dB (voz 14.0 dB acima) | efeitos sob a fala -36.8 dB"
  ],
- "qa": "APROVADO"
+ "qa": "APROVADO",
+ "pendencia": [
+  "aguardando nova versão de storyboard pedida na revisão"
+ ]
 }

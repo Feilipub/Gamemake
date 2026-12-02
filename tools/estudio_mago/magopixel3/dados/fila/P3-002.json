@@ -4,8 +4,8 @@
  "ideia": "I4",
  "titulo": "Formigas que fazem curativo nas colegas",
  "nota_consenso": 80.2,
- "etapa": "qa",
- "estado": "executando",
+ "etapa": "revisao_final",
+ "estado": "aguardando_agente",
  "tentativas": {},
  "revisoes": {
   "revisao_roteiro": 1,
@@ -211,10 +211,23 @@
    "quando": "2026-12-02T14:23:48",
    "tipo": "inicio",
    "etapa": "qa"
+  },
+  {
+   "quando": "2026-12-02T14:24:11",
+   "tipo": "ok",
+   "etapa": "qa",
+   "segundos": 23.7
+  },
+  {
+   "quando": "2026-12-02T14:24:11",
+   "tipo": "transicao",
+   "etapa": "qa",
+   "para": "revisao_final",
+   "motivo": ""
   }
  ],
  "criado": "2026-12-02T13:13:36",
- "atualizado": "2026-12-02T14:23:48",
+ "atualizado": "2026-12-02T14:24:11",
  "retencao_estimada": {
   "duracao_estimada_s": 44.2,
   "hook_s": 2.0,
