@@ -63,6 +63,12 @@ def ler(p, default=None):
 def gravar(p, obj):
     os.makedirs(os.path.dirname(p), exist_ok=True)
     with open(p, 'w', encoding='utf-8') as f: json.dump(obj, f, ensure_ascii=False, indent=1)
+def txt(x):
+    """agentes às vezes escrevem listas ou objetos onde o formato pede texto: normaliza para leitura"""
+    if x is None: return ''
+    if isinstance(x, (list, tuple)): return ' / '.join(txt(i) for i in x)
+    if isinstance(x, dict): return '; '.join(f'{k}: {txt(v)}' for k, v in x.items())
+    return str(x)
 def dir_reuniao(rid): return os.path.join(REUNIOES, rid)
 
 # ================================================================ CONTEXTO
@@ -119,7 +125,7 @@ def propostas(R):
                 pid = rv.get('proposta')
                 if pid in out and out[pid]['autor'] == ag:
                     if rv.get('retirada'): out[pid]['retirada'] = True
-                    out[pid]['historico'].append(dict(rodada=rodada, mudancas=rv.get('mudancas', ''), resposta=rv.get('resposta_objecoes', '')))
+                    out[pid]['historico'].append(dict(rodada=rodada, mudancas=txt(rv.get('mudancas', '')), resposta=txt(rv.get('resposta_objecoes', ''))))
                     out[pid].update({k: v for k, v in (rv.get('nova_versao') or {}).items() if k not in ('id', 'autor')})
     return out
 def _check_notas(notas, onde, erros):
@@ -137,7 +143,7 @@ def validar(R):
     for pid, p in P.items():
         for campo in ('titulo', 'gancho_2s', 'roteiro_resumido', 'duracao_s'):
             if not p.get(campo): erros.append(f'proposta {pid}: falta "{campo}"')
-        if len(str(p.get('gancho_2s', '')).split()) > 16: avisos.append(f'proposta {pid}: gancho com mais de 16 palavras não cabe em 2 s de fala')
+        if len(str(txt(p.get('gancho_2s', ''))).split()) > 16: avisos.append(f'proposta {pid}: gancho com mais de 16 palavras não cabe em 2 s de fala')
         for ev in p.get('evidencias', []):
             if ev.get('tipo') not in ('fato', 'hipotese'): erros.append(f'proposta {pid}: evidência sem tipo fato/hipotese')
             if ev.get('tipo') == 'fato' and not ev.get('fonte'): avisos.append(f'proposta {pid}: "fato" sem fonte — tratado como hipótese')
@@ -163,9 +169,9 @@ def independencia(notas_por_agente):
                                                               alerta='notas quase idênticas em todas as ideias: possível concordância sem análise independente'))
     return flags
 def semelhanca_catalogo(p, cat):
-    txt = f"{p.get('titulo', '')} {p.get('gancho_2s', '')} {p.get('tema', '')}"; best = (0.0, None)
+    alvo = f"{txt(p.get('titulo', ''))} {txt(p.get('gancho_2s', ''))} {txt(p.get('tema', ''))}"; best = (0.0, None)
     for v in cat:
-        s = jaccard(txt, f"{v.get('titulo', '')} {v.get('tema', '')}")
+        s = jaccard(alvo, f"{v.get('titulo', '')} {v.get('tema', '')}")
         if s > best[0]: best = (s, v.get('titulo'))
     return best
 def justificativa_ok(av):
@@ -250,10 +256,10 @@ def relatorio(R, C=None):
     for ag, info in AGENTES.items():
         L.append(f"### {info['sigla']} — {info['nome']}")
         for por in R['r1_propostas'].get(ag, {}).values():
-            for p in por.get('propostas', []): L.append(f"- **Propôs {p['id']} — {p.get('titulo')}:** {p.get('por_que_viraliza', '')}")
+            for p in por.get('propostas', []): L.append(f"- **Propôs {p['id']} — {p.get('titulo')}:** {txt(p.get('por_que_viraliza', ''))}")
         for por in R['r2_avaliacoes'].get(ag, {}).values():
             for av in por.get('avaliacoes', []):
-                if av.get('objecoes'): L.append(f"- **Objeção a {av['proposta']}:** {' / '.join(av['objecoes'])}")
+                if av.get('objecoes'): L.append(f"- **Objeção a {av['proposta']}:** {txt(av['objecoes'])}")
         L.append('')
     L += ['## 3. Discordâncias encontradas', '']
     for r in C['resultados']:
@@ -276,19 +282,19 @@ def relatorio(R, C=None):
     for k, pid in enumerate(C['aprovadas'], 1):
         p = P[pid]; r = next(x for x in C['resultados'] if x['id'] == pid)
         L += [f"### {k}. {p.get('titulo')} — {pid} (nota {r['media']}/100)", '',
-              f"- **Justificativa (7):** {p.get('por_que_viraliza', '')}",
+              f"- **Justificativa (7):** {txt(p.get('por_que_viraliza', ''))}",
               f"- **Potencial estimado (8):** {r['media']}/100 — " + ', '.join(f"{NOME_CRIT[c]} {v}/{CRITERIOS[c]}" for c, v in r['criterios'].items()),
-              f"- **Gancho dos 2 primeiros segundos (9):** \"{p.get('gancho_2s', '')}\"", f"- **Roteiro resumido (10):** {p.get('roteiro_resumido', '')}",
-              f"- **Duração recomendada (11):** {p.get('duracao_s', '')} s", f"- **Áudio e efeitos (12):** {p.get('audio', '')}",
-              f"- **Título (13):** {p.get('titulo_publicacao', p.get('titulo'))}", f"- **Descrição (13):** {p.get('descricao', '')}"]
+              f"- **Gancho dos 2 primeiros segundos (9):** \"{txt(p.get('gancho_2s', ''))}\"", f"- **Roteiro resumido (10):** {txt(p.get('roteiro_resumido', ''))}",
+              f"- **Duração recomendada (11):** {txt(p.get('duracao_s', ''))} s", f"- **Áudio e efeitos (12):** {txt(p.get('audio', ''))}",
+              f"- **Título (13):** {txt(p.get('titulo_publicacao', p.get('titulo')))}", f"- **Descrição (13):** {txt(p.get('descricao', ''))}"]
         if p.get('historico'): L.append('- **O que mudou no debate:** ' + ' | '.join(h['mudancas'] for h in p['historico'] if h['mudancas']))
         fatos = [e for e in p.get('evidencias', []) if e.get('tipo') == 'fato' and e.get('fonte')]; hip = [e for e in p.get('evidencias', []) if e.get('tipo') != 'fato' or not e.get('fonte')]
-        if fatos: L.append('- **Fatos com fonte:** ' + ' | '.join(f"{e['texto']} ({e['fonte']})" for e in fatos))
-        if hip: L.append('- **Hipóteses (não comprovadas):** ' + ' | '.join(e['texto'] for e in hip))
+        if fatos: L.append('- **Fatos com fonte:** ' + ' | '.join(f"{txt(e.get('texto'))} ({txt(e.get('fonte'))})" for e in fatos))
+        if hip: L.append('- **Hipóteses (não comprovadas):** ' + ' | '.join(txt(e.get('texto')) for e in hip))
         L.append('')
-    txt = '\n'.join(L)
-    with open(os.path.join(R['dir'], 'relatorio.md'), 'w', encoding='utf-8') as fh: fh.write(txt)
-    return txt
+    texto = '\n'.join(L)
+    with open(os.path.join(R['dir'], 'relatorio.md'), 'w', encoding='utf-8') as fh: fh.write(texto)
+    return texto
 
 # ================================================================ MÉTRICAS E APRENDIZADO (nunca inventa números)
 CAMPOS_MET = ['video_id', 'proposta', 'publicado_em', 'views_1h', 'views_24h', 'views_7d', 'retencao_pct', 'viewed_vs_swiped_pct', 'compartilhamentos', 'comentarios', 'inscritos']
@@ -355,7 +361,7 @@ def painel(saida=None):
         for ag, por in R['r2_avaliacoes'].items():
             for obj in por.values():
                 for av in obj.get('avaliacoes', []):
-                    for o in av.get('objecoes', []): objs.append(f"<li><span class=tag style='--c:{AGENTES[ag]['cor']}'>{AGENTES[ag]['sigla']}</span> sobre <b>{e(av['proposta'])}</b>: {e(o)}</li>")
+                    for o in (av.get('objecoes') or []): o = txt(o); objs.append(f"<li><span class=tag style='--c:{AGENTES[ag]['cor']}'>{AGENTES[ag]['sigla']}</span> sobre <b>{e(av['proposta'])}</b>: {e(o)}</li>")
         resp = []
         for pid, p in P.items():
             for h in p['historico']:
@@ -363,13 +369,13 @@ def painel(saida=None):
         aprov = []
         for k, pid in enumerate(C['aprovadas'], 1):
             p = P[pid]; r = next(x for x in C['resultados'] if x['id'] == pid)
-            aprov.append(f"<div class=vid><div class=n>{k}</div><div><h3>{e(p.get('titulo_publicacao', p.get('titulo', '')))}</h3><p class=hook>“{e(p.get('gancho_2s', ''))}”</p>"
-                         f"<p>{e(p.get('roteiro_resumido', ''))}</p><p class=meta>{p.get('duracao_s', '')} s · nota {r['media']}/100 · aprovação {r['aprovacao'] * 100:.0f}% · {AGENTES[p['autor']]['sigla']}</p></div></div>")
+            aprov.append(f"<div class=vid><div class=n>{k}</div><div><h3>{e(p.get('titulo_publicacao', txt(p.get('titulo', ''))))}</h3><p class=hook>“{e(txt(p.get('gancho_2s', '')))}”</p>"
+                         f"<details><summary>Roteiro, áudio, título e descrição</summary><p>{e(txt(p.get('roteiro_resumido', '')))}</p><p><b>Áudio:</b> {e(txt(p.get('audio', '')))}</p><p><b>Descrição:</b> {e(txt(p.get('descricao', '')))}</p></details><p class=meta>{txt(p.get('duracao_s', ''))} s · nota {r['media']}/100 · aprovação {r['aprovacao'] * 100:.0f}% · {AGENTES[p['autor']]['sigla']}</p></div></div>")
         flags = ''.join(f"<li>⚠️ {e(x['alerta'])}</li>" for x in C['independencia']) + ''.join(f"<li>{e(o)}</li>" for o in C['ocorrencias'])
         secs.append(f"""<section><h2>Reunião {R['id']} <small>{e(R['contexto'].get('data', ''))} · {C['rodadas']} rodada(s) · {e(C.get('status_reuniao', '?'))}</small></h2>{''.join(f'<p class=note>⛔ NÃO AVALIADO: {e(x)}</p>' for x in C.get('faltas', []))}<p class=pedido>{e(R['contexto'].get('pedido', ''))}</p>
 <h3>✅ Consenso: próximos vídeos aprovados</h3><div class=vids>{''.join(aprov) or '<p>Nenhuma ideia atingiu consenso.</p>'}</div>
 <h3>🗳️ Votação final (nota 0–100 de cada agente; o autor não vota na própria ideia)</h3><div class=scroll><table><tr><th>ID</th><th>Ideia</th>{''.join(f"<th style='color:{i['cor']}'>{i['sigla']}</th>" for i in AGENTES.values())}<th>Média</th><th>Status</th></tr>{''.join(linhas)}</table></div>
-<h3>⚔️ Objeções levantadas</h3><ul class=obj>{''.join(objs) or '<li>—</li>'}</ul><h3>🔁 Revisões após o debate</h3><ul class=obj>{''.join(resp) or '<li>—</li>'}</ul>
+<details><summary>⚔️ Objeções levantadas ({len(objs)})</summary><ul class=obj>{''.join(objs) or '<li>—</li>'}</ul></details><details><summary>🔁 Revisões após o debate ({len(resp)})</summary><ul class=obj>{''.join(resp) or '<li>—</li>'}</ul></details>
 <h3>🛡️ Regras de integridade aplicadas</h3><ul class=obj>{flags or '<li>Nenhuma infração detectada.</li>'}</ul></section>""")
     met = metricas(); mem = memoria()
     hist = ('<p>Nenhuma métrica real foi registrada ainda. Use <code>war_room.py metricas arquivo.csv</code> depois de publicar; a equipe só aprende com dados fornecidos.</p>'
@@ -384,7 +390,7 @@ h1{{font-size:28px;letter-spacing:2px;margin:4px 0}}h1 span{{color:#ff4fb3}}h2{{
 .pedido{{color:var(--mut)}}.scroll{{overflow-x:auto}}table{{border-collapse:collapse;width:100%;font-size:13px}}td,th{{border:1px solid var(--line);padding:6px 8px;text-align:center}}td:nth-child(2){{text-align:left;min-width:180px}}
 td.autor{{color:var(--mut);font-style:italic}}.vids{{display:grid;gap:10px}}.vid{{display:flex;gap:12px;background:var(--card);border-radius:12px;padding:12px;border:1px solid #1f7a4a}}.vid .n{{font-size:30px;font-weight:800;color:#8cff6a;min-width:28px}}
 .vid h3{{margin:0}}.hook{{color:#ffd21e;font-weight:700;margin:4px 0}}.meta{{color:var(--mut);font-size:12px}}.obj{{padding-left:18px}}.obj li{{margin:4px 0}}.tag{{background:var(--c);color:#000;border-radius:6px;padding:0 6px;font-weight:700;font-size:12px}}
-.note{{background:#1d1638;border-radius:10px;padding:10px;color:var(--mut);font-size:13px}}</style></head><body>
+details{{background:#181330;border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:8px 0}}summary{{cursor:pointer;font-weight:700}}.note{{background:#1d1638;border-radius:10px;padding:10px;color:var(--mut);font-size:13px}}</style></head><body>
 <h1>VIRAL <span>WAR ROOM</span></h1><p class=sub>Equipe de viralização do Mago Pixel · {len(dados)} reunião(ões) · gerado em {datetime.datetime.now():%d/%m/%Y %H:%M}</p>
 <p class=note>Notas são estimativas estratégicas dos agentes, não previsões garantidas de visualizações. Regras de consenso: média ≥ {NOTA_MINIMA}, ≥ {APROVACOES_MIN * 100:.0f}% de aprovação, nenhum veto (&lt; {VETO}), desvio ≤ {DISPERSAO_MAX}.</p>
 <h2>Os 5 agentes</h2><div class=ags>{''.join(card_ag(k, i) for k, i in AGENTES.items())}</div>

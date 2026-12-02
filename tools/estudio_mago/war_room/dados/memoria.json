@@ -63,6 +63,48 @@
     "criativo": 82
    },
    "video_id": null
+  },
+  {
+   "proposta": "R001:TH-1",
+   "titulo": "Entrevista Impossível: o asteroide que faz chover estrelas cadentes (3200 Phaethon)",
+   "nota": 81.5,
+   "criterios": {
+    "gancho": 16.5,
+    "retencao": 16,
+    "compartilhamento": 12,
+    "originalidade": 11,
+    "interesse": 9,
+    "reassistir": 8,
+    "comentarios": 9
+   },
+   "por_agente": {
+    "retencao": 81,
+    "algoritmo": 82,
+    "criativo": 82,
+    "concorrencia": 81
+   },
+   "video_id": null
+  },
+  {
+   "proposta": "R001:CD-1",
+   "titulo": "Portal do Mago: encolhi 17 bilhões de vezes dentro de um dedo",
+   "nota": 81,
+   "criterios": {
+    "gancho": 16.8,
+    "retencao": 16.5,
+    "compartilhamento": 12,
+    "originalidade": 11,
+    "interesse": 8,
+    "reassistir": 8.8,
+    "comentarios": 8
+   },
+   "por_agente": {
+    "trend": 81,
+    "retencao": 82,
+    "algoritmo": 81,
+    "concorrencia": 80
+   },
+   "video_id": null
   }
  ]
 }

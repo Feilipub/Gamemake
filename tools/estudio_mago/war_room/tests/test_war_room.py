@@ -127,6 +127,13 @@ class TestAprendizado(Base):
         self.assertTrue(json.load(open(os.path.join(WR.DADOS, 'memoria.json')))['licoes'])
 
 class TestSaidas(Base):
+    def test_campos_em_lista_nao_quebram_relatorio_nem_painel(self):
+        # regressão: agentes reais escreveram 'mudancas' e 'resposta_objecoes' como listas (R001)
+        self.propor(); self.put('r3_revisoes_trend.json', dict(revisoes=[dict(proposta='TH-1', mudancas=['gancho novo', 'cortei 4 s'], resposta_objecoes=['aceito A', 'rebato B'], nova_versao=dict(roteiro_resumido=['0-2 s: gancho', '2-8 s: virada']))]))
+        self.votar(self.tabela('TH-1', 'trend', [84, 86, 82, 88])); R = WR.carregar(self.rid); WR.consenso(R)
+        txt = WR.relatorio(R); self.assertIn('gancho novo', txt); self.assertIn('2-8 s: virada', txt)
+        self.assertIn('rebato B', open(WR.painel(os.path.join(self.tmp, 'p2.html'))).read())
+
     def test_relatorio_e_painel(self):
         self.propor(); self.votar(self.tabela('TH-1', 'trend', [84, 86, 82, 88])); R = WR.carregar(self.rid); WR.consenso(R)
         txt = WR.relatorio(R); self.assertIn('VIRAL WAR ROOM', txt); self.assertIn('Gancho dos 2 primeiros segundos', txt)
