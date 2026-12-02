@@ -1,5 +1,6 @@
 """Corte do Podcast do Mago (motor 3.0, loop) — Vênus, onde o dia dura mais que o ano."""
 GUEST = 'E'; GUEST_FN = 'venus'; OUT = 'corte8_venus'; VOZ = 'dub_venus'; MUSIC = 'mk:uplifting_bass'; HALF = True; TIGHT = True
+MUSIC2 = 'mk:trap_electro_vibes'
 EP = 22; NEXT = 'O BICHO QUE DORME DE MÃOS DADAS'
 HOOK = ['UM DIA AQUI', 'DURA MAIS QUE UM ANO']
 CAM_DX = 0; CAM_DY = 10

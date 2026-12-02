@@ -1,5 +1,6 @@
 """Corte do Podcast do Mago (motor 3.0, loop) — tamarutaca (camarão-louva-a-deus)."""
 GUEST = 'Z'; GUEST_FN = 'tamarutaca'; OUT = 'corte7_tamarutaca'; VOZ = 'dub_tamarutaca'; MUSIC = 'mk:trap_electro_vibes'; HALF = True; TIGHT = True
+MUSIC2 = 'mk:midnight_funk'
 EP = 20; NEXT = 'COMENTA QUEM VOCÊ QUER AQUI!'
 HOOK = ['O SOCO MAIS RÁPIDO', 'DO MAR']
 CAM_DX = 0; CAM_DY = 10

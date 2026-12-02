@@ -121,6 +121,50 @@ blender/render_all.sh                               # cerca de 15 s por quadro e
 python3 podcast/corte6.py corte6_gta6               # vídeo final
 ```
 
+## Motor 7.0: acabamento de pós-produção (`podcast/motor7.py` + `podcast/sons.py`)
+Usa os mesmos roteiros (`corte3_*.py`), a mesma dublagem e os mesmos personagens. Só muda o acabamento.
+```bash
+python3 podcast/motor7.py corte3_preguica            # vídeo final -> m7_preguica.mp4
+python3 podcast/motor7.py corte3_preguica test 0.2 5.7 10.2   # quadros de teste
+python3 podcast/motor7.py corte3_preguica audio      # só a mixagem (imprime o QA de áudio)
+python3 podcast/sons.py vitrine                      # ouve todos os efeitos da identidade sonora
+```
+**Imagem**
+- Boca guiada pelo envelope da voz, com ataque e soltura, adiantada 1 quadro e com histerese.
+  - Mínimo de 2 quadros em cada abertura, então acabou o tremido de 1 quadro.
+  - A boca troca de forma cerca de 6 vezes por segundo, no ritmo das sílabas.
+- Profundidade por parallax: personagens e mesa numa camada, parede e cenário em outra, que se move menos. Há também um travelling lateral lento.
+- Desfoque de fundo nos closes.
+- Whip-pan com motion blur direcional quando a câmera muda de quem fala.
+- Tremor de impacto com ruído suave que decai.
+- Bloom nos neons.
+- Correção de cor leve.
+- Estouro de partículas em pixel quando a foto real entra.
+- Traços de impacto nas figurinhas.
+- O nome do personagem entra deslizando.
+
+**Som** (`sons.py`: identidade sonora 100% sintetizada, em lá maior pentatônica)
+- Motivo do Mago (harpa A-C#-E-A + sino) no quadro 0.
+- Whoosh com filtro varrendo e posição andando no estéreo, com o pico exatamente no corte.
+- Swell que termina no quadro da revelação, seguido de obturador, impacto em 3 camadas e brilho.
+- Pops afinados nas figurinhas.
+- Tique quando o nome do personagem entra.
+- Ar do estúdio com zumbido de neon que cai junto com a piscada do neon na tela.
+- Mesma "sala" (reverb) para todos os efeitos.
+
+**Mixagem**
+- Voz com deesser, corte de embolado, presença e compressão suave.
+- Mago levemente à esquerda e convidado à direita, como na tela.
+- Música:
+  - duas trilhas licenciadas (`MUSIC` e `MUSIC2`), com a troca escondida na pausa antes da primeira revelação;
+  - crescendo ao longo do vídeo;
+  - filtro abafado nas perguntas;
+  - pausa estratégica antes de cada foto;
+  - ducking por envelope (15 ms / 350 ms) e recorte de médios enquanto alguém fala;
+  - ganho automático que deixa a música 14 dB abaixo da voz.
+- Master com limitador e loudness em 2 passagens: -14 LUFS, pico -1,5 dBTP.
+- QA: `qa_m7.py` transcreve a mixagem final (com música e efeitos) e compara com o roteiro.
+
 ## Como rodar
 ```bash
 # 1) dublagem (ambiente com torch + chatterbox)

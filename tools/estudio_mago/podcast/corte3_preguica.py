@@ -1,5 +1,6 @@
 """Corte do Podcast do Mago (motor 3.0, loop) — bicho-preguiça."""
 GUEST = 'H'; GUEST_FN = 'preguica'; OUT = 'corte7_preguica'; VOZ = 'dub_preguica'; MUSIC = 'mk:island_beat'; HALF = True; TIGHT = True
+MUSIC2 = 'mk:summer_s_here'
 EP = 19; NEXT = 'O CAMARÃO DO SOCO MAIS RÁPIDO DO MAR'
 HOOK = ['ELE SÓ DESCE DA ÁRVORE', 'PRA FAZER COCÔ']
 CAM_DX = 0; CAM_DY = 10

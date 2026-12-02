@@ -1,5 +1,6 @@
 """Corte do Podcast do Mago (motor 3.0, loop) — água-viva imortal (Turritopsis dohrnii)."""
 GUEST = 'K'; GUEST_FN = 'agua_viva'; OUT = 'corte7_aguaviva'; VOZ = 'dub_aguaviva'; MUSIC = 'mk:dance_with_me'; HALF = True; TIGHT = True
+MUSIC2 = 'mk:happy_times'
 EP = 18; NEXT = 'O BICHO QUE SÓ DESCE DA ÁRVORE PRA FAZER COCÔ'
 HOOK = ['ELA NUNCA', 'MORRE DE VELHICE']
 CAM_DX = 0; CAM_DY = 10

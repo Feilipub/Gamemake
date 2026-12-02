@@ -1,5 +1,6 @@
 """Corte do Podcast do Mago (motor 3.0, loop) — o mel de 3 mil anos."""
 GUEST = 'A'; GUEST_FN = 'mel'; OUT = 'corte8_mel'; VOZ = 'dub_mel'; MUSIC = 'mk:happy_times'; HALF = True; TIGHT = True
+MUSIC2 = 'mk:feeling_happy'
 EP = 21; NEXT = 'O PLANETA ONDE O DIA DURA MAIS QUE O ANO'
 HOOK = ['ESSE MEL TEM', '3 MIL ANOS']
 CAM_DX = 0; CAM_DY = 10

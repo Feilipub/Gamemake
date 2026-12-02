@@ -1,5 +1,6 @@
 """Corte do Podcast do Mago (motor 3.0, loop) — lontra-marinha."""
 GUEST = 'L'; GUEST_FN = 'lontra'; OUT = 'corte8_lontra'; VOZ = 'dub_lontra'; MUSIC = 'mk:one_more_dance'; HALF = True; TIGHT = True
+MUSIC2 = 'mk:summer_s_here'
 EP = 23; NEXT = 'COMENTA QUEM VOCÊ QUER AQUI!'
 HOOK = ['ELAS DORMEM', 'DE MÃOS DADAS']
 CAM_DX = 0; CAM_DY = 10
