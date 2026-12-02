@@ -35,6 +35,38 @@
     {"fala": 14, "efeito": "card", "ancora": "inicio", "offset": 0.3, "dur": 3.3, "params": {"texto": "QUEM É A ENFERMEIRA?", "posicao": "base", "cor": [255, 215, 30], "tamanho": 50}, "motivo": "pergunta de comentário fica na tela durante toda a fala"},
     {"fala": 14, "efeito": "brilho", "ancora": "inicio", "offset": 2.0, "dur": 1.5, "params": {"raio": 170, "cor": [255, 220, 120], "dy": 0}, "motivo": "a 'enfermeira' do vídeo (FÁTIMA) brilha no fechamento; mantém movimento até o loop"}
   ],
-  "sons": [],
-  "silencios": []
+  "sons": [
+    {"fala": 0, "som": "bipe", "ancora": "inicio", "offset": 0.0, "vol": 0.04, "params": {"freq": 2400}, "motivo": "1º bipe de monitor no quadro 0, junto da pancada de zoom: o som já diz 'hospital' antes da palavra 'infecção'"},
+    {"fala": 0, "som": "bipe", "ancora": "inicio", "offset": 0.55, "vol": 0.04, "params": {"freq": 2400}, "motivo": "2º bipe fecha o ritmo de monitor cardíaco; são só 2 bipes no vídeo todo, para não virar ruído"},
+    {"fala": 0, "som": "brilho", "ancora": "inicio", "offset": 1.0, "vol": 0.035, "params": {"notas": 5}, "motivo": "cintilar baixo junto da aura verde em 'fareja infecção': o faro ganha um som próprio, baixo para não cobrir a palavra-chave"},
+    {"fala": 1, "som": "pop", "ancora": "inicio", "offset": 0.1, "vol": 0.05, "params": {"nota": 5}, "motivo": "pop curto na entrada do card 'FORMIGA MÉDICA?': marca o absurdo com leveza, o tom de humor do Mago"},
+    {"fala": 2, "som": "whoosh", "ancora": "inicio", "offset": 0.1, "vol": 0.05, "params": {"dur": 0.42, "direcao": 1}, "motivo": "card 'PRIMAS MATABELE' entra pelo topo com whoosh: a viagem até a África em meio segundo"},
+    {"fala": 2, "som": "tique", "ancora": "inicio", "offset": 2.3, "vol": 0.03, "params": {"pan": 0.3}, "motivo": "tique seco no zoom de 'Vivem de caçar cupim': dá pulso à fala mais longa do bloco, sem competir com a voz"},
+    {"fala": 3, "som": "pop", "ancora": "inicio", "offset": 0.0, "vol": 0.04, "params": {"nota": 3}, "motivo": "pop grave no corte de 'E cupim reage?': pergunta curta com acento sonoro, prepara a ameaça"},
+    {"fala": 4, "som": "clang", "ancora": "inicio", "offset": 0.2, "vol": 0.05, "params": {"altura": 1.3}, "motivo": "clang metálico agudo com o card 'MANDÍBULA AFIADA': a mandíbula soa como lâmina"},
+    {"fala": 4, "som": "impacto", "ancora": "inicio", "offset": 2.4, "vol": 0.11, "params": {"peso": 1.0}, "motivo": "impacto cheio sincronizado com tremor + flash vermelho em 'Arranca pata': o golpe mais forte do vídeo, ainda abaixo da voz angry"},
+    {"fala": 5, "som": "coracao", "ancora": "inicio", "offset": 0.1, "vol": 0.05, "params": {"batidas": 4}, "motivo": "batimento do 'paciente' começa com o escurecer em 'E se a ferida infeccionar?' e atravessa até o véu verde da fala 6: tensão de plantão"},
+    {"fala": 6, "som": "swell", "ancora": "inicio", "offset": 0.2, "vol": 0.035, "params": {"dur": 1.1}, "motivo": "swell baixo subindo com a tinta verde e o card 'CHEIRO DE INFECÇÃO': o cheiro se espalha, sem palavra encoberta"},
+    {"fala": 6, "som": "brilho", "ancora": "inicio", "offset": 2.2, "vol": 0.04, "params": {"notas": 5}, "motivo": "brilho na luz quente de 'E as colegas sentem': o som vira de ameaça para cuidado junto com a imagem"},
+    {"fala": 7, "som": "whoosh", "ancora": "inicio", "offset": 0.0, "vol": 0.05, "params": {"dur": 0.42, "direcao": -1}, "motivo": "whoosh no corte de 'E o remédio?': troca de assunto, direção invertida para não repetir o da fala 2"},
+    {"fala": 8, "som": "tique", "ancora": "inicio", "offset": 1.7, "vol": 0.03, "params": {"pan": -0.3}, "motivo": "1º tique quando o contador 0→112 começa a subir"},
+    {"fala": 8, "som": "tique", "ancora": "inicio", "offset": 2.3, "vol": 0.03, "params": {"pan": 0.3}, "motivo": "2º tique no meio da subida: ritmo de contagem, pan alternado"},
+    {"fala": 8, "som": "tique", "ancora": "inicio", "offset": 2.9, "vol": 0.03, "params": {"pan": -0.3}, "motivo": "3º tique: último antes do número travar"},
+    {"fala": 8, "som": "pop", "ancora": "inicio", "offset": 3.7, "vol": 0.05, "params": {"nota": 7}, "motivo": "pop agudo no fim do contador (1,7 + 2,0 s) quando 112 trava: o número 'fecha' como uma descoberta"},
+    {"fala": 9, "som": "interruptor", "ancora": "inicio", "offset": 0.0, "vol": 0.06, "params": {}, "motivo": "clique de interruptor no holofote de 'E funciona?': a sala apaga de verdade no ouvido, entrada do clímax"},
+    {"fala": 10, "som": "coracao", "ancora": "inicio", "offset": 1.3, "vol": 0.05, "params": {"batidas": 3}, "motivo": "batimento volta sob o contador de mortes (0→90%): o paciente em perigo, ecoando a fala 5"},
+    {"fala": 10, "som": "impacto", "ancora": "inicio", "offset": 3.36, "vol": 0.08, "params": {"peso": 0.6}, "motivo": "impacto médio com o tremor leve quando o contador trava em 90%: peso do número, menor que o de 'Arranca pata'"},
+    {"fala": 11, "som": "whoosh", "ancora": "inicio", "offset": 0.0, "vol": 0.045, "params": {"dur": 0.42, "direcao": 1}, "motivo": "whoosh discreto no corte para o Mago em 'E tratadas pelas colegas?'; depois vem o silêncio"},
+    {"fala": 12, "som": "tique", "ancora": "inicio", "offset": 0.5, "vol": 0.03, "params": {"pan": 0.3}, "motivo": "tique com o contador começando a DESCER de 90%: o ouvido acompanha a queda"},
+    {"fala": 12, "som": "tique", "ancora": "inicio", "offset": 1.1, "vol": 0.03, "params": {"pan": -0.3}, "motivo": "2º tique da descida, antes da revelação dos 22%"},
+    {"fala": 12, "som": "brilho", "ancora": "inicio", "offset": 1.75, "vol": 0.06, "params": {"notas": 8}, "motivo": "brilho mais cheio do vídeo com as partículas quando o contador trava em 22%: o alívio da cura (ideia da rodada 1)"},
+    {"fala": 13, "som": "whoosh", "ancora": "inicio", "offset": 0.0, "vol": 0.05, "params": {"dur": 0.42, "direcao": -1}, "motivo": "whoosh no zoom que vira a câmera para o público ('E vocês humanos...')"},
+    {"fala": 13, "som": "pop", "ancora": "inicio", "offset": 1.6, "vol": 0.04, "params": {"nota": 4}, "motivo": "pop cômico no card 'HUMANOS FUGINDO DO REMÉDIO'; a risada dupla no fim já faz o resto, sem som por cima"},
+    {"fala": 14, "som": "pop", "ancora": "inicio", "offset": 0.3, "vol": 0.05, "params": {"nota": 5}, "motivo": "pop na entrada do card 'QUEM É A ENFERMEIRA?': chama o olho para a pergunta de comentário"},
+    {"fala": 14, "som": "brilho", "ancora": "inicio", "offset": 2.0, "vol": 0.04, "params": {"notas": 4}, "motivo": "brilho curto com a luz na FÁTIMA no fecho: termina em tom quente para o loop"}
+  ],
+  "silencios": [
+    {"fala": 9, "antes": 0.4, "motivo": "trilha some 0,4 s antes de 'E funciona?': junto com o clique do interruptor e o holofote, marca a entrada do clímax"},
+    {"fala": 12, "antes": 0.7, "motivo": "silêncio na pausa de 0,75 s entre 'E tratadas pelas colegas?' e a resposta, junto com o escurecer: prende a respiração antes dos 22%"}
+  ]
 }

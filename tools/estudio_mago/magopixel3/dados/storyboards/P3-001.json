@@ -42,6 +42,43 @@
   {"fala": 11, "efeito": "zoom", "ancora": "inicio", "offset": 3.0, "dur": 0.6, "params": {"forca": 0.08}, "motivo": "Ênfase na pergunta final, que convida a comentar."},
   {"fala": 11, "efeito": "card", "ancora": "inicio", "offset": 3.0, "dur": 1.8, "params": {"texto": "SANGUE OU NÃO?", "posicao": "topo", "cor": [255, 215, 30], "tamanho": 54}, "motivo": "A pergunta do comentário fica na tela até o fim."}
  ],
- "sons": [],
- "silencios": []
+ "sons": [
+  {"fala": 0, "som": "coracao", "ancora": "inicio", "offset": 0.4, "vol": 0.05, "params": {"batidas": 2}, "motivo": "Leitmotiv do 'sangue': 2 batimentos graves começam na palavra 'sangue' e param antes de 'No Brasil!', deixando o espaço livre para o impacto."},
+  {"fala": 0, "som": "impacto", "ancora": "inicio", "offset": 1.4, "vol": 0.09, "params": {"peso": 0.8}, "motivo": "Batida seca em 'No Brasil!', junto com o tremor do AD: é a palavra que prende, e o ouvido recebe o mesmo soco que o olho."},
+
+  {"fala": 1, "som": "pop", "ancora": "inicio", "offset": 0.0, "vol": 0.04, "params": {"nota": 5}, "motivo": "Respiro cômico no 'Não é meu!' ofendido do REX, com o zoom: tira o peso da trilha magma logo depois do gancho."},
+  {"fala": 1, "som": "whoosh", "ancora": "inicio", "offset": 2.6, "vol": 0.05, "params": {"dur": 0.35, "direcao": 1}, "motivo": "Entrada do card 'ARATASAURUS, DO CEARÁ': o whoosh baixo marca o nome difícil sem cobrir a pronúncia."},
+
+  {"fala": 2, "som": "coracao", "ancora": "inicio", "offset": 0.1, "vol": 0.04, "params": {"batidas": 2}, "motivo": "O batimento volta em 'Sangue líquido?': o leitmotiv amarra a pergunta do Mago ao gancho, mais baixo que no início para ficar sob a voz curta."},
+
+  {"fala": 3, "som": "bipe", "ancora": "inicio", "offset": 0.3, "vol": 0.03, "params": {"freq": 1800}, "motivo": "Bipe de laboratório discreto no card 'SINAIS QUÍMICOS': soa como instrumento de medição, reforçando que é sinal químico, não sangue."},
+  {"fala": 3, "som": "pedra", "ancora": "inicio", "offset": 4.0, "vol": 0.05, "params": {}, "motivo": "Batida de rocha no card 'VIRARAM MINERAL': o som diz 'virou pedra' e quebra o trecho mais longo da explicação."},
+
+  {"fala": 4, "som": "tique", "ancora": "inicio", "offset": 0.0, "vol": 0.04, "params": {"pan": 0.0}, "motivo": "Tique de relógio no zoom de 'Osso de quantos anos?': a pergunta é sobre tempo e prepara o contador."},
+
+  {"fala": 5, "som": "swell", "ancora": "inicio", "offset": 0.1, "vol": 0.04, "params": {"dur": 2.4}, "motivo": "Crescendo baixo enquanto o contador sobe até 115 MI ANOS: o som acompanha a escala do número sem disputar com 'Cento e quinze milhões'."},
+  {"fala": 5, "som": "clang", "ancora": "inicio", "offset": 3.0, "vol": 0.05, "params": {"altura": 0.7}, "motivo": "Clang grave e curto no card 'CIENTISTAS CONTESTAM': uma objeção audível, para a dúvida científica não passar despercebida."},
+
+  {"fala": 6, "som": "rangido", "ancora": "inicio", "offset": 0.2, "vol": 0.04, "params": {"intensidade": 0.5}, "motivo": "Rangido de estrutura antiga sob o escurecer 'mystic': prenuncia o prédio do museu sem dizer nada ainda."},
+  {"fala": 6, "som": "tique", "ancora": "inicio", "offset": 1.5, "vol": 0.04, "params": {"pan": 0.0}, "motivo": "Tique no card '2018?': marca o ano como data no relógio, antes do silêncio da revelação."},
+
+  {"fala": 7, "som": "interruptor", "ancora": "inicio", "offset": 0.0, "vol": 0.04, "params": {}, "motivo": "Clique de luz quando o holofote acende no REX, logo depois do silêncio: o único som do trecho até 'pegou fogo'."},
+  {"fala": 7, "som": "impacto", "ancora": "inicio", "offset": 1.9, "vol": 0.09, "params": {"peso": 0.7}, "motivo": "Batida seca e grave em 'pegou fogo', junto com a tinta laranja (o AD deixou o impacto para o som, sem tremor). Sem brilho nem whoosh por cima: o incêndio de 2018 é memória sensível e não pode soar como diversão."},
+
+  {"fala": 8, "som": "whoosh", "ancora": "inicio", "offset": 0.0, "vol": 0.05, "params": {"dur": 0.4, "direcao": -1}, "motivo": "Whoosh no zoom + card 'ARATA QUER DIZER...?': reacelera o ritmo depois do momento pesado e arma a segunda revelação."},
+
+  {"fala": 9, "som": "swell", "ancora": "inicio", "offset": 0.0, "vol": 0.04, "params": {"dur": 0.6}, "motivo": "Sobe da pausa até 'nascido do fogo': o crescendo curto desemboca exatamente no card e nas brasas."},
+  {"fala": 9, "som": "brilho", "ancora": "inicio", "offset": 0.6, "vol": 0.05, "params": {"notas": 6}, "motivo": "Faíscas sonoras sincronizadas com o estouro de partículas de brasa: aqui o fogo é o nome, não a tragédia, e pode brilhar."},
+  {"fala": 9, "som": "pop", "ancora": "inicio", "offset": 2.9, "vol": 0.04, "params": {"nota": 6}, "motivo": "Pop cômico no zoom de 'Meu primo é mais dramático que eu', no tempo da risada: devolve o humor depois do clímax."},
+
+  {"fala": 10, "som": "brilho", "ancora": "inicio", "offset": 0.0, "vol": 0.04, "params": {"notas": 4}, "motivo": "Brilho mágico curto no gesto 'cast' e no brilho roxo de 'Dá pra clonar?': a fantasia do Mago soa como feitiço."},
+
+  {"fala": 11, "som": "bipe", "ancora": "inicio", "offset": 0.0, "vol": 0.04, "params": {"freq": 320}, "motivo": "Bipe grave de 'erro' no 'Não!' com tapa e tremor: corta o feitiço do clone com humor, sem empilhar outro impacto."},
+  {"fala": 11, "som": "whoosh", "ancora": "inicio", "offset": 3.0, "vol": 0.05, "params": {"dur": 0.35, "direcao": 1}, "motivo": "Whoosh no zoom e no card 'SANGUE OU NÃO?': puxa o ouvido para a pergunta que pede comentário."},
+  {"fala": 11, "som": "coracao", "ancora": "inicio", "offset": 3.4, "vol": 0.04, "params": {"batidas": 2}, "motivo": "O leitmotiv do sangue fecha o vídeo sob 'é sangue ou não é?', ecoando o gancho e deixando a dúvida pulsando para o comentário."}
+ ],
+ "silencios": [
+  {"fala": 7, "antes": 0.6, "motivo": "A trilha some na pausa de 0,55 s entre '...em dois mil e dezoito?' e 'Tava no Museu Nacional': o vazio prepara a revelação do incêndio, e o holofote entra no silêncio."},
+  {"fala": 9, "antes": 0.5, "motivo": "Respiro antes de 'Arata é nascido do fogo': segundo e último corte da trilha, para a resposta do nome cair limpa, com o swell e as brasas."}
+ ]
 }
