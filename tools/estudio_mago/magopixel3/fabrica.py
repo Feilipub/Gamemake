@@ -167,6 +167,9 @@ def refazer(jid, motivo):
     j = N.ler(job_path(jid))
     if j['etapa'] in ('roteiro', 'revisao_roteiro', 'storyboard'): raise SystemExit(f'{jid} ainda não foi compilado ({j["etapa"]})')
     evento(j, 'refazer', motivo=motivo)
+    for nome in ('revisao_final',):                                                            # an existing review judged the OLD render: mark it consumed so only a new one counts
+        rv = N.ler(N.dados('relatorios', f'{jid}_{nome}.json'))
+        if rv: j['revisoes'][nome] = max(j['revisoes'].get(nome, 0), rv.get('rodada', 1))
     avancar_para(j, 'compilar', 'correção do orquestrador: ' + motivo); j['tentativas'] = {}; j.pop('erro', None); salvar(j); return j
 
 def decidir_humano(jid, aprovar, motivo=''):

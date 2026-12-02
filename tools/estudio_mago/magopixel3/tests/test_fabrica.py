@@ -102,6 +102,10 @@ class Fabrica(Tmp):
     def test_refazer_volta_para_compilar_e_registra_motivo(self):
         self.job('revisao_final'); j = F.refazer('P3-001', 'número do episódio corrigido no compilador')
         self.assertEqual(j['etapa'], 'compilar'); self.assertEqual(j['historico'][-2]['tipo'], 'refazer')
+    def test_refazer_nao_reaproveita_revisao_do_render_antigo(self):
+        j = self.job('revisao_final'); N.gravar(N.dados('relatorios', 'P3-001_revisao_final.json'), dict(veredito='revisar', rodada=1, motivo='antigo', voltar_para='storyboard'))
+        j = F.refazer('P3-001', 'correção do motor de efeitos'); j['etapa'] = 'revisao_final'; j['estado'] = 'aguardando_agente'
+        F.conferir_agentes(j); self.assertEqual(j['etapa'], 'revisao_final')                   # waits for a NEW review
     def test_refazer_sem_motivo_ou_antes_de_compilar_e_recusado(self):
         self.job('revisao_final')
         with self.assertRaises(SystemExit): F.refazer('P3-001', '')
