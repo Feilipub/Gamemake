@@ -1,4 +1,68 @@
 {
  "licoes": [],
- "previsoes": []
+ "previsoes": [
+  {
+   "proposta": "R001:PR-2",
+   "titulo": "Entrevista Impossível às cegas: quem é o convidado de olho de 27 cm que ninguém filmou vivo por 100 anos?",
+   "nota": 82.8,
+   "criterios": {
+    "gancho": 17.2,
+    "retencao": 16.8,
+    "compartilhamento": 11.5,
+    "originalidade": 11.8,
+    "interesse": 8,
+    "reassistir": 8.2,
+    "comentarios": 9.2
+   },
+   "por_agente": {
+    "trend": 82,
+    "algoritmo": 82,
+    "criativo": 85,
+    "concorrencia": 82
+   },
+   "video_id": null
+  },
+  {
+   "proposta": "R001:CD-2",
+   "titulo": "Entrevista Impossível: a Lua fez as malas (3,8 cm por ano)",
+   "nota": 81.2,
+   "criterios": {
+    "gancho": 17.2,
+    "retencao": 15.8,
+    "compartilhamento": 12.2,
+    "originalidade": 11,
+    "interesse": 8.5,
+    "reassistir": 8,
+    "comentarios": 8.5
+   },
+   "por_agente": {
+    "trend": 81,
+    "retencao": 84,
+    "algoritmo": 78,
+    "concorrencia": 82
+   },
+   "video_id": null
+  },
+  {
+   "proposta": "R001:CI-2",
+   "titulo": "Entrevista Impossível: o meteorito Bendegó, a pedra de 5 toneladas que caiu do espaço e sobreviveu ao incêndio do Museu Nacional",
+   "nota": 80.2,
+   "criterios": {
+    "gancho": 17,
+    "retencao": 15,
+    "compartilhamento": 12,
+    "originalidade": 13.2,
+    "interesse": 8,
+    "reassistir": 6.2,
+    "comentarios": 8.8
+   },
+   "por_agente": {
+    "trend": 81,
+    "retencao": 78,
+    "algoritmo": 80,
+    "criativo": 82
+   },
+   "video_id": null
+  }
+ ]
 }
