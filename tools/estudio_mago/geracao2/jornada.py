@@ -51,15 +51,18 @@ for e in EV:
     if not e.get('laugh_audio'): e['fl'] = dict(E.L[e['i']][4])                                        # flags always from the current script
 main = [e for e in EV if not e['bc']]; END_CARD = 3.2; DUR = TL['dur'] + END_CARD; NF = int(DUR * FPS)
 for e in main: e['fl'].setdefault('v', main[main.index(e) - 1]['fl']['v'] if main.index(e) else 0)
-VMAX = max(e['fl']['v'] for e in main); LMAX = math.log10(1 + VMAX)
-def Lv(v): return math.log10(1 + v)
+MICRO = KIND == 'micro'
+def Lv(v): return math.log10(1.7 / v) if MICRO else math.log10(1 + v)
+VMAX = max(e['fl']['v'] for e in main); LMAX = max(Lv(e['fl']['v']) for e in main)
 KEYS = [(0.0, 0.0)]
 for i, e in enumerate(main):
     if i == 0: continue
     v0, v1 = main[i - 1]['fl']['v'], e['fl']['v']
     if v1 == v0: continue
     ta = e['a'] + 0.5; td = min(main[i - 1]['b'] - 0.05, ta - 1.2); KEYS += [(td, Lv(v0)), (ta, Lv(v1))]
-KEYS.append((DUR + 1, Lv(main[-1]['fl']['v'])))
+if MICRO:                                                                                         # snap back to full size at the end (the reveal 'O SEU')
+    KEYS += [(TL['dur'] - 0.25, Lv(main[-1]['fl']['v'])), (TL['dur'] + 0.3, 0.0)]
+KEYS.append((DUR + 1, KEYS[-1][1] if MICRO else Lv(main[-1]['fl']['v'])))
 LT = np.zeros(NF + 2)
 for f in range(NF + 2):
     t = f / FPS; val = KEYS[-1][1]
@@ -70,7 +73,7 @@ for f in range(NF + 2):
 P = LT / LMAX                                                                                    # 0..1 progress along the journey (log scale)
 SPD = np.abs(np.gradient(LT)) * FPS; SPD = np.clip(SPD / max(1e-6, np.percentile(SPD[SPD > 1e-4], 90) if (SPD > 1e-4).any() else 1), 0, 1.4)
 ACC = np.gradient(np.gradient(LT)) * FPS * FPS
-def value_at(f): return 10 ** LT[min(f, NF + 1)] - 1
+def value_at(f): return 1.7 / 10 ** LT[min(f, NF + 1)] if MICRO else 10 ** LT[min(f, NF + 1)] - 1
 DIR = 1 if E.SIGN < 0 else -1                                                                    # +1: world scrolls up (going down)
 SCROLL = 3600 / LMAX * LT + np.arange(NF + 2) / FPS * 4                                          # px; plus a slow drift so the world never freezes
 ARRIVE = []                                                                                      # (time of arrival, line index)
@@ -122,6 +125,7 @@ def mago_sprite(t, f):
 PAL = {
     'oceano': [(0.0, '#5cc8ff', '#1a78c0'), (0.45, '#1a6aa8', '#0c3a70'), (0.6, '#0a2a5a', '#06183a'), (0.75, '#041028', '#020814'), (1.0, '#02060f', '#010309')],
     'espaco': [(0.0, '#6ab8f0', '#a8d8f8'), (0.55, '#3a8ae0', '#8cc4f4'), (0.72, '#1c4aa8', '#5a9ae8'), (0.8, '#0a1a50', '#2a5ab0'), (0.88, '#02040e', '#0a1c48'), (1.0, '#000004', '#02081c')],
+    'micro': [(0.0, '#f0a0b8', '#c86080'), (0.35, '#d86a90', '#8a2a58'), (0.6, '#6a2a6a', '#3a1040'), (0.8, '#24102e', '#120818'), (1.0, '#05030a', '#020104')],
     'centro': [(0.0, '#6a4a2a', '#4a3020'), (0.5, '#4a4048', '#2e2830'), (0.66, '#3a3034', '#5a2a1a'), (0.8, '#7a2a10', '#a8400c'), (0.95, '#d86a10', '#ff9a20'), (1.0, '#ffe8a0', '#fff6d8')],
 }
 def palette(p):
@@ -193,6 +197,28 @@ def draw_world(t, f):
             emis += np.clip(1 - np.abs(np.hypot(_xx - BX, _yy - cy_) - rr) / 6, 0, 1)[..., None] * np.array([0.3, 0.6, 1.0]) * 0.8 * cu   # atmosphere glow
         sun = clamp((p - 0.6) / 0.3)
         if sun > 0: emis += np.exp(-np.hypot(_xx - WI * 0.85, _yy - HI * 0.12) / 14)[..., None] * np.array([1.0, 0.95, 0.8]) * 1.2 * sun
+    elif KIND == 'micro':
+        amb = float(np.interp(p, [0, 0.5, 0.8, 1], [1, 0.85, 0.5, 0.35]))
+        ridge = clamp(1 - p / 0.3)                                                                 # fingerprint ridges (curved dunes) at full size
+        if ridge > 0:
+            for k in range(-4, 40):
+                pts = []
+                for xx in range(-10, WI + 12, 6):
+                    yy = k * 16 - (s * 0.9) % 16 + 260 + 0.0016 * (xx - WI / 2) ** 2 + 4 * math.sin(xx * 0.05 + k)
+                    pts.append((xx, yy))
+                d.line(pts, fill=(255, 190, 210, int(150 * ridge)), width=3); d.line([(x_, y_ + 3) for x_, y_ in pts], fill=(150, 60, 100, int(120 * ridge)), width=2)
+        cells = clamp(1 - abs(p - 0.42) / 0.2)                                                     # skin cells / scales mid-way
+        if cells > 0:
+            for k in range(60):
+                cx_ = (k * 47) % (WI + 40) - 20; cy_ = ((k * 83) - s * 0.7) % (HI + 60) - 30
+                d.polygon([(cx_ + 14 * math.cos(a), cy_ + 9 * math.sin(a)) for a in np.linspace(0, math.tau, 7)[:-1]], outline=(255, 170, 200, int(90 * cells)))
+        if 0.45 < p < 0.9:                                                                         # drifting fluid specks
+            for x0, y0, sz, ph in SNOW[:80]:
+                y = (y0 - s * 0.8) % HI; x = (x0 + 5 * math.sin(t * 0.7 + ph)) % WI; d.point((x, y), fill=(255, 200, 230, int(90 * sz)))
+        beat = 0.0
+        for e_ in main[1:4]:                                                                       # heartbeat makes the ground pulse (2-13 s)
+            if e_['a'] - 1.5 <= t < e_['b']: beat = max(0, math.sin(t * 2 * math.pi * 1.1)) ** 8
+        emis += np.exp(-((_yy - HI * 0.85) / 60) ** 2)[..., None] * np.array([1.0, 0.3, 0.6]) * 0.25 * beat
     else:
         heat = clamp((p - 0.62) / 0.36); amb = float(np.interp(p, [0, 0.1, 0.6, 1], [1, 0.8, 0.55, 1.0]))
         for k in range(-2, 40):                                                                   # rock strata scrolling past (parallax)
@@ -278,6 +304,32 @@ def draw_objects(d, emis, t, f, s):
                     for k in range(2): d.rectangle([ix + sx - 12 + k * 13, iy - 26, ix + sx - 2 + k * 13, iy + 26], fill=(170, 130, 60, 255)); d.line([(ix + sx - 12 + k * 13, iy), (ix + sx - 2 + k * 13, iy)], fill=(90, 70, 40, 255))
                 d.rectangle([ix - 40, iy - 2, ix + 40, iy + 2], fill=(200, 200, 210, 255)); d.rectangle([ix - 6, iy - 8, ix + 6, iy + 14], fill=(230, 230, 236, 255))
                 emis += np.exp(-np.hypot(_xx - ix, _yy - iy) / 4)[..., None] * 0.6 * max(0, math.sin(t * 1.3))
+        elif KIND == 'micro':
+            if key == 'poro':                                                                       # sweat pore crater with a drop rising
+                py_ = y + 46; d.ellipse([BX - 70, py_ - 14, BX + 10, py_ + 14], fill=(140, 50, 90, 255)); d.ellipse([BX - 62, py_ - 9, BX + 2, py_ + 9], fill=(60, 15, 40, 255))
+                u = (t - OBJ[key][1]['a']) % 3.0 / 3.0; gy = py_ - u * 140; gr = 10 + 8 * u
+                d.ellipse([BX - 30 - gr, gy - gr, BX - 30 + gr, gy + gr], fill=(200, 230, 255, 150)); d.ellipse([BX - 34 - gr * 0.3, gy - gr * 0.6, BX - 30, gy - gr * 0.2], fill=(255, 255, 255, 200))
+            elif key == 'escama':                                                                   # dead skin flake peeling like a tectonic plate
+                u = clamp((t - OBJ[key][1]['a']) / 2.5); lift = 30 * u
+                d.polygon([(BX - 130, y + 70), (BX + 20, y + 60 - lift), (BX + 60, y + 30 - lift * 1.4), (BX - 90, y + 40)], fill=(240, 200, 190, 255))
+                d.line([(BX - 130, y + 70), (BX + 20, y + 60 - lift), (BX + 60, y + 30 - lift * 1.4)], fill=(255, 235, 225, 255), width=2)
+            elif key == 'bacterias':                                                                # staphylococcus-like grape clusters
+                for c_ in range(3):
+                    gx, gy = (40, 200, 120)[c_], y + (30, 10, 70)[c_]
+                    for k in range(9):
+                        a_ = k * 0.7 + c_; r_ = 12 + (k % 3) * 9; bx_, by_ = gx + r_ * math.cos(a_), gy + r_ * 0.8 * math.sin(a_) + 2 * math.sin(t * 2 + k)
+                        d.ellipse([bx_ - 9, by_ - 9, bx_ + 9, by_ + 9], fill=(190, 150, 230, 255)); d.ellipse([bx_ - 6, by_ - 7, bx_ - 1, by_ - 3], fill=(230, 210, 255, 255))
+            elif key == 'fago':                                                                     # bacteriophage landing (icosahedral head, tail, legs)
+                land = clamp((t - OBJ[key][1]['a']) / 1.2); fx_, fy_ = 205, y - 60 + 70 * land
+                d.ellipse([60, y + 30, 250, y + 120], fill=(180, 140, 220, 255))
+                d.regular_polygon((fx_, fy_ - 34, 16), 6, fill=(200, 210, 230, 255), outline=(255, 255, 255, 255))
+                d.rectangle([fx_ - 3, fy_ - 18, fx_ + 3, fy_ + 10], fill=(170, 180, 200, 255))
+                for lg in (-1, 1): d.line([(fx_, fy_ + 10), (fx_ + lg * 14, fy_ + 24), (fx_ + lg * 18, fy_ + 32)], fill=(170, 180, 200, 255), width=2)
+            elif key == 'atomo':                                                                    # electron cloud rings like stadium tiers, nucleus at the centre
+                for k in range(7):
+                    rr = 28 + k * 22; al = int(70 * (1 - k / 8))
+                    d.ellipse([BX - rr, y + 10 - rr * 0.7, BX + rr, y + 10 + rr * 0.7], outline=(150, 120, 255, al), width=2)
+                emis += np.exp(-np.hypot(_xx - BX, _yy - (y + 10)) / 2.0)[..., None] * np.array([1.0, 0.95, 0.8]) * 1.2
         else:
             if key == 'mine':
                 my = y - 30; d.rectangle([0, my - 22, BX - 30, my + 22], fill=(26, 20, 16, 255))
@@ -346,6 +398,8 @@ def draw_bubble(img, emis, t, f, amb):
         for k in range(26):
             u = k / 26; yy = cy + BR + u * 60 * fl; ww = (1 - u) * 10 * fl + 1
             emis[int(max(0, yy)):int(min(HI, yy + 3)), int(cx - ww):int(cx + ww)] += np.array([1.0, 0.7 - 0.5 * u, 0.3 * (1 - u)]) * (1 - u) * 1.1 * (0.8 + 0.2 * math.sin(t * 40 + k))
+    elif KIND == 'micro':
+        pass                                                                                      # nothing attached: the bubble shrinks by magic
     else:
         rot = t * (3 + 12 * sp)                                                                   # drill cone with spinning ridges + sparks
         tip = cy + BR + 30
@@ -411,7 +465,7 @@ def post(frame_lo, t, f, cx, cy, heat):
 def near_particles(img, t, f, cam):
     if KIND == 'espaco' and P[min(f, NF)] > 0.75: return
     d = ImageDraw.Draw(img, 'RGBA'); s = SCROLL[min(f, NF)]; sp = SPD[min(f, NF)]
-    col = {'oceano': (200, 230, 255), 'espaco': (255, 255, 255), 'centro': (255, 170, 80)}[KIND]
+    col = {'oceano': (200, 230, 255), 'espaco': (255, 255, 255), 'centro': (255, 170, 80), 'micro': (255, 190, 220)}[KIND]
     lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
     for x0, y0, sz, ph in NEAR:                                                                    # out-of-focus foreground (bokeh), fastest parallax
         y = (y0 - s * 4.2 * DIR) % (H + 200) - 100; x = x0 + 20 * math.sin(t * 0.4 + ph); st = 1 + sp * 5
@@ -423,10 +477,16 @@ def near_particles(img, t, f, cam):
             d.line([(x, y), (x, y + L_ * (1 if DIR > 0 else -1))], fill=(255, 255, 255, int(60 * min(1, sp))), width=3)
 
 def fmt_value(v):
+    if MICRO:                                                                                     # Mago's size, with '~'
+        for div, u in ((1, 'm'), (1e-3, 'mm'), (1e-6, 'µm'), (1e-9, 'nm')):
+            if v >= div * 0.999 or u == 'nm':
+                x = v / div; txt = (f'{x:.1f}' if x < 10 else f'{x:.0f}').replace('.', ',')
+                return ('' if u == 'm' and x > 1.65 else '~') + txt + ' ' + u
     if E.UNIT == 'm' or v < 10000: s = f'{int(round(v)):,}'.replace(',', '.') + ' m'
     else: s = f'{int(round(v / 1000)):,}'.replace(',', '.') + ' km'
     return ('-' if E.SIGN < 0 and v > 0 else '') + s
 def gauge_and_counter(img, t, f):
+    if MICRO and TL['dur'] - 0.25 <= t < TL['dur'] + 0.35: return                              # no in-between sizes during the snap back to full size
     d = ImageDraw.Draw(img, 'RGBA'); v = value_at(f); p = P[min(f, NF)]; sp = SPD[min(f, NF)]
     x0 = W - 58; y0, y1 = 470, 1380                                                                # vertical rail on the right
     d.rounded_rectangle([x0 - 6, y0 - 10, x0 + 6, y1 + 10], radius=6, fill=(10, 6, 24, 150))
@@ -452,6 +512,27 @@ def header(img, t):
 def hires_overlays(img, t, f, cam):
     d = ImageDraw.Draw(img, 'RGBA'); x, y, z = cam
     def to_hi(wx, wy): return ((wx - (x - VW / z / 2)) * SC * z, (wy - (y - VH / z / 2)) * SC * z)
+    if 'atomo' in OBJ:                                                                            # the nucleus is the Formiga (ant) in the middle of the stadium
+        e = OBJ['atomo'][1]; u = t - e['a']
+        if 0 <= u < e['b'] - e['a'] + 1.0:
+            ax, ay = to_hi(BX, obj_y('atomo', f) + 10); g = smooth((u - 2.0) / 1.5); s_ = 4 + 10 * g
+            if g > 0:
+                d.ellipse([ax - 5 * s_, ay - 2 * s_, ax + 5 * s_, ay + 2 * s_], fill=(60, 30, 20, int(255 * g)))
+                d.ellipse([ax + 3 * s_, ay - 3 * s_, ax + 7 * s_, ay + 1 * s_], fill=(70, 35, 25, int(255 * g)))
+                for k in (-1, 0, 1): d.line([(ax + k * 3 * s_, ay + s_), (ax + k * 4 * s_ - s_, ay + 4 * s_)], fill=(60, 30, 20, int(255 * g)), width=max(1, int(s_ / 2)))
+                wave = math.sin(t * 8) * s_ * 1.5; d.line([(ax + 6 * s_, ay - 2 * s_), (ax + 9 * s_, ay - 6 * s_ + wave)], fill=(60, 30, 20, int(255 * g)), width=max(1, int(s_ / 2)))
+            if u > 0.5:
+                fl = F(BEBAS, 58); txt_ = 'SE O ÁTOMO FOSSE UM ESTÁDIO…'; w_ = fl.getlength(txt_)
+                d.text((W / 2 - w_ / 2, 600), txt_, font=fl, fill=(255, 215, 30, int(255 * smooth((u - 0.5) / 0.4))), stroke_width=6, stroke_fill=(10, 4, 20))
+    if MICRO and t >= TL['dur'] - 0.2:                                                           # reveal: it's YOUR finger on YOUR phone
+        a = smooth((t - TL['dur'] + 0.2) / 0.35)
+        d.rounded_rectangle([60, 380, W - 60, 1500], radius=70, outline=(20, 20, 26, int(255 * a)), width=34)
+        d.rounded_rectangle([W / 2 - 90, 395, W / 2 + 90, 425], radius=14, fill=(20, 20, 26, int(255 * a)))
+        fx_, fy_ = W / 2 + 60, 1120
+        d.rounded_rectangle([fx_ - 90, fy_, fx_ + 90, fy_ + 700], radius=90, fill=(236, 176, 150, int(255 * a)))
+        d.ellipse([fx_ - 60, fy_ + 20, fx_ + 60, fy_ + 120], fill=(250, 205, 190, int(255 * a)))
+        fl = F(BEBAS, 240); txt_ = 'O SEU.'; w_ = fl.getlength(txt_)
+        d.text((W / 2 - w_ / 2, 640), txt_, font=fl, fill=(255, 255, 255, int(255 * a)), stroke_width=14, stroke_fill=(255, 70, 190, int(255 * a)))
     if 'karman' in OBJ:
         hx, hy = to_hi(0, obj_y('karman', f))
         if -50 < hy < H + 50:
@@ -575,18 +656,27 @@ def build_audio(path, report=True):
     deepest = max(range(len(main)), key=lambda i: main[i]['fl']['v']); climax = main[deepest]['a'] + 0.5
     spd_t = np.arange(len(SPD)) / FPS
     def inten(t): return clamp(0.25 + 0.55 * float(np.interp(t, spd_t, P[:len(spd_t)])) + 0.35 * float(np.interp(t, spd_t, np.convolve(SPD, np.ones(30) / 30, 'same'))))
-    style = {'oceano': 'abismo', 'espaco': 'orbita', 'centro': 'magma'}[KIND]
-    mus = TR.render(style, DUR, inten, breaks=breaks, climax=climax, outro=TL['dur'] + 0.15, deep_from=climax - 8)[:N]; mus = np.pad(mus, ((0, N - len(mus)), (0, 0)))
+    style = {'oceano': 'abismo', 'espaco': 'orbita', 'centro': 'magma', 'micro': 'abismo'}[KIND]
+    if MICRO:                                                                                     # inverted: the score LOSES layers as the Mago shrinks; no climax hits
+        def inten(t): return clamp(0.95 - 0.95 * float(np.interp(t, spd_t, P[:len(spd_t)])))
+        mus = TR.render(style, DUR, inten, breaks=(), climax=None, outro=TL['dur'] + 0.15, deep_from=None)[:N]
+    else: mus = TR.render(style, DUR, inten, breaks=breaks, climax=climax, outro=TL['dur'] + 0.15, deep_from=climax - 8)[:N]
+    mus = np.pad(mus, ((0, N - len(mus)), (0, 0)))
+    if MICRO:
+        at = OBJ.get('atomo', (0, {'a': 1e9}))[1]['a']; tt_ = np.arange(N) / SR
+        mus *= np.where((tt_ > at - 1.2) & (tt_ < at - 0.1), 0.0, 1.0)[:, None]                       # 1 s of total silence before the atom
     # ---- world ambience + movement
     pc = P[:NF + 2]; spc = np.clip(SPD[:NF + 2], 0, 1)
     if KIND == 'oceano': amb = S2.amb_ocean(DUR, np.clip((pc - 0.45) / 0.5, 0, 1), spc)
     elif KIND == 'espaco': amb = S2.amb_sky(DUR, np.clip((pc - 0.3) / 0.6, 0, 1), spc)
+    elif MICRO: amb = S2.amb_ocean(DUR, np.clip(pc, 0, 1), spc) * 0.6                               # fluid-ish micro world
     else: amb = S2.amb_earth(DUR, pc, spc, np.clip((pc - 0.62) / 0.36, 0, 1))
     amb = amb[:N]; amb = np.pad(amb, ((0, N - len(amb)), (0, 0)))
     # ---- events
     fx = np.zeros((N, 2), np.float32)
     S1.place(fx, 0.0, S2.portal_open(), 0.35)
     for ta, i in ARRIVE:
+        if MICRO: S1.place(fx, ta, S1.pop(2, -1), 0.10); continue
         S1.place(fx, ta, {'oceano': S2.sonar, 'espaco': S2.radio, 'centro': S2.rock_hit}[KIND](), 0.18 if KIND != 'centro' else 0.22)
         S1.place(fx, ta - 0.42 * 0.62 - 0.35, S1.whoosh(0.42, 1 if DIR > 0 else -1), 0.08)
     for f_ in range(0, NF, 2):                                                                    # counter ticks, faster when moving fast
@@ -607,8 +697,22 @@ def build_audio(path, report=True):
         elif key == 'moho': S1.place(fx, a + 0.2, S2.rock_hit(), 0.2)
         elif key == 'magnet': S1.place(fx, a, S2.magnet(dd + 1), 0.16)
         elif key == 'core': S1.place(fx, a + 0.2, S2.choir(6.0, 64), 0.2); S1.place(fx, a + 0.5, S1.impact(1.4), 0.2)
+        elif key == 'poro':                                                                        # liquid 'blob'
+            for k in range(3): S1.place(fx, a + 0.3 + k * 1.0, S1.pop(0, -1) * 0.8, 0.10)
+        elif key == 'escama': S1.place(fx, a + 0.3, S2.creak(0.4), 0.10)
+        elif key == 'bacterias':
+            for k in range(6): S1.place(fx, a + 0.4 + k * 0.33, S1.tick(0.3 * (-1) ** k), 0.05)
+        elif key == 'fago':
+            n_ = int(1.2 * FPS); S1.place(fx, a, S2.moving(S1.impact(0.7, 1.3)[:, 0], np.linspace(0.8, 0.3, n_), np.linspace(0.6, 0.1, n_)), 0.16)
+        elif key == 'atomo': S1.place(fx, a + 0.2, S1.sparkle(3, 5, 1, 0.12), 0.08)
         if e['fl'].get('img'): S1.place(fx, a + 0.6, S1.shutter(), 0.16); S1.place(fx, a + 0.7, S1.sparkle(5, 5, 1), 0.06)
-    S1.place(fx, TL['dur'] + 0.15, S2.portal_close(), 0.3)
+    if MICRO:
+        for e in main[1:4]: S1.place(fx, e['a'], S2.heartbeat(3, 66), 0.16)                       # the finger's owner's heartbeat as an earthquake
+        at = OBJ.get('atomo', (0, None))[1]
+        if at:
+            for k in range(3): S1.place(fx, at['a'] - 1.9 + k * 0.3, S1.tick(0.0), 0.08)             # three dry ticks on the final drop (100 -> 1 -> 0,1 nm)
+        S1.place(fx, TL['dur'] - 0.2, S1.swell(0.5), 0.12, end_at=False); S1.place(fx, TL['dur'] + 0.3, S1.impact(1.0), 0.18); S1.place(fx, TL['dur'] + 0.35, S1.logo(), 0.20)
+    else: S1.place(fx, TL['dur'] + 0.15, S2.portal_close(), 0.3)
     fx = sosfilt(sosf('lowpass', 13000), fx, axis=0).astype(np.float32)
     # ---- mix: everything sits under the narration
     env = follower(voice, 15, 350); act = np.clip(env / (0.35 * np.percentile(env[env > 1e-4], 90)), 0, 1)

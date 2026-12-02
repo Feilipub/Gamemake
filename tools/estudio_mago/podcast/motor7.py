@@ -21,15 +21,19 @@ SOM
     susto, tique quando o nome do personagem entra, pops afinados nas figurinhas, ar do estúdio com zumbido de neon
     que cai junto com a piscada do neon.
   • Master: limitador e loudness em 2 passagens (-14 LUFS, pico -1,5 dBTP) sem bombeamento.
+EXTENSÕES OPCIONAIS (só valem quando o roteiro pede; roteiros antigos ficam idênticos):
+  • FX = 'modulo': efeitos próprios do episódio — before(t, M), cam(img, t, M), overlay(img, t, M), sfx(buf, M), music_gain(tt, M)
+  • MUSIC = 'tr:<estilo>': trilha ORIGINAL do trilha.py (abismo, orbita, magma) em vez da biblioteca
+  • ECO_CONVIDADO = True: eco na voz do convidado · 'cap' em cada fala: legenda diferente do texto falado (números)
 uso: python3 podcast/motor7.py corte3_x [test t1 t2 ...] | [audio]"""
 import json, os, sys, math, random, subprocess, importlib
 import numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, sosfiltfilt
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, '..'); sys.path[:0] = [HERE, ROOT, os.path.join(ROOT, '..')]
-import estudio as ST, biblia as BB, convidados as CV, convidados2 as CV2, convidados3 as CV3, convidados4 as CV4, voz as VZ
+import estudio as ST, biblia as BB, convidados as CV, convidados2 as CV2, convidados3 as CV3, convidados4 as CV4, convidados5 as CV5, voz as VZ
 import media as MD, musicas2 as MU
-E = importlib.import_module(sys.argv[1]); ARGS = sys.argv[2:]; G = E.GUEST; GFN = {**CV.GUESTS, **CV2.GUESTS, **CV3.GUESTS, **CV4.GUESTS}[E.GUEST_FN]
+E = importlib.import_module(sys.argv[1]); ARGS = sys.argv[2:]; G = E.GUEST; GFN = {**CV.GUESTS, **CV2.GUESTS, **CV3.GUESTS, **CV4.GUESTS, **CV5.GUESTS}[E.GUEST_FN]
 VOZ = os.path.join(ROOT, E.VOZ); TL = json.load(open(os.path.join(VOZ, 'timeline.json')))
 SR = 44100; FPS = 30; W, H = 1080, 1920; CAM_Y = 430; CAM = 1080; CAMH = 900; AR = CAM / CAMH
 BEBAS = '/usr/share/fonts/opentype/bebas-neue/BebasNeue-Bold.otf'; SANS = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
@@ -44,7 +48,13 @@ def back(x): x = clamp(x); c = 1.9; return 1 + (c + 1) * (x - 1) ** 3 + c * (x -
 def noise1(x, s=0.0):                                                                        # smooth pseudo-noise in [-1, 1]
     return (math.sin(x * 1.0 + s) * 0.5 + math.sin(x * 2.37 + s * 1.7) * 0.3 + math.sin(x * 5.11 + s * 2.9) * 0.2)
 
-EV = TL['ev']; main = [e for e in EV if not e['bc']]; DUR = TL['dur'] + 0.3
+EV = TL['ev']
+for e in EV:
+    if not e.get('laugh_audio') and e['i'] < len(E.L): e['fl'] = dict(E.L[e['i']][4])               # flags always from the current script
+main = [e for e in EV if not e['bc']]; DUR = TL['dur'] + 0.3
+FXM = importlib.import_module(E.FX) if getattr(E, 'FX', None) else None
+M = sys.modules.get(__name__)
+LAST_CAM = (120.0, 67.5, 135 * (1080 / 900))
 NF = int(DUR * FPS) + 2; WHO = ('M', G)
 
 # ---------------------------------------------------------------- mouth: smoothed voice envelope, 1-frame lead
@@ -191,7 +201,8 @@ def _lut():
     return lut
 LUT = _lut()
 def lens(world_fg, mask, bg_lit, t):
-    x, y, side, shot, blur = camera(t)
+    global LAST_CAM
+    x, y, side, shot, blur = camera(t); LAST_CAM = (x, y, side)
     fb = _box(x, y, side)
     sb = 240 - (240 - side) * PAR; bx = 120 + (x - 120) * PAR; by = 67.5 + (y - 67.5) * PAR
     sb = min(sb, ST.WH * AR); bx = clamp(bx, sb / 2, ST.WW - sb / 2); by = clamp(by, sb / AR / 2, ST.WH - sb / AR / 2)
@@ -261,7 +272,7 @@ def name_chip(img, t):
     x = (34 - slide) if cur['who'] == 'M' else (W - 34 - w - 40 + slide)
     d.rounded_rectangle([x, CAM_Y + 24, x + w + 40, CAM_Y + 86], radius=14, fill=col + (240,)); d.text((x + 20, CAM_Y + 30), nm, font=f, fill=(20, 10, 20))
 def words_timed(e):
-    ws = e['txt'].split(); ln = [len(w) + 2 for w in ws]; tot = sum(ln); dur = e['b'] - e['a'] - 0.15; acc = 0; out = []
+    ws = e['fl'].get('cap', e['txt']).split(); ln = [len(w) + 2 for w in ws]; tot = sum(ln); dur = e['b'] - e['a'] - 0.15; acc = 0; out = []
     for w, l in zip(ws, ln): out.append((w, e['a'] + dur * acc / tot)); acc += l
     return out
 CH = {}
@@ -349,12 +360,20 @@ def footer(img, t):
     else:
         f = F(BEBAS, 44); tx = 'MAGO PIXEL'; w = f.getlength(tx); d.text((W / 2 - w / 2, 1770), tx, font=f, fill=(220, 210, 255, 150))
 
+def world_to_cam(wx, wy):
+    """world pixel -> pixel inside the 1080x900 camera window (for FX modules)"""
+    x, y, side = LAST_CAM; k = CAM / side; return (wx - (x - side / 2)) * k, (wy - (y - side / AR / 2)) * k
 def render(t, f):
+    if FXM and hasattr(FXM, 'before'): FXM.before(t, M)
     img = base_bg().copy(); sp = perf(t, f)
     fg, mask = scene_layers(t, sp)
-    cam = lens(light(fg, t, f, True), mask, light(BG, t, f, False), t); img.paste(cam, (0, CAM_Y))
+    cam = lens(light(fg, t, f, True), mask, light(BG, t, f, False), t)
+    if FXM and hasattr(FXM, 'cam'): cam = FXM.cam(cam, t, M)
+    img.paste(cam, (0, CAM_Y))
     d = ImageDraw.Draw(img); d.rectangle([0, CAM_Y - 6, W, CAM_Y - 1], fill=(255, 70, 190)); d.rectangle([0, CAM_Y + CAMH, W, CAM_Y + CAMH + 5], fill=(255, 70, 190))
-    header(img, t); name_chip(img, t); stickers(img, t); photo(img, t); particles(img, t); caption(img, t); footer(img, t)
+    header(img, t); name_chip(img, t); stickers(img, t); photo(img, t); particles(img, t)
+    if FXM and hasattr(FXM, 'overlay'): FXM.overlay(img, t, M)
+    caption(img, t); footer(img, t)
     return img
 
 # ================================================================ SOUND
@@ -386,11 +405,21 @@ def build_audio(path, report=True):
     for e in EV:
         a, b = int(e['a'] * SR), min(N, int(e['b'] * SR) + 2205)
         (who_m if e['who'] == 'M' else who_g)[a:b] = True
+    if getattr(E, 'ECO_CONVIDADO', False):                                                     # cavernous echo on the guest only
+        gv = voice * smooth_gate(who_g & ~who_m, 30); ec = np.zeros_like(voice)
+        for dl, g in ((0.11, 0.32), (0.23, 0.2), (0.37, 0.11)):
+            k = int(dl * SR); ec[k:] += gv[:-k] * g
+        voice = voice + sosfilt(sosf('lowpass', 2800), ec).astype(np.float32)
     pm = smooth_gate(who_m & ~who_g, 40); pg = smooth_gate(who_g & ~who_m, 40); pos = -0.22 * pm + 0.22 * pg
     ang = (pos + 1) * math.pi / 4; V = np.stack([voice * np.cos(ang) * 1.41, voice * np.sin(ang) * 1.41], 1)
     # --- music: two licensed tracks, swap hidden in the first reveal pause, gradual crescendo
     imgs = [e for e in main if e['fl'].get('img')]
-    m1 = MU.render(E.MUSIC, DUR + 0.5, 'x')[:N]; m1 = np.pad(m1, ((0, N - len(m1)), (0, 0)))
+    if E.MUSIC.startswith('tr:'):                                                              # ORIGINAL score (geração 2 trilha.py)
+        sys.path.insert(0, os.path.join(ROOT, 'geracao2')); import trilha as TRL
+        m1 = TRL.render(E.MUSIC[3:], DUR + 0.5, lambda x: 0.35 + 0.4 * clamp(x / max(1, DUR * 0.8)), breaks=getattr(FXM, 'BREAKS', ()) if FXM else (), outro=DUR - 2.5)
+        m1 = m1[:N]
+    else: m1 = MU.render(E.MUSIC, DUR + 0.5, 'x')[:N]
+    m1 = np.pad(m1, ((0, N - len(m1)), (0, 0)))
     swap = imgs[0]['a'] if (imgs and getattr(E, 'MUSIC2', None)) else None
     if swap:
         m2 = MU.render(E.MUSIC2, DUR + 0.5, 'x')[:N]; m2 = np.pad(m2, ((0, N - len(m2)), (0, 0)))
@@ -398,6 +427,7 @@ def build_audio(path, report=True):
     else: mus = m1
     tt = np.arange(N) / SR
     mus *= (0.82 + 0.18 * np.clip(tt / max(1, DUR * 0.8), 0, 1))[:, None]                  # crescendo over the video
+    if FXM and hasattr(FXM, 'music_gain'): mus *= np.asarray(FXM.music_gain(tt, M), np.float32)[:, None]   # scripted silences
     q = np.zeros(N, bool)                                                                       # muffle the bed under the host's questions (not the first line)
     for e in main[1:]:
         if e['who'] == 'M': q[int(e['a'] * SR):int(e['b'] * SR)] = True
@@ -437,6 +467,7 @@ def build_audio(path, report=True):
     sp_ = act > 0.6                                                                             # auto-gain: bed sits 14 dB under speech, whatever the track
     v_rms = np.sqrt((V[sp_] ** 2).mean()) + 1e-9; m_rms = np.sqrt((mus[sp_] ** 2).mean()) + 1e-9
     MUS_GAIN = min(1.2, v_rms / m_rms * 10 ** (-14 / 20))
+    if FXM and hasattr(FXM, 'sfx'): FXM.sfx(fx, M)                                              # episode-specific sound design
     out = V + mus * MUS_GAIN + fx + rt
     if report:                                                                                  # QA: is the voice always on top?
         sp = act > 0.6; v_db = 20 * np.log10(np.sqrt((V[sp] ** 2).mean()) + 1e-9); m_db = 20 * np.log10(np.sqrt(((mus * MUS_GAIN)[sp] ** 2).mean()) + 1e-9)
