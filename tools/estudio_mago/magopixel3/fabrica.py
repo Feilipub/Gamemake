@@ -50,7 +50,9 @@ def enfileirar(cid):
     D = N.ler(os.path.join(K.pasta(cid), 'decisao.json'))
     if not D: raise SystemExit('rode o consenso antes')
     I = K.ideias_atuais(K.carregar(cid)); criados = []
+    ja = {(j['ciclo'], j['ideia']) for j in jobs() if j}
     for iid in D['selecionadas']:
+        if (cid, iid) in ja: continue                                                          # idempotent: re-running after a revision round never duplicates
         n = len(glob.glob(N.dados('fila', 'P3-*.json'))) + 1; jid = f'P3-{n:03d}'
         r = next(x for x in D['resultados'] if x['id'] == iid)
         j = dict(id=jid, ciclo=cid, ideia=iid, titulo=I[iid].get('titulo'), nota_consenso=r['media'], etapa='roteiro', estado='aguardando_agente', tentativas={}, revisoes={}, historico=[], criado=N.agora())

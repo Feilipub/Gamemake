@@ -1,0 +1,21 @@
+{
+ "id": "P3-001",
+ "ciclo": "C001",
+ "ideia": "I1",
+ "titulo": "Acharam sinais de sangue de dinossauro… no Brasil",
+ "nota_consenso": 85.2,
+ "etapa": "roteiro",
+ "estado": "aguardando_agente",
+ "tentativas": {},
+ "revisoes": {},
+ "historico": [
+  {
+   "quando": "2026-12-02T13:13:36",
+   "tipo": "criado",
+   "etapa": "roteiro",
+   "ideia": "I1"
+  }
+ ],
+ "criado": "2026-12-02T13:13:36",
+ "atualizado": "2026-12-02T13:13:36"
+}

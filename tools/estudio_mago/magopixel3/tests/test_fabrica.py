@@ -89,6 +89,12 @@ class Fabrica(Tmp):
             with self.assertRaises(RuntimeError): F.executar_etapa(j)
         finally: F.espaco_livre_mb = old
 
+    def test_enfileirar_duas_vezes_nao_duplica(self):
+        import consenso as K
+        os.makedirs(K.pasta('C1')); N.gravar(os.path.join(K.pasta('C1'), 'ideias.json'), dict(ideias=[dict(id='I1', titulo='x')]))
+        N.gravar(os.path.join(K.pasta('C1'), 'decisao.json'), dict(selecionadas=['I1'], resultados=[dict(id='I1', media=85)]))
+        self.assertEqual(len(F.enfileirar('C1')), 1); self.assertEqual(F.enfileirar('C1'), [])
+
 class Painel(Tmp):
     def test_painel_vazio_diz_sem_dados_e_tem_6_abas(self):
         h = S.gerar(saida=False)

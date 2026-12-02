@@ -1,0 +1,119 @@
+{
+ "agente": "analista",
+ "rodada": 1,
+ "avaliacoes": [
+  {
+   "ideia": "I1",
+   "notas": {"viralizacao": 21, "gancho": 17, "retencao": 15, "originalidade": 13, "execucao": 8, "compartilhamento": 9},
+   "voto": "aprovo",
+   "justificativa": "É a única ideia com notícia datada (PNAS, nov 2026) e com ângulo brasileiro duplo: o fóssil é do Ceará e sobreviveu ao incêndio do Museu Nacional. O gancho cria pergunta em menos de 2 s (sangue? aqui?). Aprovo com condições de fato, porque o tema é contestado e o roteiro tem dois pontos que podem virar exagero.",
+   "pontos_fracos": [
+    "A ideia diz que REX lembra que 'o primeiro tecido mole de dinossauro achado foi num T. rex em 2005'. 'Primeiro' é exagero: a própria Schweitzer já tinha publicado estruturas parecidas com hemácias em T. rex em 1997, e o achado de 2005 também foi contestado. Do jeito que está, é erro factual.",
+    "A palavra 'sangue' no gancho e no título só se sustenta se a dúvida aparecer cedo. Se a contestação (Mary Schweitzer e outros) ficar para o fim, o vídeo vende 'sangue de dinossauro' e só corrige depois, e isso é clickbait.",
+    "Explicar heme, mineralização e contestação em 35–50 s pode virar uma sequência de falas técnicas do REX. Há risco de abandono no meio do vídeo.",
+    "REX já apareceu no catálogo (primeiro vídeo do canal). O tema é outro, mas o rosto é repetido.",
+    "A notícia tem um mês. Se o ciclo atrasar, perde o 'agora'."
+   ],
+   "sugestoes": [
+    "Trocar 'o primeiro tecido mole' por 'o caso mais famoso, num T. rex, em 2005', com a fonte do phys.org.",
+    "Gancho: 'Acharam sinal de sangue de dinossauro. E foi aqui no Brasil.' pode ficar. Na 2ª ou 3ª fala entra 'os cientistas dizem... mas tem gente que duvida'. A dúvida aparece antes do clímax, e o clímax é o incêndio/nome.",
+    "A etimologia 'lagarto nascido do fogo' precisa da fonte (Wikipedia/artigo de descrição de 2020) e da forma exata: o nome junta tupi 'ara' (nascer) e 'atá' (fogo).",
+    "Usar como clímax o momento 'o osso sobreviveu ao fogo', que é o mais compartilhável, e deixar 'dá pra clonar? não' como recompensa curta.",
+    "Publicar primeiro no ciclo."
+   ]
+  },
+  {
+   "ideia": "I2",
+   "notas": {"viralizacao": 19, "gancho": 17, "retencao": 16, "originalidade": 10, "execucao": 9, "compartilhamento": 9},
+   "voto": "aprovo",
+   "justificativa": "O gancho 'Eu nasci cinza. Esse rosa aqui? Eu comi.' é curto, em 1ª pessoa e cria contradição visual imediata com o personagem rosa. Flávio é o único convidado inédito, os fatos são perenes e têm boas fontes, e a pergunta final é fácil de responder. Aprovo no limite: o 'rosa vem da comida' é muito conhecido, e quem já sabe arrasta para cima.",
+   "pontos_fracos": [
+    "Originalidade baixa: 'flamingo é rosa por causa do que come' circula muito em Shorts e listas de curiosidade. A reviravolta da perna tem que salvar o vídeo, e só funciona se vier antes de 80%.",
+    "São dois fatos sem ligação entre si (cor e perna). Sem uma ponte, o vídeo parece lista e perde tensão no meio.",
+    "'Gasta quase nenhum músculo' é a interpretação dos autores de 2017: eles mediram a estabilidade passiva (inclusive em cadáveres), não a atividade muscular. Afirmar como fato medido é exagero.",
+    "A promessa diz 'por que ele dorme numa perna só'. O estudo explica como ele se equilibra, não por que escolhe a pose, que continua sem resposta fechada. A promessa não pode ser maior que o fato.",
+    "Não tem timing de dezembro: o desempenho é hipótese pura."
+   ],
+   "sugestoes": [
+    "Ligar os dois fatos pela piada: 'o rosa eu comi, e o equilíbrio veio de fábrica: até flamingo morto fica em pé numa perna', dito com leveza e cara de 'wide', não mórbida.",
+    "Escrever 'os cientistas acham que quase não precisa de músculo' e trocar 'dorme numa perna' por 'descansa numa perna'.",
+    "Para ganhar novidade, incluir o detalhe de que em cativeiro, com pouco carotenoide, o flamingo desbota (as fontes trazem).",
+    "Usar 'alguns anos' para o tempo até ficar rosa, como o próprio risco já indica."
+   ]
+  },
+  {
+   "ideia": "I3",
+   "notas": {"viralizacao": 15, "gancho": 13, "retencao": 13, "originalidade": 12, "execucao": 8, "compartilhamento": 6},
+   "voto": "rejeito",
+   "justificativa": "Rejeito por três defeitos concretos. (1) Os fatos centrais não foram lidos na fonte: a página da NASA falhou no WebFetch e o dado da vida microscópica vem de uma página em francês que a pesquisa não conferiu; a própria pesquisa diz que as áreas divergem. (2) Não há 'agora': a notícia é de abril, e ligar ao solstício é forçado. (3) BERG repete convidado, e o gancho 'meu primo' só faz sentido para quem viu o vídeo do Titanic.",
+   "pontos_fracos": [
+    "Fatos centrais sem verificação primária (NASA não carregou, BELSPO não lido). Isso basta para reprovar na fase de ideia.",
+    "Gancho fraco para quem não conhece BERG: 'meu primo' gasta a frase em parentesco em vez de mostrar o gigantismo. Falta a escala (tamanho de uma cidade?) que faria parar o dedo.",
+    "O tom de obituário (sad/mystic) sem um acontecimento forte a cada 3 s tende a parecer lento. A curva emocional é descendente e o final é morno ('quanto tempo eu duro?').",
+    "O solstício de 21/12 não tem relação causal com o A23a. Usar como gancho temporal soa artificial.",
+    "Risco de leitura climática errada: o A23a se soltou em 1986 por desprendimento natural. Se o roteiro insinuar 'morreu por aquecimento global' sem fonte, é erro factual.",
+    "Baixo motivo para compartilhar: ninguém marca amigo num obituário de gelo."
+   ],
+   "sugestoes": [
+    "Só reavaliar com os números conferidos numa fonte única lida (NASA Earth Observatory ou National Geographic) e com o dado da vida microscópica confirmado num texto aberto.",
+    "Trocar o gancho por escala + absurdo, por exemplo 'Um bloco de gelo do tamanho de uma cidade ficou preso 30 anos. E aí fugiu.' (com área de uma fonte só).",
+    "Colocar o clímax na explosão de vida microscópica (morte que vira comida). É a reviravolta boa, e não pode ficar para o fim.",
+    "Se não houver ângulo de timing melhor, guardar para uma retrospectiva de 2026 e não gastar um dos 3 vídeos do piloto."
+   ]
+  },
+  {
+   "ideia": "I4",
+   "notas": {"viralizacao": 19, "gancho": 15, "retencao": 16, "originalidade": 13, "execucao": 8, "compartilhamento": 9},
+   "voto": "aprovo",
+   "justificativa": "Tem fonte primária forte (Nature Communications, dez 2023) e um número de contraste que serve de clímax (90% contra 22% de mortes em 36 h). O tema de 'animal médico' é fácil de comparar com gente e rende a pergunta de marcar amigo. Aprovo, mas o gancho atual é o mais fraco das aprovadas: ele informa em vez de chocar.",
+   "pontos_fracos": [
+    "O gancho 'Aqui no formigueiro tem enfermeira...' tem 12 palavras e entrega a resposta antes de criar a pergunta. 'Enfermeira' sozinha não faz parar o dedo.",
+    "FÁTIMA já fez o vídeo da força. Se ela disser 'aqui no formigueiro' como se fosse Matabele, é imprecisão: a espécie é africana (Megaponera analis).",
+    "Os números 90%/22% vêm do resumo da pesquisa, e é preciso conferir no paper qual grupo é qual (isoladas sem tratamento contra tratadas pela colônia) antes de virar fala. Com um rótulo trocado, o clímax fica errado.",
+    "Há risco de misturar com o estudo de 2024 das formigas-carpinteiras que amputam patas (outra espécie). Não pode entrar sem fonte própria."
+   ],
+   "sugestoes": [
+    "Gancho com diagnóstico pelo cheiro, que é a parte surpreendente: 'Minha prima sente o cheiro de uma infecção. E trata.' (FÁTIMA contando da prima Matabele).",
+    "Usar a ordem 1) cheiro da ferida, 2) remédio do próprio corpo, 3) contador de 90% para 22% como clímax antes de 80%, e terminar com a pergunta 'quem é a enfermeira do seu grupo?'.",
+    "Conferir no artigo da Nature os números exatos e as condições, e dizer 'num experimento' em vez de afirmar como regra geral.",
+    "Não sugerir uso humano da secreção, como o próprio risco já diz."
+   ]
+  },
+  {
+   "ideia": "I5",
+   "notas": {"viralizacao": 19, "gancho": 18, "retencao": 15, "originalidade": 9, "execucao": 8, "compartilhamento": 8},
+   "voto": "rejeito",
+   "justificativa": "O gancho é o melhor do ciclo em humor ('Prometeram me trazer de volta em 2028. Adivinha? Atrasou.'), mas a premissa inteira, que é o próprio atraso, depende de um site de entretenimento (Dexerto) e de um agregador (bioethics.com), sem data confirmada e sem declaração primária da empresa. Se o atraso ou o salto de ~60 para ~150 genes estiver errado, o vídeo inteiro está errado. Rejeito até haver fonte primária.",
+   "pontos_fracos": [
+    "A afirmação central (meta mudou para o início dos anos 2030; 60 para 150 genes) não tem fonte primária nem data confirmada. É hipótese tratada como fato no gancho.",
+    "MANECO repete convidado e o tema de mamute já está no catálogo (Wrangel). Originalidade baixa, e de-extinção do mamute é assunto muito coberto.",
+    "Sem 'agora': a notícia é de agosto.",
+    "O camundongo peludo é de março de 2025 e já foi muito viral. Como 'reviravolta', é velho para parte do público.",
+    "Na prática a empresa é identificável. Sem citar o nome, o roteiro fica vago; citando, entra marca de terceiros."
+   ],
+   "sugestoes": [
+    "Reapresentar só com a declaração da própria empresa ou de veículo primário (Bloomberg, Nature News, MIT Tech Review) com data, confirmando o prazo novo e o número de genes.",
+    "Se o número de genes não for confirmado, cortar e manter só o 'o prazo antigo era 2028'.",
+    "Manter o gancho, que é excelente, e trocar a reviravolta por algo menos batido que o camundongo, como os 22 meses de gestação ditos com cara de 'wide'."
+   ]
+  },
+  {
+   "ideia": "I6",
+   "notas": {"viralizacao": 20, "gancho": 12, "retencao": 14, "originalidade": 13, "execucao": 7, "compartilhamento": 9},
+   "voto": "rejeito",
+   "justificativa": "A metáfora 'música viral das baleias' é forte e o fato é sólido (as 'revoluções' de canto da jubarte se espalham para leste no Pacífico Sul). Rejeito porque o gancho tem erro factual: MARINA (voz feminina, já apresentada como baleia-azul) diz 'fui eu que lancei', mas na jubarte quem canta são os machos, e a baleia-azul não tem esse fenômeno documentado. Erro factual na primeira frase é reprovação.",
+   "pontos_fracos": [
+    "Erro no gancho: fêmea de baleia não 'lança' a canção da jubarte (só os machos cantam), e MARINA é baleia-azul no catálogo.",
+    "Execução fraca para um vídeo sobre música: sem gravação real de canto (regra de terceiros), o espectador nunca ouve o 'hit'. A promessa sonora fica sem entrega, e isso pode fazer o público sair.",
+    "'Abandonam a antiga inteira' e 'sempre para leste' precisam de confirmação no paper (o próprio risco admite). O padrão de leste vem sobretudo de Garland et al. 2011 e foi reforçado em 2022.",
+    "MARINA repete convidada, e a troca de espécie no meio confunde quem viu o vídeo da baleia-azul."
+   ],
+   "sugestoes": [
+    "Reescrever o gancho sem a 1ª pessoa falsa, por exemplo 'No oceano tem música que viraliza. E os cantores são os machos jubarte.' ou MARINA: 'Meus primos jubarte têm hit novo todo ano.'",
+    "Criar com o AU um 'canto de baleia' original da casa (swell + sonar modulados) e anunciá-lo como imitação, para a promessa sonora ter entrega.",
+    "Conferir no artigo de 2022 (PMC9428538) a substituição completa da canção e a direção leste antes do roteiro. Citar Garland 2011 se for a origem do padrão.",
+    "Usar como clímax o mapa mental 'Austrália até a Polinésia' com contador de distância de uma fonte, e manter a pergunta final, que é boa."
+   ]
+  }
+ ]
+}

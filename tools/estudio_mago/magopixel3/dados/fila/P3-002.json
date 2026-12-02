@@ -1,0 +1,21 @@
+{
+ "id": "P3-002",
+ "ciclo": "C001",
+ "ideia": "I4",
+ "titulo": "Formigas que fazem curativo nas colegas",
+ "nota_consenso": 80.2,
+ "etapa": "roteiro",
+ "estado": "aguardando_agente",
+ "tentativas": {},
+ "revisoes": {},
+ "historico": [
+  {
+   "quando": "2026-12-02T13:13:36",
+   "tipo": "criado",
+   "etapa": "roteiro",
+   "ideia": "I4"
+  }
+ ],
+ "criado": "2026-12-02T13:13:36",
+ "atualizado": "2026-12-02T13:13:36"
+}
