@@ -1,0 +1,77 @@
+{
+  "veredito": "revisar",
+  "rodada": 2,
+  "motivo": "Três dos quatro bloqueios da rodada 1 foram corrigidos. A ponte de terra da Beringia aparece e a manada já está em cima dela em 137 s. A curva da linha do tempo para em HOJE, com o marcador 'PRÓXIMA GLACIAÇÃO?' colado nele (240 s). A tela final tem um avatar só (289 s). O card 'HIPÓTESE EM DEBATE' saiu da fala do Sudeste e foi para a da Amazônia, em formato de card legível (166 s). O render técnico está aprovado e não achei nenhum erro factual novo. Ainda há defeito real, e é por isso que o veredito continua 'revisar'. (1) Em 160 s a fala diz 'muito campo e pouca árvore', mas o terço inferior da tela é quase todo copa verde. Esse quadro tem MAIS árvore que o da Amazônia em 166 s ('ilhas cercadas de savana'), e deveria ser o contrário. Melhorou, porque agora há campo aberto ao fundo, mas a imagem ainda não diz 'pouca árvore'. (2) O semicírculo roxo com as letras 'PM' continua atrás da legenda nos planos de estúdio e no cartão do capítulo 5 (198 s; também visível em 230 e 270 s), e nenhuma mudança desta rodada tratou disso. (3) Em 90 s o card 'MENOS CO2 = MAIS FRIO' ainda cobre a palavra 'PODCAST' da placa, que fica só 'DO MAGO'. A repetição da legenda foi resolvida, a sobreposição não. Nenhum desses é erro de fato grave. Na soma da rubrica, com o gancho visual de 1 s igual ao da rodada 1, o vídeo fica em 79, abaixo do mínimo de 80. Esta é a última rodada: o vídeo vai para a aprovação humana com esta ressalva. A correção é toda de cena e storyboard: menos árvore em 160 s, tirar o resto do anel 'PM' e baixar ou mover o card de 90 s.",
+  "voltar_para": "storyboard",
+  "itens": [
+    {
+      "criterio": "R1 bloqueio 1 — Beringia (137 s)",
+      "ok": true,
+      "nota": "CORRIGIDO. Em 137 s uma faixa de terra bege liga ÁSIA e AMÉRICA, com mar azul acima e abaixo e a manada de mamutes atravessando sobre ela. A legenda 'BERINGIA: PONTE DE TERRA DE' casa com a imagem. Ressalva menor: o card 'BERINGIA' fica no topo, sobre o mar do norte, e não sobre a ponte. Como a ponte já está óbvia, não confunde."
+    },
+    {
+      "criterio": "R1 bloqueio 2a — vegetação do Sudeste (160 s)",
+      "ok": false,
+      "nota": "PARCIAL. O fundo agora é campo aberto bege, o que é melhor. O primeiro plano, porém, continua coberto de manchas densas de copa verde, cerca de 40% do quadro, de borda a borda na base. A fala é 'E SECO: MUITO CAMPO E POUCA ÁRVORE'. O quadro do Sudeste tem mais árvore que o da Amazônia (166 s), onde a fala é 'MATA VIROU ILHAS CERCADAS DE SAVANA', e isso inverte a comparação que o roteiro faz. Corrigir: em 160 s, 2 ou 3 tufos pequenos e esparsos no campo, nunca uma faixa contínua no primeiro plano. Se for animação de recuo, o recuo tem que terminar antes dessa frase."
+    },
+    {
+      "criterio": "R1 bloqueio 2b — rótulo 'HIPÓTESE EM DEBATE'",
+      "ok": true,
+      "nota": "CORRIGIDO. Em 160 s não há rótulo. Em 166 s o card amarelo com caixa escura aparece na fala da Amazônia, grande e legível. A imagem de ilhas de mata no campo combina com 'ilhas cercadas de savana'."
+    },
+    {
+      "criterio": "R1 — card 'FLORESTA ONDE HOJE É MAR'",
+      "ok": true,
+      "nota": "CORRIGIDO. Em 152 s aparece 'PODE TER SIDO FLORESTA?' com interrogação, sobre o perfil da plataforma exposta, o que respeita o 'um estudo sugere'."
+    },
+    {
+      "criterio": "R1 bloqueio 3 — 'ESCAPAMOS POR POUCO' / linha do tempo futura (240 e 247 s)",
+      "ok": true,
+      "nota": "CORRIGIDO. Em 240 s a curva já está desenhada por toda a largura e para pouco antes de HOJE. O marcador 'PRÓXIMA GLACIAÇÃO?' está colado na linha de HOJE, então a tela agora diz 'agora há pouco'. À direita de HOJE só há a faixa pontilhada e a seta azul, sem curva inventada. 'ESQUEMA (NÃO É ESCALA EXATA)' está legível. Em 247 s o card 'ÓRBITA QUASE REDONDA' tem fonte conferida (Ganopolski et al. 2016). Ressalva: o rótulo 'PRÓXIMA GLACIAÇÃO?' tem cerca de metade da altura da legenda e fica branco sobre o azul-marinho. Está legível, mas no limite para celular."
+    },
+    {
+      "criterio": "R1 bloqueio 4 — tela final (289 s)",
+      "ok": true,
+      "nota": "CORRIGIDO. Há um único avatar do Mago. 'MAGO PIXEL' e 'INSCREVA-SE E ATIVE O SININHO' estão legíveis. As silhuetas de mamutes ao fundo são intencionais e não competem com o texto."
+    },
+    {
+      "criterio": "sobreposições",
+      "ok": false,
+      "nota": "120 s: CORRIGIDO. A Willis Tower está inteira e fora da bolha do avatar, e a régua 0–800 m deixa a comparação clara. 90 s: NÃO CORRIGIDO. O card 'MENOS CO2 = MAIS FRIO' fica exatamente sobre 'PODCAST' na placa de neon, e sobra só 'DO MAGO'. Mover o card para baixo da placa ou para o lado. 198 s (e semicírculo roxo em 230 e 270 s): NÃO CORRIGIDO. O resto do anel do avatar com 'PM' aparece na base central. Em 198 s, sobre o cartão de capítulo escurecido, fica bem visível."
+    },
+    {
+      "criterio": "cards e contadores",
+      "ok": true,
+      "nota": "Os cards novos não repetem a legenda: 'MENOS CO2 = MAIS FRIO' (90 s), 'TROMBA E PRESAS' (178 s), 'CASCO BLINDADO' (186 s), 'ÓRBITA QUASE REDONDA' (247 s), 'CO2 ADIA O GELO' (262 s). Os 3 com afirmação nova têm fonte em DOC-001_conferencia_fonte.json. Os contadores '0 M A MENOS DE MAR' (145 s) e '425 PPM DE CO2' (252 s) foram pegos em valor intermediário da contagem e não foram tratados como erro. Ressalva que continua da rodada 1: o contador de 252 s cobre o topo do globo, justamente a calota."
+    },
+    {
+      "criterio": "legibilidade de legendas",
+      "ok": true,
+      "nota": "Caixa mais opaca, legível a 640x360. Em 215 s a legenda agora é 'COM BASE NA ÚLTIMA VEZ.' e a palavra órfã sumiu. Em 145 s a legenda termina em 'MAR ~130', com a unidade ('m') indo para a linha seguinte. É pequeno, e o card de cima dá o contexto."
+    },
+    {
+      "criterio": "abertura 0–10 s",
+      "ok": true,
+      "nota": "Sem mudança desde a rodada 1. Em 1 s há skyline noturno sem gelo, com 'JÁ ACONTECEU' e a legenda 'IMAGINA CHICAGO DEBAIXO DE 800 M'. O gancho falado é forte; o visual de 1 s é fraco e não mostra Chicago nem gelo. NÃO AVALIADO se o gelo aparece antes de ~3 s (não há quadro entre 1 e 27 s)."
+    },
+    {
+      "criterio": "ritmo visual / capítulo 6",
+      "ok": true,
+      "nota": "O capítulo 6 agora abre com a linha do tempo cheia em vez de vazia. O QA técnico mede 0 trechos parados e 98,1% da fala reconhecida. A mudança por segundo ainda cai abaixo de 1,5 em boa parte de ~238–253 s e ~262–277 s, mas sem passar do limite. Isso fica como ponto de atenção, não como defeito."
+    },
+    {
+      "criterio": "não avaliado pelos quadros",
+      "ok": true,
+      "nota": "NÃO AVALIADO: se a ponte da Beringia surge mesmo nos primeiros ~25% da tomada (só há o quadro de 137 s); a sincronia de boca e gestos; o tempo de tela de cada card (≥ 1,8 s); a mixagem percebida; os valores finais dos contadores; a animação da seta azul 'CO2 adiando'; e se o recuo da mata em 160 s termina antes do fim da frase."
+    }
+  ],
+  "notas_rubrica": {
+    "viralizacao": 20,
+    "gancho": 15,
+    "retencao": 16,
+    "originalidade": 12,
+    "execucao": 8,
+    "compartilhamento": 8
+  },
+  "previsao": "Hipótese, sem métrica real. Com a Beringia, a linha do tempo e a tela final corrigidas, o risco de comentários de 'o vídeo erra o que diz' caiu bastante. O que sobra visível para um espectador atento é a floresta densa sob 'pouca árvore' (160 s), que pode render um ou outro comentário, mas não deve derrubar a credibilidade. Espero que o desempenho dependa mais do gancho dos primeiros segundos, em que o skyline de 1 s sem gelo ainda é o elo fraco, do que de qualquer erro de conteúdo. O capítulo 6, agora com a curva cheia e o marcador colado em HOJE, deve segurar melhor que na rodada 1."
+}

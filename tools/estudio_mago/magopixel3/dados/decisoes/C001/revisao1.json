@@ -1,0 +1,82 @@
+{
+ "ciclo": "C001",
+ "revisao": 1,
+ "autores": ["estrategista", "narrativa"],
+ "feita_em": "2026-12-02",
+ "observacoes": "Só resta 1 vaga no ciclo (I1 e I4 aprovadas). Ficamos com uma única ideia, a I2, reescrita do zero na estrutura. Retiramos I3, I5 e I6 porque as críticas que receberam são fatais ou não se resolvem nesta rodada. Na verificação desta revisão, o WebFetch falhou (ENOTFOUND) para smithsonianmag.com, nationalzoo.si.edu, en.wikipedia.org, sciencedaily.com e pmc.ncbi.nlm.nih.gov. Os fatos novos da I2 foram conferidos só por WebSearch, em registros de periódico (PubMed/DOAJ) e em páginas de zoológicos. Antes do roteiro, alguém precisa ler o texto completo dos papers. Desempenho continua sendo hipótese: não há métrica importada.",
+ "revisoes": [
+  {
+   "ideia": "I2",
+   "retirada": false,
+   "mudancas": "Saiu o fato da perna (fato solto, e a frase 'quase sem músculo' exagerava o estudo de 2017). O vídeo virou uma história só, com um fio: de onde vem o rosa e para onde ele vai. (1) Comida: o fato conhecido, dito em uma frase e usado como degrau, não como revelação. (2) Virada 1: o flamingo passa 'maquiagem'. Ele espalha nas penas a secreção da glândula uropigial (perto da cauda), que tem cantaxantina, sobretudo na época de exibição para acasalar (Amat et al., Behav Ecol Sociobiol 65:665-673, 2011). (3) O sol desbota as penas sem manutenção, então ele precisa reaplicar (Chiale et al., Ecology and Evolution, 2021). (4) Clímax: quando vira pai ou mãe, ele entrega o rosa ao filhote. O 'leite de papo', vermelho por cantaxantina, é produzido pelos dois pais, que terminam a temporada quase brancos e recuperam a cor depois. Novo gancho, nova promessa e nova pergunta final, que agora é de marcar família. Hook, desenvolvimento e final funcionam com o sprite rosa fixo: o FLÁVIO está rosa porque está 'maquiado', e o desbotamento é uma ameaça futura, contada e nunca mostrada no sprite.",
+   "resposta_pontos_fracos": "VS (originalidade baixa, 'rosa por causa do camarão' é batido): agora o fato batido serve de armadilha. O espectador acha que já sabe e, na segunda frase, ouve que não é só isso: é maquiagem. 'Flamingo se maquia' e 'pai flamingo perde a cor pelo filho' são bem menos repetidos em pt-BR. Isso é hipótese, porque não medimos a concorrência no YouTube (bloqueado). VS e AU (sem timing de dezembro): continua sem notícia quente, e assumimos isso. O ângulo de fim de ano ('o que pai e mãe dão pelos filhos', época de família reunida) e o verão brasileiro (sol que desbota) são ganchos de contexto, não um 'por que agora' confirmado. A ideia segue classificada como hipótese. SM e QA (cor e perna sem ligação, cara de lista): a perna saiu. Os três passos (comida, maquiagem, entrega ao filhote) respondem à mesma pergunta, 'de onde vem e para onde vai o meu rosa', e cada um vira o anterior. SM (sem conflito, nada que o flamingo perde): agora existe perda real. Para criar o filho, ele abre mão da própria cor, que é o que o deixa atraente para acasalar (as aves mais vermelhas se reproduzem antes e são preferidas como par, segundo Amat 2011, citado no paper de 2021). AD (sprite rosa fixo não fica cinza): o 'nasci cinza' sai do gancho e vira no máximo meia frase de contexto. O vídeo inteiro acontece com ele rosa. O desbotar é dito, não mostrado: pode ser sugerido com tinta clara ou branca no quadro como 'futuro', mas a história não depende disso. AD (meio parado entre 50% e 80%): o clímax 'eu dou meu rosa pro meu filho' fica no trecho de 60 a 75% e pede holofote e brilho. 'Maquiagem' pede particulas rosa e brilho. 'O sol apaga' pede um flash amarelo. AU (falta suspense e silêncio): há uma pausa natural antes da revelação 'quando eu viro pai, eu fico branco'. Ela pede silêncio de 0,5 s seguido de s_coracao. O tom continua leve. A trilha segue sendo um problema real (nenhuma das três é colorida); fica para o AU decidir entre orbita baixa e abismo com volume reduzido. AU (som cômico mórbido no flamingo morto): o trecho saiu junto com a perna. QA ('quase nenhum músculo' é exagero, e a promessa 'por que dorme numa perna' é maior que o fato): os dois problemas saíram. Novos riscos que assumimos: (a) 'a cor some em poucos dias sem reaplicar' só aparece em notícia (Smithsonian, 2010), não no paper. O roteiro não diz prazo, só 'o sol apaga'. (b) O leite de papo é vermelho por pigmento, não por sangue: algumas páginas populares dizem que tem sangue, e isso está errado. O roteiro não fala em sangue. (c) 'Os dois pais produzem e ficam quase brancos' vem de páginas de zoológico (SeaWorld, San Diego Zoo, WWT via busca), que precisam ser lidas inteiras antes do roteiro.",
+   "nova_versao": {
+    "titulo": "Esse rosa é maquiagem (e eu dou ele pro meu filho)",
+    "tema": "A cor do flamingo vem da comida, mas é mantida com 'maquiagem' da glândula uropigial e é entregue ao filhote pelo leite de papo, o que deixa os pais quase brancos",
+    "convidado": "flamingo",
+    "gancho_2s": "Esse rosa aqui? É maquiagem. E sou eu que passo.",
+    "promessa": "Descobrir de onde vem o rosa do flamingo, por que ele precisa retocar e para quem ele entrega essa cor.",
+    "desenvolvimento": "FLÁVIO admite que a base vem da comida (algas e pequenos crustáceos com carotenoides) e logo corta: 'mas isso todo mundo sabe'. Depois revela que tira um óleo de uma glândula perto da cauda e espalha nas penas com a cabeça, principalmente quando quer impressionar no período de acasalamento. E que o sol vai apagando a cor, então tem que retocar.",
+    "reviravolta": "Quando vira pai, ele produz no papo um 'leite' vermelho de pigmento e dá ao filhote. Pai e mãe fazem isso e, no fim da temporada, estão quase brancos. Depois a cor volta.",
+    "final": "FLÁVIO: 'Então se você vir um flamingo desbotado, não é doença. É pai.' Pergunta: 'Quem já perdeu a cor pra cuidar de você?' (marcar mãe, pai, avó)",
+    "por_que_compartilha": "Hipótese: a frase 'flamingo desbotado é pai' é citável, e a pergunta final convida a marcar um familiar, num mês de reunião de família. Também tem o humor de 'animal que se maquia' para mandar a quem se maquia. Não medido.",
+    "achado_base": "Flamingo nasce cinza; o rosa vem da comida (pesquisa) + maquiagem uropigial e leite de papo (verificação desta revisão)",
+    "classe": "hipotese",
+    "fontes": [
+     "https://www.pubmed.gov/34707816/",
+     "https://doaj.org/article/8259ad7cc08d41419953681c9f9c7d6e",
+     "https://www.nationalgeographic.com/animals/article/101110-flamingos-makeup-mating-science-animals",
+     "https://www.smithsonianmag.com/science-nature/pink-flamingoes-attract-mates-with-make-up-37749985/",
+     "https://digital.csic.es/handle/10261/53491?mode=full",
+     "https://seaworld.org/animals/all-about/flamingos/care-of-young/",
+     "https://blogs.sandiegozoo.org/zoonooz/growing-up-flamingo/",
+     "https://www.smithsonianmag.com/blogs/national-zoo-conservation-biology-institute/2026/07/17/practical-tips-for-anyone-currently-raising-nine-flamingo-chicks-at-the-same-time/",
+     "https://www.britannica.com/story/why-are-flamingos-pink"
+    ],
+    "datas_das_fontes": {
+     "Amat et al. 2011 (online out/2010), Behav Ecol Sociobiol 65:665-673": "2010-10 (registro CSIC; reportagem NatGeo 2010-11-10)",
+     "Chiale et al. 2021, Ecology and Evolution (PubMed 34707816)": "2021-10",
+     "Smithsonian National Zoo, filhotes de flamingo": "2026-07-17"
+    },
+    "riscos": [
+     "Nenhum fato foi lido em texto completo nesta revisão (WebFetch bloqueado); só em resumos de busca e registros. É preciso conferir antes do roteiro.",
+     "Não dizer prazo de desbotamento ('em poucos dias'): só a notícia de 2010 traz isso.",
+     "Não dizer que o leite de papo tem sangue: a cor vem da cantaxantina.",
+     "A maquiagem foi documentada no flamingo-grande (Phoenicopterus roseus). FLÁVIO fala como 'eu, flamingo' sem afirmar a espécie, ou o roteiro assume flamingo-grande.",
+     "Sem timing de notícia: o desempenho é hipótese.",
+     "'Maquiagem' é metáfora dos próprios autores ('make-up'), então pode ser usada. Não sugerir que humanos usem o óleo."
+    ]
+   }
+  },
+  {
+   "ideia": "I3",
+   "retirada": true,
+   "mudancas": "Retirada.",
+   "resposta_pontos_fracos": "Aceitamos o veto do QA. (1) Os fatos centrais continuam sem leitura na fonte: science.nasa.gov já tinha falhado na pesquisa, o WebFetch está bloqueado para vários hosts nesta sessão, e o payoff da vida microscópica depende de uma página do BELSPO que não foi lida. Sem isso, o vídeo não pode ir para roteiro. (2) Não existe 'por que agora': a notícia é de abril de 2026, e o solstício não tem relação causal com o A23a. Concordamos que é artificial. (3) BERG repete convidado, e o 'meu primo' gasta o gancho em parentesco. (4) O compartilhamento é baixo (obituário de gelo). Com uma vaga só, remendar três problemas estruturais é pior do que abrir espaço para a I2. Fica arquivada como tema perene: volta se aparecer notícia nova e datada sobre o A23a ou sobre outro megaiceberg, com a fonte primária lida.",
+   "nova_versao": {},
+   "motivo_retirada": "Fatos centrais sem fonte primária lida, sem timing, convidado repetido e veto do QA."
+  },
+  {
+   "ideia": "I5",
+   "retirada": true,
+   "mudancas": "Retirada.",
+   "resposta_pontos_fracos": "Procuramos de novo por WebSearch uma declaração primária da empresa com data (site da empresa, comunicado) que confirmasse 'de 2028 para o início dos anos 2030' e 'de ~60 para ~150 genes'. Não encontramos. Só achamos imprensa secundária de 2026: Dexerto, IBTimes, SSBCrack (set/2026) e a reprodução do TIME no bioethics.com (25/08/2026). O registro primário mais recente que achamos é o da Bloomberg de 04/03/2025, que diz 'no caminho para o fim de 2028', ou seja, o contrário do gancho. Como a premissa inteira ('Atrasou.') está no gancho e não tem fonte primária, a crítica do QA é fatal. Soma-se a isso: o MANECO repete convidado e estética (Wrangel), o camundongo peludo é de março de 2025 e já circulou muito, e o vídeo dependeria de citar uma empresa identificável. Arquivada: volta se a empresa publicar um cronograma oficial com data.",
+   "nova_versao": {},
+   "motivo_retirada": "Sem fonte primária com data para o atraso; a única fonte primária encontrada (Bloomberg, mar/2025) diz 2028.",
+   "fontes_conferidas_na_busca": [
+    "https://www.bloomberg.com/news/articles/2025-03-04/startup-trying-to-un-extinct-prehistoric-mammoth-creates-woolly-mouse",
+    "https://bioethics.com/?p=103879",
+    "https://www.ibtimes.sg/A000OXZ",
+    "https://news.ssbcrack.com/?p=516540"
+   ]
+  },
+  {
+   "ideia": "I6",
+   "retirada": true,
+   "mudancas": "Retirada.",
+   "resposta_pontos_fracos": "O erro factual está confirmado e é estrutural. MARINA é fêmea e baleia-azul no catálogo, e as 'revoluções' de canto documentadas são da jubarte, cantadas pelos machos. Corrigir exigiria trocar de espécie e de sexo na voz da convidada. Isso confunde quem viu o vídeo da baleia-azul e ainda deixa o gancho em 3ª pessoa ('os machos da minha prima'), o que mata o 'fui eu que lancei'. Também não resolve os outros dois problemas: (1) a promessa é musical e a regra de terceiros impede tocar canto real, então o espectador nunca ouve o 'hit' (AD, AU e QA); (2) 'abandonam a antiga inteira' e 'sempre para leste' ainda não foram lidos no paper (Garland 2011 / RSOS 2022). Com só 25% de aprovação e veto do QA, retirar é melhor do que remendar. Arquivada para um formato futuro, se um dia a casa tiver um convidado jubarte (macho) na biblioteca.",
+   "nova_versao": {},
+   "motivo_retirada": "Erro factual no gancho que exige trocar convidado ou sexo, promessa sonora impossível de cumprir só com sons da casa e veto do QA."
+  }
+ ]
+}

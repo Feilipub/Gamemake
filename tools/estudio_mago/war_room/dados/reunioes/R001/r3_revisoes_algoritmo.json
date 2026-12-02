@@ -1,0 +1,79 @@
+{
+ "agente": "algoritmo",
+ "revisoes": [
+  {
+   "proposta": "AL-1",
+   "mudancas": "Retirada como proposta separada. Os 4 avaliadores apontaram, cada um por conta própria, que ela duplica a CD-2: mesma convidada, mesmo enquadramento de término, mesmos espelhos da Apollo 11 e mesmo fim dos eclipses. Comparando as duas, a CD-2 tem o gancho melhor ('Terra, a gente precisa conversar. Eu tô indo embora.'), uma imagem própria (a caixa de mudança 'COISAS DA LUA') e uma consequência com número concreto (o ano de 372 dias). Manter as duas ocuparia 2 das 5 vagas com o mesmo vídeo. Ofereço à CD-2, sem exigir que aceite, as duas partes da AL-1 que os avaliadores elogiaram: (1) a pergunta final de dois lados 'E aí, a culpa é da Terra ou da Lua?'; (2) um corte para ~35–38 s, desde que a duração continue coerente com o que o gancho promete (o número, a prova e a consequência).",
+   "resposta_objecoes": [
+    "Duplicata da CD-2 (CI, CD, PR, TH): ACEITO. É o motivo da retirada. O critério é a vaga, não quem é o autor: a CD-2 entrega o mesmo assunto com mais imagem própria.",
+    "Gancho de 12 palavras com 'três vírgula oito' por extenso, corrido em 2 s (CI, TH, PR): ACEITO. O número deve ficar na legenda do quadro 0, como a CD-2 já faz, e não na fala.",
+    "Falta imagem exclusiva e final visual (CI, CD): ACEITO. A AL-1 terminava com o Mago falando para a câmera, e a CD-2 resolve isso com o mini-eclipse.",
+    "Ponto de abandono em 15–22 s, com as marés explicadas sem imagem (PR) e a ligação marés → dia mais longo sem número (CD): ACEITO. É mais um motivo para seguir com a CD-2, que tem o número 372 e pode mostrar a 'corda de maré' sugerida pela PR.",
+    "A pergunta 'culpa da Terra ou da Lua?' tem resposta técnica e deixaria a disputa sem graça (CI): REBATO EM PARTE. Uma pergunta de dois lados que tem resposta certa é justamente o que leva quem sabe a corrigir quem errou, e isso gera conversa nos comentários, não só votos. Isto é hipótese: o YouTube não documenta nada a respeito e o canal não tem métricas reais para testar. Por isso ofereço a pergunta à CD-2 como opção, não como requisito.",
+    "O fato de base é muito difundido (TH, CI): ACEITO como risco, e ele vale também para a CD-2. Não há dado de busca nem métrica do canal que meça esse risco. A defesa possível é a execução: personagem, caixa de mudança e unha."
+   ],
+   "nova_versao": {},
+   "retirada": true
+  },
+  {
+   "proposta": "AL-2",
+   "mudancas": "Reescrita para atender às 3 objeções que todos fizeram: fato manjado, o Mago sem papel e o final só com texto. (1) O Mago deixa de ser juiz neutro e passa a apostar, confiante, nas estrelas. Ele perde a 1ª rodada e a disputa ganha conflito e humor. (2) Saiu a contagem 'três, dois, um' (2–6 s), que era espera sem informação nova. Entra uma imagem que cresce: com a varinha, o Mago transforma árvores em estrelas para 'provar' a aposta, e a Via Láctea inteira se esgota enquanto a floresta mal diminui (ideia da CD). A imagem mostra a proporção em vez de só dizer. (3) Nova 2ª rodada (sugestão da CI e da PR): o Mago, humilhado, dobra a aposta para 'estrelas do UNIVERSO OBSERVÁVEL'. Aí o placar vira de forma esmagadora. A correção que viria nos comentários passa a ser a virada do próprio vídeo, e o 'eu já sabia' do quem conhece o fato vira 'essa eu não sabia'. (4) O final passa a ser uma imagem, não um texto: um único fio de luz de floresta contra um céu inteiro. (5) A duração vai de 24 para ~30 s, porque agora o vídeo promete e entrega duas rodadas. Sem passar de 1 min e sem música de terceiros.",
+   "resposta_objecoes": [
+    "Fato saturado, e quem já conhece desliza (CI, CD, PR, TH): ACEITO EM PARTE. O par 'árvores x estrelas' é conhecido, e por isso ele passa a ser só a isca da 1ª rodada. O que o vídeo entrega de novo é a 2ª rodada. Rebato a ideia de que 'conhecido' signifique que o público não vai se interessar: não existe dado de busca nem métrica do canal que mostre quanto do público pt-BR já viu esse fato. É hipótese dos dois lados, e o canal não tem métricas reais.",
+    "A ressalva do universo observável vai aparecer como 'correção' (CI): ACEITO. Ela virou a 2ª rodada do roteiro.",
+    "O comentário 'e as estrelas do universo?' leva para estrelas x grãos de areia, também saturado (TH): ACEITO EM PARTE. A 2ª rodada responde a pergunta do universo dentro do próprio vídeo, e eu não uso areia em nenhum momento. A pergunta final pede para escolher quem ganhou a aposta, e não abre uma nova comparação.",
+    "O Mago é só juiz e não há identidade do canal (CD, PR, TH): ACEITO. Agora ele aposta, usa magia, perde, dobra a aposta e reage, e o que acontece com ele aparece fisicamente na cena.",
+    "Ponto de abandono na contagem de 2–6 s (PR): ACEITO. A contagem foi cortada, e o pedido de comentário fica só na legenda enquanto a imagem continua mudando.",
+    "Final sem imagem, fechado com texto (CD): ACEITO. O final agora é o fio de luz verde contra o céu cheio, e o corte volta para a aposta inicial (loop).",
+    "O catálogo já tem 5 shorts interativos e este não acrescenta personagem (CI, TH): REBATO EM PARTE. Ter 5 itens no catálogo não prova que o formato está saturado, porque não existe métrica real de nenhum deles. Pode ser também o formato que o estúdio produz com mais facilidade. Aceito a parte que fala do personagem, que já foi resolvida no item acima.",
+    "Gancho sugerido 'O Mago apostou nas estrelas. Ele perdeu feio. Você apostaria em quê?' (PR): ACEITO A DIREÇÃO, MUDO A FORMA. 'Perdeu feio' entrega a resposta da 1ª rodada nos 2 primeiros segundos e tira o motivo de esperar. Uso 9 palavras que mantêm o conflito e escondem o resultado."
+   ],
+   "nova_versao": {
+    "titulo": "O Mago apostou nas estrelas contra as árvores (e dobrou a aposta)",
+    "formato": "Short interativo com personagem: aposta do Mago em 2 rodadas (variação do 'Pare o vídeo'). O Mago aposta, perde, dobra a aposta e o placar vira",
+    "gancho_2s": "O Mago apostou tudo nas estrelas. Você apostaria em quê?",
+    "roteiro_resumido": [
+      "0–2 s: o Mago, todo confiante, empurra uma pilha de moedas de pixel para o lado da ESTRELA, numa mesa de apostas neon dividida entre ÁRVORE e ESTRELA. Fala o gancho. Legenda: 'Mais árvores na Terra ou estrelas na Via Láctea? Comenta antes.'",
+      "2–9 s: para 'provar' a aposta, o Mago transforma com a varinha cada árvore de uma floresta pixel em uma estrela, que voa para a Via Láctea. Contador na tela: 'Via Láctea: ~100 a 400 bi de estrelas (estimativas)'. A galáxia se enche e o Mago sorri.",
+      "9–13 s: a galáxia fica CHEIA e o feitiço para, mas a floresta quase não diminuiu. Legenda: 'Terra: ~3 trilhões de árvores (Nature, 2015)'. Silêncio de 0,4 s. Martelo: 'ÁRVORES GANHAM. Umas 7 vezes mais, mesmo na estimativa mais alta.' As moedas do Mago escorregam para o lado da árvore.",
+      "13–16 s: o Mago, vermelho de raiva: 'Tá. Então dobro: estrelas do UNIVERSO OBSERVÁVEL!' Ele empurra o chapéu para a mesa.",
+      "16–24 s: zoom out da Via Láctea até milhares de galáxias em pixel. Contador de estrelas disparando. Legenda: 'Universo observável: estimativas na casa de dezenas de bilhões de trilhões ou mais'. Agora a floresta inteira vira um único fio de luz verde no canto da tela. Mago: 'Centenas de milhões de vezes mais estrelas. No MÍNIMO.'",
+      "24–30 s: placar 1x1 na mesa. O Mago olha para a câmera: 'Então quem ganhou a aposta: eu ou a floresta? Comenta.' Corte seco de volta para o quadro 0, com as moedas sendo empurradas (loop)."
+    ],
+    "duracao_s": 30,
+    "audio": "Trilha chiptune original de 'cassino' em tensão crescente durante o feitiço, com um 'plim' estelar a cada árvore transformada, acelerando. Na 1ª rodada, silêncio total de 0,4 s antes do martelo, seguido de um 'whomp' descendente de derrota quando as moedas escorregam. Na 2ª rodada, um riser longo durante o zoom out do universo e um acorde de vitória exagerado e ridículo para o Mago. A trilha termina no mesmo compasso do início para o loop ficar sem emenda. Vozes Chatterbox próprias. Nenhuma música de terceiros e nenhuma faixa da biblioteca do Shorts.",
+    "por_que_viraliza": "Hipótese, porque o canal não tem métricas reais e nada aqui é previsão de views. (a) GANCHO: uma aposta com personagem dá conflito e motivo para ficar antes de qualquer número. A pergunta 'você apostaria em quê?' se entende em menos de 2 s. (b) RETENÇÃO: há duas revelações, aos ~11 s e aos ~22 s. Quem já conhece o fato da 1ª rodada tem um motivo novo para ficar, porque o Mago dobra a aposta e a resposta muda. (c) COMENTÁRIOS: tem o voto de uma palavra antes da resposta e uma pergunta final ambígua de propósito ('quem ganhou a aposta?'), com placar 1x1, que dá margem para discussão. (d) COMPARTILHAMENTO: o vídeo funciona como teste para mandar a alguém ('você ia perder a aposta igual o Mago'). (e) DURAÇÃO: 30 s cabem duas rodadas e uma pergunta, e esticar além disso trairia a promessa de resposta rápida. (f) REASSISTIR: o contador e a floresta que mal diminui convidam a pausar e conferir, e o corte seco volta para o início. Ressalva: o fato da 1ª rodada continua conhecido, então a originalidade depende da 2ª rodada e do personagem, não do tema.",
+    "titulo_publicacao": "O Mago apostou nas ESTRELAS contra as ÁRVORES… e dobrou a aposta 🌳⭐ #shorts",
+    "descricao": "Rodada 1: a Terra tem cerca de 3 trilhões de árvores (Crowther et al., Nature, 2015) e a Via Láctea tem de 100 a 400 bilhões de estrelas, segundo as estimativas. As árvores ganham, umas 7 vezes mais mesmo na conta mais alta. Rodada 2: contra as estrelas de todo o universo observável, as árvores perdem por centenas de milhões de vezes ou mais. Ninguém conta estrela por estrela: todos esses números são estimativas. E aí, quem ganhou a aposta?",
+    "evidencias": [
+     {
+      "tipo": "fato",
+      "texto": "Desde 15/10/2024, o Shorts aceita vídeos de até 3 minutos. Os 30 s são escolha editorial, não exigência. Confirmado pelo trecho da página oficial exibido na busca da fase 1. O acesso direto ao support.google.com foi bloqueado pela rede da sessão.",
+      "fonte": "https://support.google.com/youtube/answer/15424877?hl=en"
+     },
+     {
+      "tipo": "fato",
+      "texto": "A métrica 'Visualizados (x deslizados)' mede a porcentagem de vezes em que as pessoas assistiram em vez de deslizar. Quando houver dados, é ela que mostra se o novo gancho da aposta funciona melhor que a pergunta seca. Não existe documentação oficial com o peso dessa métrica no ranking: não confirmado.",
+      "fonte": "https://support.google.com/youtube/answer/12220281?hl=en"
+     },
+     {
+      "tipo": "fato",
+      "texto": "Rodada 1: cerca de 3,04 trilhões de árvores (Crowther et al., Nature 525, 2015). A NASA estima cerca de 100 bilhões de estrelas na Via Láctea, e outras estimativas chegam a 400 bilhões. 3,04 tri ÷ 400 bi ≈ 7,6, então a frase 'umas 7 vezes mais' vale até no pior caso.",
+      "fonte": "https://pubmed.ncbi.nlm.nih.gov/26331545/ ; https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html"
+     },
+     {
+      "tipo": "hipotese",
+      "texto": "Rodada 2: as fontes secundárias encontradas nesta fase dão estimativas de estrelas no universo observável entre ~10^22 e ~10^24 (Universe Today ~10^24; Astronomy.com ~2×10^23). Um texto da Big Think diz que a multiplicação simples superestima o total. Não consegui abrir a página da ESA sobre o tema (o domínio esa.int estava bloqueado na rede da sessão), então NÃO está confirmado em fonte oficial. O roteiro só diz 'centenas de milhões de vezes mais, no mínimo', porque mesmo uma estimativa muito conservadora de 10^21 dividida por 3×10^12 dá ~3×10^8. Antes de produzir, alguém precisa confirmar o número em fonte oficial (ESA ou NASA). Se não confirmar, a legenda deve trazer só a ordem de grandeza com a palavra 'estimativa'.",
+      "fonte": "não confirmado em fonte oficial; secundárias: https://www.universetoday.com/articles/how-many-stars-are-there-in-the-universe ; https://www.astronomy.com/science/astro-for-kids-how-many-stars-are-there-in-space/ ; https://bigthink.com/starts-with-a-bang/overestimated-stars-in-universe/"
+     },
+     {
+      "tipo": "hipotese",
+      "texto": "Duas revelações seguram melhor que uma quem já conhece o fato da 1ª rodada, e uma pergunta final ambígua com placar 1x1 gera mais comentários que uma pergunta com resposta única. O YouTube não documenta isso e o canal não tem métricas reais. Ao publicar, testar e comparar o 'visualizados x deslizados' e a retenção no ponto de ~13 s.",
+      "fonte": "experiência geral de criadores, sem fonte oficial"
+     }
+    ]
+   },
+   "retirada": false
+  }
+ ]
+}

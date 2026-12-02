@@ -1,0 +1,12 @@
+{
+ "feita_por": "orquestrador (WebSearch)",
+ "quando": "2026-12-02T13:21:11",
+ "afirmacao": "90% das infectadas isoladas morreram vs 22% das que ficaram com as colegas, em 36 h",
+ "resultado": "CONFIRMADA por resumo do artigo: Frank et al., Nature Communications 2023 (s41467-023-43885-w)",
+ "ressalva": "texto integral não lido (nature.com e PMC bloqueados na rede); o 93% vs 8% é outro experimento e não foi usado",
+ "fontes": [
+  "https://www.nature.com/articles/s41467-023-43885-w",
+  "https://www.biozentrum.uni-wuerzburg.de/en/news/archive/news-single/news/ants-recognise-infected-wounds-and-treat-them/",
+  "https://www.ctvnews.ca/sci-tech/ant-ibiotics-how-a-species-of-ant-identifies-and-treats-infected-wounds-among-other-ants-1.6710076"
+ ]
+}

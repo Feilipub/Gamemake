@@ -1,0 +1,124 @@
+{
+  "agente": "criativo",
+  "propostas": [
+    {
+      "id": "CD-1",
+      "titulo": "Portal do Mago #4: encolhi 17 bilhões de vezes",
+      "formato": "Portal do Mago (motor 8) com um mundo novo, 'micro': em vez de profundidade ou altitude, o contador gigante mostra o TAMANHO do Mago, que diminui de 1,7 m até 0,1 nanômetro. Precisa ser construído: (1) paleta e camadas de parallax do mundo micro em jornada.py (pele, sangue, célula, vazio atômico); (2) um quarto estilo em trilha.py, por exemplo 'quantum' (sinos FM agudos, arpejo cada vez mais rápido, pad que vai ficando fino); (3) ambiência em sons2.py que sobe de tom conforme o Mago encolhe (batimento cardíaco gigante → chiado celular → silêncio quase total); (4) régua lateral em escala logarítmica. O resto (bolha, Mago, legendas, dublagem dub2.py, capa.py, mixagem) é reaproveitado.",
+      "gancho_2s": "Encolhi 17 bilhões de vezes. Isso aqui é o seu dedo.",
+      "roteiro_resumido": [
+        "QUADRO 0 (imagem): a Bolha do Portal, do tamanho de um grão de sal, pousada no meio de uma digital gigante em pixel art; os sulcos da digital parecem dunas rosadas iluminadas de neon roxo. Contador no topo: '1,7 m'. O Mago, minúsculo, acena lá de dentro. SOM: motivo do Mago (harpa + sino) e um 'tum' grave de pulsação vindo do dedo.",
+        "BATIDA 1 (0–6 s): a runa do piso acende, a bolha 'cai' para dentro do sulco e o contador desaba em cascata: 1,7 m → 1 mm. Fala: 'Encolhi 17 bilhões de vezes. Isso aqui é o seu dedo.' SOM: whoosh descendente com o tom subindo (efeito de encolher), linhas de velocidade.",
+        "BATIDA 2 (6–14 s) 0,07 mm: um fio de cabelo passa como um tronco de árvore caído, com escamas visíveis. Foto real de microscópio eletrônico (domínio público/CC) entra com brilho. Fala: 'Um fio de cabelo. Do meu tamanho agora, é uma sequoia deitada.' SOM: rangido de madeira grave quando a bolha raspa nele.",
+        "BATIDA 3 (14–24 s) 0,008 mm: a bolha é sugada para um capilar; discos vermelhos (hemácias) passam como boias. Fala: 'Glóbulo vermelho. Cerca de 7 micrômetros, e não tem núcleo. Ele joga o núcleo fora pra caber mais oxigênio.' SOM: o batimento cardíaco gigante empurra a bolha em ondas (a física de mola da bolha balança no ritmo do coração).",
+        "BATIDA 4 (24–33 s) 0,002 mm: uma bactéria em bastão, do tamanho de um ônibus perto da bolha, gira o flagelo. Fala: 'Uma bactéria. Ela gira esse rabo como uma hélice de motor.' SOM: zumbido de motor elétrico sintetizado com Doppler (fonte 3D de sons2.py) quando ela passa.",
+        "BATIDA 5 (33–42 s) 100 nm → 2 nm: um vírus pousa no vidro da bolha (pancada e tremor); depois, a escada torcida do DNA passa como uma montanha-russa. Fala: 'Um vírus. Agora o DNA: dois nanômetros de largura.' SOM: pausa estratégica da trilha, só um tique de contador a cada ordem de grandeza.",
+        "BATIDA 6 (42–52 s) 0,1 nm, CLÍMAX: tudo some. Tela quase preta, só a bolha e um pontinho de luz distante no centro. Contador: '0,000 000 000 1 m'. Fala, sussurrada: 'Isso é um átomo. Aquele pontinho é o núcleo. Se o átomo fosse um estádio, o núcleo seria uma ervilha no centro do gramado.' SOM: silêncio quase total, só um sino FM e o eco da voz.",
+        "FINAL MEMORÁVEL (52–60 s): o Mago olha para a própria mão, que fica translúcida em pixel. Fala: 'Ou seja… você é feito quase só de espaço vazio.' Corte seco: o contador dispara de volta 0,1 nm → 1,7 m em meio segundo, a câmera abre de uma vez e revela que a digital era o dedo de QUEM ESTÁ ASSISTINDO tocando a tela do celular (moldura de celular em pixel art com o vídeo rodando dentro) — e o quadro final é idêntico ao quadro 0, fechando o loop. SOM: implosão invertida + motivo do Mago na tonalidade da trilha."
+      ],
+      "duracao_s": 60,
+      "audio": "Trilha original nova em trilha.py, estilo 'quantum' (sugestão: fá# lídio), que vai PERDENDO camadas à medida que o Mago encolhe: começa cheia (pad + baixo + bateria), a bateria sai no capilar, o baixo sai no DNA, e no átomo sobra só um sino FM — o som ficar 'vazio' é a própria mensagem. Efeitos: whoosh com o tom subindo a cada ordem de grandeza (assinatura sonora do episódio), batimento cardíaco gigante na batida 3, motor elétrico com Doppler na bactéria, pancada e tremor quando o vírus bate no vidro, tique de contador. Pausas: 1 s antes do átomo (silêncio total) e o corte seco no retorno ao tamanho normal. Voz do Mago com dub2.py, sussurrada no clímax. Mixagem padrão do motor 8 (trilha -15 dB da fala, ambiência -24 dB, -14 LUFS).",
+      "por_que_viraliza": "Hipótese de direção criativa (sem métrica real para apoiar): o quadro 0 é uma imagem que não existe em nenhum outro vídeo do canal — o Mago pousado numa digital como se fosse um deserto — e a fala amarra o espectador ao vídeo dizendo 'isso é o SEU dedo'. A série Portal já tem 3 episódios de VIAGEM VERTICAL (mar, céu, subsolo); este é o primeiro de VIAGEM EM ESCALA, o que mantém a série reconhecível sem repetir. O contador caindo por ordens de grandeza cria contagem regressiva natural (a pessoa fica para ver o 'fundo'). O final — 'você é quase só espaço vazio' + a revelação de que o dedo era o do espectador na tela — é a imagem que se comenta e se manda pra alguém, e o retorno instantâneo ao quadro 0 favorece o reassistir. Não repete o catálogo: tardígrado, formiga e mosquito já foram feitos como entrevistados; aqui nenhum animal fala, o protagonista é a escala.",
+      "titulo_publicacao": "Encolhi 17 bilhões de vezes até ver um átomo 🔬 Portal do Mago #4",
+      "descricao": "O Mago entrou na Bolha do Portal e encolheu do tamanho de uma pessoa (1,7 m) até o tamanho de um átomo (0,1 nanômetro). No caminho: um fio de cabelo, um glóbulo vermelho, uma bactéria, um vírus e o DNA. Tamanhos são aproximados (médias de referência). Fotos de microscopia com licença livre, créditos na tela. Trilha e efeitos originais. #PortalDoMago #ciencia #curiosidades",
+      "evidencias": [
+        {
+          "tipo": "fato",
+          "texto": "1,7 m ÷ 0,1 nm = 1,7 × 10^10, ou seja, cerca de 17 bilhões de vezes; um átomo tem diâmetro da ordem de 0,1 nm (1 ångström). Conta feita pela equipe a partir do valor de referência.",
+          "fonte": "https://en.wikipedia.org/wiki/Atomic_radius"
+        },
+        {
+          "tipo": "fato",
+          "texto": "Hemácias humanas têm cerca de 6–8 µm de diâmetro e, nos mamíferos, perdem o núcleo ao amadurecer.",
+          "fonte": "https://en.wikipedia.org/wiki/Red_blood_cell"
+        },
+        {
+          "tipo": "fato",
+          "texto": "A bactéria E. coli mede cerca de 2 µm de comprimento e se move girando flagelos com um motor rotativo na membrana.",
+          "fonte": "https://en.wikipedia.org/wiki/Flagellum"
+        },
+        {
+          "tipo": "fato",
+          "texto": "A dupla hélice do DNA tem cerca de 2 nm de diâmetro.",
+          "fonte": "https://en.wikipedia.org/wiki/Nucleic_acid_double_helix"
+        },
+        {
+          "tipo": "fato",
+          "texto": "O núcleo atômico é cerca de 10 mil a 100 mil vezes menor que o átomo (ordem de 10^-15 m contra 10^-10 m); a comparação 'ervilha num estádio' é uma analogia de escala e deve ser dita como comparação aproximada.",
+          "fonte": "https://en.wikipedia.org/wiki/Atomic_nucleus"
+        },
+        {
+          "tipo": "hipotese",
+          "texto": "'Você é quase só espaço vazio' é uma simplificação clássica (na física quântica o 'vazio' é ocupado por nuvens de elétrons); o roteiro deve usar 'quase só' e nunca um percentual exato sem fonte.",
+          "fonte": ""
+        },
+        {
+          "tipo": "hipotese",
+          "texto": "Existem imagens de microscopia eletrônica em domínio público ou CC (ex.: Dartmouth Electron Microscope Facility, NIH/NIAID no Flickr com CC BY) para cabelo, hemácias, bactéria e vírus; a disponibilidade e a licença exata de cada foto precisam ser conferidas no Openverse na produção.",
+          "fonte": ""
+        },
+        {
+          "tipo": "fato",
+          "texto": "O motor 8 já tem contador gigante, régua lateral, física da bolha, fontes 3D com Doppler, batimento cardíaco e trilhas originais por estilo; falta só o mundo 'micro' (paleta, camadas, estilo de trilha e ambiência).",
+          "fonte": "tools/estudio_mago/geracao2/README.md"
+        }
+      ]
+    },
+    {
+      "id": "CD-2",
+      "titulo": "Entrevista Impossível: a Lua está terminando com a Terra (3,8 cm por ano)",
+      "formato": "Podcast do Mago / Entrevistas Impossíveis (motor 7, roteiro corte3_*), com uma convidada nova: a Lua em pixel art. Variação de tom: a entrevista é encenada como uma 'DR' (discussão de relação) — a Lua chega com uma caixa de mudança no colo, anunciando que está indo embora. Precisa: retrato novo da Lua via repaint.py (rosto de crateras, olheiras, segurando uma caixa de papelão com itens genéricos: um espelhinho, uma pedra, um lenço), json do rig, voz sintética nova em tts/refs/, fotos NASA (domínio público).",
+      "gancho_2s": "Terra, a gente precisa conversar. Eu tô indo embora.",
+      "roteiro_resumido": [
+        "QUADRO 0 (imagem): estúdio neon roxo e rosa do podcast; na cadeira do convidado, a Lua em pixel art, cinza-perolada, com crateras e olheiras, abraçada a uma caixa de mudança de papelão escrita 'COISAS DA LUA'. Legenda já na tela: 'ELA TÁ INDO EMBORA: 3,8 CM POR ANO'. SOM: motivo do Mago cortado por um suspiro longo da Lua.",
+        "BATIDA 1 (0–5 s): Lua, olhando para a câmera: 'Terra, a gente precisa conversar. Eu tô indo embora.' Mago, em close 5x, boquiaberto: 'Como assim?!' Figurinha '?!'. SOM: obturador + impacto em 3 camadas.",
+        "BATIDA 2 (5–13 s): Lua: '3,8 centímetros por ano. Mais ou menos a velocidade que a sua unha cresce.' Mago olha para a própria unha, horrorizado (contraplano de reação). SOM: pausa estratégica da música antes do número, pop afinado no '3,8'.",
+        "BATIDA 3 (13–22 s): Mago: 'E como vocês sabem disso?' Lua: 'Os astronautas deixaram espelhos aqui em 1969. Vocês atiram laser em mim até hoje.' Entra foto real NASA do retrorrefletor da Apollo 11 com brilho passando e estouro de partículas. SOM: bipe de laser sintetizado + swell que termina no quadro da foto.",
+        "BATIDA 4 (22–31 s): Lua, magoada: 'E eu sou a culpada de o seu dia ser tão comprido. Na época dos dinossauros o ano tinha 372 dias.' Mago faz a conta nos dedos: 'Então o dia era mais curto…' Lua: 'Meia hora a menos. Fui eu que freei vocês.' SOM: tique de relógio desacelerando.",
+        "FINAL MEMORÁVEL (31–42 s): Lua se levanta com a caixa, vai saindo de quadro e se vira: 'Aproveita. Hoje eu ainda caibo certinho na frente do Sol. Um dia, longe demais, eclipse total vai acabar.' No último segundo, a Lua desliza na frente da luminária redonda do estúdio e o cenário escurece num mini-eclipse em pixel art, com o anel de luz em volta dela — e o Mago, sozinho na penumbra: '…ela vai voltar, né?' Corte para o quadro 0: 'Terra, a gente precisa conversar.' (loop perfeito). SOM: o motivo do Mago em tom menor, neon do estúdio apagando junto com o eclipse."
+      ],
+      "duracao_s": 42,
+      "audio": "Trilha do motor 7 (MUSIC/MUSIC2 licenciadas do music_lib, Mixkit) começando leve e virando uma balada triste no final — a troca escondida na pausa antes da foto do retrorrefletor. Efeitos da identidade sonora (sons.py): obturador + impacto no anúncio, pop afinado no número 3,8, swell até a foto da NASA, um bipe de laser sintetizado novo, tique de relógio que desacelera na batida dos dinossauros. Pausas: 0,6 s de silêncio antes de 'Eu tô indo embora' e 1 s de quase silêncio no eclipse, só com o zumbido do neon caindo. Final: motivo do Mago (harpa A-C#-E-A) transposto para lá menor, para soar como fim de namoro. Mixagem padrão do motor 7: Mago à esquerda, Lua à direita, -14 LUFS.",
+      "por_que_viraliza": "Hipótese de direção criativa (sem métrica real no contexto): enquadrar um fato astronômico conferido como um TÉRMINO de relacionamento dá ao público algo para comentar que não é ciência ('a Lua tá certa', 'a Terra não valorizou'), e a fala do gancho é uma frase que todo mundo já ouviu ou disse. A imagem da Lua com uma caixa de mudança no colo é inédita no catálogo e funciona como miniatura. O fato tem prova física concreta e pouco conhecida — espelhos deixados na Lua em 1969 que ainda recebem laser — o que gera o 'não sabia disso' que leva ao compartilhamento. O mini-eclipse com a luminária do estúdio é a imagem final que ninguém esquece e conecta com o vídeo longo do eclipse sem repetir o tema. O loop é textual: o último quadro volta para 'a gente precisa conversar'. Diferente do iceberg do Titanic (objeto-convidado já feito), aqui o convidado é um astro e o arco é emocional, não de desastre.",
+      "titulo_publicacao": "A Lua está terminando com a Terra (e tem prova) 🌙💔",
+      "descricao": "Entrevista Impossível com a Lua: ela se afasta da Terra cerca de 3,8 cm por ano, medido por laser nos espelhos que a Apollo 11 deixou lá em 1969. Por causa dela, o dia da Terra está ficando mais longo: há uns 70 milhões de anos o ano tinha cerca de 372 dias. Projeções de quando o último eclipse total vai acontecer são estimativas. Fotos: NASA (domínio público). Vozes sintéticas, trilha e efeitos com licença livre. #EntrevistasImpossiveis #Lua #curiosidades",
+      "evidencias": [
+        {
+          "tipo": "fato",
+          "texto": "A Lua se afasta da Terra cerca de 3,8 cm por ano, medido pelo Lunar Laser Ranging com retrorrefletores deixados pelas missões Apollo (a partir da Apollo 11, 1969).",
+          "fonte": "https://science.nasa.gov/moon/"
+        },
+        {
+          "tipo": "fato",
+          "texto": "Os retrorrefletores da Apollo 11 ainda são usados em medições a laser; a NASA tem fotos em domínio público do equipamento na superfície (ex.: AS11-40-5952).",
+          "fonte": "https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiments"
+        },
+        {
+          "tipo": "fato",
+          "texto": "Uma concha fóssil de rudista do Cretáceo (~70 milhões de anos) indica que o ano tinha cerca de 372 dias e o dia cerca de 23,5 horas (de Winter et al., 2020, Paleoceanography and Paleoclimatology).",
+          "fonte": "https://doi.org/10.1029/2019PA003723"
+        },
+        {
+          "tipo": "fato",
+          "texto": "O alongamento do dia e o afastamento da Lua são causados pelo atrito de maré: a Terra transfere momento angular de rotação para a órbita lunar.",
+          "fonte": "https://en.wikipedia.org/wiki/Tidal_acceleration"
+        },
+        {
+          "tipo": "hipotese",
+          "texto": "A comparação 'na velocidade em que a unha cresce' é muito usada em divulgação científica; a taxa de crescimento das unhas varia (aprox. 3 a 4 cm por ano nas mãos), então o roteiro deve dizer 'mais ou menos'. Conferir a fonte exata antes de gravar.",
+          "fonte": ""
+        },
+        {
+          "tipo": "hipotese",
+          "texto": "O fim dos eclipses totais é uma projeção de longo prazo (valores citados giram em centenas de milhões de anos); por isso o roteiro não diz número e trata como 'um dia'.",
+          "fonte": ""
+        },
+        {
+          "tipo": "fato",
+          "texto": "O motor 7 já faz close 5x, contraplano de reação, figurinhas, foto real com brilho e estouro de partículas, troca de trilha na pausa e loop; o retrato novo sai do repaint.py + json do rig.",
+          "fonte": "tools/estudio_mago/README.md"
+        }
+      ]
+    }
+  ]
+}

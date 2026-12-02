@@ -1,0 +1,95 @@
+{
+  "agente": "trend",
+  "votos": [
+    {
+      "proposta": "PR-2",
+      "notas": {
+        "gancho": 17,
+        "retencao": 17,
+        "compartilhamento": 11,
+        "originalidade": 12,
+        "interesse": 8,
+        "reassistir": 8,
+        "comentarios": 9
+      },
+      "voto": "aprovo",
+      "justificativa": "A revisão resolveu a minha objeção principal de timing: a filmagem de março de 2025 deixou de ser vendida como novidade e virou o fato perene '100 anos sabendo que eu existo, e só UMA filmagem no fundo do mar'. A data foi para a descrição, que é onde ela envelhece sem estragar o vídeo. Na minha busca da fase 2 não apareceu filmagem nova em 2026, então a frase continua verdadeira. A anti-pista 'NÃO sou a lula-gigante' e a linha 'COLOSSAL: a mais pesada (~495 kg). GIGANTE: a mais comprida' transformam o erro previsível em motivo de comentário e de compartilhamento, em vez de sensação de pegadinha, como eu tinha pedido. O gancho com a bola de futebol ao lado do olho de 27 cm é concreto e se entende sem som. O formato 'às cegas' é uma variação nova do motor 3/7 que o catálogo não tem. Não há métricas reais do canal; as notas são estimativa estratégica.",
+      "objecao": ""
+    },
+    {
+      "proposta": "AL-2",
+      "notas": {
+        "gancho": 15,
+        "retencao": 15,
+        "compartilhamento": 10,
+        "originalidade": 8,
+        "interesse": 7,
+        "reassistir": 7,
+        "comentarios": 8
+      },
+      "voto": "rejeito",
+      "justificativa": "A revisão melhorou muito o papel do Mago: ele aposta, transforma árvores em estrelas com a varinha, perde e dobra a aposta, e a floresta virando um fio de luz verde é uma imagem boa. Pelo meu critério de timing, porém, as duas rodadas se apoiam em comparações saturadas. 'Árvores x estrelas da Via Láctea' circula desde o Crowther de 2015, e 'estrelas do universo observável' é a mesma família da comparação com grãos de areia, então a virada da 2ª rodada é exatamente o 'eu já sabia' do público que conhece a primeira. Além disso, o número da 2ª rodada continua marcado pelo próprio autor como não confirmado em fonte oficial, e é justamente a rodada que deveria sustentar a originalidade. O fato de o personagem ter entrado não compensa um tema que, para mim, já cansou (hipótese de saturação, sem dado de busca).",
+      "objecao": "A 2ª rodada, que é o diferencial declarado, usa um número sem confirmação em fonte oficial e uma comparação (estrelas do universo) tão batida quanto a primeira. Eu aprovaria se o par da aposta fosse trocado por uma comparação ainda não viralizada, com número conferido, mantendo a mecânica da aposta do Mago."
+    },
+    {
+      "proposta": "CD-1",
+      "notas": {
+        "gancho": 17,
+        "retencao": 16,
+        "compartilhamento": 12,
+        "originalidade": 11,
+        "interesse": 8,
+        "reassistir": 8,
+        "comentarios": 8
+      },
+      "voto": "aprovo",
+      "justificativa": "A revisão tirou do roteiro as paradas canônicas do Powers of Ten que eu tinha criticado (cabelo, hemácia, ervilha no estádio). No lugar delas entraram poro de suor, escama de pele morta, Staphylococcus epidermidis, um fago pousando como módulo lunar e a formiga do catálogo no estádio, então todas as paradas agora são 'o mesmo dedo'. O gancho 'Isso não é um deserto. É um dedo.' deixa a lacuna 'de quem?' aberta até a moldura de celular com 'O SEU', que é o momento de compartilhamento. A troca das micrografias por pixel art, que eu sugeri, corta o custo incerto de licença e o choque de linguagem. A pergunta da parede ('por que você não atravessa?') dá um comentário com resposta científica. O tema continua perene e de gênero conhecido, e por isso a originalidade fica em 11.",
+      "objecao": "Ainda é o episódio mais caro da leva (mundo micro novo em jornada.py, sons novos, moldura de celular), e os tamanhos do poro e da escama estão como hipótese. A produção precisa conferir esses valores e mostrar '~' no contador antes do render."
+    },
+    {
+      "proposta": "CD-2",
+      "notas": {
+        "gancho": 17,
+        "retencao": 16,
+        "compartilhamento": 12,
+        "originalidade": 11,
+        "interesse": 8,
+        "reassistir": 8,
+        "comentarios": 9
+      },
+      "voto": "aprovo",
+      "justificativa": "As duas objeções que eu fiz foram tratadas. A trilha do Mixkit foi trocada por uma balada original de trilha.py, o que devolve a identidade de 'trilhas originais'. A pergunta 'De quem é a culpa: da Terra ou da Lua?' da AL-1 entrou como gatilho de comentário com resposta científica (as marés). O fato dos 3,8 cm por ano continua batido, mas o autor rebateu bem: o diferencial é a cena da Lua com a caixa 'COISAS DA LUA', os espelhos de 1969 com foto NASA de domínio público e o mini-eclipse com a luminária do estúdio, e nenhuma dessas imagens depende do trocadilho do 'ex'. O T-rex com o relógio em 23:30 resolve sem fala a batida que pedia conta mental. Os 36 s cabem no formato. É perene de verdade, sem pretensão de timing.",
+      "objecao": "A comparação com a unha está marcada como hipótese e é a segunda fala do vídeo. Ela precisa de fonte conferida antes da gravação, ou deve sair."
+    },
+    {
+      "proposta": "CI-1",
+      "notas": {
+        "gancho": 16,
+        "retencao": 15,
+        "compartilhamento": 12,
+        "originalidade": 13,
+        "interesse": 8,
+        "reassistir": 7,
+        "comentarios": 9
+      },
+      "voto": "aprovo",
+      "justificativa": "O corte da represa e da estação de tratamento, que eu tinha apontado como ponto de abandono, foi feito: agora é uma transição de 2 s, e a duração caiu de 58 para 44 s. A legenda 'a contribuição varia por região; caminho simplificado' responde à minha objeção de simplificação, e 'comenta sua cidade' transforma o comentário 'minha água vem do rio X' na resposta desejada. Aceito a réplica sobre timing: eu tinha marcado o pico de setembro e outubro como hipótese, e o argumento de que dezembro é a estação chuvosa do Sudeste (a chuva que está caindo agora) é uma ponte válida com o momento do espectador. A recusa em adotar uma previsão de seca que não foi conferida é coerente com a regra de fatos. O rio de vapor neon rosa sobre a floresta e a gota subindo o tronco como elevador são imagens que o catálogo não tem.",
+      "objecao": "O único dado novo na tela (35 dias por ano; umidade +20–30% em Ribeirão Preto) é de umidade, não de chuva, e ainda está marcado como 'conferir o texto completo'. Precisa ser conferido antes da gravação, e a legenda dos 26–34 s não pode ficar longa demais para ler."
+    },
+    {
+      "proposta": "CI-2",
+      "notas": {
+        "gancho": 17,
+        "retencao": 15,
+        "compartilhamento": 12,
+        "originalidade": 14,
+        "interesse": 8,
+        "reassistir": 6,
+        "comentarios": 9
+      },
+      "voto": "aprovo",
+      "justificativa": "A objeção de tom que eu e outros três fizemos foi aceita sem ressalva: saíram o estúdio em chamas e o Mago tossindo, entrou um estúdio escuro com cinzas caindo, e o humor ficou só na carreta de bois que desembesta no riacho em 1784, um episódio agora conferido em fontes (Olhar Digital, UFMG). O gancho 'Caí do espaço. O museu queimou. Eu continuei inteiro.' paga as duas promessas cedo, com os 1.500 °C já entre 2 e 10 s, e a viagem até o Rio virou uma linha. O autor rebateu com razão a minha sugestão de chamar o Bendegó de 'estrela cadente que chegou inteira': ela duplicaria o gancho sazonal da TH-1 e confundiria meteorito de ferro com meteoro. Como perene, é o convidado mais original da leva: brasileiro, real e com memória coletiva que gera comentário ('eu vi ele lá').",
+      "objecao": "Reassistir continua fraco: o loop do ponto de luz no céu é mais poético que um motivo para rever. E, como TH-1 vai sair em dezembro por causa das Geminídeas, CI-2 deve ficar afastada dela no calendário."
+    }
+  ]
+}

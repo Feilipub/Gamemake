@@ -1,0 +1,27 @@
+{
+ "agente": "audio",
+ "rodada": 2,
+ "avaliacoes": [
+  {
+   "ideia": "I2",
+   "notas": {"viralizacao": 19, "gancho": 17, "retencao": 17, "originalidade": 13, "execucao": 9, "compartilhamento": 9},
+   "voto": "aprovo",
+   "justificativa": "Minha crítica principal da rodada 1 (não havia evento de impacto nem de suspense) foi respondida. A versão nova tem um arco com três momentos sonoros distintos e em escada. 'Maquiagem' pede s_brilho. 'O sol apaga' pede um s_swell que desce. O clímax 'quando eu viro pai, eu fico branco' agora é uma perda de verdade, e só por isso o silêncio de 0,5 s antes da revelação fica justificado. O s_coracao entra ali como afeto, não como susto. A virada que eu pedi deixa de ser um susto e vira um nó na garganta, e isso também segura a atenção. A crítica da trilha foi respondida só em parte. Nenhuma trilha da casa é 'colorida', mas a ideia agora vai do humor (maquiagem) para a ternura (pai), e orbita baixa (brilhante, maravilha) serve a esse arco sem pesar. Abismo deixaria o tom triste. O trecho do flamingo morto, que me preocupava, saiu.",
+   "pontos_fracos": [
+    "Ainda não há um impacto físico (s_impacto/s_pedra) que caiba na história; o pico é emocional. Se o silêncio e o coração forem mal cronometrados, o clímax passa despercebido.",
+    "Risco de leitura errada: s_coracao colado na palavra 'vermelho' do leite de papo reforça a associação com sangue que a própria revisão quer evitar.",
+    "Orbita é tema de espaço e descoberta. Num flamingo, a trilha só funciona como cama baixa, sem ser reconhecida como 'música de espaço'. É um ajuste de mixagem, não uma solução de identidade."
+   ],
+   "sugestoes": [
+    "Trilha: orbita, volume baixo o vídeo inteiro, abaixando no silêncio do clímax.",
+    "Gancho 'É maquiagem': s_brilho (notas 6, vol 0,05) na palavra 'maquiagem', sincronizado com as partículas rosa do AD.",
+    "'Mas isso todo mundo sabe': s_whoosh curto (dur 0,3, vol 0,05) como corte, para virar a página do fato batido.",
+    "Glândula e retoque: s_pop em escada (nota 4, 5, 6; vol 0,04; pan alternado) a cada 'passada' de óleo nas penas.",
+    "'O sol vai apagando': s_swell (dur 1,1, vol 0,04) junto com o flash amarelo do AD.",
+    "Clímax: silêncio de 0,5 s antes de 'eu fico branco' e depois s_coracao (batidas 3, vol 0,05) em 'dou pro meu filho' ou 'fico branco'. Nunca em 'vermelho'.",
+    "Fecho 'não é doença. É pai.': s_pop nota 7 vol 0,04 como pontuação cômica, e depois a pergunta final limpa, sem efeito por cima da voz.",
+    "No máximo 2 silêncios: um antes do clímax e, se quiser, um curto (0,4 s) antes de 'É pai.'."
+   ]
+  }
+ ]
+}

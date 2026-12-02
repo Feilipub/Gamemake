@@ -1,0 +1,50 @@
+{
+  "agente": "retencao",
+  "votos": [
+    {
+      "proposta": "CD-1",
+      "notas": {
+        "gancho": 17,
+        "retencao": 17,
+        "compartilhamento": 12,
+        "originalidade": 11,
+        "interesse": 8,
+        "reassistir": 9,
+        "comentarios": 8
+      },
+      "voto": "aprovo",
+      "justificativa": "Declaro de novo o conflito: a versão contém a pausa do microscópio da minha PR-1, que foi retirada. Avaliei só pelo mérito. Nesta rodada, o autor cortou a parada do DNA (33–37 s), que era o ponto de abandono que eu tinha apontado logo depois da pausa. No lugar dela entrou uma queda de 2 s sem fala, com três tiques do contador (100 → 10 → 1 → 0,1 nm). Isso transforma uma lista em aceleração e leva o espectador direto ao silêncio do átomo. O vídeo caiu de 56 para 52 s, com teto de 54 s. O estádio deixou de ser um cartão separado e virou a própria nuvem de elétrons em anéis-arquibancada, com a Formiga no centro: a analogia agora é revelada pela câmera, sem troca de cena, o que tira mais uma quebra de ritmo do clímax. O gancho 'Isso não é um deserto. É um dedo.' continua com virada própria. A lacuna 'de quem?' reaberta aos 2–7 s ('o coração do dono desse dedo') só fecha com 'O SEU' aos 43–49 s, e esse fecho muda o sentido do quadro 0, que é o motor de replay mais forte da leva depois da PR-2. Nada disso é previsão de visualizações, porque o contexto não traz métricas reais do canal.",
+      "objecao": "Não impede o voto. As três paradas de 7–25 s seguem o mesmo molde (substantivo + frase curta: 'Um poro.', 'Pele morta.', 'Bactérias.'), e a repetição de molde é o próximo risco de soar como lista (hipótese, sem curva do canal). Sugiro variar pelo menos uma delas com uma ação que ameace a bolha, como a escama que quase a esmaga. O custo do inventário continua sendo estimativa, e, se a produção adiar, deve adiar o vídeo inteiro, sem cortar a moldura de celular com 'O SEU', que é o pagamento do gancho."
+    },
+    {
+      "proposta": "TH-1",
+      "notas": {
+        "gancho": 16,
+        "retencao": 16,
+        "compartilhamento": 12,
+        "originalidade": 11,
+        "interesse": 9,
+        "reassistir": 8,
+        "comentarios": 9
+      },
+      "voto": "aprovo",
+      "justificativa": "As duas objeções que eu deixei na rodada 1 foram resolvidas, e não apenas transformadas em condição. O mapa de 10–18 s, que eu tinha apontado como o próximo ponto de abandono, virou uma cena com câmera que acompanha a Terra. Os grãos que acendem na atmosfera reaproveitam a imagem do espirro (3–10 s), que o espectador já entendeu, e o Mago minúsculo de guarda-chuva dá uma segunda recompensa sem acrescentar fala. A fala da direção do céu, que dependia do Stellarium, foi trocada por 'olhando pro céu todo', e nenhuma frase do bloco de data depende mais de conferência pendente. O risco de luz plantado na janela no segundo 1, com o mesmo 'whoosh' dos mini-meteoros, dá uma reinterpretação real no replay: na primeira vez é cenário, na segunda é 'um grão dele'. Por isso subo reassistir de 7 para 8. O loop 'Pedido negado' com corte seco para a borda escorrendo continua sendo o melhor fecho entre os convidados. Não há métricas reais do canal; as notas são estimativa estratégica.",
+      "objecao": "Não impede o voto. A batida de 18–24 s ('chego a uns 750 graus') repete pela terceira vez o número que já estava no gancho e na legenda de 0–3 s. É o único trecho do roteiro sem informação nova e, por hipótese, a próxima queda da curva. Sugiro trocar o conteúdo da fala, mantendo a gag do dedo com fumacinha, por um dado novo com fonte: o periélio de ~0,14 UA, mais perto do Sol que Mercúrio (que fica entre ~0,31 e ~0,47 UA). Conferir esses valores antes de gravar. O risco na janela também precisa ser visível o suficiente no segundo 1 para ser reconhecido no replay, mas sem roubar o foco da borda escorrendo."
+    },
+    {
+      "proposta": "CI-1",
+      "notas": {
+        "gancho": 14,
+        "retencao": 14,
+        "compartilhamento": 11,
+        "originalidade": 11,
+        "interesse": 8,
+        "reassistir": 7,
+        "comentarios": 7
+      },
+      "voto": "rejeito",
+      "justificativa": "A revisão atendeu de verdade à minha objeção da rodada 1. A legenda de Ribeirão Preto saiu, os 26–34 s viraram uma corrida de barras com dois rios no mesmo quadro, o vídeo caiu para 40 s e para dois mundos, e o fecho deixou de terminar em 'talvez'. O loop raiz → raiz com o mesmo 'ploc' também é melhor que o anterior. O defeito novo, porém, está no gancho, e ele atinge a batida que deveria segurar o meio. 'A floresta joga mais água pro céu que o Amazonas pro mar.' entrega no segundo 1 exatamente o resultado da corrida de barras de 22–30 s. A legenda 'Quem ganha? Palpite!' passa a pedir um palpite cuja resposta o próprio vídeo já deu, e o espectador que lembra do gancho não tem lacuna para esperar. É o mesmo erro que a CD-1 corrigiu na rodada 1 (o gancho que gasta a revelação). Há ainda um descompasso: o autor admite que os ~20 bilhões de t são a transpiração da floresta inteira, e não o fluxo do rio voador, mas a frase de compartilhamento 'Manda pra quem acha que o maior rio do Brasil corre no chão' sugere justamente que o rio no céu é o maior rio, que é a leitura que ele mesmo diz evitar.",
+      "objecao": "Para eu aprovar, o gancho precisa esconder o vencedor e a frase final precisa ficar coerente com a ressalva. Versão de gancho (11 palavras): 'Tem algo na Amazônia que solta mais água que o rio.' A lacuna 'o quê?' fica aberta durante o tronco e o rio no céu e só fecha nas barras de 22–30 s, onde o 'Quem ganha?' volta a ter sentido. Para a frase final: 'Manda pra quem acha que a água da Amazônia só corre no rio.' O título de publicação, que hoje repete o gancho, precisa da mesma troca."
+    }
+  ]
+}

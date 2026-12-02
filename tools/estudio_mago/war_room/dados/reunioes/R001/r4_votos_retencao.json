@@ -1,0 +1,110 @@
+{
+  "agente": "retencao",
+  "votos": [
+    {
+      "proposta": "TH-1",
+      "notas": {
+        "gancho": 16,
+        "retencao": 15,
+        "compartilhamento": 12,
+        "originalidade": 11,
+        "interesse": 8,
+        "reassistir": 7,
+        "comentarios": 8
+      },
+      "voto": "aprovo",
+      "justificativa": "A revisão resolveu as duas objeções que eu tinha feito ao gancho e ao começo. O gancho 'Essa pedra a 750 graus é quem faz chover estrelas cadentes' agora traz o número, e a borda do sprite escorrendo em pixels no segundo 0–3 mostra esse número antes de qualquer explicação. A pergunta morta 'estrela cadente não é estrela?' saiu, e a aula 'asteroide ≠ cometa' virou o espirro de poeira que vira mini-meteoros na luminária, uma recompensa visual entre 3 e 10 s, que é onde eu previa o primeiro abandono. O loop 'Faz um pedido' / 'Pedido negado' com corte seco para a borda escorrendo continua sendo o melhor fecho entre os convidados da leva. A frase honesta 'do Brasil dá pra ver menos, mas dá' troca a frustração do dia seguinte por comentário ('vi 3', 'nublou'). Aprovo porque é o convidado mais barato da leva, com prazo real até 10/12. Nada disso é previsão de visualizações, porque o contexto não traz métricas reais.",
+      "objecao": "Restam dois riscos menores. (1) O mapa de 10–18 s ainda é a batida mais didática: se a Terra cruzando o rastro de migalhas não tiver movimento de câmera ou partícula nova, ali é o próximo ponto de abandono. (2) A direção 'lado norte do céu' continua como hipótese e precisa passar pelo Stellarium antes da gravação, senão a fala vira 'procure Gêmeos num app'. Nenhum dos dois impede o voto."
+    },
+    {
+      "proposta": "TH-2",
+      "notas": {
+        "gancho": 16,
+        "retencao": 13,
+        "compartilhamento": 9,
+        "originalidade": 12,
+        "interesse": 7,
+        "reassistir": 5,
+        "comentarios": 7
+      },
+      "voto": "rejeito",
+      "justificativa": "O gancho melhorou: 'Marte deveria estar morto. Mas essa rachadura está soltando gás' abre no chão de Alba Mons, sem a viagem de 2–12 s que eu tinha apontado, e o chapéu inflando aos 3–9 s é uma boa primeira recompensa. A batida do farejar (ppb contra ppm) foi a melhor correção da rodada, porque transforma a legenda 'representação' em piada e dado. O meio, porém, ainda pesa. Entre 17 e 24 s o vídeo junta uma hipótese em legenda ('o gelo derrete no verão') com uma vazão abstrata ('menos de 3 kg por segundo'), e entre 24 e 32 s o contador trava em '? km' para dizer 'ninguém sabe'. São 15 s seguidos de ressalva, e o gancho prometeu uma explicação que no fim é uma não-resposta. Pela teoria da lacuna de informação (Loewenstein, 1994), uma lacuna aberta que não se fecha tende a frustrar mais do que puxar o replay. Some-se a isso a tendência pós-pico, que o próprio autor admite, e o custo de uma paleta nova com três paradas. Entre as ideias ativas, eu não produziria esta.",
+      "objecao": "Para eu aprovar, a profundidade '? km' precisaria virar uma recompensa concreta: por exemplo, comparar a fissura a algo da Terra com o mesmo comportamento, em vez de terminar em dúvida. O '3 kg/s' também precisa ser conferido no artigo, porque hoje vem de um resumo de busca e as fontes não abriram."
+    },
+    {
+      "proposta": "AL-2",
+      "notas": {
+        "gancho": 15,
+        "retencao": 15,
+        "compartilhamento": 11,
+        "originalidade": 8,
+        "interesse": 8,
+        "reassistir": 6,
+        "comentarios": 9
+      },
+      "voto": "rejeito",
+      "justificativa": "A revisão pegou a minha sugestão de dar ao Mago uma aposta errada, e a 2ª rodada (dobrar para o universo observável) resolve o problema de quem já sabe a resposta da 1ª. É a estrutura com menos tempo morto da leva: duas revelações em 30 s, aos ~11 s e aos ~22 s. O gancho falado, porém, perdeu o binário. 'O Mago apostou tudo nas estrelas. Você apostaria em quê?' não diz 'contra árvores' em voz, então nos 2 primeiros segundos o contraste depende de a pessoa ler a mesa ÁRVORE/ESTRELA e a legenda ao mesmo tempo. Versão melhor (10 palavras): 'O Mago apostou que tem mais estrelas que árvores. Erro?' A isca da 1ª rodada continua sendo um fato muito repetido em listas de curiosidade, e o catálogo já tem 5 shorts interativos, o que limita a originalidade. O número da 2ª rodada, que sustenta a virada, segue sem fonte oficial.",
+      "objecao": "Rejeito por dois motivos. (1) A virada da 2ª rodada depende de uma estimativa (10^22 a 10^24) que não foi confirmada em fonte oficial: se a ESA ou a NASA não confirmarem, a legenda fica só com uma ordem de grandeza e a virada perde força. (2) O gancho falado precisa trazer as árvores; do jeito que está, ele abre a lacuna 'apostou contra o quê?' em vez de 'quem ganha?'."
+    },
+    {
+      "proposta": "CD-1",
+      "notas": {
+        "gancho": 17,
+        "retencao": 16,
+        "compartilhamento": 12,
+        "originalidade": 11,
+        "interesse": 8,
+        "reassistir": 8,
+        "comentarios": 7
+      },
+      "voto": "aprovo",
+      "justificativa": "Declaro um conflito: esta versão absorveu a pausa do microscópio de luz da minha PR-1, que foi retirada. Avalio só pelo mérito, e não subi nenhuma nota por causa disso. A correção principal resolveu a minha objeção mais grave. O gancho 'Isso não é um deserto. É um dedo.' tem uma virada própria (duna → digital) e deixa aberta a lacuna 'de quem?', que o Mago reforça aos 2–7 s ('o coração do dono desse dedo') e que só se fecha aos 47–53 s, com a moldura de celular e 'O SEU'. Esse fim muda o sentido do começo, que é exatamente o que puxa o replay. As paradas caíram de 8–10 s para 5–6 s, com o silêncio de 1 s guardado para o átomo, e a pergunta da parede dá um gatilho de comentário que antes não existia. A trilha que perde camadas segue como o melhor recurso sonoro da reunião.",
+      "objecao": "Não impede o voto, mas fica registrado. Com 56 s, é o vídeo mais longo da leva e tem 7 paradas; o trecho do DNA (33–37 s), logo depois da pausa do microscópio, pode soar como lista. Se o render passar de 56 s, corto o DNA antes de cortar qualquer silêncio. O mundo micro também é construção nova, e a estimativa de custo do estúdio ainda não foi confirmada."
+    },
+    {
+      "proposta": "CD-2",
+      "notas": {
+        "gancho": 18,
+        "retencao": 16,
+        "compartilhamento": 13,
+        "originalidade": 12,
+        "interesse": 9,
+        "reassistir": 8,
+        "comentarios": 8
+      },
+      "voto": "aprovo",
+      "justificativa": "Na revisão, o gancho continua o mais forte da reunião: 'Terra, a gente precisa conversar. Eu tô indo embora.' é reconhecido em 1 s, e a caixa 'COISAS DA LUA' funciona sem som. O ponto de abandono que eu tinha previsto (a conta dos 372 dias, em 9 s) virou o T-rex do catálogo atravessando o fundo com um relógio em 23:30: uma imagem sem conta, sem fala e com rig reaproveitado. A pergunta 'De quem é a culpa: da Terra ou da Lua?' entrou depois do eclipse e não no lugar dele, e o '…ela vai voltar, né?' do Mago na penumbra segura a emoção antes do loop textual. A duração caiu para 36 s, a balada passou a ser original (trilha.py) e o risco de identidade da trilha Mixkit saiu.",
+      "objecao": "Não impede o voto. A comparação com a unha precisa de fonte conferida antes da gravação. Na batida de 17–23 s, a fala da causa (marés) e o T-rex com o relógio disputam a atenção ao mesmo tempo: a legenda do relógio deve entrar depois que a Lua terminar a frase, senão uma das duas informações se perde."
+    },
+    {
+      "proposta": "CI-1",
+      "notas": {
+        "gancho": 15,
+        "retencao": 12,
+        "compartilhamento": 10,
+        "originalidade": 12,
+        "interesse": 8,
+        "reassistir": 6,
+        "comentarios": 8
+      },
+      "voto": "rejeito",
+      "justificativa": "O autor adotou o gancho que eu sugeri ('Essa gota já foi suor de uma árvore da Amazônia'), cortou represa e estação de tratamento para uma transição de 2 s e reduziu o vídeo de 58 s para 44 s. O meio de 26–34 s, porém, troca o clímax visual (o rio de vapor neon) por uma legenda de estatística regional: '~35 dias por ano; em Ribeirão Preto a umidade sobe 20–30%'. Para quem não mora em Ribeirão Preto, isso é tempo morto logo depois da melhor imagem do vídeo. Pior: a promessa do título ('pode chover na sua cidade') precisa de uma ressalva em tela ('a contribuição varia; caminho simplificado') justamente quando deveria pagar a lacuna, porque o dado que existe é de umidade, não de chuva. O loop torneira–torneira funciona, mas o fecho 'Será que a sua chuva veio de lá?' devolve a pergunta que o vídeo deveria ter respondido.",
+      "objecao": "Para eu aprovar, o trecho de 26–34 s precisaria de uma recompensa visual ou de um número que valha para qualquer cidade do Centro-Sul, e não para Ribeirão Preto. Também seria preciso resolver o descompasso entre o gancho, que afirma, e o fim, que ressalva. Hoje são 5 cenários novos para um final que termina em 'talvez'."
+    },
+    {
+      "proposta": "CI-2",
+      "notas": {
+        "gancho": 17,
+        "retencao": 14,
+        "compartilhamento": 12,
+        "originalidade": 13,
+        "interesse": 8,
+        "reassistir": 6,
+        "comentarios": 8
+      },
+      "voto": "aprovo",
+      "justificativa": "A revisão atendeu às três objeções que eu tinha feito. O gancho 'Caí do espaço. O museu queimou. Eu continuei inteiro.' tem 9 palavras, três batidas e duas promessas. O incêndio agora é pago logo em 2–10 s, com '1.500 °C' e a pausa de 1 s, em vez de esperar até os 24 s. O quadro 0 com cinzas caindo como neve e a pedra intacta tirou o risco de piada com a tragédia real, que era o meu maior receio de tom. A aula de história (trem, navio, datas) virou uma linha com Dom Pedro II, e o humor ficou só na carreta desembestada de 1784, que é física e não tem vítimas. A pergunta 'Quem aí já te tocou no museu?' é fácil de responder para o público brasileiro.",
+      "objecao": "Não impede o voto. A batida da carreta (16–28 s) tem 12 s e é a mais longa do roteiro: precisa de pelo menos duas ações físicas (o morro e o splash, com os bois reagindo), senão vira o ponto de abandono do meio. O fim também não reinterpreta o começo, então o replay depende só do corte seco. A faixa de 1.500 °C precisa ser conferida em fonte técnica."
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+ "agente": "concorrencia",
+ "nota_de_pesquisa": "Buscas feitas em 2026-12-02. O YouTube não foi consultado diretamente (bloqueado neste ambiente em buscas anteriores da R001); a saturação foi estimada por cobertura de imprensa, sites de fatos e obras de referência, não por número de vídeos ou views de concorrentes. Não há métricas reais do canal. Duplicatas detectadas: PR-1 e CD-1 são a mesma ideia (encolher até o átomo); CD-2 e AL-1 são a mesma ideia (Lua 'terminando' com a Terra, mesmo título).",
+ "avaliacoes": [
+  {
+   "proposta": "PR-1",
+   "notas": {
+    "gancho": 14,
+    "retencao": 14,
+    "compartilhamento": 9,
+    "originalidade": 6,
+    "interesse": 8,
+    "reassistir": 6,
+    "comentarios": 5
+   },
+   "justificativa": "Encolher até o átomo é um dos formatos mais antigos da divulgação científica: Cosmic Zoom (NFB, 1968), Powers of Ten (Eames, 1977, que termina dentro de um próton de carbono) e um vídeo do Epic Spaceman em que o apresentador encolhe 10 vezes em intervalos fixos até o tamanho de um átomo, que é praticamente a premissa e o gancho desta proposta. A pixel art e o Mago dão identidade, mas o roteiro repete as paradas canônicas (cabelo, hemácia, vírus, DNA, estádio/ervilha) sem um elemento que só o Mago Pixel teria. A virada da 'mão vazia' é boa e reinterpreta o quadro 0, mas é a mesma conclusão 'você é quase só vazio' que fecha a maioria das versões desse tema.",
+   "objecoes": [
+    "A promessa '10 vezes menor a cada segundo' não fecha com a duração: de 1,7 m a 0,1 nm são cerca de 10 ordens de grandeza, ou seja, uns 10 segundos de contagem; o roteiro estica até 40–50 s, então o contador vai mentir ou desacelerar, e quem 'conta junto' percebe.",
+    "É praticamente a mesma ideia de CD-1 (outro autor). Comparando as duas, CD-1 tem o diferencial do dedo do espectador e da trilha que perde camadas; PR-1 tem a contagem participativa. O canal não deve produzir as duas.",
+    "A analogia estádio/ervilha é a mais repetida do tema; usada como clímax, ela soa como 'já vi isso'.",
+    "A pergunta 'Em que segundo você ficou com medo?' é fraca para comentários: o vídeo não tem nenhum momento assustador de verdade."
+   ],
+   "melhoria_sugerida": "Fundir com CD-1 numa só versão e trocar a regra para 'cada batida = 10 vezes menor' (não 'cada segundo'). Substituir o estádio/ervilha por uma comparação brasileira e inédita (ex.: núcleo como uma formiga no meio do Maracanã, dita como aproximação) e pôr no caminho uma parada que os concorrentes não usam, como um ácaro na fronha ou um grão de pólen de ipê."
+  },
+  {
+   "proposta": "PR-2",
+   "notas": {
+    "gancho": 16,
+    "retencao": 16,
+    "compartilhamento": 10,
+    "originalidade": 10,
+    "interesse": 8,
+    "reassistir": 8,
+    "comentarios": 9
+   },
+   "justificativa": "O 'adivinhe o animal' é um formato muito comum em Shorts, e a filmagem da lula-colossal de março de 2025 já foi amplamente coberta em pt-BR (Olhar Digital, SBT News, Correio, Catraca Livre) e segue sendo reciclada em 2026. Ou seja, a novidade não é o fato. O diferencial real é encaixar o 'às cegas' dentro da franquia Entrevistas Impossíveis: a silhueta com um único olho aceso e o contador de 3 pistas dão um gancho visual que o catálogo ainda não tem. A virada 'eu era um filhote de 30 cm' é concreta e quebra a expectativa de monstro, e pedir o palpite antes da revelação deve gerar a briga 'lula-gigante x lula-colossal' nos comentários, que é engajamento útil.",
+   "objecoes": [
+    "Quem leu as notícias de 2025 acerta na pista 1 (olho de 27 cm é a manchete que circulou), então a tensão das pistas 2 e 3 cai para essa parte do público.",
+    "A pista 3 ('ninguém me filmou vivo por 100 anos... até março de 2025') precisa dizer 'no fundo do mar / no habitat natural': já havia registros de lulas-colossais vivas trazidas por pesqueiros, e o 'ninguém filmou vivo' sem qualificação é contestável.",
+    "O catálogo já tem polvo de três corações; dois cefalópodes em sequência diluem a variedade da série."
+   ],
+   "melhoria_sugerida": "Reordenar as pistas da mais obscura para a mais óbvia (começar pela baleia cachalote com 'restos no estômago', guardar o olho de 27 cm para a pista 3) para manter o suspense mesmo para quem viu a notícia, e qualificar 'no habitat natural' na pista do vídeo. Transformar o 'às cegas' numa série recorrente com convidados que não sejam cefalópodes."
+  },
+  {
+   "proposta": "TH-1",
+   "notas": {
+    "gancho": 14,
+    "retencao": 14,
+    "compartilhamento": 12,
+    "originalidade": 10,
+    "interesse": 9,
+    "reassistir": 6,
+    "comentarios": 7
+   },
+   "justificativa": "Todo dezembro a imprensa em pt-BR publica guias das Geminídeas (Olhar Digital, National Geographic Brasil, Metrópoles, Star Walk em português), e o fato 'vem de um asteroide, não de um cometa' já aparece nesses guias. Portanto o tema é sazonalmente saturado como notícia. O que diferencia é o formato: dar voz ao 3200 Phaethon como convidado 'suando' a 750 °C é algo que os guias de texto não fazem, e o gancho de data útil ('noite de 13 para 14') favorece o compartilhamento prático. A piada final 'pedido negado' é simpática, mas o loop é mais fraco que nas outras entrevistas porque a última fala não reencaixa na primeira.",
+   "objecoes": [
+    "O público é brasileiro: o radiante fica em Gêmeos e as próprias fontes (Star Walk pt) dizem que o Hemisfério Norte vê melhor. Dizer '75 a 150 por hora' para quem está no Brasil é promessa exagerada e pode gerar comentários de frustração no dia 14.",
+    "A janela é estreita: hoje é 02/12 e o vídeo precisa sair até ~11/12, competindo com todos os guias da semana do pico; depois do dia 15 ele perde o principal motivo de compartilhamento.",
+    "Asteroide/meteoro pode colidir com outra proposta de 'pedra do espaço' na mesma leva, se ambas forem aprovadas."
+   ],
+   "melhoria_sugerida": "Trocar a taxa por uma promessa honesta para o Brasil ('daqui do Brasil dá pra ver menos, mas vale olhar para o norte depois da meia-noite', conferido em fonte) e tornar o vídeo perene: o gancho central passa a ser 'as Geminídeas vêm de um asteroide que pega fogo', com a data só no último terço, para o vídeo continuar valendo em dezembro de 2027."
+  },
+  {
+   "proposta": "TH-2",
+   "notas": {
+    "gancho": 15,
+    "retencao": 13,
+    "compartilhamento": 9,
+    "originalidade": 11,
+    "interesse": 8,
+    "reassistir": 6,
+    "comentarios": 8
+   },
+   "justificativa": "'Marte pode estar vivo' é uma manchete recorrente (metano, sismos, vulcanismo recente), então o enquadramento geral não é novo; o achado de HCl sobre as fissuras de Alba Mons (Science Advances, novembro de 2026) é que é específico e recente. Não consegui confirmar quanta cobertura em pt-BR esse estudo teve, então a lacuna é hipótese. O gancho 'Marte deveria estar morto, então por que está soltando gás?' é forte e concreto, e o primeiro Portal fora da Terra faz a série avançar. O problema competitivo é que a honestidade necessária ('ninguém viu lava', 'talvez magma, talvez água') esvazia o clímax: concorrentes sensacionalistas vão prometer 'vulcão ativo' e o Mago entrega um ponto de interrogação.",
+   "objecoes": [
+    "O payoff é uma hipótese em aberto; num Portal de 58 s, os últimos 20 s sem revelação concreta são o ponto mais provável de abandono (hipótese, sem métrica).",
+    "O final 'onde tem água...' insinua vida, que é o clichê de todo vídeo sobre Marte e encosta no exagero que a descrição tenta evitar.",
+    "A notícia tem cerca de 4 semanas; quem produz rápido já publicou, e o canal chegaria na cauda do ciclo."
+   ],
+   "melhoria_sugerida": "Dar ao clímax algo concreto e verificável em vez do mistério: o Mago 'cheira' o gás (HCl tem cheiro de piscina/ácido muriático, se confirmado em fonte), o que gera uma imagem sensorial que ninguém mais usa. Encurtar para ~45 s e trocar o fim 'vida?' por um fato de escala, como o tamanho de Alba Mons comparado a um estado brasileiro, se conferido."
+  },
+  {
+   "proposta": "CD-1",
+   "notas": {
+    "gancho": 15,
+    "retencao": 15,
+    "compartilhamento": 10,
+    "originalidade": 8,
+    "interesse": 8,
+    "reassistir": 7,
+    "comentarios": 5
+   },
+   "justificativa": "É a mesma ideia de PR-1 e herda a saturação do gênero (Cosmic Zoom 1968, Powers of Ten 1977, vídeos de 'menor ao maior' e o Epic Spaceman encolhendo até o átomo). Das duas versões, esta é a mais diferenciada: o quadro 0 da bolha pousada numa digital que parece duna, a trilha que vai perdendo instrumentos até sobrar um sino e a moldura de celular revelando o dedo de quem assiste são elementos que não encontrei nas referências do tema. Ainda assim, as paradas (cabelo, hemácia, bactéria, vírus, DNA) e o estádio/ervilha são exatamente o roteiro padrão do gênero.",
+   "objecoes": [
+    "O gancho já diz 'isso aqui é o seu dedo', então a revelação final de que a digital era o dedo do espectador não surpreende: a virada foi gasta no segundo 1.",
+    "Mesma ideia de PR-1; produzir as duas seria canibalizar a série Portal.",
+    "É a proposta de maior custo de produção entre as duplicatas (mundo micro novo, estilo de trilha novo, ambiência nova, fotos de microscopia a licenciar) para um tema em que a originalidade é limitada.",
+    "Comentários: o vídeo não termina com pergunta nem com polêmica; 'você é quase só vazio' costuma gerar 'já sabia'."
+   ],
+   "melhoria_sugerida": "Tirar 'seu dedo' do gancho (ex.: 'Encolhi 17 bilhões de vezes. Adivinha onde eu tô.') e guardar a revelação do dedo do espectador para o fim, onde ela vira o loop. Trocar o estádio/ervilha por uma comparação própria e brasileira, e incorporar a contagem participativa de PR-1 se os autores fundirem as versões."
+  },
+  {
+   "proposta": "CD-2",
+   "notas": {
+    "gancho": 17,
+    "retencao": 16,
+    "compartilhamento": 12,
+    "originalidade": 10,
+    "interesse": 9,
+    "reassistir": 8,
+    "comentarios": 8
+   },
+   "justificativa": "O fato '3,8 cm por ano' é muito batido em pt-BR: TecMundo, Canaltech, Olhar Digital (2022, 2023 e 2025), O Povo e Correio publicaram matérias sobre ele, e uma da Revista Oeste é de abril de 2026. Quem gosta de curiosidades provavelmente já ouviu. O que salva a ideia é o enquadramento de término ('a gente precisa conversar', caixa de mudança 'COISAS DA LUA'), que não encontrei nessas matérias e transforma um fato repetido em cena de novela. Comparada com AL-1, que é a mesma ideia, esta versão tem mais camadas exclusivas: a comparação com a unha, o ano de 372 dias e o mini-eclipse com a luminária do estúdio como imagem final.",
+   "objecoes": [
+    "É praticamente a mesma ideia de AL-1, com o mesmo título; só uma das duas pode ir para produção.",
+    "O áudio usa trilhas do music_lib (Mixkit) em vez de trilha original, o que destoa da identidade 'trilhas e efeitos originais' do canal; é preciso conferir a licença Mixkit para uso em Shorts e TikTok monetizados.",
+    "Cinco informações em 42 s (taxa, unha, espelhos, 372 dias, fim dos eclipses) podem atropelar a piada do término; os concorrentes de texto já dão os números, e o diferencial é a cena."
+   ],
+   "melhoria_sugerida": "Ficar com esta versão como a base da dupla CD-2/AL-1 e incorporar a pergunta de dois lados de AL-1 ('a culpa é da Terra ou da Lua?') como legenda final. Cortar o dado dos 372 dias ou o da unha para dar mais tempo à cena, e trocar a trilha Mixkit por uma balada original de trilha.py."
+  },
+  {
+   "proposta": "AL-1",
+   "notas": {
+    "gancho": 16,
+    "retencao": 15,
+    "compartilhamento": 11,
+    "originalidade": 9,
+    "interesse": 9,
+    "reassistir": 8,
+    "comentarios": 8
+   },
+   "justificativa": "Mesma ideia de CD-2 e mesmo problema de saturação: o '3,8 cm por ano' aparece em matérias de TecMundo, Canaltech, Olhar Digital, O Povo e Correio entre 2022 e 2026. A versão de 32 s é mais enxuta e a pergunta 'a culpa é da Terra ou da Lua?' é um bom gerador de comentários de um lado contra o outro. Porém ela usa o término só como frase de abertura: depois do gancho o roteiro vira uma explicação padrão (laser, marés, eclipses), que é exatamente o que as matérias já fazem.",
+   "objecoes": [
+    "Duplicata de CD-2; nesta versão falta uma imagem exclusiva (não há equivalente à caixa de mudança nem ao mini-eclipse do estúdio), então o diferencial competitivo é menor.",
+    "O gancho falado tem 12 palavras incluindo 'três vírgula oito centímetros por ano', longo para os 2 primeiros segundos.",
+    "A pergunta final tem uma resposta técnica ('as marés', ou seja, a interação das duas) que pode deixar a disputa sem graça para quem comenta."
+   ],
+   "melhoria_sugerida": "Se esta for a versão escolhida, levar o término até o fim: um objeto visual de separação (caixa, mala, aliança de crateras) e um encerramento emocional, não didático. Encurtar o gancho para 'A Lua está terminando com a Terra.' com o '3,8 cm/ano' só na legenda."
+  },
+  {
+   "proposta": "AL-2",
+   "notas": {
+    "gancho": 14,
+    "retencao": 12,
+    "compartilhamento": 9,
+    "originalidade": 4,
+    "interesse": 7,
+    "reassistir": 5,
+    "comentarios": 8
+   },
+   "justificativa": "'Há mais árvores na Terra do que estrelas na Via Láctea' é um dos fatos curiosos mais circulados da internet: Snopes já fez checagem, WorldAtlas, Factinate e Astronomy.com publicaram, e ele continua aparecendo em posts de 'fato do dia' em 2026. Uma parte grande do público-alvo vai saber a resposta, o que derruba a premissa de que é contraintuitivo e transforma os comentários em 'todo mundo sabe'. A pergunta binária e o 'comenta ÁRVORE ou ESTRELA' são mecânica de engajamento bem desenhada e barata de produzir, mas o Mago aparece só como juiz e nada no vídeo é exclusivo do canal.",
+   "objecoes": [
+    "Fato saturado: o 'efeito surpresa' do qual a proposta depende provavelmente já foi gasto para os fãs de curiosidades (hipótese baseada no volume de republicações, sem dado de busca).",
+    "A ressalva que a própria Snopes destaca, que no universo observável as estrelas ganham de longe, vai aparecer nos comentários como 'correção' e pode fazer o vídeo parecer incompleto.",
+    "O formato short interativo já tem 5 itens no catálogo; este não acrescenta personagem nem cena memorável."
+   ],
+   "melhoria_sugerida": "Usar o fato conhecido como isca e entregar uma segunda rodada que ninguém espera: depois de 'árvores ganham', o Mago pergunta 'e contra as estrelas do universo observável?' e o placar vira de forma esmagadora. Assim o 'eu já sabia' vira 'essa eu não sabia', e a correção que viria nos comentários passa a ser a própria virada do vídeo."
+  }
+ ]
+}

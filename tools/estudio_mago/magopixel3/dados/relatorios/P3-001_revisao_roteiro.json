@@ -1,0 +1,37 @@
+{
+ "veredito": "aprovado",
+ "rodada": 2,
+ "motivo": "As quatro trocas da rodada 1 estão no roteiro, com o texto que pedi. Conferi também se algo novo quebrou e não achei defeito. Medidas da fábrica: ~45,9 s, hook ~2,5 s, nenhum alerta, validação limpa. O hook continua meio segundo acima da janela de 2 s. Mesmo assim, foi a forma mais curta que preserva 'sinal', e o card 'SANGUE DE DINO? / NO CEARÁ!' entrega o 'Brasil' já no quadro 0. Não é motivo para reprovar.",
+ "itens": [
+  {
+   "criterio": "hook 0–2s",
+   "ok": true,
+   "nota": "A fala 0 virou 'Sinal de sangue de dino. No Brasil!' no texto e na legenda, como pedi, e manteve 'sinal'. Medido em ~2,5 s, contra ~2,9 s na rodada 1. 'No Brasil' ainda termina um pouco depois de 2 s, mas o gancho_tela 'NO CEARÁ!' cobre a surpresa desde o primeiro quadro. O AU deve deixar o card visível desde 0 s, sem fade de entrada longo."
+  },
+  {
+   "criterio": "clareza",
+   "ok": true,
+   "nota": "A fala 4 virou 'Osso de quantos anos?' e agora bate com 'esse osso' na fala 6. Não há outra ambiguidade."
+  },
+  {
+   "criterio": "fatos",
+   "ok": true,
+   "nota": "O nome de Mary Schweitzer saiu da legenda da fala 5 ('115 milhões de anos · outros cientistas contestam') e da descrição ('outros paleontólogos contestam a interpretação'). A fala falada também diz 'outros paleontólogos contestam: pode não ser sangue', sem atribuir nada a uma pessoa. Os demais dados continuam batendo com as fontes listadas: 115 milhões de anos, Ceará, heme em estruturas mineralizadas tipo hemácia (PNAS, nov/2026), anexo do Museu Nacional poupado em 2018 e 'nascido do fogo' em tupi. Nenhuma afirmação nova sem fonte."
+  },
+  {
+   "criterio": "final",
+   "ok": true,
+   "nota": "A fala 11 termina em 'E aí: é sangue ou não é?' no texto e na legenda, e o 'Comenta:' da descrição faz a mesma pergunta. Saiu a pressuposição de que o osso está em exposição. A pergunta usa a controvérsia, que é o ponto que divide opinião."
+  },
+  {
+   "criterio": "ritmo e estrutura",
+   "ok": true,
+   "nota": "As trocas não mexeram na alternância das 12 falas, na contestação antes do clímax (falas 2 e 5) nem na virada do incêndio e do nome. Com ~45,9 s, o vídeo está dentro de 35–50 s."
+  },
+  {
+   "criterio": "regressão",
+   "ok": true,
+   "nota": "Nada novo quebrou. O título, o titulo_publicacao ('sinais', '?!'), as fontes e o campo 'proximo' (FÁTIMA) estão coerentes com o roteiro. Fica o lembrete da rodada 1 para o AU: dar respiro sonoro entre o tom 'sad' da fala 7 e a risada da fala 9."
+  }
+ ]
+}

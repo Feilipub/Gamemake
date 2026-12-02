@@ -1,0 +1,102 @@
+{
+ "agente": "animacao",
+ "rodada": 1,
+ "avaliacoes": [
+  {
+   "ideia": "I1",
+   "notas": {"viralizacao": 21, "gancho": 18, "retencao": 17, "originalidade": 13, "execucao": 9, "compartilhamento": 9},
+   "voto": "aprovo",
+   "justificativa": "A ideia com mais momentos visuais prontos na biblioteca. O hook ganha zoom + card 'SANGUE DE DINO?' no topo. O incêndio do Museu Nacional vira tinta laranja + neve cinza (cinzas caindo) + tremor leve. O nome 'nascido do fogo' fecha com particulas em cores de brasa. '115 milhões de anos' é um contador natural (de 0 até 115, sufixo ' MI'). O ciúme do REX dá um zoom cômico, e o 'não dá pra clonar' pede um flash curto. Dá para ter um evento a cada 2-3 s sem forçar.",
+   "pontos_fracos": [
+    "Não há sprite do Aratasaurus nem do osso: tudo acontece no estúdio, com REX representando o 'primo'. O espectador nunca vê o fóssil.",
+    "O incêndio precisa de cuidado: tinta laranja + tremor + particulas ao mesmo tempo seriam 3 efeitos fortes empilhados. Tem que escalonar.",
+    "O contador usa ponto como separador de milhar. Escrever '115.000.000' na tela polui; melhor 115 com sufixo ' MI' ou um card."
+   ],
+   "sugestoes": [
+    "No clímax: holofote no REX durante 'o prédio pegou fogo' e depois tinta laranja (intensidade 0.35) com neve cor [120,120,120] como cinza. Particulas só no 'nascido do fogo'.",
+    "Card na base 'SINAIS QUÍMICOS' no momento da dúvida científica, para o visual também não prometer 'sangue intacto'.",
+    "Card '2005: T. REX' no topo quando REX lembra do tecido mole, com zoom 0.08 (ênfase cômica)."
+   ]
+  },
+  {
+   "ideia": "I2",
+   "notas": {"viralizacao": 19, "gancho": 18, "retencao": 16, "originalidade": 11, "execucao": 9, "compartilhamento": 8},
+   "voto": "aprovo",
+   "justificativa": "A cor é o assunto, e a cor é o que a biblioteca controla melhor. 'Eu nasci cinza' pede tinta cinza no frame inteiro. 'Esse rosa aqui? Eu comi' troca para brilho rosa no FLÁVIO + particulas rosa: uma transformação legível em 2 s. O 'flamingo morto equilibrado' rende um gag visual com escurecer rápido seguido de zoom. Execução simples e barata, com o tempo de produção mais curto das seis.",
+   "pontos_fracos": [
+    "O sprite do FLÁVIO é rosa fixo: não dá para mostrá-lo cinza de verdade. A tinta cinza cobre o quadro todo e lê como 'flashback', não como 'filhote cinza'.",
+    "Do meio para a frente (a pose numa perna) faltam números para contador ou um efeito-assinatura; corre risco de trecho parado entre 50% e 80%.",
+    "Mesma paleta do começo ao fim: precisa de variação para não cansar."
+   ],
+   "sugestoes": [
+    "Enquadrar a tinta cinza como 'lembrança': card 'EU BEBÊ' no topo + tinta [150,150,150] intensidade 0.45. Depois flash rosa [255,110,200] para voltar ao presente.",
+    "Na revelação da perna: holofote curto + card 'ZERO ESFORÇO' na base, para ter um acontecimento a cada 3 s.",
+    "Final 'qual seria sua cor?': particulas com várias cores (param cores) para convidar o comentário."
+   ]
+  },
+  {
+   "ideia": "I3",
+   "notas": {"viralizacao": 19, "gancho": 17, "retencao": 16, "originalidade": 13, "execucao": 8, "compartilhamento": 8},
+   "voto": "aprovo",
+   "justificativa": "O tom de 'obituário' casa com efeitos de clima que a biblioteca faz bem: neve contínua de fundo, holofote no BERG no 'ele morreu este ano' e escurecer no luto. A virada para a 'explosão de vida microscópica' tem contraste visual forte: particulas verdes/azuis + brilho saindo do escuro. É o único arco que vai do triste ao maravilhoso e dá para encenar inteiro no estúdio.",
+   "pontos_fracos": [
+    "Os lagos azuis de degelo e a deriva pelo oceano não têm representação: só tinta azul genérica. A 'viagem' de 40 anos fica toda verbal.",
+    "Contador com ano dá '1.986' (separador de milhar no código). Usar '40 ANOS' (contador 0 até 40 com sufixo) ou card com o ano.",
+    "Neve + escurecer por muito tempo pode deixar a imagem lenta. O QA mede trechos parados, e efeito de clima sozinho talvez não conte como acontecimento novo."
+   ],
+   "sugestoes": [
+    "Contador de 0 até 40 com sufixo ' ANOS' na fala da viagem, depois um card 'PRESO 30+ ANOS' no topo.",
+    "Na morte: holofote (raio 220) + tinta azul [80,140,255] intensidade 0.25, sem tremor. Luto pede quietude, não impacto.",
+    "Na virada da vida microscópica: flash suave ciano e particulas com cores verdes/ciano. É o pico de energia do vídeo e deve ficar antes de 80%."
+   ]
+  },
+  {
+   "ideia": "I4",
+   "notas": {"viralizacao": 18, "gancho": 16, "retencao": 18, "originalidade": 12, "execucao": 9, "compartilhamento": 8},
+   "voto": "aprovo",
+   "justificativa": "Tem o melhor par de números para o contador: 90% morrem sozinhas contra só 22% com as colegas. Dois contadores em sequência (o segundo descendo de 90 até 22, que o código aceita) são um clímax visual claro e mensurável. 'Sentem o cheiro da infecção' pede holofote e tinta verde doentia; o 'remédio do próprio corpo' pede brilho + particulas. Visualmente redondo.",
+   "pontos_fracos": [
+    "O gancho falado é longo (por volta de 14 palavras): o impacto visual em 0 s precisa segurar sozinho os primeiros 2 s.",
+    "Nada mostra a ferida nem a 'enfermeira': a FÁTIMA é a mesma do vídeo de força, e a 'outra espécie' fica só na fala.",
+    "Dois contadores grandes seguidos podem cobrir o rosto se o y não for ajustado."
+   ],
+   "sugestoes": [
+    "Hook: card 'ENFERMEIRA?' no topo em 0 s + zoom 0.12, antes mesmo da fala terminar.",
+    "Contador 1: de 0 até 90, sufixo '%', cor vermelha, y ~ 380. Contador 2: de 90 até 22, cor verde, mesma posição, com card 'COM AJUDA' na base.",
+    "Infecção: tinta [120,200,80] intensidade 0.25 por 1 s; cura: brilho verde-claro no convidado."
+   ]
+  },
+  {
+   "ideia": "I5",
+   "notas": {"viralizacao": 18, "gancho": 18, "retencao": 15, "originalidade": 10, "execucao": 8, "compartilhamento": 9},
+   "voto": "rejeito",
+   "justificativa": "O gancho 'atrasou' é engraçado e o MANECO reclamando rende cara e gesto. Mas a revelação central, o camundongo peludo, não tem sprite nem efeito que a mostre: fica só no card. O contador de 60 para 150 genes funciona; '22 meses' é outro contador. Fora isso, o visual repete o vídeo de Wrangel (neve, mamute, frio), e o 2028 no contador sai '2.028'. É produzível, mas o momento mais forte da história é invisível.",
+   "pontos_fracos": [
+    "Revelação-chave (camundongo peludo) sem representação visual na biblioteca.",
+    "Mesmo convidado e mesma estética de neve do vídeo da ilha de Wrangel: pouca novidade visual para quem já viu.",
+    "Ano no contador sai formatado com separador de milhar ('2.028')."
+   ],
+   "sugestoes": [
+    "Se seguir: card 'CAMUNDONGO PELUDO' no topo + particulas + zoom forte, tratando a revelação como piada com impacto visual próprio.",
+    "Contador de 60 até 150 com sufixo ' GENES' como clímax de 'por que atrasou'; o ano vai em card, não em contador.",
+    "Trocar a neve por tinta/brilho quentes ('laboratório') para diferenciar do vídeo de Wrangel."
+   ]
+  },
+  {
+   "ideia": "I6",
+   "notas": {"viralizacao": 19, "gancho": 17, "retencao": 14, "originalidade": 12, "execucao": 7, "compartilhamento": 9},
+   "voto": "rejeito",
+   "justificativa": "A metáfora 'hit viral' é boa, mas o assunto é som e espaço (a canção atravessando o Pacífico para leste), e nenhum dos dois a biblioteca visual mostra. Não há mapa nem notas musicais; meteoro em trajeto da esquerda para a direita como 'onda indo para leste' é o máximo possível e é abstrato. Sem canto real de baleia, o áudio também fica limitado (sonar/swell). Corre risco de trechos parados no meio.",
+   "pontos_fracos": [
+    "A viagem da canção entre populações (o coração da ideia) não tem representação visual na biblioteca atual.",
+    "Não há número forte para contador: o estudo fala em populações e anos, não num valor impactante.",
+    "Música é o tema, mas só dá para usar sons da casa. O espectador espera ouvir o 'hit' e não ouve."
+   ],
+   "sugestoes": [
+    "Usar meteoro em trajeto horizontal [100,300,1000,300] a cada 'chegou em outra população' + card com o nome do lugar no topo.",
+    "Particulas pequenas e coloridas saindo da MARINA como 'notas' quando ela 'lança o hit'.",
+    "Se a equipe gostar do tema, considerar formato_futuro com mapa/infográfico em vez do podcast puro."
+   ]
+  }
+ ]
+}

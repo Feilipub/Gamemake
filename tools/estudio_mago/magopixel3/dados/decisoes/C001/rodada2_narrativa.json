@@ -1,0 +1,36 @@
+{
+ "agente": "narrativa",
+ "rodada": 2,
+ "avaliacoes": [
+  {
+   "ideia": "I2",
+   "notas": {"viralizacao": 20, "gancho": 18, "retencao": 18, "originalidade": 13, "execucao": 9, "compartilhamento": 9},
+   "voto": "aprovo",
+   "justificativa": "Agora existe história, e não lista. O FLÁVIO tem arco de vaidade para sacrifício: ele se maquia para conquistar par e depois entrega esse mesmo rosa ao filhote, ficando desbotado. A perda é real porque a cor é o que o torna atraente (Amat 2011). O hook 'Esse rosa aqui? É maquiagem. E sou eu que passo.' tem 10 palavras, é confissão em 1ª pessoa e contradiz o que o público acha que sabe. O fato batido do camarão virou degrau ('isso todo mundo sabe') em vez de revelação. Minhas três críticas da rodada 1 foram respondidas: (1) a perna, que era fato solto, saiu e os passos comida, maquiagem e filhote respondem à mesma pergunta; (2) o 'rosa do camarão' aparece em uma frase e é logo superado; (3) o conflito agora é perder a cor pelo filho. Aviso de independência: sou coautor da revisao1 junto com o VS, e por isso as notas abaixo descontam o que ainda não foi verificado.",
+   "pontos_fracos": [
+    "O clímax depende do fato menos confirmado. Na minha busca de hoje, a ligação entre cantaxantina e leite de papo vermelho e a produção pelos dois pais aparecem em várias fontes. Já a frase 'os pais ficam quase brancos' só apareceu com clareza em página popular (A-Z Animals). O artigo da Wikipedia sobre leite de papo fala do leite desbotando com o tempo, não da plumagem. Se as páginas do SeaWorld e do San Diego Zoo não sustentarem isso quando forem lidas inteiras, a história perde o payoff.",
+    "São seis batidas (comida, maquiagem, conquista, sol, leite, cor volta) para 35–50 s. O passo 'o sol apaga' pode embolar a progressão e empurrar o clímax para depois de 80%.",
+    "'Glândula uropigial', 'cantaxantina' e 'leite de papo' são termos difíceis de falar. Se aparecerem na fala, quebram o ritmo e o humor.",
+    "O final 'Quem já perdeu a cor pra cuidar de você?' é bom para marcar alguém, mas não fecha o loop com o hook."
+   ],
+   "sugestoes": [
+    "Condição para o roteiro: ler as páginas do SeaWorld e do San Diego Zoo antes de escrever. Se elas disserem só 'mais pálidos', a fala deve ser 'eu fico desbotado' e não 'eu fico branco'. Nunca falar em sangue.",
+    "Fundir o sol com a maquiagem em uma fala só ('o sol apaga, então eu retoco') e deixar o clímax do leite entre 60 e 70%. Uma revelação a cada 6–8 s: hook, 'é comida, mas isso todo mundo sabe', 'óleo de perto do rabo que eu passo com a cabeça', 'é pra arrumar namorada', 'aí vem o filho', clímax, recompensa.",
+    "Na fala, usar 'um óleo de uma glândula perto do rabo' e 'um leite vermelho que sai do meu papo'. Os termos técnicos ficam na legenda.",
+    "Fechar em loop antes da pergunta: 'Essa maquiagem? Quem usa agora é ele.' Depois vem a pergunta de marcar mãe, pai ou avó. A frase 'flamingo desbotado não é doente, é pai' cabe como penúltima fala.",
+    "Manter o MAGO como contraponto cético ('flamingo se maquia?'), alternando as vozes, para o FLÁVIO não virar monólogo."
+   ],
+   "criticas_rodada1_respondidas": {
+    "virada da perna sem relação com a cor": "respondida: a perna saiu",
+    "'rosa do camarão' já conhecido": "respondida: virou degrau dito em uma frase",
+    "sem conflito, nada que o flamingo perde": "respondida no papel; depende de confirmar nas fontes de zoológico que os pais perdem a cor"
+   },
+   "fontes_conferidas_nesta_rodada": [
+    "https://a-z-animals.com/animals/flamingo-chicks-drink-crop-milk-that-drains-their-parents-color/",
+    "https://biologyinsights.com/why-is-flamingo-crop-milk-red/",
+    "https://EN.wikipedia.com/wiki/Crop_milk",
+    "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts"
+   ]
+  }
+ ]
+}

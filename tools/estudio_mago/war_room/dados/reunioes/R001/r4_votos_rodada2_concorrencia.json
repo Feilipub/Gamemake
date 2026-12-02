@@ -1,0 +1,36 @@
+{
+ "agente": "concorrencia",
+ "nota_de_pesquisa": "Voto da rodada 2, dado em 2026-12-02 sobre propostas_revisadas.json e r3_revisoes_rodada2_*.json. Fiz duas buscas novas. (1) 'zoom de dedo até átomo': não achei nenhum vídeo com a sequência poro → pele → bactéria da pele → fago → átomo. Achei a peça interativa 'Zoom into a Human Hand' da NISE Net (fotos e micrografias da mão, sem átomo), e ferramentas de IA que geram zooms contínuos até o átomo a partir de um prompt ou de uma imagem (preset HyperZoom da Artlist; demo de 219 s de Victor Taelin no Digg; prompt room-to-quarks da YouMind). (2) Phaethon/Geminídeas como vídeo: a busca só trouxe textos (Canaltech, techno-science, Science News, Live Science, Discover), nenhum vídeo ou Short. O YouTube não foi consultado neste ambiente, então a ausência de vídeos concorrentes é hipótese, não fato. Não há métricas reais do canal.",
+ "votos": [
+  {
+   "proposta": "CD-1",
+   "notas": {
+    "gancho": 16,
+    "retencao": 17,
+    "compartilhamento": 12,
+    "originalidade": 11,
+    "interesse": 8,
+    "reassistir": 8,
+    "comentarios": 8
+   },
+   "voto": "aprovo",
+   "justificativa": "Nesta rodada, a mudança que conta para mim é o corte da parada do DNA. Era a única parada que não pertencia 'a esse dedo', e cortá-la deixa a sequência poro → escama → S. epidermidis → fago → átomo 100% coerente com a lacuna 'de quem é o dedo?'. Por isso a retenção sobe de 16 para 17, e o vídeo cai para 52 s. A analogia do estádio também melhorou: deixou de ser um cartão separado, e os anéis-arquibancada com a Formiga acenando no centro agora acontecem dentro da cena do átomo. As duas objeções que fiz na rodada 1 foram tratadas com dados do código. O inventário saiu de jornada.py e trilha.py, e ficou confirmado que a bateria já sai com a API atual e que o baixo, o arpejo e o pad pedem só um parâmetro opcional de ganho. Os tamanhos do poro e da escama deixaram de aparecer em qualquer fala. No ponto de vista competitivo, a busca de hoje reforça a nota de originalidade em 11. O zoom contínuo até o átomo virou um efeito gerado por IA a partir de um prompt (preset HyperZoom da Artlist, demo de 219 s de Victor Taelin), e existe uma peça 'Zoom into a Human Hand' (NISE Net). Um zoom genérico deixou de ser diferencial. O que diferencia o vídeo é o que essas ferramentas não fazem: narrar o dedo de quem assiste, fechar com 'O SEU' na moldura de celular e esvaziar a trilha até sobrar um sino. Não achei nenhum concorrente com a sequência de pele, bactéria e fago.",
+   "objecao": "Não impede o voto. (1) Como o zoom até o átomo virou efeito comum de IA em 2026, a capa e o título não podem parecer um 'zoom infinito' genérico. A capa deve ser o quadro das dunas-digital com 'ISSO NÃO É UM DESERTO', e não o átomo. (2) Continua sendo o episódio mais caro da leva (paleta, 4 objetos, ramo de áudio invertido, fmt_value, amb_micro e moldura). Se o orçamento apertar, concordo com o autor em adiar o episódio, e não em cortar o 'O SEU'."
+  },
+  {
+   "proposta": "TH-1",
+   "notas": {
+    "gancho": 16,
+    "retencao": 16,
+    "compartilhamento": 12,
+    "originalidade": 11,
+    "interesse": 9,
+    "reassistir": 8,
+    "comentarios": 9
+   },
+   "voto": "aprovo",
+   "justificativa": "A condição que deixei no voto da rodada 1 (conferir 'lado norte do céu' no Stellarium ou trocar a fala) foi resolvida da forma mais segura. A direção saiu, e a fala 'depois da meia-noite, longe da luz da cidade, olhando pro céu todo' não afirma nada sem fonte. Agora nenhuma frase do bloco de data depende de conferência pendente. Rebati a saturação com o ângulo, e a resposta do autor se sustenta: os resultados de hoje sobre Phaethon e as Geminídeas são todos textos (Canaltech, techno-science, Science News, Discover), que disputam 'quando ver' ou explicam 'de onde vem'. A busca não trouxe nenhum vídeo ou Short com o asteroide como personagem, mas isso é hipótese porque o YouTube não foi consultado. A cena da Terra atravessando o rastro, com os grãos acendendo como os mini-meteoros do espirro e o Mago minúsculo de guarda-chuva, tira a última batida didática do meio. Por isso a retenção sobe de 15 para 16. O risco de luz plantado na janela do quadro 0, com o mesmo 'whoosh' dos meteoros do espirro, dá ao loop uma reinterpretação pequena e real, e reassistir fica em 8. A originalidade fica em 11 pelo visual de rocha quente que encosta na CI-2.",
+   "objecao": "Não impede o voto, mas é uma correção de texto antes de gravar. A fala 'Cada estrela cadente é um grão meu queimando no ar' e o título 'é quem faz as estrelas cadentes' generalizam demais, porque em dezembro também há meteoros esporádicos e de outras chuvas. Isso convida justamente o comentário de correção que derruba credibilidade em canal de ciência. Sugiro 'Quase toda estrela cadente dessas noites é um grão meu' e, no título, 'é quem faz as estrelas cadentes de dezembro'. Também vale não afirmar na descrição como o Phaethon solta a poeira: a origem exata ainda é debatida (evento violento, segundo Princeton e Parker Solar Probe em 2023; instabilidade rotacional, segundo estudo mais recente na A&A), e o roteiro atual, que só mostra o espirro como imagem, está correto. Publicar até 10/12; depois de 12/12, publicar sem o bloco de data."
+  }
+ ]
+}

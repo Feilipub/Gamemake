@@ -1,0 +1,382 @@
+{
+ "id": "P3-003",
+ "ciclo": "C001",
+ "ideia": "I2",
+ "titulo": "Esse rosa é maquiagem (e eu dou ele pro meu filho)",
+ "nota_consenso": 85,
+ "etapa": "aguardando_aprovacao",
+ "estado": "aguardando_humano",
+ "tentativas": {},
+ "revisoes": {
+  "revisao_roteiro": 1,
+  "revisao_final": 1
+ },
+ "historico": [
+  {
+   "quando": "2026-12-02T13:17:04",
+   "tipo": "criado",
+   "etapa": "roteiro",
+   "ideia": "I2"
+  },
+  {
+   "quando": "2026-12-02T13:18:47",
+   "tipo": "transicao",
+   "etapa": "roteiro",
+   "para": "revisao_roteiro",
+   "motivo": "roteiro válido"
+  },
+  {
+   "quando": "2026-12-02T13:20:33",
+   "tipo": "transicao",
+   "etapa": "revisao_roteiro",
+   "para": "roteiro",
+   "motivo": "Quality Analyst pediu revisão: As três condições factuais da ideia I2 foram cumpridas, e o hook e o clímax estão fortes. O roteiro ainda tem três defeitos concretos, todos baratos de corrigir: (1) o fim quebra a regra de alternar vozes, com duas falas seguidas do FLÁVIO, 28 palavras e cerca de 9 s de voz única logo antes do CTA, justo na recompensa; (2) 'apaga' no título e no título de publicação exagera do mesmo jeito que 'branco' exagerava: o pai fica pálido, o rosa não some; (3) o clímax (pais pálidos, cor que volta) ainda se apoia só em resumo de busca. Na rodada 2 da ideia eu disse que isso reprovaria em 'fatos'. Os fatos coincidem com o que eu conheço da literatura e não achei erro, mas falta registrar a leitura de pelo menos uma fonte acessível."
+  },
+  {
+   "quando": "2026-12-02T13:22:21",
+   "tipo": "transicao",
+   "etapa": "roteiro",
+   "para": "revisao_roteiro",
+   "motivo": "roteiro válido"
+  },
+  {
+   "quando": "2026-12-02T13:23:06",
+   "tipo": "transicao",
+   "etapa": "revisao_roteiro",
+   "para": "storyboard",
+   "motivo": "Quality Analyst aprovou"
+  },
+  {
+   "quando": "2026-12-02T14:01:24",
+   "tipo": "transicao",
+   "etapa": "storyboard",
+   "para": "compilar",
+   "motivo": "storyboard entregue (visual + som)"
+  },
+  {
+   "quando": "2026-12-02T14:01:24",
+   "tipo": "inicio",
+   "etapa": "compilar"
+  },
+  {
+   "quando": "2026-12-02T14:01:24",
+   "tipo": "ok",
+   "etapa": "compilar",
+   "segundos": 0.0
+  },
+  {
+   "quando": "2026-12-02T14:01:24",
+   "tipo": "transicao",
+   "etapa": "compilar",
+   "para": "dublagem",
+   "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T14:01:24",
+   "tipo": "inicio",
+   "etapa": "dublagem"
+  },
+  {
+   "quando": "2026-12-02T14:09:31",
+   "tipo": "ok",
+   "etapa": "dublagem",
+   "segundos": 487.3
+  },
+  {
+   "quando": "2026-12-02T14:09:31",
+   "tipo": "transicao",
+   "etapa": "dublagem",
+   "para": "render",
+   "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T14:09:31",
+   "tipo": "inicio",
+   "etapa": "render"
+  },
+  {
+   "quando": "2026-12-02T14:14:22",
+   "tipo": "ok",
+   "etapa": "render",
+   "segundos": 290.7
+  },
+  {
+   "quando": "2026-12-02T14:14:22",
+   "tipo": "transicao",
+   "etapa": "render",
+   "para": "qa",
+   "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T14:14:22",
+   "tipo": "inicio",
+   "etapa": "qa"
+  },
+  {
+   "quando": "2026-12-02T14:14:49",
+   "tipo": "ok",
+   "etapa": "qa",
+   "segundos": 27.3
+  },
+  {
+   "quando": "2026-12-02T14:14:49",
+   "tipo": "transicao",
+   "etapa": "qa",
+   "para": "revisao_final",
+   "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T14:24:11",
+   "tipo": "transicao",
+   "etapa": "revisao_final",
+   "para": "storyboard",
+   "motivo": "Quality Analyst pediu revisão: A parte técnica passou: 50,0 s, -14,1 LUFS, 0 trechos parados e 98,3% da fala reconhecida. Os cards seguem as regras do P3-002: tamanho 84 na base, legíveis em 540 px, sem cobrir o rosto do FLÁVIO (no máximo cobrem pés e pernas, em 13,9 s e 36,1 s) e sem repetir a legenda. O tom está certo: nenhum card dá bronca no público e 'LADRÃO DE ROSA' acusa o filhote de brincadeira. Os primeiros 2 s funcionam. No quadro 0 já estão o flamingo de óculos, o gancho 'O ROSA DO FLAMINGO / É MAQUIAGEM' e a fala 'Esse rosa?'. A pergunta abre antes de 1 s. Há um defeito que bloqueia, e ele cai na virada do vídeo. (1) No quadro de 27,2 s, o FLÁVIO diz 'Meu filho.' (legenda 'MEU FILHO.', etiqueta 'FLÁVIO FLAMINGO'), mas a imagem mostra o MAGO em zoom pixelado. O card 'LADRÃO DE ROSA' fica sobre a barba e a boca dele, e não se vê o FLÁVIO iluminado. A frase que vira o vídeo aparece no rosto errado, e o card fica no lugar errado. A causa mais provável é o holofote: ele está ancorado no 'fim' da fala 7, que é do MAGO, dura 2,2 s e não tem parâmetro de posição. Por isso pode estar segurando ou iluminando o plano do MAGO durante a fala 8. Isso é hipótese: tenho só 1 quadro desse trecho. (2) Também não foi possível conferir o clímax visual. Nenhum quadro da folha cai entre 'fala 12 + 2,3 s' e '+ 3,5 s', que é o trecho do véu branco 'tinta' 0,5 com o card 'O PREÇO DE CRIAR' em texto branco. Há risco de texto branco sobre um quadro embranquecido. A clareza do clímax está aceitável no texto: a fala diz 'Pai e mãe terminam pálidos', a legenda diz 'Pais: pálidos no fim da temporada' e o card cinza 'NADA DE ROSA' marca o filhote. Na imagem, porém, o desbote depende só desses 1,2 s, porque o sprite continua rosa. Um defeito pequeno, de roteiro e barato: a legenda da fala 14 usa parênteses, e o quebrador deixa um 'DOENÇA)' solto (quadro de 45,0 s). Os fatos batem com as fontes do roteiro: glândula uropigial (Amat et al. 2011), desbote pelo sol sem retoque (Chiale et al. 2021), leite de papo dado pelos dois pais, pais pálidos, cor que volta e filhote cinza por 2 a 3 anos (San Diego Zoo; Smithsonian's National Zoo). A ressalva 'nem todo pálido é pai' está na legenda. O selo #100 já é conhecido e não entra aqui."
+  },
+  {
+   "quando": "2026-12-02T14:29:03",
+   "tipo": "transicao",
+   "etapa": "storyboard",
+   "para": "compilar",
+   "motivo": "storyboard entregue (visual + som)"
+  },
+  {
+   "quando": "2026-12-02T14:29:03",
+   "tipo": "inicio",
+   "etapa": "compilar"
+  },
+  {
+   "quando": "2026-12-02T14:29:03",
+   "tipo": "ok",
+   "etapa": "compilar",
+   "segundos": 0.0
+  },
+  {
+   "quando": "2026-12-02T14:29:03",
+   "tipo": "transicao",
+   "etapa": "compilar",
+   "para": "dublagem",
+   "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T14:29:03",
+   "tipo": "inicio",
+   "etapa": "dublagem"
+  },
+  {
+   "quando": "2026-12-02T14:29:08",
+   "tipo": "ok",
+   "etapa": "dublagem",
+   "segundos": 4.9
+  },
+  {
+   "quando": "2026-12-02T14:29:08",
+   "tipo": "transicao",
+   "etapa": "dublagem",
+   "para": "render",
+   "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T14:29:08",
+   "tipo": "inicio",
+   "etapa": "render"
+  },
+  {
+   "quando": "2026-12-02T14:34:06",
+   "tipo": "ok",
+   "etapa": "render",
+   "segundos": 298.4
+  },
+  {
+   "quando": "2026-12-02T14:34:06",
+   "tipo": "transicao",
+   "etapa": "render",
+   "para": "qa",
+   "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T14:34:06",
+   "tipo": "inicio",
+   "etapa": "qa"
+  },
+  {
+   "quando": "2026-12-02T14:34:34",
+   "tipo": "ok",
+   "etapa": "qa",
+   "segundos": 27.8
+  },
+  {
+   "quando": "2026-12-02T14:34:34",
+   "tipo": "transicao",
+   "etapa": "qa",
+   "para": "revisao_final",
+   "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T14:57:02",
+   "tipo": "transicao",
+   "etapa": "revisao_final",
+   "para": "aguardando_aprovacao",
+   "motivo": "limite de revisões: decisão final documentada (O defeito que bloqueava na rodada 1 foi corrigido e conferido nos quadros. Em 26,5 s, o FLÁVIO aparece no holofote, com a sala escura, a etiqueta 'FLÁVIO FLAMINGO' e a legenda 'MEU FILHO.'. A virada cai no rosto certo, e não há card por cima. Em 27,5 s, o MAGO aparece com '?!' e 'COMO ASSIM?', também sem card: o 'LADRÃO DE ROSA' não atravessa mais o corte. O diagnóstico do orquestrador mudou o meu entendimento da rodada 1: a causa era o card de 1,8 s numa fala de cerca de 1,38 s, não o holofote. Errei na hipótese, e a correção aplicada é a correta. O 'LADRÃO DE ROSA' agora está em 33,0 s, no plano do FLÁVIO, sobre as pernas, longe do rosto. Ele aparece durante a fala do leite de papo ('E PELA MÃE'), logo antes das partículas de 'o meu rosa vai junto'. O sentido se mantém: o filho leva o rosa. A legenda da fala 14 não tem mais parêntese órfão. Em 45,0 s aparece 'DOENÇA' sem ')'. O selo mostra #30 em todos os quadros. O técnico continua aprovado: 50,0 s, -14,1 LUFS, pico de -1,4 dBTP, 0 trechos parados, 0 trechos pretos e 98,3% da fala reconhecida. Gancho (0,5 s), 'MAQUIAGEM DE VERDADE' (14 s), 'SOL = DEMAQUILANTE' (22 s), 'ROSA GARANTIDO?' (25 s), 'NADA DE ROSA' (36 s), 'OU MÃE!' (45 s) e 'MARCA ESSA PESSOA' (49,5 s): todos estão legíveis, na base, sem cobrir o rosto. NÃO AVALIADO: o véu branco 'tinta' 0,5 da fala 12 e o card amarelo 'O PREÇO DE CRIAR'. Nenhum quadro da folha cai em fala 12 + 2,3 a 3,5 s. Em 36,0 s ainda se vê 'NADA DE ROSA' (começo da fala 12), e em 40,0 s já é o MAGO na fala 13. Também não vi 'A COR VOLTA'. Aprovo mesmo assim porque não é um defeito medido. O card amarelo tem a caixa escura de fundo que aparece nos outros cards, e um véu de 50% sobre o fundo roxo-escuro tende a dar um cinza médio, não branco puro. Isso, porém, é inferência, não conferência. A ressalva para a aprovação humana: extrair 1 quadro em fala 12 + 2,8 s antes de publicar. Se o card estiver ilegível ou o véu não aparecer, não publique.)"
+  },
+  {
+   "quando": "2026-12-02T14:57:58",
+   "tipo": "correcao",
+   "etapa": "aguardando_aprovacao",
+   "motivo": "veredito \"aprovar\" (fora do vocabulário) foi lido como revisão no limite; bug corrigido — volta para revisão final aguardando veredito válido"
+  },
+  {
+   "quando": "2026-12-02T14:57:58",
+   "tipo": "transicao",
+   "etapa": "aguardando_aprovacao",
+   "para": "revisao_final",
+   "motivo": "correção do orquestrador"
+  },
+  {
+   "quando": "2026-12-02T14:57:58",
+   "tipo": "veredito_invalido",
+   "etapa": "revisao_final",
+   "valor": "aprovar"
+  },
+  {
+   "quando": "2026-12-02T14:58:30",
+   "tipo": "transicao",
+   "etapa": "revisao_final",
+   "para": "aguardando_aprovacao",
+   "motivo": "Quality Analyst aprovou"
+  }
+ ],
+ "criado": "2026-12-02T13:17:04",
+ "atualizado": "2026-12-02T14:58:49",
+ "retencao_estimada": {
+  "duracao_estimada_s": 48.6,
+  "hook_s": 1.6,
+  "falas": 16,
+  "achados": [],
+  "linha_do_tempo": [
+   {
+    "i": 0,
+    "a": 0.05,
+    "b": 1.64,
+    "quem": "convidado",
+    "bloco": "hook"
+   },
+   {
+    "i": 1,
+    "a": 1.89,
+    "b": 3.96,
+    "quem": "M",
+    "bloco": "desenvolvimento"
+   },
+   {
+    "i": 2,
+    "a": 4.21,
+    "b": 7.45,
+    "quem": "convidado",
+    "bloco": "desenvolvimento"
+   },
+   {
+    "i": 3,
+    "a": 7.7,
+    "b": 8.66,
+    "quem": "M",
+    "bloco": "progressao"
+   },
+   {
+    "i": 4,
+    "a": 8.91,
+    "b": 13.88,
+    "quem": "convidado",
+    "bloco": "progressao"
+   },
+   {
+    "i": 5,
+    "a": 14.13,
+    "b": 14.73,
+    "quem": "M",
+    "bloco": "progressao"
+   },
+   {
+    "i": 6,
+    "a": 14.98,
+    "b": 19.67,
+    "quem": "convidado",
+    "bloco": "progressao"
+   },
+   {
+    "i": 7,
+    "a": 19.92,
+    "b": 22.47,
+    "quem": "M",
+    "bloco": "progressao"
+   },
+   {
+    "i": 8,
+    "a": 23.22,
+    "b": 24.6,
+    "quem": "convidado",
+    "bloco": "climax"
+   },
+   {
+    "i": 9,
+    "a": 24.85,
+    "b": 25.61,
+    "quem": "M",
+    "bloco": "climax"
+   },
+   {
+    "i": 10,
+    "a": 25.86,
+    "b": 30.89,
+    "quem": "convidado",
+    "bloco": "climax"
+   },
+   {
+    "i": 11,
+    "a": 31.14,
+    "b": 32.66,
+    "quem": "M",
+    "bloco": "climax"
+   },
+   {
+    "i": 12,
+    "a": 32.91,
+    "b": 37.12,
+    "quem": "convidado",
+    "bloco": "climax"
+   },
+   {
+    "i": 13,
+    "a": 37.37,
+    "b": 38.61,
+    "quem": "M",
+    "bloco": "recompensa"
+   },
+   {
+    "i": 14,
+    "a": 38.86,
+    "b": 43.96,
+    "quem": "convidado",
+    "bloco": "recompensa"
+   },
+   {
+    "i": 15,
+    "a": 44.66,
+    "b": 48.38,
+    "quem": "M",
+    "bloco": "recompensa"
+   }
+  ]
+ },
+ "aguardando_nova_versao": {},
+ "modulo": "p3_p3_003",
+ "avisos": [],
+ "dublagem": [
+  "DUR 49.7 s = 0.8 min; falas 16"
+ ],
+ "video": "/tmp/claude-0/-home-user-Gamemake/c7fa80bb-2f1a-52d8-8917-ca913c38c19e/scratchpad/reels/MAGOPIXEL_3/P3-003/P3-003.mp4",
+ "qa_audio": [
+  "QA áudio: voz -20.0 dB | música sob a fala -34.0 dB (voz 14.0 dB acima) | efeitos sob a fala -36.8 dB"
+ ],
+ "qa": "APROVADO",
+ "conferencia_orquestrador": "véu da fala 12 e \"A COR VOLTA\" conferidos em quadros (ver relatorios/P3-003_conferencia_orquestrador.json)"
+}

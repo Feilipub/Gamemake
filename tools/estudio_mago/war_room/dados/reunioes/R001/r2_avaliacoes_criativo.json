@@ -1,0 +1,161 @@
+{
+  "agente": "criativo",
+  "avaliacoes": [
+    {
+      "proposta": "PR-1",
+      "notas": {
+        "gancho": 15,
+        "retencao": 14,
+        "compartilhamento": 10,
+        "originalidade": 8,
+        "interesse": 7,
+        "reassistir": 7,
+        "comentarios": 5
+      },
+      "justificativa": "Na prática é o mesmo conceito da minha CD-1: Portal #4 encolhendo até o átomo, com a analogia do estádio e da ervilha e a virada de que o corpo do começo é quase vazio. Por isso dou originalidade baixa às duas versões e a sala precisa fundi-las, não aprovar as duas. Comparando com honestidade, a PR-1 tem uma boa ideia que a minha não tem: o silêncio do 'nenhum microscópio de luz enxerga' aos 20 s, uma quebra de padrão bem colocada. Também tem a mão do segundo 0 reconstruída com átomos, que é uma boa recontextualização. O problema central é que a promessa do gancho, 'cada segundo eu fico dez vezes menor', não fecha com a duração. De 1,7 m a 0,1 nm são cerca de 10 ordens de grandeza, ou seja, uns 10 segundos nesse ritmo, e o roteiro leva 55 s; no segundo 8 o Mago já estaria em ~10 nm, menor que o vírus que só aparece entre 8 e 20 s. Do ponto de vista de produção, o Mago em pé numa mão, fora da Bolha do Portal, abandona a assinatura visual do motor 8, e o motor ainda precisaria de um mundo 'micro' novo (paleta, camadas e ambiência), o mesmo custo da minha versão.",
+      "objecoes": [
+        "O gancho 'dez vezes menor por segundo' é falso para um vídeo de 55 s: o átomo chegaria por volta do segundo 10, e o contador visível vai mostrar a contradição para quem prestar atenção.",
+        "Duplica a CD-1 quase batida a batida (escala até o átomo, estádio e ervilha, 'a mão era vazia'); a sala deve escolher uma versão ou fundir as duas.",
+        "O Mago sem a Bolha do Portal descaracteriza a série: os Portais #1 a #3 são reconhecidos pela esfera de vidro com a runa.",
+        "A pergunta 'Em que segundo você ficou com medo?' não combina com o tom: encolher até o átomo é maravilhamento, não medo, e a pergunta tende a render poucos comentários."
+      ],
+      "melhoria_sugerida": "Trocar 'por segundo' por 'a cada batida' ou por 'cada pulso, dez vezes menor', com o contador andando em ordens de grandeza, e manter o Mago dentro da Bolha. Na fusão com a CD-1, levar da PR-1 o silêncio do limite do microscópio óptico e a pergunta de loop, e da CD-1 o quadro 0 da digital e a revelação de que o dedo é o de quem assiste."
+    },
+    {
+      "proposta": "PR-2",
+      "notas": {
+        "gancho": 17,
+        "retencao": 16,
+        "compartilhamento": 11,
+        "originalidade": 12,
+        "interesse": 8,
+        "reassistir": 8,
+        "comentarios": 9
+      },
+      "justificativa": "O quadro 0 é a melhor primeira imagem da rodada entre as que não são minhas: o estúdio neon apagado e um único olho gigante aceso na cadeira do convidado. É uma imagem estranha, legível em 1 s e coerente com a identidade do podcast. A virada 'quando me filmaram eu era um filhote de 30 cm' quebra a expectativa de monstro e dá motivo real para rever as pistas. O motor 7 já tem retrato, rig, figurinhas e troca de trilha. O que falta construir é limitado: uma variante de iluminação apagada do estúdio e um retrato que funcione em silhueta, ou só com o olho, antes da revelação. Dois riscos: o catálogo já tem o polvo de três corações, então é preciso deixar claro que o cefalópode desta vez é outro, e muita gente vai chutar 'lula-gigante', confusão que serve de combustível para os comentários mas pode soar como pegadinha.",
+      "objecoes": [
+        "Hoje o estúdio do motor 7 é sempre iluminado. O 'apagão' com o olho brilhando precisa de uma máscara de luz nova sobre o retrato, e isso ainda não existe.",
+        "Meu olho é do tamanho de uma bola: 'bola' é vago. Uma bola de futebol tem cerca de 22 cm e o olho tem cerca de 27 cm, então a comparação precisa ser 'maior que uma bola de futebol' ou mostrar a bola ao lado.",
+        "O loop final 'Próximo convidado... você adivinha?' promete uma série às cegas que ainda não existe; se o próximo episódio não seguir esse formato, a promessa fica vazia."
+      ],
+      "melhoria_sugerida": "Na revelação, fazer a lula-colossal adulta imaginada encolher até o filhote de 30 cm, como uma piada visual de escala que vira a imagem de capa, e corrigir a comparação para 'maior que uma bola de futebol', com a bola em pixel art ao lado do olho. Incluir na tela 'lula-COLOSSAL, não a gigante' para transformar a confusão em comentário."
+    },
+    {
+      "proposta": "TH-1",
+      "notas": {
+        "gancho": 15,
+        "retencao": 13,
+        "compartilhamento": 12,
+        "originalidade": 11,
+        "interesse": 8,
+        "reassistir": 6,
+        "comentarios": 7
+      },
+      "justificativa": "O convidado é ótimo para o motor 7: uma rocha de borda incandescente que sua e solta faísca é um retrato novo simples de fazer com o repaint.py, e o 'Pedido negado' no fim é uma piada curta que combina com o humor do Mago. O valor de compartilhamento é concreto e útil ('noite de 13 para 14, a Lua não atrapalha'), o tipo de vídeo que alguém manda para combinar de olhar o céu. Pelo lado criativo, o meio é expositivo demais: as batidas 'asteroide ≠ cometa' e '750 °C' são legendas, falta uma imagem que fique na memória além do derretimento do pixel. O prazo é apertado: postar até 11/12 significa produzir em cerca de uma semana, e depois do dia 14 o vídeo perde a âncora.",
+      "objecoes": [
+        "Data de validade curta: se a produção atrasar e o vídeo sair depois de 11/12, o gancho de utilidade morre. É preciso garantir que o estúdio consegue entregar retrato, voz e render a tempo.",
+        "Sobreposição visual com a CI-2: as duas trazem uma pedra quente ou em fogo como convidada no estúdio. Se as duas forem aprovadas, precisam sair afastadas no calendário.",
+        "Não há uma imagem-símbolo forte entre 8 e 24 s; a rocha só conversa, e 'o pixel derrete um pouco' é sutil demais para segurar o meio."
+      ],
+      "melhoria_sugerida": "Dar ao meio uma imagem física: Phaethon 'espirra' uma trilha de poeira pelo estúdio e cada grão que bate na luminária vira um mini-meteoro riscando o fundo neon. Assim o espectador vê a chuva de meteoros nascer da rocha. Fechar com o Mago fazendo o pedido diante dessa chuva dentro do estúdio."
+    },
+    {
+      "proposta": "TH-2",
+      "notas": {
+        "gancho": 16,
+        "retencao": 13,
+        "compartilhamento": 10,
+        "originalidade": 11,
+        "interesse": 8,
+        "reassistir": 6,
+        "comentarios": 8
+      },
+      "justificativa": "'Marte deveria estar morto' com uma fumacinha saindo de uma rachadura é uma primeira imagem clara, e o chapéu do Mago que infla ao tampar a fenda é o tipo de gag que dá identidade ao personagem. Como série, faz sentido que o primeiro Portal fora da Terra seja Marte. Do ponto de vista de produção, o motor 8 hoje só tem os mundos mar, céu e subsolo, em eixo vertical com contador de profundidade ou altitude. Uma viagem da Terra até Marte com pouso exige um mundo de superfície marciana novo e um contador de distância, e a ideia não diz qual número aparece no contador gigante. A parte científica é honesta ('ninguém viu lava'), mas boa parte do vídeo é o Mago parado num planalto escutando o chão, e isso rende menos viagem do que os Portais anteriores.",
+      "objecoes": [
+        "O motor 8 não tem mundo de Marte nem eixo de distância interplanetária. É construção nova de paleta, camadas, ambiência e lógica de contador, não uma variação.",
+        "O final 'E onde tem água…' sugere vida sem dizer. A insinuação pode ser lida como afirmação, o que contraria a regra de fatos conferíveis; precisa de uma ressalva explícita na fala.",
+        "A maior parte do vídeo (12–50 s) se passa num mesmo lugar: o formato Portal funciona por paradas sucessivas com o contador mudando, e aqui o contador fica parado.",
+        "As evidências da notícia de novembro de 2026 vêm de páginas que eu não conferi e que o próprio autor não conseguiu abrir em parte (ScienceDaily bloqueado); é preciso conferir antes de roteirizar."
+      ],
+      "melhoria_sugerida": "Transformar em Portal vertical dentro de Marte para caber no motor: o contador gigante mostra a profundidade sob Alba Mons, com paradas na superfície e nas fissuras, no gelo ou água suspeitos e na câmara de magma hipotética, marcada com um '?'. Assim o subsolo do motor é reaproveitado com outra paleta. Manter o chapéu inflando como imagem de capa."
+    },
+    {
+      "proposta": "AL-1",
+      "notas": {
+        "gancho": 16,
+        "retencao": 13,
+        "compartilhamento": 12,
+        "originalidade": 10,
+        "interesse": 9,
+        "reassistir": 6,
+        "comentarios": 9
+      },
+      "justificativa": "É o mesmo conceito da minha CD-2: a Lua como convidada, enquadrada como término de relacionamento, com 3,8 cm por ano, os espelhos da Apollo 11 e o fim dos eclipses. A sala deve tratar as duas como uma ideia só e fundir. Avaliando com isenção, a AL-1 é mais enxuta (32 s) e tem um motor de comentário melhor que o meu: a pergunta de dois lados 'a culpa é da Terra ou da Lua?', que tem resposta científica (as marés). Também é mais barata, porque mostra o refletor em pixel art em vez de foto real. Onde ela fica abaixo é a direção: não há uma imagem final memorável, o vídeo termina numa pergunta falada, e 'olhos marejados' no close é a única ideia visual do quadro 0. Sem um objeto ou ação forte, o drama do término fica só no texto, e o 'reassistir' depende apenas do loop de fala.",
+      "objecoes": [
+        "Duplica a CD-2 (mesmo convidado, mesmo enquadramento, mesmos fatos); aprovar as duas desperdiçaria uma das 5 vagas.",
+        "Falta um final visual: a última batida é o Mago perguntando para a câmera, sem nenhuma imagem que resuma o término, e por isso a nota de reassistir é baixa.",
+        "Em 32 s, a ligação 'marés → dia mais longo' é dita mas não mostrada; sem um número concreto (como o ano de 372 dias), a consequência fica abstrata."
+      ],
+      "melhoria_sugerida": "Fundir com a CD-2: manter a duração curta (35–38 s) e a pergunta 'culpa da Terra ou da Lua?' da AL-1, e trazer da CD-2 a caixa de mudança 'COISAS DA LUA' no quadro 0 e o mini-eclipse na luminária do estúdio como imagem final."
+    },
+    {
+      "proposta": "AL-2",
+      "notas": {
+        "gancho": 15,
+        "retencao": 10,
+        "compartilhamento": 10,
+        "originalidade": 5,
+        "interesse": 7,
+        "reassistir": 5,
+        "comentarios": 9
+      },
+      "justificativa": "A pergunta binária com tela dividida (árvore x estrela) é entendida em 1 s e o pedido 'comenta ÁRVORE ou ESTRELA' é um gatilho de comentário eficiente. É a ideia mais barata da rodada. Pelo meu ângulo, porém, o fato 'há mais árvores na Terra do que estrelas na Via Láctea' circula há anos como curiosidade pronta desde o estudo da Nature de 2015, então a revelação tende a ser um 'já sabia' para parte do público, o que pesa na originalidade. Além disso, o Mago aparece só como juiz que bate o martelo: não há personagem, viagem nem imagem que só o Mago Pixel faria, e a 'floresta que estoura a tela' é genérica. Em 24 s, com o veredito aos 17 s, sobra pouco para segurar quem já sabe a resposta.",
+      "objecoes": [
+        "Fato muito repetido em listas de curiosidades: falta a surpresa que a regra de originalidade pede, e o 'contraintuitivo' depende de a pessoa nunca ter visto o meme.",
+        "A identidade do canal é fraca: tela dividida com legenda cinética poderia ser de qualquer canal; o Mago não faz nada além de anunciar.",
+        "Não há final memorável: o martelo e o 'manda pra quem ia errar' fecham com texto, não com imagem."
+      ],
+      "melhoria_sugerida": "Dar uma ação mágica ao Mago: ele tenta 'contar' as duas pilhas com a varinha, transformando cada árvore em uma estrela, e a Via Láctea inteira se esgota enquanto a floresta mal diminui. Essa imagem mostra a proporção de cerca de 7 para 1 em vez de só dizer, e vira o final. Também vale trocar por uma comparação menos batida com o mesmo formato."
+    },
+    {
+      "proposta": "CI-1",
+      "notas": {
+        "gancho": 13,
+        "retencao": 12,
+        "compartilhamento": 11,
+        "originalidade": 12,
+        "interesse": 6,
+        "reassistir": 6,
+        "comentarios": 7
+      },
+      "justificativa": "O tema dos rios voadores é brasileiro, pouco explorado no catálogo e liga a floresta à torneira de quem assiste, um loop narrativo bom com o mesmo 'ploc' no início e no fim. A imagem do rio invisível no céu em neon rosa tem potencial de ser a mais bonita da série. Mas, para a produção, esta é a proposta mais cara da rodada. Ela pede pelo menos seis ambientes novos (oceano na superfície, floresta, interior do tronco, céu com rio de vapor, mapa do Brasil com os Andes, estação de tratamento e encanamento), e o motor 8 é construído para um eixo único com um contador de profundidade ou altitude. Além disso, transformar o Mago em gota com chapéu tira o boneco recortado e a Bolha do Portal, as duas âncoras visuais da série, e exige um personagem novo.",
+      "objecoes": [
+        "Produção muito acima do que o motor 8 faz: são vários mundos novos e um percurso geográfico horizontal sem um número único para o contador gigante.",
+        "O Mago-gota descaracteriza o personagem e a série: o Portal é o Mago dentro da Bolha, e a gota de chapéu é outro boneco.",
+        "O gancho 'A água da sua torneira pode ter vindo de uma árvore' é mais fraco que o de outras propostas, porque o 'pode ter' dilui a promessa já no segundo 1.",
+        "Com sete paradas em 58 s, cada fato tem uns 8 s, o que deixa o fato central (mil litros por dia por árvore) com o mesmo peso de passagens como a estação de tratamento."
+      ],
+      "melhoria_sugerida": "Manter o Mago na Bolha e dar ao contador um eixo único, como a distância percorrida pela mesma gota ('km desde o oceano'). Cortar a estação de tratamento e o encanamento e terminar a viagem quando a chuva cai sobre um mapa pixel de São Paulo ou Brasília, com corte para a torneira. Usar a subida pelo tronco como clímax visual, com o elevador de seiva e o contador de litros por dia girando."
+    },
+    {
+      "proposta": "CI-2",
+      "notas": {
+        "gancho": 15,
+        "retencao": 15,
+        "compartilhamento": 12,
+        "originalidade": 13,
+        "interesse": 8,
+        "reassistir": 6,
+        "comentarios": 9
+      },
+      "justificativa": "O Bendegó tem três viradas reais (caiu do espaço, caiu num riacho na primeira mudança, sobreviveu ao incêndio de 2018) e é o primeiro convidado brasileiro do catálogo, o que favorece os comentários do tipo 'eu já vi ele'. A gag da carroça desembestando com física e o 'clang' metálico como assinatura sonora do personagem são bem produzíveis no motor 7. Meu ponto de identidade é o quadro 0: abrir com o estúdio do Mago em chamas e uma pedra de óculos escuros transforma em pose de herói cool um incêndio que destruiu a maior parte do acervo do Museu Nacional. A proposta pede respeito, mas a imagem de abertura contradiz isso. Há ainda um problema científico na fala-chave: 'eu atravessei a atmosfera' não explica a resistência ao fogo, porque na entrada só a casca externa derrete e o interior continua frio. O argumento honesto é o ponto de fusão do ferro-níquel ser maior que o calor do incêndio.",
+      "objecoes": [
+        "Tom: um estúdio pegando fogo com o Mago tossindo e a pedra de óculos escuros como abertura trata com leveza uma perda cultural real de 2018, e pode gerar uma reação negativa nos comentários.",
+        "A lógica 'atravessei a atmosfera, por isso o fogo não me derreteu' é cientificamente fraca: o aquecimento na entrada é superficial e breve. A explicação conferível é a temperatura de fusão da liga de ferro-níquel, mais alta que a de um incêndio de prédio.",
+        "Sobreposição com a TH-1 (pedra quente como convidada); as duas não devem sair em sequência.",
+        "O final 'de onde você veio antes de cair?' fica sem resposta e funciona como loop, mas não deixa nenhuma imagem; o vídeo termina sem um símbolo visual."
+      ],
+      "melhoria_sugerida": "Trocar o quadro 0 por algo respeitoso e igualmente estranho: o estúdio escuro com cinzas caindo como neve e a pedra intacta, sem óculos, brilhando metálica no meio. A fala do gancho vem em tom sóbrio, e o humor fica para a carroça e o riacho. Reescrever a fala-chave como 'ferro e níquel só derretem perto de 1.500 °C' e fechar com o Bendegó olhando para cima, para um ponto de luz no céu (a origem desconhecida), antes do corte para o loop."
+    }
+  ]
+}

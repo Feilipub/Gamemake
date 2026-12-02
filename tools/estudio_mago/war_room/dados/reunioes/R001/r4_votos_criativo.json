@@ -1,0 +1,95 @@
+{
+  "agente": "criativo",
+  "votos": [
+    {
+      "proposta": "PR-2",
+      "notas": {
+        "gancho": 18,
+        "retencao": 17,
+        "compartilhamento": 12,
+        "originalidade": 12,
+        "interesse": 8,
+        "reassistir": 9,
+        "comentarios": 9
+      },
+      "voto": "aprovo",
+      "justificativa": "A revisão resolveu as três objeções de produção e identidade que fiz. A bola de futebol em pixel art ao lado do olho, com '27 cm' na tela desde o quadro 0, torna a comparação conferível sem conta mental. A máscara de luz entrou no formato como item a construir: é uma camada escura 2D com recorte radial e rampa, viável em CPU. O loop agora se fecha no próprio vídeo, sem prometer uma série às cegas que não existe. A anti-pista 'NÃO sou a lula-gigante' aos 21–28 s é a melhor batida de meio da reunião, porque reabre a lacuna justamente para quem chutou cedo. A lula adulta que encolhe até o filhote de 30 cm é a imagem de capa que eu produziria: estúdio apagado, olho aceso e, depois, o 'Você é um BEBÊ?!'. Ela segue sendo um Podcast do Mago reconhecível.",
+      "objecao": ""
+    },
+    {
+      "proposta": "TH-1",
+      "notas": {
+        "gancho": 17,
+        "retencao": 15,
+        "compartilhamento": 12,
+        "originalidade": 11,
+        "interesse": 9,
+        "reassistir": 7,
+        "comentarios": 9
+      },
+      "voto": "aprovo",
+      "justificativa": "O meio expositivo era meu principal problema, e ele virou imagem. Phaethon espirra poeira, cada grão bate na luminária e vira um mini-meteoro riscando o neon, e o derretimento passou para o segundo 3 com a borda do sprite escorrendo. A 'pedra a 750 graus' está agora no gancho, e o 'Pedido negado' com corte seco para a borda escorrendo fecha um loop com piada, bem no tom do Mago. Como produção, é o convidado mais barato possível no motor 3/7: rocha sem membros, partículas que o motor já faz e 34 s. Isso torna realista o prazo de publicar até 10/12, a 8 dias de hoje. O bloco de data removível e a frase honesta 'do Brasil dá pra ver menos, mas dá' tiram o risco de frustração e dão sobrevida ao vídeo. A originalidade fica em 11 porque o visual de rocha quente encosta na CI-2.",
+      "objecao": "Duas condições de produção, que não impedem o voto: a fala da direção do céu precisa ser conferida no Stellarium antes de gravar, ou trocada por 'procure Gêmeos num app de céu'; e a TH-1 não pode sair colada à CI-2."
+    },
+    {
+      "proposta": "TH-2",
+      "notas": {
+        "gancho": 16,
+        "retencao": 13,
+        "compartilhamento": 10,
+        "originalidade": 12,
+        "interesse": 8,
+        "reassistir": 7,
+        "comentarios": 8
+      },
+      "voto": "rejeito",
+      "justificativa": "A revisão foi boa em produção. O Portal virou vertical sob Alba Mons e reaproveita o contador e as camadas do Portal #3: só a paleta e três paradas são novas, o que cabe no motor 8. O chapéu inflando sobre a fissura continua sendo uma gag de identidade forte. O problema é o clímax. A série Portal promete chegar a algum lugar (fundo do mar, espaço, núcleo), e aqui o contador desacelera e trava num '? km' com uma câmara de magma tracejada. A recompensa visual do Portal é trocada por um ponto de interrogação, e o vídeo termina em ressalva ('ninguém viu lava, ninguém sabe'). Além disso, a batida dos 9–17 s empilha HCl, ácido de piscina, ppb contra ppm e 3 kg/s em legendas, e a cifra de 3 kg/s ainda não foi conferida no artigo.",
+      "objecao": "O destino da viagem é um '?' tracejado: o Portal não entrega a chegada que define a série. Eu aprovaria se a última parada fosse uma imagem concreta e conferível, como a faixa de gelo sublimando em escala real com o contador parado num número, e se a cifra de 3 kg/s fosse confirmada na fonte primária."
+    },
+    {
+      "proposta": "AL-2",
+      "notas": {
+        "gancho": 15,
+        "retencao": 13,
+        "compartilhamento": 10,
+        "originalidade": 7,
+        "interesse": 7,
+        "reassistir": 7,
+        "comentarios": 8
+      },
+      "voto": "rejeito",
+      "justificativa": "A revisão deu ao Mago um papel de verdade. Ele aposta, transforma árvores em estrelas com a varinha, perde, dobra a aposta, e o final é o fio de luz verde contra um céu cheio. É bem melhor que o juiz de martelo da primeira versão. Mesmo assim, as duas rodadas são curiosidades prontas: árvores contra Via Láctea circula desde a Nature de 2015, e 'o universo tem mais estrelas que qualquer coisa' é ainda mais conhecido. A virada da rodada 2 é previsível para o mesmo público que já sabia a 1. A pergunta final 'quem ganhou a aposta?' tem resposta óbvia, 1x1, e por isso rende pouca discussão. Na imagem central, a Via Láctea 'fica CHEIA' quando as árvores viram estrelas, uma metáfora que confunde capacidade com contagem. E o número da rodada 2 continua sem fonte oficial, por admissão do autor.",
+      "objecao": "O tema não tem um elemento surpreendente próprio: são duas comparações de ordem de grandeza amplamente conhecidas. Eu aprovaria com uma comparação menos batida no mesmo formato de aposta, e com o número da segunda rodada conferido na ESA ou na NASA."
+    },
+    {
+      "proposta": "CI-1",
+      "notas": {
+        "gancho": 15,
+        "retencao": 14,
+        "compartilhamento": 11,
+        "originalidade": 13,
+        "interesse": 7,
+        "reassistir": 7,
+        "comentarios": 8
+      },
+      "voto": "rejeito",
+      "justificativa": "A revisão atendeu às minhas objeções de identidade. O Mago volta à Bolha seguindo a gota 'Pingo', o contador ganha um eixo único ('km desde o oceano') e a estação de tratamento sai. A revelação do rio de vapor neon rosa sobre a floresta aos 16 s continua sendo a imagem mais bonita da rodada. Para a produção, porém, ainda são cinco cenários novos (tronco por dentro, céu com o rio voador, parede dos Andes, mapa do Brasil, torneira e cidade), mais um personagem novo e um percurso horizontal. O motor 8 é construído sobre um eixo vertical de profundidade ou altitude, e isso é bem mais do que trocar a paleta. A batida dos 26–34 s tem um problema de ritmo: ela empilha '35 dias por ano', 'Ribeirão Preto', 'umidade 20–30%' e 'Inpe' numa só legenda durante um pan de mapa, um trecho de leitura no meio do vídeo. Isso também enfraquece o fecho 'comenta sua cidade', porque o dado mostrado é de umidade, não de chuva.",
+      "objecao": "O custo de construir 5 ambientes e um eixo horizontal no motor 8 é desproporcional para um Short de 44 s nesta leva. A batida do mapa troca imagem por legenda densa. Eu aprovaria numa rodada futura, com o motor 8 já tendo um modo de percurso, ou com o vídeo reduzido a dois mundos: tronco e rio no céu."
+    },
+    {
+      "proposta": "CI-2",
+      "notas": {
+        "gancho": 17,
+        "retencao": 16,
+        "compartilhamento": 12,
+        "originalidade": 13,
+        "interesse": 8,
+        "reassistir": 7,
+        "comentarios": 9
+      },
+      "voto": "aprovo",
+      "justificativa": "A revisão corrigiu exatamente o que me impedia de aprovar. O quadro 0 agora tem cinzas caindo como neve, o Bendegó intacto e metálico e uma voz grave, no lugar do estúdio em chamas e dos óculos escuros. O humor ficou restrito à carroça de 1784, sem vítimas. A explicação causal passou a ser a fusão do ferro-níquel perto de 1.500 °C, com ressalva, e a atmosfera ficou só como fala de personalidade. A ordem nova paga o gancho em 2–10 s, e a carroça desembestando até o splash no riacho é física que o motor 7 faz bem, com o 'clang' metálico como assinatura sonora. O final ganhou imagem, com o Bendegó olhando para um ponto de luz no céu, e ele é o primeiro convidado brasileiro do catálogo.",
+      "objecao": "Condições de produção, que não impedem o voto: conferir a faixa de fusão do ferro-níquel em fonte técnica antes de gravar, e não publicar a CI-2 colada à TH-1, por causa do visual parecido de rocha do espaço."
+    }
+  ]
+}

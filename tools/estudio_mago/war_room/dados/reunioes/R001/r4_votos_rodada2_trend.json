@@ -1,0 +1,35 @@
+{
+  "agente": "trend",
+  "votos": [
+    {
+      "proposta": "CD-1",
+      "notas": {
+        "gancho": 17,
+        "retencao": 16,
+        "compartilhamento": 12,
+        "originalidade": 11,
+        "interesse": 8,
+        "reassistir": 9,
+        "comentarios": 8
+      },
+      "voto": "aprovo",
+      "justificativa": "Nesta rodada a objeção que fiz na rodada 1 foi respondida com dados em vez de promessa. O custo 'mundo micro novo' virou um inventário tirado do código (jornada.py e trilha.py): a paleta 'micro', 4 objetos, fmt_value com mm, µm e nm, intensidade invertida com climax=None e um parâmetro opcional de ganho por camada. Também foram cortados dois assets, a parada do DNA e o cartão separado do estádio. A produção agora tem como orçar, e a 'trilha que se esvazia' deixou de ser hipótese: a bateria já sai com a API atual e o resto atenua mesmo sem a mudança. O corte do DNA leva a 52 s com teto de 54 s e liga a pausa do microscópio direto ao fago, o que tira a única parada que não era 'desse dedo'. Subi reassistir para 9 porque o átomo-arquibancada com a Formiga no centro e o 'O SEU' na moldura de celular dão ao replay uma reinterpretação real do quadro 0 (as dunas viram o dedo de quem assiste). Pelo meu critério de timing, o tema é perene de verdade e não depende de data. Por isso pode sair depois da TH-1 sem perder nada, e isso alivia o calendário, que é o maior risco de uma peça cara. A originalidade fica em 11 porque o zoom de escala é um gênero clássico, e o autor aceitou esse teto sem inventar um truque para subir a nota.",
+      "objecao": "Não impede o voto. (1) A pergunta de comentário 'se você é quase só vazio, por que não atravessa a parede?' é da mesma família do bordão 'você nunca tocou em nada de verdade', que é bem conhecido. Pode render mais 'já sabia' que correção (hipótese de saturação, sem dado de busca). (2) Os tamanhos do poro e da escama continuam sem conferência na web, mas agora só afetam a proporção do desenho, porque nenhuma fala os cita. (3) Se a produção achar o inventário pesado para dezembro, a decisão certa é adiar a CD-1, que é perene, e não cortar a moldura do 'O SEU'."
+    },
+    {
+      "proposta": "CI-1",
+      "notas": {
+        "gancho": 17,
+        "retencao": 14,
+        "compartilhamento": 12,
+        "originalidade": 12,
+        "interesse": 8,
+        "reassistir": 7,
+        "comentarios": 7
+      },
+      "voto": "aprovo",
+      "justificativa": "Nesta rodada a CI-1 trocou a promessa que não se pagava ('pode chover na sua cidade', sustentada só por um dado de umidade de Ribeirão Preto) por uma que a fonte sustenta por inteiro: 'A floresta joga mais água pro céu que o Amazonas pro mar', paga com ~20 bilhões contra ~17 bilhões de t por dia. Conferi hoje (2026-12-02) e a comparação aparece de forma consistente na Agência FAPESP e na Revista Pesquisa FAPESP. Ela também circulou recentemente, atribuída ao MapBiomas antes da COP30 (RTP) e repetida pelo O Liberal em outubro de 2026. O dado está correto, e o tema é recorrente na imprensa, mas não é notícia nova: é perene com aparições periódicas, e não tendência em alta (classificação minha, sem Google Trends). A redução para dois mundos no eixo vertical de altitude, com as camadas de céu do Portal #2, resolve a objeção de custo da CD. Cada legenda passou a ter um só dado, o que resolve a densidade dos 26–34 s que eu e o AL apontamos. As duas barras correndo com o Amazonas no mesmo quadro são uma imagem que nenhum dos textos que achei tem. A frase 'Manda pra quem acha que o maior rio do Brasil corre no chão' é um motivo de compartilhamento concreto. Baixei comentários de 9 para 7 porque saiu o 'comenta sua cidade', que era o gatilho mais local e fácil de responder.",
+      "objecao": "Não impede o voto, mas é condição. O gancho já diz quem ganha ('a floresta joga MAIS água...'), e por isso o 'Quem ganha? Palpite!' antes das barras aos 22–30 s é uma lacuna falsa: quem ouviu o segundo 1 já sabe a resposta, e a pausa vira espera. Trocar por 'Por quanto? Palpite!' (a diferença de ~3 bilhões de t por dia) mantém a corrida das barras com algo realmente em aberto. Também fica registrado que algumas reportagens (Revista Pesquisa FAPESP) atribuem os 20 bilhões ao 'rio aéreo', e não à transpiração total. O roteiro deve manter a formulação cuidadosa 'a floresta joga pro céu', como o autor já prometeu."
+    }
+  ]
+}
