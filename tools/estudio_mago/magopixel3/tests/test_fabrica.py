@@ -117,6 +117,8 @@ class Fabrica(Tmp):
     def test_veredito_desconhecido_nao_avanca_nem_conta_revisao(self):
         j = self.job('revisao_final'); N.gravar(N.dados('relatorios', 'P3-001_revisao_final.json'), dict(veredito='aprovar', rodada=1))
         F.conferir_agentes(j); self.assertEqual(j['etapa'], 'revisao_final'); self.assertIn('NÃO AVALIADO', j['pendencia'][0]); self.assertNotIn('revisao_final', j['revisoes'])
+        N.gravar(N.dados('relatorios', 'P3-001_revisao_final.json'), dict(veredito='aprovado', rodada=1)); F.conferir_agentes(j)
+        self.assertEqual(j['etapa'], 'aguardando_aprovacao'); self.assertNotIn('pendencia', j)
     def test_soma_da_rubrica_ignora_campo_total(self):
         j = self.job('revisao_final'); N.gravar(N.dados('relatorios', 'P3-001_revisao_final.json'), dict(veredito='aprovado', rodada=1, notas_rubrica=dict(viralizacao=20, gancho=15, retencao=15, originalidade=12, execucao=7, compartilhamento=8, total=77)))
         F.conferir_agentes(j); self.assertIn('nota 77', j['ressalva'])

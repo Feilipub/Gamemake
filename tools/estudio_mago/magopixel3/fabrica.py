@@ -31,7 +31,7 @@ def jobs(): return [N.ler(p) for p in sorted(glob.glob(N.dados('fila', 'P3-*.jso
 def salvar(j): j['atualizado'] = N.agora(); N.gravar(job_path(j['id']), j)
 def evento(j, tipo, **kw): j['historico'].append(dict(quando=N.agora(), tipo=tipo, etapa=j['etapa'], **kw)); N.log('fabrica', id=j['id'], tipo=tipo, etapa=j['etapa'], **kw)
 def avancar_para(j, etapa, motivo=''):
-    evento(j, 'transicao', para=etapa, motivo=motivo); j['etapa'] = etapa
+    evento(j, 'transicao', para=etapa, motivo=motivo); j['etapa'] = etapa; j.pop('pendencia', None)   # a pending item belongs to the stage being left
     j['estado'] = 'pronto' if etapa in MAQUINA else ('aguardando_humano' if etapa == 'aguardando_aprovacao' else ('concluido' if etapa == 'aprovado' else 'aguardando_agente'))
 
 def ciclo_novo(pedido):
