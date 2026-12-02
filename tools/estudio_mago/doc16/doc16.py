@@ -28,6 +28,31 @@ LETRA = {'mamute': 'U'}
 def ler(p): return json.load(open(p, encoding='utf-8'))
 def slug(x): return x.lower().replace('-', '_')
 
+# ---------------------------------------------------------------- validation (errors block; warnings go to the report)
+EMOCOES = {'happy', 'wide', 'curious', 'serious', 'sad', 'mystic', 'scared', 'angry'}
+GESTOS = {'rest', 'point', 'hand', 'cast', 'chest', 'shrug', 'think', 'count', 'slap', 'clap', 'facepalm'}
+def validar(R):
+    import re
+    E, A = [], []
+    if R.get('formato') != 'doc16': E.append(f'formato "{R.get("formato")}" (esperado doc16)')
+    if R.get('convidado', 'mamute') not in LETRA: E.append(f'convidado "{R.get("convidado")}" sem letra de voz no motor 9')
+    falas = R.get('falas') or []
+    if not falas: E.append('sem falas')
+    for i, f in enumerate(falas):
+        c = (f.get('cena') or {}).get('tipo', 'estudio')
+        if f.get('quem') not in ('M', 'convidado'): E.append(f'fala {i}: quem "{f.get("quem")}"')
+        if c not in MG.CENAS and c != 'estudio': E.append(f'fala {i}: cena "{c}" não existe (opções: estudio, {", ".join(MG.CENAS)})')
+        if f.get('emocao') not in EMOCOES: E.append(f'fala {i}: emoção "{f.get("emocao")}"')
+        if f.get('gesto') not in GESTOS: E.append(f'fala {i}: gesto "{f.get("gesto")}"')
+        if f.get('quem') == 'convidado' and c not in ('estudio', 'estepe'): A.append(f'fala {i}: MANECO fala na cena "{c}" (aparece na bolha)')
+        if re.search(r'\d', f.get('texto', '')): A.append(f'fala {i}: algarismo no texto falado')
+        if len(f.get('texto', '').split()) > 25: A.append(f'fala {i}: {len(f["texto"].split())} palavras')
+        if f.get('card') and len(f['card'].split()) > 5: A.append(f'fala {i}: card com {len(f["card"].split())} palavras')
+        n = f.get('numero')
+        if n and not isinstance(n.get('ate'), (int, float)): E.append(f'fala {i}: numero sem "ate" numérico')
+    dur = sum(len(f.get('texto', '')) for f in falas) / 14.5 + 0.45 * len(falas) + 2.4 * sum(1 for f in falas if f.get('capitulo'))
+    return E, A, round(dur, 1)
+
 # ---------------------------------------------------------------- compile: script JSON -> dubbing module
 def compilar(rpath):
     R = ler(rpath); sid = slug(R['id']); g = LETRA[R.get('convidado', 'mamute')]; L = []
@@ -296,7 +321,12 @@ def render(rpath, jobs=4):
 
 if __name__ == '__main__':
     a = sys.argv[1:]
-    if a[0] == 'compilar': print(compilar(a[1]))
+    if a[0] == 'validar':
+        E_, A_, d_ = validar(ler(a[1])); print('ERROS:', E_ or 'nenhum'); print('AVISOS:', A_ or 'nenhum'); print('duração estimada', d_, 's'); sys.exit(1 if E_ else 0)
+    elif a[0] == 'compilar':
+        E_, A_, d_ = validar(ler(a[1]))
+        if E_: print('não compilado:', E_); sys.exit(1)
+        print(compilar(a[1]))
     elif a[0] == 'test':
         M_ = Motor(a[1]); ts = [float(x) for x in a[2:]]; ims = [M_.frame(t).resize((640, 360)) for t in ts]
         Sh = Image.new('RGB', (640 * min(3, len(ims)), 360 * math.ceil(len(ims) / 3)))
