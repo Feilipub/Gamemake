@@ -1,0 +1,96 @@
+{
+ "agente": "concorrencia",
+ "nota_de_pesquisa": "Voto dado sobre propostas_revisadas.json em 2026-12-02. Nenhuma busca nova nesta fase. A saturação continua estimada pela cobertura de imprensa e por obras de referência levantadas na fase 2, e não pelo número de vídeos ou de views de concorrentes, porque o YouTube não foi consultado neste ambiente. Não há métricas reais do canal.",
+ "votos": [
+  {
+   "proposta": "TH-1",
+   "notas": {
+    "gancho": 16,
+    "retencao": 15,
+    "compartilhamento": 12,
+    "originalidade": 11,
+    "interesse": 9,
+    "reassistir": 8,
+    "comentarios": 9
+   },
+   "voto": "aprovo",
+   "justificativa": "A revisão resolveu as duas objeções competitivas que fiz. Saiu a taxa '75 a 150 por hora', que é do hemisfério norte, e entrou o honesto 'do Brasil dá pra ver menos, mas dá', com a janela entre meia-noite e 3h. A data foi isolada num bloco removível, e o vídeo continua valendo em dezembro de 2027. O tema segue saturado como notícia, porque todo dezembro Metrópoles, Olhar Digital e Star Walk publicam o guia das Geminídeas. O que diferencia a ideia é a forma, e ela agora está mais forte: o espirro de poeira que vira mini-meteoros na luminária e a borda do sprite escorrendo a 750 °C são imagens que nenhum guia em texto tem. O loop também melhorou, porque o 'pedido negado' corta de volta para a borda derretendo do quadro 0.",
+   "objecao": "Não impede o voto, mas é condição de produção: a fala sobre a direção do céu ('lado norte') ainda é hipótese e precisa ser conferida no Stellarium, ou trocada por 'procure Gêmeos num app de céu'. A publicação precisa sair até 10/12. Depois disso, o vídeo sai sem o bloco de data."
+  },
+  {
+   "proposta": "TH-2",
+   "notas": {
+    "gancho": 16,
+    "retencao": 15,
+    "compartilhamento": 10,
+    "originalidade": 12,
+    "interesse": 8,
+    "reassistir": 7,
+    "comentarios": 10
+   },
+   "voto": "aprovo",
+   "justificativa": "A versão vertical sob Alba Mons ganhou elementos que os vídeos-manchete do tipo 'Marte está vivo' não têm. O Mago fareja um gás em partes por bilhão, contra os ~5 ppm em que metade das pessoas sente o cheiro, e o chapéu infla sobre a fissura. A primeira veio da minha sugestão de farejar, e as duas dão ao vídeo uma imagem própria em vez de mais um mistério narrado. O payoff inconclusivo virou a pergunta de dois lados 'magma ou gelo?', e a negação explícita de vida tira o vídeo do clichê sensacionalista que eu apontei. Também ficou mais barato: o vídeo reaproveita o contador e as camadas do Portal #3. O que não mudou é que o estudo tem ~4 semanas e o canal chega na cauda do ciclo. Por isso a originalidade vem do ângulo, não do timing, e a nota de compartilhamento fica mais baixa.",
+   "objecao": "O '<3 kg/s' e os detalhes do estudo vêm de resumos de busca, porque o EurekAlert estava bloqueado. O número precisa ser conferido no artigo ou no release antes de gravar, ou sair do roteiro."
+  },
+  {
+   "proposta": "PR-2",
+   "notas": {
+    "gancho": 17,
+    "retencao": 17,
+    "compartilhamento": 11,
+    "originalidade": 11,
+    "interesse": 8,
+    "reassistir": 8,
+    "comentarios": 10
+   },
+   "voto": "aprovo",
+   "justificativa": "Minha objeção principal era que quem leu as notícias de 2025 acerta pelo olho de 27 cm. A anti-pista 'eu NÃO sou a lula-gigante' responde a isso melhor que a minha sugestão de esconder o olho: ela troca a pergunta 'que bicho é?' por 'qual das duas?' e mantém o melhor quadro 0 da rodada. A qualificação 'no fundo do mar, só me filmaram vivo UMA vez' tira o erro factual que eu apontei. A linha 'COLOSSAL: a mais pesada / GIGANTE: a mais comprida' dá a frase pronta para mandar a alguém. O 'adivinhe o animal' é um formato comum em Shorts. O diferencial competitivo é encaixar esse formato na franquia Entrevistas Impossíveis, com o estúdio apagado, e fechar com a virada de escala do filhote de 30 cm.",
+   "objecao": "Não impede o voto: é o segundo cefalópode do catálogo (o polvo já foi feito). Precisa sair afastado de outro convidado marinho, e a máscara de luz é um asset novo a construir."
+  },
+  {
+   "proposta": "AL-2",
+   "notas": {
+    "gancho": 15,
+    "retencao": 14,
+    "compartilhamento": 10,
+    "originalidade": 7,
+    "interesse": 7,
+    "reassistir": 6,
+    "comentarios": 8
+   },
+   "voto": "rejeito",
+   "justificativa": "A revisão melhorou o personagem. O Mago aposta, transforma árvores em estrelas com a varinha e dobra a aposta, e isso resolve a objeção de que ele era só juiz. Do ponto de vista competitivo, porém, a segunda rodada não cria uma lacuna: a ressalva 'no universo observável as estrelas ganham de longe' é justamente o adendo que o próprio Snopes e as listas de fatos já publicam junto com o fato das árvores. As duas rodadas ficam, portanto, dentro do mesmo pacote de curiosidade amplamente republicado. O 'eu já sabia' pode vir duas vezes, em vez de virar 'essa eu não sabia'. Além disso, o número da rodada 2 não foi confirmado em fonte oficial (ESA bloqueada), e o canal já tem 5 shorts interativos. Ainda não vejo aqui um elemento que só o Mago Pixel teria.",
+   "objecao": "Fato das duas rodadas saturado (árvores x Via Láctea, e a correção do universo observável que costuma acompanhar o fato) e estimativa de estrelas no universo sem fonte oficial. Eu aprovaria se a segunda rodada trouxesse uma comparação que não circula como 'fato do dia', conferida em fonte primária."
+  },
+  {
+   "proposta": "CD-1",
+   "notas": {
+    "gancho": 16,
+    "retencao": 16,
+    "compartilhamento": 12,
+    "originalidade": 11,
+    "interesse": 8,
+    "reassistir": 8,
+    "comentarios": 8
+   },
+   "voto": "aprovo",
+   "justificativa": "Foi a revisão que mais se afastou do roteiro padrão do gênero (Cosmic Zoom, Powers of Ten, Epic Spaceman). Saíram cabelo, hemácia e o estádio com a ervilha. No lugar entraram paradas coerentes com um único dedo: o poro suando, a escama de pele morta, a S. epidermidis e o fago pousando como módulo lunar. A formiga do catálogo no círculo central vira a analogia, como eu sugeri. O gancho 'Isso não é um deserto. É um dedo.' deixou de gastar a revelação, e o 'O SEU' na moldura de celular agora fecha uma lacuna aberta desde o segundo 1. A pergunta da parede resolve a falta de gatilho de comentário. A originalidade continua com teto, porque a viagem de escala é um gênero clássico. Por isso a nota fica em 11, e não perto do máximo.",
+   "objecao": "Não impede o voto: o custo segue alto (mundo micro novo em jornada.py e trilha que perde camadas ainda hipotética), e os tamanhos do poro e da escama precisam ser conferidos e mostrados com '~'."
+  },
+  {
+   "proposta": "CD-2",
+   "notas": {
+    "gancho": 17,
+    "retencao": 16,
+    "compartilhamento": 12,
+    "originalidade": 11,
+    "interesse": 9,
+    "reassistir": 8,
+    "comentarios": 9
+   },
+   "voto": "aprovo",
+   "justificativa": "O '3,8 cm por ano' continua muito batido em pt-BR (TecMundo, Canaltech, Olhar Digital, Revista Oeste). Concordo com o autor que as matérias entregam o número e nenhuma entrega a cena: a Lua com a caixa 'COISAS DA LUA', o laser nos espelhos da Apollo 11 como 'prova' da separação e o mini-eclipse com a luminária do estúdio. As três objeções que fiz foram atendidas. A fusão com a AL-1 eliminou a duplicata, a trilha Mixkit foi trocada por uma balada original, e os cinco dados viraram três falas e uma imagem muda (o T-rex com o relógio em 23:30), o que dá mais tempo à piada do término. A pergunta 'De quem é a culpa: da Terra ou da Lua?' depois do '…ela vai voltar, né?' dá aos comentários um lado para escolher.",
+   "objecao": "Não impede o voto: a comparação com a unha ainda é hipótese sem fonte, e é preciso confirmar que o motor 7 aceita a trilha de trilha.py sem mudança estrutural."
+  }
+ ]
+}
