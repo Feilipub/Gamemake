@@ -6,33 +6,33 @@
    "formato": "Podcast do Mago / Entrevistas Impossíveis (motor 3/7: convidado-personagem, loop), com gancho de data: as Geminídeas, cujo pico é na noite de 13 para 14/12/2026",
    "gancho_2s": "Essa pedra a 750 graus é quem faz chover estrelas cadentes.",
    "roteiro_resumido": [
-    "0–3 s: estúdio neon. Phaethon, uma rocha pixel art de ~5 km com a borda incandescente, já está no sofá, e a borda escorre em pixels. Legenda: '750 °C (estimativa)'. O Mago abana o convidado com o chapéu.",
-    "3–10 s: Phaethon: 'Quase toda chuva de meteoros vem de cometa. A minha vem de uma pedra.' Ele espirra uma nuvem de poeira, e cada grão que bate na luminária vira um mini-meteoro riscando o fundo neon.",
-    "10–18 s: mapa simples em pixel. A órbita do Phaethon deixa um rastro de migalhas, e a Terra passa por ele. Phaethon: 'Toda metade de dezembro vocês atravessam a minha sujeira. Cada estrela cadente é um grão meu queimando no ar.'",
+    "0–3 s: estúdio neon. Phaethon, rocha pixel art de ~5 km com a borda incandescente, já está no sofá, e a borda escorre em pixels. Legenda: '750 °C (estimativa)'. No segundo 1, um risco de luz cruza a janela neon atrás do sofá, sem comentário (detalhe plantado). O Mago abana o convidado com o chapéu.",
+    "3–10 s: Phaethon: 'Quase toda chuva de meteoros vem de cometa. A minha vem de uma pedra.' Ele espirra uma nuvem de poeira, e cada grão que bate na luminária vira um mini-meteoro riscando o fundo neon, igual ao risco da janela.",
+    "10–18 s: câmera acompanha a Terra em pixel entrando no rastro de migalhas da órbita do Phaethon. Os grãos que tocam a borda da atmosfera acendem como os mini-meteoros do espirro. Na Terra, um Mago minúsculo abre um guarda-chuva. Phaethon: 'Toda metade de dezembro vocês atravessam a minha sujeira. Cada estrela cadente é um grão meu queimando no ar.'",
     "18–24 s: o motivo do fogo. 'Eu passo tão perto do Sol que chego a uns 750 graus.' Pausa seca. O Mago encosta o dedo e o dedo solta fumacinha.",
-    "24–30 s: bloco de data, que é removível. Legenda: 'Noite de 13 para 14/12'. Phaethon: 'Daqui do Brasil dá pra ver menos que lá em cima, mas dá. Melhor depois da meia-noite, até umas 3h.' Para a direção do céu, ver a nota de conferência nas evidências.",
-    "30–34 s: o loop. Phaethon: 'Faz um pedido.' Mago: 'Quero que você pare de pegar fogo.' Phaethon: 'Pedido negado.' Corte seco de volta para a borda escorrendo do frame inicial."
+    "24–30 s: bloco de data, removível. Legenda: 'Noite de 13 para 14/12'. Phaethon: 'Daqui do Brasil dá pra ver menos que lá em cima, mas dá. Depois da meia-noite, longe da luz da cidade, olhando pro céu todo.'",
+    "30–34 s: o loop. Phaethon: 'Faz um pedido.' Mago: 'Quero que você pare de pegar fogo.' Phaethon: 'Pedido negado.' Corte seco de volta ao quadro 0: a borda escorrendo e o mesmo risco cruzando a janela."
    ],
    "duracao_s": 34,
-   "audio": "Trilha original synth calma de 'céu noturno', no padrão do podcast. A voz do Phaethon é uma Chatterbox grave e chiada, com estalo de brasa. O espirro tem um 'atchim' sintético e um cascata de 'whoosh' curtos, um por mini-meteoro. Pausa seca de 0,4 s antes do '750 graus'. 'Ding' de desejo no pedido, e corte seco no loop.",
-   "por_que_viraliza": "O núcleo é perene e contraintuitivo: cada estrela cadente de dezembro é um grão de uma pedra que passa a ~750 °C, e não de um cometa. O bloco de data dá o empurrão de timing. Ao ser publicado até 10/12, antes do pico de 13–14/12 (Lua crescente, que não atrapalha), o vídeo chega na subida da curiosidade sazonal. A frase honesta 'do Brasil dá pra ver menos, mas dá' evita a frustração do dia seguinte e convida a comentar ('vi 3!', 'aqui nublou'). A pergunta fixada é 'Quantas você contou?'. Não há métricas reais do canal; tudo isso é hipótese estratégica.",
+   "audio": "Trilha original synth calma de 'céu noturno', no padrão do podcast. A voz do Phaethon é uma Chatterbox grave e chiada, com estalo de brasa. O risco da janela no quadro 0 tem um 'whoosh' baixinho, o mesmo som usado nos mini-meteoros do espirro, para o ouvido reconhecer no replay. O espirro tem um 'atchim' sintético e uma cascata de 'whoosh' curtos. Um 'plóc' de guarda-chuva abrindo na cena da Terra. Pausa seca de 0,4 s antes do '750 graus'. 'Ding' de desejo no pedido e corte seco no loop.",
+   "por_que_viraliza": "O núcleo é perene e contraintuitivo: cada estrela cadente de dezembro é um grão de uma pedra que passa a ~750 °C, e não de um cometa. O bloco de data dá o empurrão de timing: publicado até 10/12, antes do pico de 13–14/12, o vídeo chega na subida da curiosidade sazonal. O risco de luz plantado no quadro 0 dá motivo para rever. A frase 'do Brasil dá pra ver menos, mas dá' evita a frustração do dia seguinte e convida a comentar ('vi 3!', 'aqui nublou'). A pergunta fixada é 'Quantas você contou?'. Não há métricas reais do canal; tudo isso é hipótese estratégica.",
    "titulo_publicacao": "Essa pedra a 750 °C é quem faz as estrelas cadentes ☄️ #geminideas",
-   "descricao": "Entrevista Impossível com o asteroide 3200 Phaethon, a origem da chuva de meteoros Geminídeas. Em 2026, o pico é na noite de 13 para 14 de dezembro. Do Brasil se vê menos que do hemisfério norte, e a melhor janela é entre meia-noite e 3h. Os 750 °C são uma estimativa científica para quando ele passa mais perto do Sol. Conta aqui quantas você viu! Fontes: EarthSky, Star Walk, Wikipedia/3200 Phaethon. #MagoPixel #estrelacadente #astronomia",
+   "descricao": "Entrevista Impossível com o asteroide 3200 Phaethon, a origem da chuva de meteoros Geminídeas. Em 2026, o pico é na noite de 13 para 14 de dezembro. Do Brasil se vê menos que do hemisfério norte; a melhor janela é depois da meia-noite, longe da luz da cidade. Os 750 °C são uma estimativa científica para quando ele passa mais perto do Sol. Reparou no risco de luz na janela do começo? Conta aqui quantas você viu! Fontes: EarthSky, Star Walk, Wikipedia/3200 Phaethon. #MagoPixel #estrelacadente #astronomia",
    "evidencias": [
     {
      "tipo": "fato",
-     "texto": "Pico das Geminídeas de 2026 na noite de 13 para 14/12, com a Lua crescente sem atrapalhar muito. A origem é o asteroide 3200 Phaethon.",
-     "fonte": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/ ; https://starwalk.space/pt/news/december-meteor-showers (consultados em 2026-12-02)"
+     "texto": "Pico das Geminídeas de 2026 na noite de 13 para 14/12, visível a olho nu do Brasil. A origem é o asteroide 3200 Phaethon.",
+     "fonte": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/ ; https://starwalk.space/pt/news/december-meteor-showers ; https://starwalk.space/pt/news/geminid-meteor-shower (consultados em 2026-12-02)"
     },
     {
      "tipo": "fato",
-     "texto": "No hemisfério sul, o radiante sobe pouco e o número de meteoros visíveis é menor que no norte. O radiante aparece por volta da meia-noite e culmina perto das 2h (hora local), e a melhor janela fica entre meia-noite e 3h. As guias brasileiras apontam o Nordeste como a região mais favorável. Não encontrei taxa por cidade brasileira, então o vídeo não dá número.",
+     "texto": "No hemisfério sul o radiante fica mais baixo e se veem menos meteoros. A melhor janela é depois da meia-noite, com atividade mais forte por volta das 2h (hora local).",
      "fonte": "https://starwalk.space/pt/news/geminid-meteor-shower ; https://www.metropoles.com/ciencia/como-ver-geminideas-chuva-de-meteoros (resumo de busca de 2026-12-02; páginas não abertas por inteiro)"
     },
     {
-     "tipo": "hipotese",
-     "texto": "A direção 'lado norte do céu' para quem está no Brasil é dedução minha a partir da posição da constelação de Gêmeos (declinação norte). Não achei uma fonte em pt-BR explícita, então a produção precisa conferir no Stellarium antes de gravar a fala. Se não confirmar, a fala vira 'procure Gêmeos num app de céu'.",
-     "fonte": ""
+     "tipo": "fato",
+     "texto": "Busca de 2026-12-02 por uma orientação de direção ('norte') para o hemisfério sul: nenhuma fonte explícita encontrada, e os resumos se contradizem. Os sites canaltech.com.br e nationalgeographicbrasil.com não abriram (domínios fora da rede desta sessão). Por isso a fala de direção foi removida.",
+     "fonte": "busca web de 2026-12-02 (Star Walk, Canaltech, Climatempo, Folha PE nos resultados)"
     },
     {
      "tipo": "fato",
@@ -41,7 +41,12 @@
     },
     {
      "tipo": "hipotese",
-     "texto": "Estado da tendência: SUBINDO até 13/12 e despencando depois de 15/12, pela lógica do calendário. Não tenho Google Trends deste ano. Os veículos brasileiros (Metrópoles, Canaltech, Olhar Digital) publicam o guia todo ano, o que confirma o padrão sazonal, mas não mede a curva.",
+     "texto": "O risco de luz plantado no quadro 0 e a cena da Terra com guarda-chuva devem melhorar reassistir e o meio do vídeo. Não há curva de retenção do canal para confirmar.",
+     "fonte": ""
+    },
+    {
+     "tipo": "hipotese",
+     "texto": "Estado da tendência: SUBINDO até 13/12 e despencando depois de 15/12, pela lógica do calendário. A publicação anual do guia por vários veículos brasileiros confirma o padrão sazonal, mas não mede a curva. Não tenho Google Trends deste ano.",
      "fonte": ""
     }
    ],
@@ -91,111 +96,39 @@
        "resposta": "REBATO A SOBREPOSIÇÃO DE TEMA E ACEITO A DE CALENDÁRIO. O Bendegó é um meteorito que caiu e está no museu, e a história dele é a sobrevivência ao incêndio. O Phaethon nunca caiu: ele é a fonte que solta poeira em órbita, e a história é a origem das estrelas cadentes. O visual se parece (rocha + calor), então, se as duas forem aprovadas, elas devem sair afastadas no calendário. A TH-1 vai primeiro por causa da data."
       }
      ]
-    }
-   ],
-   "retirada": false
-  },
-  "TH-2": {
-   "id": "TH-2",
-   "titulo": "Portal do Mago: desci por baixo da rachadura de Marte que está soltando gás",
-   "formato": "Portal do Mago VERTICAL (motor 8 no modo subsolo do Portal #3, nova paleta marciana, contador de profundidade, ~42 s)",
-   "gancho_2s": "Marte deveria estar morto. Mas essa rachadura está soltando gás.",
-   "roteiro_resumido": [
-    "0–3 s: o Mago em pé no chão vermelho de Alba Mons, ao lado de uma fissura com uma faixa de cor diferente. Um fio de gás sobe (legenda pequena: 'representação'). Contador: 0 m. 'Marte deveria estar morto. Mas essa rachadura está soltando gás.'",
-    "3–9 s: o Mago tenta tampar a fissura com o chapéu, e o chapéu infla e sai voando. É a imagem de capa. 'Uma sonda em órbita farejou esse gás, sempre no mesmo lugar, na mesma época do ano.'",
-    "9–17 s: o farejar. O Mago cheira o ar com força: nada. 'É o mesmo gás que vulcão solta na Terra. Com água vira o ácido de limpar piscina. Mas aqui tem tão pouco que nem daria cheiro.' Legenda: 'Marte: partes por BILHÃO / nariz humano: ~5 por MILHÃO'.",
-    "17–24 s: o portal se abre no chão e o Mago desce. O contador corre, passando pela fissura e entrando na faixa de gelo (legenda: 'hipótese: o gelo derrete no verão e solta o gás'). 'Estimativa: menos de 3 quilos de gás por segundo.'",
-    "24–32 s: o contador desacelera e TRAVA em '? km'. Aparece um brilho laranja de câmara de magma, com contorno tracejado e um '?' piscando. Silêncio de 0,5 s. 'Ninguém viu lava. Ninguém sabe a que profundidade isso está. Só o gás.'",
-    "32–42 s: o portal devolve o Mago à superfície, e o chapéu cai de volta na cabeça dele. 'Magma ou gelo: em qual você aposta? E não, ninguém achou vida.' Corte para a rachadura soltando o fio de gás, igual ao frame inicial (loop)."
-   ],
-   "duracao_s": 42,
-   "audio": "Trilha original ambiente grave de 'deserto vermelho' (drone + arpejo lento), com o padrão sonoro dos Portais. Foley de vento fino e chiado de gás. Um 'fffuuump' cômico quando o chapéu infla. Fungada longa e um silêncio de 'nada' no farejar. Tique de contador acelerando na descida e desacelerando antes de travar. 'Tum' grave de batimento quando aparece a câmara. Silêncio de 0,5 s antes de 'Ninguém viu lava'. Narração Chatterbox do Mago.",
-   "por_que_viraliza": "O choque de crença 'o planeta morto está soltando gás' é a porta de entrada, e o vídeo entrega duas imagens que outros vídeos sobre o estudo não têm: o chapéu inflando na rachadura e o Mago farejando um gás tão diluído que nem dá cheiro (ppb contra ppm). O fim com a pergunta de dois lados ('magma ou gelo?') convida a comentar, e a negação explícita de vida protege a credibilidade. Estado da tendência: pós-pico (estudo de 4/11/2026). O vídeo se apoia no enquadramento semi-perene, não no timing. Não há métricas reais do canal; tudo isso é hipótese.",
-   "titulo_publicacao": "Marte deveria estar MORTO… mas essa rachadura solta gás 🔴 Portal do Mago",
-   "descricao": "O Mago desceu por baixo das fissuras do vulcão Alba Mons, em Marte, onde a sonda ExoMars Trace Gas Orbiter detectou cloreto de hidrogênio (HCl), sempre no mesmo lugar e na mesma época do ano. A suspeita é de magma adormecido, com o gás liberado quando o gelo derrete no verão. NINGUÉM viu lava, ninguém sabe a profundidade e ninguém achou vida. O gás no vídeo é uma representação: na realidade ele é invisível e diluidíssimo. Estudo: Trokhimovskiy et al., Science Advances, 4/11/2026. Magma ou gelo: em qual você aposta? #MagoPixel #Marte #espaço",
-   "evidencias": [
-    {
-     "tipo": "fato",
-     "texto": "Trokhimovskiy et al., 'Enigmatic HCl detections as a potential signature of igneous activity on Mars', Science Advances, 4/11/2026 (DOI 10.1126/sciadv.aeb9422). O HCl foi visto em partes por bilhão pelo instrumento ACS do Trace Gas Orbiter, numa exceção sazonal que se repetiu sempre na mesma estação e no mesmo lugar, sobre fissuras no flanco de Alba Mons. A câmera CaSSIS mostra fissuras estreitas, algumas com centenas de metros, cercadas de descoloração.",
-     "fonte": "https://www.eurekalert.org/news-releases/1150079 ; https://www.thebrighterside.news/post/hydrogen-chloride-gas-found-above-martian-fissures-points-to-new-volcanic-activity/ (resumo de busca de 2026-12-02; o EurekAlert não abriu porque o domínio está bloqueado nesta sessão)"
     },
     {
-     "tipo": "fato",
-     "texto": "Supondo uma vida atmosférica de um sol para o HCl, os autores estimam o vazamento em menos de 3 kg/s. O mecanismo proposto é o gás subindo do magma pelas fissuras, com gelo que sublima no começo do verão e o libera. O sistema subterrâneo não foi observado diretamente, e o estudo não demonstra água líquida nem ambiente habitável.",
-     "fonte": "resumo de busca citando https://www.eurekalert.org/news-releases/1150079 e https://www.martincid.com/science/mars-alba-mons-hydrogen-chloride-fissures-dormant-volcano-exomars/ (conferir o '3 kg/s' no artigo ou no release antes de gravar)"
-    },
-    {
-     "tipo": "fato",
-     "texto": "O HCl tem odor forte e pungente. Em solução aquosa é o ácido clorídrico/muriático, usado em limpeza de piscina, e surge naturalmente em erupções vulcânicas. No limite de exposição de 5 ppm, só cerca de metade das pessoas sente o cheiro, e partes por bilhão ficam ~1.000 vezes abaixo disso.",
-     "fonte": "https://cameochemicals.noaa.gov/chemical/8731 ; https://osha.gov/chemicaldata/620 ; https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=758&toxid=147 (resumo de busca de 2026-12-02)"
-    },
-    {
-     "tipo": "hipotese",
-     "texto": "Estado da tendência: PÓS-PICO. O estudo tem ~4 semanas e a onda de imprensa passou. O valor da ideia está no enquadramento semi-perene ('o planeta que deveria estar morto') e nas duas imagens próprias (chapéu inflando e farejar), não em chegar primeiro. Não tenho dados de busca que meçam a curva.",
-     "fonte": ""
-    },
-    {
-     "tipo": "hipotese",
-     "texto": "Para a produção, o Portal vertical reaproveita o contador de profundidade e as camadas do Portal #3 e só troca a paleta e três paradas. É uma estimativa de esforço, não confirmada com o estúdio.",
-     "fonte": "contexto.json (catálogo: Portal do Mago #3; limites_de_producao)"
-    }
-   ],
-   "autor": "trend",
-   "historico": [
-    {
-     "rodada": "_rodada1",
+     "rodada": "_rodada2",
      "mudancas": [
-      "Saiu a viagem Terra→Marte. O vídeo agora é um Portal VERTICAL dentro de Marte, que reaproveita o motor de subsolo do Portal #3 com outra paleta. O contador gigante mostra a profundidade sob Alba Mons, como o CD sugeriu.",
-      "O vídeo abre já no chão de Alba Mons, e o gás aparece com a legenda 'representação'. Na realidade ele é invisível e está em partes por bilhão.",
-      "O HCl é explicado em uma frase de quem não é cientista: 'o mesmo gás que vulcão solta aqui na Terra; dissolvido em água vira o ácido muriático de limpar piscina'.",
-      "Entrou uma batida sensorial e concreta, que é também um número: o Mago fareja e não sente cheiro nenhum, porque em Marte o gás está em partes por BILHÃO, e na Terra metade das pessoas só sente o cheiro a uns 5 partes por MILHÃO. A outra cifra é a estimativa do estudo para o vazamento: menos de 3 kg de gás por segundo.",
-      "Saiu o final 'onde tem água…'. O fecho agora é uma pergunta de dois lados com ressalva explícita: 'Magma ou gelo: em qual você aposta? (E não, ninguém achou vida.)'",
-      "A duração caiu de 58 para ~42 s."
+      "A fala da direção do céu saiu do roteiro, e com ela a dependência do Stellarium. Busquei de novo hoje (2026-12-02) e não achei nenhuma fonte que diga 'olhe para o norte' para quem está no hemisfério sul. Os resumos chegam a se contradizer (um diz que Gêmeos nasce a leste e se põe a oeste). No lugar entra uma orientação que não depende de direção: 'depois da meia-noite, longe da luz da cidade, olhando pro céu todo'.",
+      "A batida do mapa (10–18 s) deixou de ser um diagrama parado. A câmera acompanha a Terra entrando no rastro de migalhas, e os grãos que tocam a borda da atmosfera acendem como os mesmos mini-meteoros do espirro. Na Terra, um Mago minúsculo abre um guarda-chuva ('chuva' de meteoros). O sprite é barato, e a piada é visual e sem fala.",
+      "Para dar motivo de reassistir, entrou um detalhe plantado. No quadro 0, um risco de luz cruza a janela neon atrás do sofá sem explicação. Aos 3–10 s, o espirro revela que cada grão vira um risco desses. No loop, o corte volta ao quadro 0 e o mesmo risco passa de novo, agora reconhecível como 'um grão dele'.",
+      "Calendário: confirmo que a TH-1 sai primeiro (até 10/12) e que a CI-2 fica afastada dela, como pediram CD, AL e eu mesmo no voto."
      ],
      "resposta": [
       {
-       "objecao": "CD: o motor 8 não tem mundo de Marte nem eixo interplanetário; é construção nova.",
-       "resposta": "ACEITO. A viagem interplanetária saiu. O Portal agora é vertical, sob Alba Mons, e reaproveita a lógica de contador de profundidade e as camadas do Portal #3 (centro da Terra). O que muda é a paleta (vermelho/ocre em vez de terra) e as paradas. O custo novo se resume a uma paleta e três cenários de parada."
+       "objecao": "PR, AL, CD e CI: a direção 'lado norte do céu' é hipótese e precisa passar pelo Stellarium, ou cair para 'procure Gêmeos num app'.",
+       "resposta": "ACEITO, e resolvo a objeção em vez de deixá-la como condição. A nova busca não trouxe fonte explícita, e os resumos se contradizem, então manter qualquer direção seria afirmar sem fonte. Também não uso 'procure Gêmeos num app', porque isso manda o espectador para fora do vídeo e não ajuda quem não conhece constelações. A fala nova não indica direção nenhuma ('olha pro céu todo'), coerente com o fato de que os riscos aparecem em várias partes do céu, não só no radiante. Com isso, nenhuma frase do bloco de data depende de conferência pendente."
       },
       {
-       "objecao": "CD: entre 12 e 50 s o contador fica parado num lugar só.",
-       "resposta": "ACEITO. Com o Portal vertical, o contador volta a andar: 0 m na superfície, as fissuras, a faixa de gelo próxima da superfície (que o estudo propõe sublimar no começo do verão e liberar o gás) e, por fim, a câmara de magma com o contador travado em '? km'. A profundidade da câmara não é conhecida, e o '?' é a forma honesta de mostrar isso."
+       "objecao": "PR: o mapa de 10–18 s é a batida mais didática e, sem movimento ou partícula nova, vira o próximo ponto de abandono.",
+       "resposta": "ACEITO. O mapa virou uma cena com câmera que acompanha a Terra e com a mesma partícula do espirro acendendo na atmosfera, então a explicação reaproveita uma imagem que o espectador já entendeu aos 3–10 s. O Mago de guarda-chuva dá uma segunda recompensa no meio sem acrescentar fala. Que isso reduza o abandono é hipótese: não há curva de retenção do canal."
       },
       {
-       "objecao": "PR: a viagem de 2–12 s é transição sem recompensa, e a resposta só chega aos 12 s.",
-       "resposta": "ACEITO. O vídeo abre no chão, com a rachadura soltando o gás (representação), e a primeira recompensa (o chapéu inflando sobre a fissura) chega entre 6 e 9 s."
+       "objecao": "AL: reassistir é baixo, porque o 'pedido negado' é piada e não revelação que mude o sentido do início.",
+       "resposta": "ACEITO EM PARTE. O risco de luz plantado no quadro 0 dá uma reinterpretação real: na primeira vez é cenário, na segunda é 'um grão do Phaethon'. Rebato a ideia de que a piada do loop não vale nada. O corte seco de 'Pedido negado' para a borda escorrendo continua sendo o fecho que três avaliadores citaram como o melhor da leva. O detalhe novo soma a ele, não o substitui. Não subo a ambição: é um motivo pequeno, não uma virada como a do filhote da PR-2."
       },
       {
-       "objecao": "PR: o HCl em traço não é uma fumacinha visível; mostrar fumaça sem legenda contradiz os 'fatos conferidos'.",
-       "resposta": "ACEITO, e transformei a objeção em conteúdo. O gás aparece com a legenda 'representação', e a batida do farejar explica que ele é invisível e tão diluído que nem daria cheiro. A correção virou piada e dado ao mesmo tempo."
+       "objecao": "AL e CI: publicar até 10/12; depois de 12/12, sair sem o bloco de data.",
+       "resposta": "ACEITO SEM RESSALVA. Isso já estava na versão revisada e continua. Faltam 8 dias. O convidado é uma rocha sem membros no motor 3/7, e as duas adições desta rodada (risco na janela, Terra com guarda-chuva) são partículas e um sprite pequeno, sem cenário novo."
       },
       {
-       "objecao": "PR: o jargão 'ácido clorídrico' aos 8 s pesa.",
-       "resposta": "ACEITO. O nome técnico só aparece na legenda. A fala diz 'o mesmo gás que vulcão solta na Terra — com água vira ácido de piscina', o que dá um objeto que o público conhece (o ácido muriático)."
+       "objecao": "CD: originalidade limitada porque o visual de rocha quente encosta na CI-2.",
+       "resposta": "ACEITO O LIMITE DE NOTA E MANTENHO A DIFERENÇA DE TEMA. O Bendegó caiu e sobreviveu a um incêndio; o Phaethon nunca caiu e é a fonte das estrelas cadentes. O espirro de poeira, o rastro atravessado pela Terra e o risco na janela são imagens que a CI-2 não tem. A separação no calendário cuida do resto."
       },
       {
-       "objecao": "AL e CI: os últimos ~20 s são ressalva sem revelação, e o payoff é inconclusivo.",
-       "resposta": "ACEITO EM PARTE. Cortei o trecho para ~42 s e pus dois dados concretos no lugar da ressalva longa: menos de 3 kg/s de vazamento (estimativa do estudo) e ppb contra ppm no farejar. Rebato a ideia de que o fim inconclusivo é defeito em si. 'Ninguém sabe ainda: magma ou gelo?' é a pergunta de dois lados que gera comentário. O problema estava no tempo gasto antes de chegar a ela, não na dúvida."
-      },
-      {
-       "objecao": "AL: não há número concreto; 'centenas de metros' é vago.",
-       "resposta": "ACEITO. Entraram 'menos de 3 kg de gás por segundo' (estimativa do estudo, dita como estimativa) e o contraste ppb/ppm. Não achei uma contagem de detecções com fonte aberta: os resumos dizem só que o pico se repetiu na mesma estação e no mesmo lugar. Por isso a fala é 'sempre no mesmo lugar, na mesma época do ano', sem número inventado."
-      },
-      {
-       "objecao": "CI e CD: o final 'onde tem água…' insinua vida e encosta no exagero.",
-       "resposta": "ACEITO. Os resumos de cobertura confirmam que o estudo não demonstra água líquida nem ambiente habitável. A fala final agora nega vida de forma explícita, e o gancho de comentário passou a ser 'magma ou gelo'."
-      },
-      {
-       "objecao": "AL e CI: a notícia tem ~4 semanas e o canal chega na cauda do ciclo.",
-       "resposta": "ACEITO O DIAGNÓSTICO, que já estava na minha proposta ('no pico, indo para o fim'), e REBATO A CONSEQUÊNCIA. O enquadramento é 'o planeta que deveria estar morto', que é semi-perene, e não 'notícia da semana'. Vídeos rápidos de manchete repetem 'Marte pode estar vivo'. O ângulo do Mago (descer por baixo da rachadura, farejar um gás que não dá cheiro) não depende de ser o primeiro. Mesmo assim, rebaixo a tendência para 'pós-pico' e não uso o timing como argumento de viralização."
-      },
-      {
-       "objecao": "CD: as evidências vêm de páginas não conferidas (ScienceDaily bloqueado).",
-       "resposta": "ACEITO EM PARTE. A busca de hoje confirmou o artigo (Trokhimovskiy et al., Science Advances, 4/11/2026, DOI 10.1126/sciadv.aeb9422), a estimativa de menos de 3 kg/s e a ressalva sobre vida. Tentei abrir o EurekAlert e o sci.news, mas os dois domínios estão bloqueados na rede desta sessão. Os números vêm do resumo da busca, e o roteiro final precisa conferir o 3 kg/s no artigo ou no release antes de gravar."
-      },
-      {
-       "objecao": "AL: disputa a numeração 'Portal #4' com PR-1, CD-1 e CI-1.",
-       "resposta": "SEM AÇÃO. O orquestrador definiu que a numeração é decidida na produção. Registro apenas que é o único Portal da leva fora da Terra e o único preso a uma notícia, o que o diferencia dos dois 'encolhi' (PR-1 e CD-1) e da gota (CI-1)."
+       "objecao": "CI: o tema é saturado como notícia, porque todo dezembro os veículos publicam o guia das Geminídeas.",
+       "resposta": "REBATO COMO DEFEITO E MANTENHO COMO CONTEXTO. Do meu ponto de vista de timing, o fato de o guia sair todo ano é o que prova a demanda sazonal (padrão observável nas buscas de hoje: Star Walk, Metrópoles, Canaltech, Olhar Digital, Diario de Pernambuco). Os guias em texto disputam 'quando e onde ver'. O vídeo disputa 'quem é o culpado', um ângulo que nenhum desses títulos usa. A curva do ano continua sendo hipótese, sem dado de busca."
       }
      ]
     }
@@ -342,27 +275,27 @@
   "CD-1": {
    "id": "CD-1",
    "titulo": "Portal do Mago: encolhi 17 bilhões de vezes dentro de um dedo",
-   "formato": "Portal do Mago (motor 8), mundo novo 'micro', em fusão com a PR-1 (crédito: pausa do microscópio de luz). O contador gigante mostra o TAMANHO do Mago. Precisa ser construído: (1) paleta e camadas do mundo micro em jornada.py (sulcos da digital, poro, escama de pele, colônia bacteriana, vazio atômico), em pixel art e sem fotos; (2) trilha em camadas, de preferência um estilo existente de trilha.py com as faixas desligadas uma a uma; um estilo novo 'quantum' só se o código não permitir isso; (3) ambiência em sons2.py: pulso grave que faz o chão tremer, gota de suor, rangido de pele, cliques da bolha batendo nos cocos, baque do fago pousando, silêncio; (4) moldura de celular em pixel art para a revelação final. A formiga do catálogo entra numa ponta com o rig já existente. O resto (bolha, Mago, legendas, dub2.py, capa.py, mixagem) é reaproveitado.",
+   "formato": "Portal do Mago (motor 8), mundo novo 'micro', em fusão com a PR-1 (crédito: pausa do microscópio de luz). O contador gigante mostra o TAMANHO DO MAGO, com '~'. INVENTÁRIO A CONSTRUIR (levantado em jornada.py e trilha.py): (1) jornada.py: entrada 'micro' em PAL; ramo 'micro' em draw_world com 4 objetos em pixel art (poro com gota, escama que descola, cachos de cocos, fago) e o átomo desenhado como anéis-arquibancada com a Formiga no centro; fmt_value com mm/µm/nm e '~' (hoje só formata m e km inteiros); em build_audio, para 'micro', intensidade INVERTIDA (cai com o progresso) e climax=None, para não disparar taiko e bumbo no átomo; o estilo 'micro' mapeado para 'abismo'; (2) trilha.py: parâmetro opcional de ganho por camada (padrão None, compatível com os vídeos existentes) para zerar baixo, arpejo e pad; a bateria já sai com a API atual; (3) sons2.py: amb_micro (pulso cardíaco grave) e efeitos (blob, rangido, cliques, baque do fago com Doppler); (4) overlay da moldura de celular para a revelação. São reaproveitados sem mudança: a bolha e a física de mola, o Mago, a câmera, o contador, as legendas, dub2.py, capa.py, a mixagem e o rig da Formiga. Saíram do escopo: a parada do DNA, o cartão separado do estádio e o estilo novo 'quantum'.",
    "gancho_2s": "Isso não é um deserto. É um dedo.",
    "roteiro_resumido": [
     "QUADRO 0 (imagem): a Bolha do Portal, do tamanho de um grão de sal, pousada entre dunas rosadas iluminadas de neon roxo; são os sulcos de uma digital, mas ainda não dá para saber. Contador no topo: '1,7 m'. Legenda: 'ISSO NÃO É UM DESERTO'. Nenhuma moldura de celular visível. SOM: motivo do Mago (harpa + sino) e um 'tum' grave que faz as dunas vibrarem.",
     "0–2 s: Mago, de dentro da bolha: 'Isso não é um deserto. É um dedo.' A câmera sobe 1 segundo e mostra que as dunas fazem curvas de digital. SOM: obturador + pulso grave.",
-    "2–7 s: a runa acende e o contador desaba em cascata, de 1,7 m para 0,1 mm. Fala: 'Vou encolher 17 bilhões de vezes. Segura.' O chão treme no ritmo de um coração. Fala: 'Esse tremor? É o coração do dono desse dedo.' (a lacuna 'de quem é o dedo?' fica aberta). SOM: whoosh descendente com o tom subindo e o batimento como terremoto.",
-    "7–13 s, ~0,1 mm: um poro de suor vira uma cratera, e uma gota sobe dela como uma bolha de lava transparente. Fala: 'Um poro. Esse dedo tá suando agora.' A física de mola da bolha balança no pulso. SOM: 'blob' líquido grave.",
-    "13–19 s, ~0,03 mm: uma escama de pele morta se descola do chão como uma placa tectônica e a bolha desliza pela beirada. Fala: 'Pele morta. Ele tá trocando essa camada o tempo todo.' SOM: rangido seco de papel.",
-    "19–25 s, ~0,001 mm: cachos de esferas lilás, como uvas do tamanho de pedregulhos. A bolha bate numa delas. Fala: 'Bactérias. Moram na pele. Em todo dedo… inclusive nesse.' SOM: cliques de vidro contra borracha, pad perde a bateria.",
+    "2–7 s: a runa acende e o contador desaba em cascata, de 1,7 m para ~0,1 mm. Fala: 'Vou encolher 17 bilhões de vezes. Segura.' O chão treme no ritmo de um coração. Fala: 'Esse tremor? É o coração do dono desse dedo.' (a lacuna 'de quem é o dedo?' fica aberta). SOM: whoosh descendente com o tom subindo e o batimento como terremoto.",
+    "7–13 s, Mago ~0,1 mm: um poro de suor vira uma cratera, e uma gota sobe dela como uma bolha de lava transparente. Fala: 'Um poro. Esse dedo tá suando agora.' A física de mola da bolha balança no pulso. SOM: 'blob' líquido grave.",
+    "13–19 s, Mago ~0,03 mm: uma escama de pele morta se descola do chão como uma placa tectônica e a bolha desliza pela beirada. Fala: 'Pele morta. Ele tá trocando essa camada o tempo todo.' SOM: rangido seco de papel.",
+    "19–25 s, Mago ~0,001 mm: cachos de esferas lilás, como uvas do tamanho de pedregulhos. A bolha bate numa delas. Fala: 'Bactérias. Moram na pele. Em todo dedo… inclusive nesse.' SOM: cliques de vidro contra borracha; a bateria sai (intensidade abaixo de 0,25).",
     "25–28 s, PAUSA (crédito PR-1): o contador trava, o som cai, o Mago sussurra: 'Daqui pra baixo, nenhum microscópio de luz enxerga.' SOM: 1 s de quase silêncio e um tique.",
     "28–33 s, ~100 nm: um vírus com cabeça geométrica e pernas, igual a um módulo lunar, pousa em cima da bactéria ao lado da bolha. Fala: 'Um vírus que só caça bactéria.' SOM: baque metálico com Doppler, e o baixo sai.",
-    "33–37 s, ~2 nm: a escada torcida do DNA passa como uma montanha-russa. Fala: 'DNA. Dois nanômetros.' SOM: tique de contador a cada ordem de grandeza.",
-    "37–47 s, 0,1 nm, CLÍMAX: tudo some. Tela quase preta, a bolha e um pontinho de luz no centro; contador '0,000 000 000 1 m'. 1 s de silêncio total. Sussurro: 'Isso é um átomo. Se ele fosse um estádio, o núcleo seria uma formiga no meio do campo.' Num cartão rápido, a Formiga do catálogo aparece minúscula no círculo central de um estádio genérico em pixel art e acena. SOM: só um sino FM e eco.",
-    "47–53 s: o Mago olha a própria mão ficar translúcida. Fala: 'Esse dedo é quase só vazio. E sabe de quem ele é?' Corte seco: o contador dispara de 0,1 nm para 1,7 m em meio segundo, a câmera abre e mostra uma moldura de celular em pixel art com este vídeo rodando e um dedo tocando a tela. Legenda gigante: 'O SEU.' SOM: implosão invertida e motivo do Mago.",
-    "53–56 s: legenda de comentário: 'SE VOCÊ É QUASE SÓ VAZIO, POR QUE NÃO ATRAVESSA A PAREDE?' (crédito AL). A câmera mergulha de volta na digital e o último quadro é idêntico ao quadro 0 (loop)."
+    "33–35 s, QUEDA SEM FALA: linhas de velocidade, a bolha achata, e o contador dá três tiques secos (100 → 10 → 1 → 0,1 nm). SOM: só os tiques e o whoosh subindo de tom; o arpejo sai.",
+    "35–43 s, 0,1 nm, CLÍMAX: tudo escurece. Restam a bolha, anéis concêntricos de neon muito tênues (a nuvem de elétrons, com cara de arquibancada vista de cima) e um pontinho de luz no centro; contador '~0,000 000 000 1 m'. 1 s de silêncio total. Sussurro: 'Isso é um átomo. Se ele fosse um estádio, o núcleo seria uma formiga no meio do campo.' Legenda: 'SE O ÁTOMO FOSSE UM ESTÁDIO…'. A câmera empurra até o pontinho, e ele é a Formiga do catálogo, minúscula, acenando. SOM: só um sino FM e eco.",
+    "43–49 s: o Mago olha a própria mão ficar translúcida. Fala: 'Esse dedo é quase só vazio. E sabe de quem ele é?' Corte seco: o contador dispara de 0,1 nm para 1,7 m em meio segundo, a câmera abre e mostra uma moldura de celular em pixel art com este vídeo rodando e um dedo tocando a tela. Legenda gigante: 'O SEU.' SOM: implosão invertida e motivo do Mago.",
+    "49–52 s: legenda de comentário: 'SE VOCÊ É QUASE SÓ VAZIO, POR QUE NÃO ATRAVESSA A PAREDE?' (crédito AL). A câmera mergulha de volta na digital e o último quadro é idêntico ao quadro 0 (loop)."
    ],
-   "duracao_s": 56,
-   "audio": "Trilha original em camadas (estilo existente de trilha.py com faixas desligadas; um estilo novo 'quantum' só se isso não for possível), que vai PERDENDO camadas conforme o Mago encolhe: a bateria sai nas bactérias, o baixo sai no vírus e no átomo sobra um sino FM. O som se esvaziar é a mensagem. Assinatura: whoosh com o tom subindo a cada ordem de grandeza. Efeitos sintetizados em sons2.py: pulso grave que treme o chão (2–13 s), 'blob' da gota de suor, rangido da pele, cliques da bolha nos cocos, baque do fago com Doppler, tique de contador. Pausas: ~1 s na frase do microscópio e 1 s de silêncio total antes do átomo. Corte seco no retorno a 1,7 m. Voz do Mago com dub2.py, sussurrada a partir da pausa. Mixagem padrão do motor 8 (trilha -15 dB da fala, ambiência -24 dB, -14 LUFS). Nenhum áudio de terceiros. Render final conferido abaixo de 58 s.",
+   "duracao_s": 52,
+   "audio": "Trilha original de trilha.py no estilo existente 'abismo' (ré menor, escuro, lento), com intensidade INVERTIDA para o mundo micro: começa cheia e vai PERDENDO camadas conforme o Mago encolhe. A bateria sai nas bactérias (já funciona com a API atual), o baixo sai no vírus e o arpejo e o pad saem na queda (com o novo parâmetro opcional de ganho por camada). No átomo sobra só o sino FM, que já fica fora da automação. Sem taiko nem bumbo de clímax (climax=None). O som se esvaziar é a mensagem. Assinatura: whoosh com o tom subindo a cada ordem de grandeza e três tiques secos na queda de 33–35 s. Efeitos sintetizados em sons2.py: pulso cardíaco grave (amb_micro, 2–13 s), 'blob' da gota, rangido da pele, cliques nos cocos, baque do fago com Doppler, tique de contador. Pausas: ~1 s na frase do microscópio e 1 s de silêncio total antes do átomo. Corte seco no retorno a 1,7 m. Voz do Mago com dub2.py, sussurrada a partir da pausa. Mixagem padrão do motor 8 (trilha -15 dB da fala, ambiência -24 dB, -14 LUFS). Nenhum áudio de terceiros. Render final com alvo de 52 s e teto de 54 s.",
    "por_que_viraliza": "Hipótese de direção criativa, sem métrica real que a apoie. O gancho tem virada própria (deserto → dedo) e deixa aberta uma pergunta simples, 'de quem é esse dedo?', que só se fecha no segundo 47. Todas as paradas são o mesmo dedo (poro, pele morta, bactéria da pele, vírus de bactéria), então a viagem soa pessoal e não como o zoom clássico de cabelo, hemácia e ervilha. A imagem final, a moldura de celular com o dedo de quem assiste e 'O SEU', é o momento para mandar a alguém. A pergunta da parede leva os comentários para correções. A trilha que se esvazia até sobrar um sino é o recurso de som que os avaliadores apontaram como o mais forte da reunião.",
    "titulo_publicacao": "Encolhi 17 bilhões de vezes dentro de um dedo (é o seu) 🔬 Portal do Mago",
-   "descricao": "O Mago entrou na Bolha do Portal e encolheu do tamanho de uma pessoa (1,7 m) até o tamanho de um átomo (0,1 nanômetro) sem sair de um dedo: um poro de suor, pele morta se soltando, as bactérias que vivem normalmente na pele, um vírus que ataca bactérias, o DNA e, por fim, um átomo. Tamanhos aproximados (valores de referência); a comparação do estádio com a formiga é uma aproximação de escala. Tudo em pixel art, com trilha e efeitos originais. Se você é quase só vazio, por que não atravessa a parede? Comenta. #PortalDoMago #ciencia #curiosidades",
+   "descricao": "O Mago entrou na Bolha do Portal e encolheu do tamanho de uma pessoa (1,7 m) até o tamanho de um átomo (0,1 nanômetro) sem sair de um dedo: um poro de suor, pele morta se soltando, as bactérias que vivem normalmente na pele, um vírus que ataca bactérias e, por fim, um átomo. O contador mostra o tamanho aproximado do Mago; a comparação do estádio com a formiga é uma aproximação de escala. Tudo em pixel art, com trilha e efeitos originais. Se você é quase só vazio, por que não atravessa a parede? Comenta. #PortalDoMago #ciencia #curiosidades",
    "evidencias": [
     {
      "tipo": "fato",
@@ -371,7 +304,7 @@
     },
     {
      "tipo": "fato",
-     "texto": "A pele da ponta dos dedos é glabra (sem pelos), por isso o fio de cabelo da versão original foi retirado. A pele glabra tem alta densidade de glândulas sudoríparas écrinas.",
+     "texto": "A pele da ponta dos dedos é glabra (sem pelos) e tem alta densidade de glândulas sudoríparas écrinas.",
      "fonte": "https://en.wikipedia.org/wiki/Glabrousness ; https://en.wikipedia.org/wiki/Eccrine_sweat_gland"
     },
     {
@@ -381,7 +314,7 @@
     },
     {
      "tipo": "fato",
-     "texto": "O limite de resolução do microscópio óptico é de cerca de 0,2 µm (200 nm). Por isso a pausa 'nenhum microscópio de luz enxerga' fica entre a bactéria (~1 µm) e o vírus (~100 nm).",
+     "texto": "O limite de resolução do microscópio óptico é de cerca de 0,2 µm (200 nm), e por isso a pausa fica entre a bactéria (~1 µm) e o vírus (~100 nm).",
      "fonte": "https://en.wikipedia.org/wiki/Optical_microscope"
     },
     {
@@ -391,22 +324,27 @@
     },
     {
      "tipo": "fato",
-     "texto": "A dupla hélice do DNA tem cerca de 2 nm de diâmetro.",
-     "fonte": "https://en.wikipedia.org/wiki/Nucleic_acid_double_helix"
-    },
-    {
-     "tipo": "fato",
      "texto": "O núcleo é de 10 mil a 100 mil vezes menor que o átomo. Num estádio de ~200 m, isso dá um núcleo de ~2 a 20 mm, a faixa de tamanho de uma formiga (conta da equipe, dita como aproximação).",
      "fonte": "https://en.wikipedia.org/wiki/Atomic_nucleus"
     },
     {
      "tipo": "fato",
-     "texto": "A matéria não se atravessa por causa da repulsão eletromagnética entre as nuvens de elétrons e do princípio de exclusão de Pauli, que garante a estabilidade da matéria. É a resposta científica da pergunta de comentário.",
+     "texto": "A matéria não se atravessa por causa da repulsão eletromagnética e do princípio de exclusão de Pauli. É a resposta científica da pergunta de comentário.",
      "fonte": "https://en.wikipedia.org/wiki/Pauli_exclusion_principle"
     },
     {
+     "tipo": "fato",
+     "texto": "Em trilha.render(), o bumbo e a bateria são multiplicados por 'rhythm' = clip((I-0,25)/0,5)·(1-pausa), que zera com intensidade de 0,25 ou menos ou dentro de uma pausa. O baixo (0,3+0,7I), o arpejo (piso 0,25) e o pad (0,55+0,45I) só atenuam, e os sinos não passam pela automação. Zerar baixo, arpejo e pad exige um parâmetro opcional de ganho por camada.",
+     "fonte": "/home/user/Gamemake/tools/estudio_mago/geracao2/trilha.py (linhas 101-179)"
+    },
+    {
+     "tipo": "fato",
+     "texto": "No motor 8, a intensidade da trilha SOBE com o progresso da viagem (inten = 0,25 + 0,55·P + …) e o clímax dispara taiko e bumbo no ponto mais profundo; o mapeamento de estilo só conhece oceano, espaço e centro; fmt_value só formata m e km inteiros. Por isso o mundo 'micro' exige ramos próprios nesses três pontos.",
+     "fonte": "/home/user/Gamemake/tools/estudio_mago/geracao2/jornada.py (linhas 122-131, 425-428, 567-579)"
+    },
+    {
      "tipo": "hipotese",
-     "texto": "A escama de pele morta (corneócito) tem algumas dezenas de micrômetros, e o poro de suor fica na faixa de décimos de milímetro. Os dois valores precisam ser conferidos em fonte antes do roteiro final, e o contador deve mostrar '~'.",
+     "texto": "O poro de suor fica na faixa de décimos de milímetro e a escama de pele morta (corneócito) tem algumas dezenas de micrômetros. Os valores só afetam a proporção do desenho, porque o contador mostra o tamanho do Mago e as falas não citam esses números. Conferir antes do render. Sem busca na web nesta rodada.",
      "fonte": ""
     },
     {
@@ -416,13 +354,8 @@
     },
     {
      "tipo": "hipotese",
-     "texto": "Que trilha.py consiga desligar faixas de um estilo existente ao longo do tempo é uma suposição; se não conseguir, é preciso criar o estilo novo, como na versão original.",
+     "texto": "O custo do inventário (paleta, 4 objetos e o átomo-arquibancada, formatador, ramo de áudio, parâmetro de trilha, amb_micro e moldura) é uma estimativa de direção criativa, sem medição de horas do estúdio.",
      "fonte": ""
-    },
-    {
-     "tipo": "fato",
-     "texto": "Shorts com mais de 1 minuto e reivindicação ativa do Content ID são bloqueados; com 56 s a peça fica fora dessa regra (fonte citada pelo AL na avaliação).",
-     "fonte": "https://support.google.com/youtube/answer/13053317"
     }
    ],
    "autor": "criativo",
@@ -478,6 +411,42 @@
       {
        "objecao": "Conflito de numeração 'Portal #4'.",
        "resposta": "Questão procedural, fica para a produção. Tirei o '#4' do título."
+      }
+     ]
+    },
+    {
+     "rodada": "_rodada2",
+     "mudancas": [
+      "Cortei a parada do DNA (33–37 s). Era a batida que a retenção apontou como 'lista' logo depois da pausa do microscópio. A queda de 100 nm para 0,1 nm virou 2 s sem fala, com linhas de velocidade e três tiques do contador (100 → 10 → 1 → 0,1 nm). A duração caiu de 56 para 52 s, e o render tem teto de 54 s.",
+      "Cortei o cartão separado do estádio. A analogia agora acontece dentro da própria cena do átomo: a nuvem de elétrons é desenhada como anéis concêntricos de neon que lembram arquibancadas vistas de cima, com a legenda 'SE O ÁTOMO FOSSE UM ESTÁDIO…'. A câmera empurra até o pontinho central e revela que ele é a Formiga do catálogo, acenando. São um cenário e uma troca de câmera a menos, sem perder a imagem.",
+      "Troquei a frase vaga 'mundo micro novo' por um inventário do que precisa ser construído, levantado lendo o código (jornada.py e trilha.py). A lista está no campo 'formato', para a produção orçar antes de aprovar.",
+      "A hipótese sobre trilha.py virou fato parcial, conferido no código. A bateria já sai sozinha com a API atual. O baixo, o arpejo e o pad só atenuam, não zeram, e por isso a mudança necessária é um parâmetro opcional de ganho por camada, sem estilo novo. O estilo 'quantum' saiu da proposta.",
+      "Os tamanhos do poro e da escama deixaram de sustentar alguma fala. O contador mede o TAMANHO DO MAGO, que é uma escolha de roteiro, e nenhuma fala diz o tamanho do poro ou da escama. A hipótese desses tamanhos só afeta a proporção do desenho, e o '~' continua no contador."
+     ],
+     "resposta": [
+      {
+       "objecao": "trend / concorrencia / algoritmo: é o episódio mais caro da leva (mundo micro novo em jornada.py, sons novos, moldura de celular).",
+       "resposta": "ACEITO EM PARTE. O custo era real e estava mal descrito. Cortei dois assets (o DNA e o cartão do estádio) e escrevi o inventário com base no código: a paleta 'micro' em PAL; um ramo de draw_world com 4 objetos (poro, escama, cocos e fago) mais o átomo-arquibancada; fmt_value com submúltiplos (mm, µm, nm) e '~', já que hoje ele só formata m e km inteiros; em build_audio, intensidade invertida e climax=None para 'micro', porque hoje a intensidade SOBE com o progresso e o clímax dispara taiko e bumbo, o que é o oposto do que este vídeo quer; o mapeamento 'micro' para o estilo 'abismo'; amb_micro em sons2.py (pulso cardíaco); e a moldura de celular como overlay. REBATO a ideia de que isso desqualifica a proposta. O motor 8 já interpola o valor em escala log, e a bolha, o Mago, a física de mola, a câmera, o contador e a mixagem são reaproveitados sem mudança. O que se constrói é um mundo, e não um motor. A moldura de celular é o pagamento da lacuna aberta no segundo 1, e cortá-la para economizar destruiria o vídeo. Se a produção, com este inventário na mão, achar o custo alto para esta leva, a decisão certa é adiar CD-1 para a próxima leva, e não tirar o 'O SEU'."
+      },
+      {
+       "objecao": "trend / algoritmo / concorrencia: os tamanhos do poro e da escama estão como hipótese e precisam de '~'.",
+       "resposta": "ACEITO a conferência e mantenho o '~'. Mas a objeção pesa menos do que parece. O contador mostra o tamanho do Mago (0,1 mm e 0,03 mm), um valor de roteiro e não uma afirmação sobre a pele. As falas dessas paradas ('Um poro. Esse dedo tá suando agora.' e 'Pele morta. Ele tá trocando essa camada o tempo todo.') não têm número. Se a conferência mostrar outras proporções, muda o desenho do poro em relação à bolha, e não o roteiro. Não tive busca na web nesta rodada para conferir, por isso os dois valores continuam marcados como hipótese."
+      },
+      {
+       "objecao": "algoritmo / concorrencia: a trilha que perde camadas ainda é hipotética; confirmar que trilha.py desliga faixas antes de começar.",
+       "resposta": "CONFERIDO NO CÓDIGO, e o resultado é parcial. Em trilha.render(), o bumbo e a bateria são multiplicados por 'rhythm', que zera quando a intensidade fica em 0,25 ou abaixo, ou dentro de uma pausa. A bateria sair 'nas bactérias' já funciona hoje. O baixo cai no mínimo para cerca de 12% (0,3 × 0,4 numa pausa com I=0), o arpejo para 25% e o pad para 55%. Ou seja, eles ATENUAM, mas não zeram. Os sinos FM não passam pela automação, e o 'sobra um sino' sai de graça. Para zerar baixo, arpejo e pad, basta um parâmetro opcional (por exemplo, layer_gain={'bass': fn, 'pad': fn}) com padrão None, que não muda os vídeos já feitos. Não precisa de estilo novo. Se essa mudança não entrar, o vídeo sai com o pad baixo sob o sino, e o recurso continua audível."
+      },
+      {
+       "objecao": "retencao: com 56 s e 7 paradas, o trecho do DNA (33–37 s) pode soar como lista; se passar de 56 s, cortar o DNA.",
+       "resposta": "ACEITO e antecipo o corte, sem esperar o render. A sua regra ('corto o DNA antes de qualquer silêncio') estava certa: a pausa do microscópio e o silêncio antes do átomo são os dois momentos de tensão, e o DNA era a única parada sem relação com o dedo, porque não é 'desse dedo' no mesmo sentido do poro, da pele e da bactéria. Agora são 6 paradas e 52 s, e o meio vai da pausa (25–28 s) direto ao fago e ao átomo."
+      },
+      {
+       "objecao": "algoritmo: render final abaixo de 58 s.",
+       "resposta": "ACEITO, com margem maior: o alvo é 52 s e o teto de render, 54 s. O end card do motor 8 (END_CARD = 3,2 s em jornada.py) já está dentro desse teto, porque o loop 49–52 s substitui o cartão padrão."
+      },
+      {
+       "objecao": "trend / concorrencia: a originalidade tem teto porque a viagem de escala é um gênero clássico.",
+       "resposta": "ACEITO e não vou forçar. O gênero é conhecido, e o que é do Mago Pixel aqui é a lacuna 'de quem é o dedo?', paga com o 'O SEU' na moldura de celular, a trilha que se esvazia e agora a Formiga do catálogo no centro de um átomo-arquibancada. Não adiciono um gimmick só para subir a nota."
       }
      ]
     }
@@ -592,52 +561,62 @@
   },
   "CI-1": {
    "id": "CI-1",
-   "titulo": "Portal do Mago: segui uma gota da Amazônia até a sua torneira",
-   "formato": "portal do mago (motor 8: o Mago na Bolha encolhida, viagem narrada em tela cheia, contador único 'km desde o oceano')",
-   "gancho_2s": "Essa gota já foi suor de uma árvore da Amazônia.",
+   "titulo": "Portal do Mago: subi com uma gota da Amazônia até o rio que corre no céu",
+   "formato": "portal do mago (motor 8: o Mago na Bolha encolhida, eixo vertical de altitude, contador 'altitude', 2 mundos: tronco por dentro e céu sobre a floresta; camadas de céu reaproveitadas do Portal #2)",
+   "gancho_2s": "A floresta joga mais água pro céu que o Amazonas pro mar.",
    "roteiro_resumido": [
-    "0–2 s: close de uma torneira pixel art. A gota 'Pingo' cai, congela no ar e o quadro rebobina. Texto: 'Essa gota já foi suor de uma árvore da Amazônia.'",
-    "2–4 s: flashback rápido. Pingo sai do Atlântico como vapor, empurrada pelo vento. Contador: 'km desde o oceano: 0'.",
-    "4–16 s (clímax visual 1): a Bolha do Mago acompanha Pingo subindo pelo tronco de uma árvore gigante como num elevador. Contador secundário de litros girando. Legenda: 'Uma árvore grande pode transpirar cerca de mil litros por dia (estimativa, Antonio Nobre).'",
-    "16–26 s (clímax visual 2): Pingo sai pela folha. 0,5 s de silêncio, a câmera abre e revela um rio de vapor neon rosa sobre a floresta. O Mago: 'Um rio. No céu.'",
-    "26–34 s: o rio voador bate na parede dos Andes e faz a curva para o sul. Pan sobre o mapa pixel do Brasil até o Centro-Sul, com o contador em milhares de km (valor aproximado). Legenda: 'Em ~35 dias por ano ele passa por aqui; em Ribeirão Preto a umidade do ar sobe em média 20–30% (Inpe).'",
-    "34–38 s: chuva sobre o mapa da cidade, depois um corte de 2 s pela represa e pelo cano até a torneira. Legenda pequena: 'A contribuição varia por região; caminho simplificado.'",
-    "38–44 s: Pingo cai da mesma torneira do início. O Mago: 'Será que a sua chuva veio de lá? Comenta sua cidade.' Ploc, e a imagem volta ao primeiro pingo (loop)."
+    "0–2 s: close na raiz de uma árvore pixel art, com a gota 'Pingo' (rostinho) no chão úmido. Texto e fala do Mago: 'A floresta joga mais água pro céu que o Amazonas pro mar.' Contador: 'altitude: 0 m'.",
+    "2–12 s (clímax visual 1): a Bolha do Mago encolhe e segue Pingo, que sobe pelo tronco por dentro como num elevador ('gluglu'). O contador vai até ~40 m. Legenda única: 'Árvore grande: ~1.000 litros por dia (estimativa, A. Nobre)'.",
+    "12–14 s: Pingo sai por uma folha e vira vapor. 0,5 s de silêncio total.",
+    "14–22 s (clímax visual 2): o contador dispara até ~1.500 m. A câmera abre, e milhões de pontinhos de vapor formam uma fita neon rosa sobre a floresta. O Mago: 'Um rio. No céu.' Legenda: 'rio voador: ~1 a 2 km de altura (INPA)'.",
+    "22–30 s (recompensa do meio): o Mago olha para baixo, e lá está o rio Amazonas cortando a floresta, no mesmo quadro. Legenda fixa por 1 s: 'Quem ganha? Palpite!'. Duas barras de 'toneladas por dia' correm: Amazonas → mar ~17 bilhões; floresta → céu ~20 bilhões. A barra da floresta passa a do Amazonas. Legenda pequena: 'estimativas de Antonio Nobre'.",
+    "30–36 s: a fita rosa bate na silhueta dos Andes, ao fundo do mesmo cenário, e faz a curva com a seta '→ Centro-Oeste, Sudeste, Sul'. O Mago: 'E parte disso volta como chuva lá embaixo.' (sem porcentagem e sem cidade).",
+    "36–40 s: chuva pixel. Pingo cai e pousa na mesma raiz do quadro 0. O Mago: 'Manda pra quem acha que o maior rio do Brasil corre no chão.' Ploc, e o vídeo volta ao primeiro frame (loop)."
    ],
-   "duracao_s": 44,
-   "audio": "Trilha original de synth que sobe de tom por etapa: percussão de gotas no tronco, pad aéreo no céu. Efeitos: o mesmo 'ploc' no primeiro e no último frame para costurar o loop, 'gluglu' de elevador no tronco, 'whoosh' na curva dos Andes. Pausa de 0,5 s de silêncio total antes da revelação do rio voador. Vozes Chatterbox do Mago e de Pingo (aguda e curta).",
-   "por_que_viraliza": "O vídeo liga um fenômeno amazônico à casa do espectador e termina pedindo a cidade dele, o que gera comentários de uma palavra e localiza o público (hipótese). A revelação do 'rio no céu' aos 16 s é o momento compartilhável. Até onde consegui buscar, não há versão curta animada em pixel art sobre o tema em pt-BR (hipótese: o YouTube está bloqueado neste ambiente). O loop costura torneira com torneira.",
-   "titulo_publicacao": "Existe um rio no céu, e ele pode chover na sua cidade 💧🌳 #portaldomago",
-   "descricao": "O Mago seguiu a gota Pingo: do oceano para dentro de uma árvore da Amazônia, por um 'rio voador' até os Andes e de volta ao Centro-Sul. Uma árvore grande pode transpirar cerca de mil litros por dia (estimativa de Antonio Nobre). Em cerca de 35 dias por ano, esse rio de vapor passa pelo Centro-Sul e aumenta a umidade do ar (Inpe, via Revista Pesquisa FAPESP). Quanto disso vira chuva em cada cidade ainda é estudado, e o caminho mostrado é simplificado. Comenta sua cidade!",
+   "duracao_s": 40,
+   "audio": "Trilha original de synth (trilha.py), que ganha uma camada a cada subida: percussão de gotas no tronco e pad aéreo no céu. Efeitos: o 'gluglu' de elevador no tronco, o 'whoosh' na curva dos Andes, um 'tick-tick' crescente nas barras e o mesmo 'ploc' no primeiro e no último frame para costurar o loop. Pausa de 0,5 s antes da revelação do rio e 1 s de silêncio no 'Quem ganha?'. Vozes Chatterbox do Mago e de Pingo (aguda, só interjeições).",
+   "por_que_viraliza": "O gancho é uma comparação concreta e contraintuitiva (a floresta contra o maior rio do mundo), paga com duas barras no mesmo quadro, o que dá um motivo de compartilhamento pronto ('o maior rio do Brasil não corre no chão'). Isso é hipótese, sem métrica do canal. O palpite antes das barras gera comentários sem pedir que a pessoa saia do vídeo. Até onde as buscas alcançam, a comparação de Nobre circula em reportagens, mas não como Short animado em pixel art em pt-BR. Essa é uma hipótese que não consegui verificar, porque o YouTube está bloqueado aqui.",
+   "titulo_publicacao": "A floresta joga mais água pro céu que o rio Amazonas pro mar 🌳💧 #portaldomago",
+   "descricao": "O Mago seguiu a gota Pingo da raiz de uma árvore da Amazônia até um 'rio voador', a cerca de 1 a 2 km de altura (INPA). Uma árvore grande pode transpirar cerca de mil litros por dia, e a floresta inteira, cerca de 20 bilhões de toneladas de água por dia, mais que os ~17 bilhões que o rio Amazonas despeja no oceano. Esses números são estimativas do pesquisador Antonio Nobre. Parte dessa umidade volta como chuva no Centro-Oeste, no Sudeste e no Sul. Seu palpite foi certo? Comenta.",
    "evidencias": [
     {
      "tipo": "fato",
-     "texto": "Rios voadores levam umidade da Amazônia que contribui para chuvas no Centro-Oeste, Sul e boa parte do Sudeste.",
+     "texto": "Estimativa de Antonio Nobre: a floresta amazônica transpira ~20 bilhões de toneladas de água por dia, mais que os ~17 bilhões de toneladas por dia que o rio Amazonas despeja no oceano. Dizer como estimativa.",
+     "fonte": "https://agencia.fapesp.br/danca-da-chuva/20488"
+    },
+    {
+     "tipo": "fato",
+     "texto": "A mesma comparação (evaporação de ~20 bilhões de t, maior que a vazão do Amazonas) aparece no relatório 'O Futuro Climático da Amazônia' (2014), em matéria de ((o))eco.",
+     "fonte": "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/28749-temos-que-zerar-o-desmatamento-agora-diz-antonio-nobre.pdf"
+    },
+    {
+     "tipo": "fato",
+     "texto": "O jato de baixos níveis sul-americano (o 'rio voador') fica em uma faixa de ~1–2 km acima do nível do mar. Outras fontes de divulgação falam em até ~3 km, por isso o vídeo diz '~1 a 2 km'.",
+     "fonte": "https://inct-servamb.inpa.gov.br/publ_livres/2015/Rios_voadores-3-A_sazonalidade_do_transporte.pdf"
+    },
+    {
+     "tipo": "fato",
+     "texto": "Rios voadores levam umidade da Amazônia que contribui para chuvas no Centro-Oeste, no Sul e em boa parte do Sudeste. O fecho diz só 'parte'.",
      "fonte": "https://www.climatepolicyinitiative.org/wp-content/uploads/2025/10/REL-Sintese-Rios-Voadores.pdf"
     },
     {
      "tipo": "fato",
-     "texto": "Estudo de Demerval Moreira e Wagner Soares (Inpe): em cerca de 35 dias por ano o rio voador passa pelo Centro-Sul, e em Ribeirão Preto a umidade do ar sobe em média 20–30%. A mesma matéria diz que quanto disso vira chuva ainda estava sendo medido. Conferir o texto completo antes da gravação.",
-     "fonte": "https://revistapesquisa.fapesp.br/um-rio-que-flui-pelo-ar/"
-    },
-    {
-     "tipo": "fato",
-     "texto": "Estimativa de Antonio Nobre: uma árvore grande transpira cerca de mil litros de água por dia. Dizer como estimativa.",
+     "texto": "Estimativa de Antonio Nobre: uma árvore grande transpira cerca de mil litros de água por dia.",
      "fonte": "https://www.nationalgeographicbrasil.com/meio-ambiente/2024/08/o-que-sao-rios-voadores-e-qual-e-a-sua-importancia"
     },
     {
      "tipo": "hipotese",
-     "texto": "The Deep Sea (Neal Agarwal, mais de 3 milhões de visualizações) mostra apetite por 'viagem por escala' em um site interativo. A transferência desse interesse para Shorts não está comprovada.",
-     "fonte": "https://ca.news.yahoo.com/life-under-sea-uwindsor-researcher-090000489.html"
-    },
-    {
-     "tipo": "hipotese",
-     "texto": "Há pouca oferta de Shorts animados em pt-BR sobre rios voadores. Não verifiquei no YouTube, que está bloqueado neste ambiente.",
+     "texto": "Os 20 bilhões de t são a transpiração total da floresta, e não o fluxo medido do rio voador. O roteiro evita dizer que 'o rio no céu carrega mais que o Amazonas'.",
      "fonte": ""
     },
     {
      "tipo": "hipotese",
-     "texto": "Publicar em dezembro, na estação chuvosa do Sudeste, aproxima o tema da experiência atual do espectador. Não há dado de busca que confirme isso.",
+     "texto": "A comparação floresta contra Amazonas circula no jornalismo ambiental desde 2014, mas eu não sei o quanto ela está saturada em Shorts, porque o YouTube está bloqueado neste ambiente.",
+     "fonte": ""
+    },
+    {
+     "tipo": "hipotese",
+     "texto": "Reaproveitar as camadas de céu do Portal #2 reduz o custo. Isso depende de como os assets do motor 8 estão organizados, e a produção precisa confirmar.",
      "fonte": ""
     }
    ],
@@ -690,6 +669,44 @@
       {
        "objecao": "Colisão da numeração 'Portal do Mago #4' com PR-1, CD-1 e TH-2. (AL, TH)",
        "resposta": "Não resolvo aqui. Por orientação do orquestrador, a numeração será decidida na produção. Tirei o número do título."
+      }
+     ]
+    },
+    {
+     "rodada": "_rodada2",
+     "mudancas": [
+      "A promessa mudou. A versão anterior prometia chuva na cidade do espectador e só tinha um dado de umidade (Ribeirão Preto). A nova promete 'a floresta joga mais água pro céu que o Amazonas pro mar' e paga isso com números que valem para qualquer espectador: ~20 bilhões contra ~17 bilhões de toneladas por dia, ditos como estimativa de Antonio Nobre.",
+      "A torneira, o mapa do Brasil, a cidade e a parede dos Andes como cenário próprio saíram. Ficam dois mundos, como o CD pediu: o tronco por dentro e o céu sobre a floresta. O rio Amazonas e a silhueta dos Andes passam a ser camadas desse mesmo cenário do céu.",
+      "O percurso horizontal ('km desde o oceano') virou eixo vertical de altitude: 0 m na raiz, ~40 m na copa, ~1.500 m no rio voador. É o eixo nativo do motor 8, e as camadas de céu podem ser reaproveitadas do Portal #2 ('subi do chão até o espaço').",
+      "Os 26–34 s, que eram uma legenda densa, viraram uma recompensa visual: o rio no céu em cima, o rio Amazonas embaixo e duas barras de 'toneladas por dia' disputando uma corrida. Antes delas, a legenda fixa 'Quem ganha? Palpite!' fica 1 s na tela.",
+      "Saíram o 'Será que a sua chuva veio de lá?' e o 'Comenta sua cidade'. O fecho afirma só o que a fonte sustenta: 'parte disso volta como chuva no Centro-Oeste, Sudeste e Sul' (CPI), sem porcentagem e sem cidade.",
+      "Uma legenda por batida, com um único dado em cada uma.",
+      "Duração: de 44 s para 40 s. O loop agora é raiz → raiz: Pingo cai como chuva e pousa no mesmo ponto do quadro 0."
+     ],
+     "resposta": [
+      {
+       "objecao": "PR: o trecho de 26–34 s troca o clímax por uma estatística de Ribeirão Preto, que é tempo morto para quem não mora lá. Precisa de uma recompensa visual ou de um número que valha para qualquer cidade.",
+       "resposta": "Aceito integralmente. A legenda de Ribeirão Preto saiu. No lugar dela entra a corrida de barras entre o rio Amazonas, visível embaixo no mesmo quadro, e a água que a floresta solta para o céu, com ~17 contra ~20 bilhões de t por dia. É um número nacional, e cada barra é uma imagem, não uma leitura. A pausa de 1 s com 'Quem ganha? Palpite!' antes do resultado recria a lacuna logo depois da revelação do rio aos 14–22 s, em vez de deixá-la morrer."
+      },
+      {
+       "objecao": "PR e AL: o gancho afirma, o fim ressalva ('talvez'), e a promessa de chuva ('pode chover na sua cidade') não é paga por um dado que é de umidade.",
+       "resposta": "Aceito o diagnóstico, mas não a solução que o AL sugeriu. Trocar 'chuva' por 'umidade' no título deixaria a promessa honesta e fraca, porque 'o ar da sua cidade fica 20% mais úmido' não é algo que se mande para um amigo. Preferi trocar a promessa por outra que a fonte sustenta por inteiro. O gancho afirma uma comparação (floresta contra Amazonas), e o vídeo a paga com os dois números aos 22–30 s. A ressalva fica onde precisa estar, na palavra 'estimativa' da legenda, e não no clímax. O fecho sobre chuva diz só 'parte', o que a síntese da CPI sustenta, e deixou de ser a promessa do vídeo."
+      },
+      {
+       "objecao": "AL: a legenda de 26–34 s junta 35 dias, uma cidade e uma faixa percentual em ~8 s.",
+       "resposta": "Aceito. O dado do Inpe sobre Ribeirão Preto saiu do vídeo e da descrição, até porque o texto completo da FAPESP nunca chegou a ser conferido. Agora cada legenda tem um só dado: ~1.000 L/dia, ~1–2 km de altura e 'estimativas de A. Nobre' sob as barras."
+      },
+      {
+       "objecao": "CD: 5 ambientes novos e um eixo horizontal no motor 8 são um custo desproporcional para 44 s. Eu aprovaria com dois mundos: tronco e rio no céu.",
+       "resposta": "Aceito a proposta dos dois mundos e rebato o adiamento para uma rodada futura. Sem o percurso horizontal, o vídeo não precisa de um modo novo no motor 8: o contador volta a ser de altitude, como no Portal #2, e o céu reaproveita aquelas camadas. O que é realmente novo é o interior do tronco, a copa, o sprite da gota Pingo com poses, a fita neon rosa do rio (partículas que o motor já faz) e a faixa do rio Amazonas com a silhueta dos Andes como camadas estáticas de fundo. Ainda é mais caro que um convidado do Podcast, e não escondo isso. Mas deixou de ser desproporcional."
+      },
+      {
+       "objecao": "TH: o dado novo era de umidade, ainda estava marcado como 'conferir', e a legenda não podia ficar longa.",
+       "resposta": "Aceito. Esse dado saiu. Os números novos foram conferidos em mais de uma fonte (Agência FAPESP, ((o))eco, relatório de 2014), mas são estimativas de um pesquisador, e o vídeo diz isso na tela. Há um limite que assumo: os 20 bilhões de t são a transpiração da floresta inteira, não uma medida do fluxo do rio voador. Por isso o texto diz 'a floresta joga pro céu' e nunca 'o rio voador carrega'."
+      },
+      {
+       "objecao": "Risco competitivo, objeção minha a mim mesmo: a comparação de Nobre circula em reportagens desde 2014 (FAPESP, ((o))eco, O Liberal em 2025).",
+       "resposta": "Registro com honestidade. A comparação é conhecida no jornalismo ambiental, mas não sei se é conhecida em Shorts. Essa é uma hipótese que não consigo checar com o YouTube bloqueado. O diferencial está na imagem: os dois rios, um em cima do outro e no mesmo quadro, disputando uma corrida de barras. Nenhuma das matérias que encontrei mostra isso. A troca tem um custo real: perdi o 'até a sua torneira', que era o elo pessoal. Compenso com o motivo de compartilhamento 'Manda pra quem acha que o maior rio do Brasil corre no chão', que é hipótese de compartilhamento, sem métrica."
       }
      ]
     }
@@ -813,6 +830,7 @@
   }
  },
  "retiradas": [
+  "TH-2",
   "PR-1",
   "AL-1"
  ]
