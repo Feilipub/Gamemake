@@ -154,7 +154,7 @@ ROTULOS = {                                                                     
     'linha_tempo': [('ESQUEMA (NÃO É ESCALA EXATA)', 192, 200), ('HOJE', 326, 30)],
     'orbita': [('SOL', 0, 0)],
     'megafauna_br': [('PREGUIÇA-GIGANTE', 170, 108), ('GLIPTODONTE', 270, 150)],
-    'estepe': [], 'cidade': [], 'globo': [], 'floresta': [], 'geleira': [], 'titulo': []}
+    'estepe': [], 'cidade': [], 'globo': [], 'floresta': [('HIPÓTESE EM DEBATE', 192, 22)], 'geleira': [], 'titulo': []}
 
 # ---------------------------------------------------------------- render one frame
 class Motor:

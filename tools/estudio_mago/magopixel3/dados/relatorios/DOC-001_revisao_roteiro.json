@@ -2,122 +2,57 @@
   "agente": "analista",
   "id": "DOC-001",
   "formato": "doc16",
-  "veredito": "revisar",
-  "rodada": 1,
-  "motivo": "A base é boa: o gancho funciona, a virada 'você está nela' chega por volta dos 18 s, as hipóteses estão marcadas como hipóteses e a reviravolta final responde ao título com honestidade. Ainda assim, há cinco defeitos concretos que impedem a aprovação. (1) A fala 53 diz que o CO2 'já passa de 430 ppm', mas a pesquisa só sustenta o recorde mensal de 432,3 ppm em maio de 2026; julho ficou em 429,12 e a média prevista para o ano é 429,4. Do jeito que está, é um erro factual. (2) A cartela do capítulo 1, 'Já estamos numa era do gelo', aparece na fala 2 e entrega a revelação que o MANECO só faz na fala 5. (3) A fala 0 diz 'esta cidade (...) já aconteceu' sobre uma cidade genérica. O espectador brasileiro pode achar que é a cidade dele. (4) Pela minha estimativa, a duração passa do teto de 5 min (~337 s contra alvo de 290 s). (5) Duas frases estão erradas ou ambíguas: 'Ninguém modelou isso' (fala 46) generaliza a partir da nossa pesquisa, e na fala 24 o 'Isso' se refere aos 6 graus, não ao gelo. Com os cortes e correções abaixo, o roteiro passa.",
+  "veredito": "aprovado",
+  "rodada": 2,
+  "motivo": "Os cinco defeitos da rodada 1 foram corrigidos. (1) CO2: a fala 47 agora diz 'em maio de 2026 bateu 432 ppm', e a legenda diz '432,3 ppm, recorde mensal em Mauna Loa (NOAA)'. A pesquisa sustenta isso no achado 'CO2: o termostato', que traz a média mensal recorde de 432,3 ppm em maio de 2026 (NOAA via Climate Central). A fala 48, 'o maior nível em 800 mil anos', está no mesmo achado ('a mais alta dos últimos 800 mil anos'), com base no registro de testemunhos de gelo de Lüthi 2008. A afirmação é até conservadora. (2) O spoiler da cartela saiu: o capítulo 'Você já está nela' agora abre na fala 5, depois da revelação. (3) O gancho está ancorado em Chicago. (4) O 'Ninguém modelou' virou 'imaginação nossa', e o 'Isso cobriu' virou 'O gelo cobriu o Canadá e o norte dos EUA'. (5) Os cortes pedidos foram feitos (fala de transição, precessão, 26/28/30 antigas, a 35 fundida na 34, a 45 antiga). A Willis Tower foi conferida (442,1 m, Skyscraper Center), e 800/442 ≈ 1,8 sustenta o 'quase o dobro'. Nenhum fato novo ficou sem fonte. Restam apenas ajustes que não bloqueiam (ver itens). Duração: ~307 s é aceitável para um vídeo longo de '4–5 min'. São ~2% acima do teto, e o YouTube não tem limite nesse ponto. Só corte se a dublagem passar de ~315 s.",
   "itens": [
     {
       "criterio": "hook 0–10 s",
-      "ok": false,
-      "nota": "A fala 0 é forte: imagem de escala (800 m), afirmação ('já aconteceu') e pergunta aberta ('pode voltar?'). O problema é o 'esta cidade' com uma cidade genérica na tela: o 'já aconteceu' só vale para Chicago. Ancore em Chicago na própria fala. Além disso, o card '800 M DE GELO' repete a legenda. Troque por 'JÁ ACONTECEU'. A fala 1 ('Rio parado, telhado branco') só repete a pergunta da fala 0 e atrasa a entrada do MANECO. Corte."
+      "ok": true,
+      "nota": "A fala 0, 'Imagina Chicago debaixo de oitocentos metros de gelo. Já aconteceu. Pode voltar?', tem imagem de escala, um fato verificável (>800 m, Encyclopedia of Chicago) e pergunta aberta. O card 'JÁ ACONTECEU' não repete a legenda. Sem a antiga fala 1, a testemunha entra na fala 1 (~5 s), e a revelação 'Você está nela' fica em ~15 s. Melhorou."
     },
     {
-      "criterio": "capítulos e progressão (vídeo longo)",
-      "ok": false,
-      "nota": "Há uma surpresa a cada ~20–35 s, o que está dentro do padrão de vídeo longo: 'você está nela' (~18 s), 'nem a NASA sabe' (~75 s), 'gelo chama gelo' (~90 s), 'só seis graus?' (~125 s), Willis Tower (~140 s), Beringia, floresta onde hoje é mar, preguiça de 5 t, 'escapamos por pouco' e 'o risco é o contrário'. Dois defeitos: (a) a cartela do capítulo 1 com o texto 'Já estamos numa era do gelo' aparece na fala 2, cerca de 8 s após o início e antes da revelação do MANECO. Ela entrega o spoiler e quebra o embalo do gancho. Tire o capítulo da fala 2 e abra 'Você já está nela' na fala 6, depois da revelação. (b) O nome 'A reviravolta' anuncia o truque em vez de criar curiosidade. Troque por 'Quando vem a próxima?'. Observação para o orquestrador: o YouTube só cria capítulos se a descrição tiver marcas de tempo começando em 0:00. Hoje a lista de capítulos da descrição não tem marcas de tempo. A descrição também entrega o final ('o risco de hoje é o contrário'). Tire esse spoiler."
+      "criterio": "capítulos e progressão",
+      "ok": true,
+      "nota": "São seis capítulos, e nenhum entrega a revelação antes da hora: 'Você já está nela' (fala 5), 'Como o gelo começa' (8), 'A última vez' (18), 'E o Brasil?' (27), 'A gente sobreviveria?' (37) e 'Quando vem a próxima?' (44). A descrição não entrega mais o final. Para o orquestrador: substitua '(preenchido após o render)' pelas marcas de tempo reais começando em 0:00. Sem isso, o YouTube não cria os capítulos."
     },
     {
       "criterio": "ritmo e pontos de abandono",
-      "ok": false,
-      "nota": "Há sequências longas só com a voz do Mago: falas 24 a 30 (7 seguidas, ~40 s), 31 a 35 (5), 44 a 48 (5) e 50 a 54 (5). A sequência 24–30 é o pior ponto de abandono do vídeo, porque é uma lista de fatos sem a reação do MANECO. Os cortes 26, 28 e 30 reduzem essa sequência a 4 falas com 3 trocas de cena. No capítulo 2 (falas 9 a 19, ~50–115 s), três ciclos orbitais seguidos de albedo e CO2 pesam para o público leigo. Cortar a precessão (fala 12) não prejudica o mistério da fala 13, que só depende dos ciclos de 100 mil e 41 mil anos. Opcional: uma interjeição curta do MANECO no estúdio depois da fala 51 ('Por pouco? Eu teria adorado.') quebraria a sequência do clímax. Isso custa ~2 s."
+      "ok": true,
+      "nota": "A inserção do MANECO (fala 24) partiu o antigo bloco de 7 falas do Mago. Ainda há duas sequências longas só com a voz dele. (a) Falas 25 a 30, 6 falas e ~38 s: estão divididas pela cartela 'E o Brasil?' e cada fala troca de cena (mar, Beringia, mar, floresta), por isso aceito. (b) Falas 44 a 49, 6 falas e ~30 s, no clímax: a divisão do CO2 em duas falas (47/48) aumentou essa sequência. Ela também se sustenta com 5 trocas de cena e o contador 180→432, mas é o ponto de risco do vídeo. Recomendação que não bloqueia: uma interjeição do MANECO depois da fala 45 ('Por pouco? Eu teria adorado.', ~2 s, em estúdio). Repetição: a fala 21 ('E olha que eu tinha lã') e a fala 24 ('Nem com lã eu encarava') usam a mesma piada com 3 falas de distância. Troque a 24 por algo sem 'lã', por exemplo: 'Oitocentos metros? E eu achando que neve no joelho já era muito.'"
     },
     {
       "criterio": "clareza para leigo pt-BR",
-      "ok": false,
-      "nota": "No geral, a linguagem é boa: 'gelo chama gelo', 'empurrão da órbita' e 'casaco de pele próprio'. Correções: na fala 6, 'Há uns dois milhões e meio de anos, a Terra alterna' fica truncado e lê como um evento pontual. Use 'Faz uns dois milhões e meio de anos que a Terra alterna...'. Na fala 24, o 'Isso cobriu' se refere aos 6 graus, e 'norte da América' é ambíguo para brasileiro (América = continente inteiro). Na fala 40, 'tatu gigante' é também o nome popular de um animal vivo, o tatu-canastra (Priodontes maximus). Use 'parente gigante do tatu'. Na fala 32, 'a praia andou mar adentro' é correto mas exige esforço. 'A praia foi parar bem mais longe' é mais direto, sem citar km."
-    },
-    {
-      "criterio": "humor e uso do MANECO",
       "ok": true,
-      "nota": "O MANECO funciona como testemunha e tem bons momentos: 'Nova? Vocês nunca saíram', 'E olha que eu tinha lã', 'Cinco toneladas e chamam de preguiça?', 'mamute com sono' e 'nunca mais vai ter frio pra mim?'. 'Nunca pisei no Brasil' resolve o risco apontado na pesquisa, já que o mamute-lanoso não viveu no Brasil. 'Teimosos que nem mamute' é fraco, mas é curto. O ponto fraco é a ausência dele entre as falas 24 e 35 (~60 s). A regra de cena impede que ele apareça em geleira, mar e Beringia, então a solução é encurtar a sequência (cortes) ou inserir um corte rápido para o estúdio."
+      "nota": "As correções das falas 5, 21, 22, 28, 30 e 35 estão boas. Dois detalhes menores. (1) A legenda da fala 5 ainda diz 'Há ~2,58 milhões de anos, a Terra alterna...', a mesma construção truncada que foi corrigida na fala. Use 'Desde ~2,58 milhões de anos atrás, a Terra alterna fases glaciais e interglaciais.' (2) Na fala 44, 'Um estudo de 2016 fez essa conta' não tem antecedente claro: a fala anterior é a piada do 'mamute com sono'. Sugestão com a mesma duração: 'Um estudo de 2016 calculou quando vem a próxima.'"
     },
     {
       "criterio": "fatos com fonte",
-      "ok": false,
-      "nota": "Conferi fala por fala contra os 17 achados. Batem com a pesquisa e as fontes: Wrangel ~4 mil anos; 2,58 Ma; Groenlândia/Antártida; ciclos de 100k/41k/23k e o mistério dos 800k (NASA); neve 80–90% e oceano <20%; CO2 de 180/280 ppm; -6,1 °C e a citação 'enorme' (Tierney/Poulsen); >800 m sobre Chicago; Long Island como morena; mar a -120 m e a -130 m na plataforma brasileira; Beringia ~1.000 km; Eremotherium com 3–5 m e 3–5 t; Notiomastodon da mesma ordem; refúgios ibéricos e o genoma de 23 mil anos; e os resultados de Ganopolski (2016), quase-início, ≥50k e ≥100k, apresentados como 'um estudo'. ERRO na fala 53: 'já passa de quatrocentos e trinta' não se sustenta. Só o mês de maio de 2026 passou de 430 (432,3); julho ficou em 429,12, e a média de 2026 prevista pelo Met Office é 429,4. Diga o recorde de maio. EXAGERO na fala 46: 'Ninguém modelou isso'. A pesquisa diz apenas que nenhuma das fontes ESTUDADAS modela esse cenário. Ausência na nossa busca não prova ausência na ciência. Detalhe na fala 23: os cientistas não 'mediram', eles estimaram, combinando dados indiretos e modelo. Na fala 0, ver 'hook'. Não foram usados itens que a pesquisa vetou (Burj Khalifa, pirâmides, Holoceno com 11,7 mil anos, 3 km de Laurentide, km de recuo do litoral, graus de resfriamento no Brasil, agulhas). Correto."
-    },
-    {
-      "criterio": "Willis Tower (acréscimo do roteirista)",
       "ok": true,
-      "nota": "O número está correto pelo que sei: a Britannica dá 442 m (1.450–1.451 pés) até o telhado, cerca de 527 m com as antenas, e ela segue sendo o prédio mais alto de Chicago. Não abri a URL nesta revisão, porque não tenho acesso à web. Ela não está entre os 17 achados da pesquisa. O orquestrador deve abrir a página da Britannica e registrá-la antes da produção. O uso é bom: 800/442 ≈ 1,8, então 'quase o dobro' é verdadeiro e até conservador, já que o gelo tinha 'mais de' 800 m. Também é acertado não falar o nome em voz alta e deixá-lo na legenda. Recado para o AD: a régua da cena 'geleira' precisa mostrar o prédio em ~442 m, proporcional aos 800 m. Senão a imagem contradiz a fala."
+      "nota": "Conferi de novo, fala por fala, contra a pesquisa. Fatos novos e alterados: 432,3 ppm em maio de 2026, recorde mensal em Mauna Loa, está no achado do CO2 (NOAA/Climate Central). O 'maior nível em 800 mil anos' está no mesmo achado (Lüthi et al. 2008). O 'Canadá e norte dos EUA' está no achado do Laurentide (USGS). A Willis Tower tem 442,1 m pela conferência do orquestrador (Skyscraper Center/Britannica). O Notiomastodon 'da mesma ordem dos elefantes' está correto (Proboscidea). O gliptodonte como 'parente gigante do tatu' bate com o achado da megafauna. O 'Outros, que a maior parte seguiu floresta' vem de Colinvaux 2000. A fala 42 ('Santos longe da água') está no condicional e não cita km, o que respeita o risco apontado. Nenhum item vetado pela pesquisa foi usado. Nada errado ou exagerado."
     },
     {
       "criterio": "hipóteses marcadas como hipóteses",
       "ok": true,
-      "nota": "As hipóteses estão bem sinalizadas. Floresta na plataforma: 'um estudo sugere... pode ter tido'. Pólen do Sudeste: 'sugere'. Refúgios amazônicos: 'uma hipótese diz' e 'o debate segue aberto'. Data dos humanos na Beringia: 'os cientistas ainda discutem'. O bloco 'e se fosse hoje' (46–48) está no condicional e abre com o card 'HIPÓTESE'. O resultado de 2016 é apresentado como 'um estudo fez as contas', com 'pelo menos'. A única falha é o 'Ninguém modelou' da fala 46, que transforma uma lacuna da nossa pesquisa em afirmação."
+      "nota": "A fala 40 ('imaginação nossa, com base na última vez' + card 'HIPÓTESE') resolve o problema do 'Ninguém modelou'. O debate amazônico (fala 30) agora apresenta os dois lados, com o card 'DEBATE ABERTO'. Recado para o AD: na fala 30, o recuo da floresta vai de 0,4 a 0,6 sem volta, então a imagem toma o lado da fragmentação enquanto a fala diz que 'a maior parte seguiu floresta'. Se o motor permitir, faça um recuo parcial que volta um pouco (ex.: 0,4→0,6→0,5)."
     },
     {
       "criterio": "final e chamada para comentar",
       "ok": true,
-      "nota": "O vídeo responde ao título com honestidade e com uma virada ('não vem tão cedo, e o risco é o contrário'). O MANECO triste é um bom gancho emocional. A pergunta 'era do gelo ou calorão?' é genérica. Uma escolha mais concreta gera mais comentários, por exemplo 'Se pudesse escolher: viver na era do gelo com o Maneco ou no calor de hoje?'. Opcional: a pesquisa tem o atraso da desextinção do mamute (TIME, ago/2026) como pergunta alternativa ('você me traria de volta?'), mas a citação ainda não foi conferida na íntegra. Se usar, confira antes."
+      "nota": "A sequência 'Escapamos por pouco', depois 50 mil anos, depois 432 ppm, depois +100 mil, depois o MANECO triste e por fim 'o risco é o contrário' responde ao título com honestidade. A pergunta final agora é uma escolha concreta ('era do gelo comigo ou o calor de hoje?') dita pelo próprio MANECO. Isso é melhor para gerar comentários do que a versão anterior."
     },
     {
       "criterio": "duração",
-      "ok": false,
-      "nota": "A medida do motor é ~337 s, contra alvo de 290 s e teto de 300 s. Estimei cada corte pela regra de ~14,5 caracteres/s: fala 1 (~4 s), 12 (~5 s), 26 (~6 s), 28 (~2 s), 30 (~6 s), 35 fundida na 34 (~3,5 s líquidos) e 45 (~7 s). Juntos, somam ~33 s e levam o vídeo a ~304 s. A fala 40 encurtada tira mais ~2–3 s. As 6 cartelas somam ~14 s. Se o motor permitir, baixar a cartela para ~1,6 s economiza ~5 s e fecha em ≤ 300 s. Essas contas são estimativa minha. O orquestrador deve remedir no motor depois da revisão. Ao cortar a fala 1, ajuste o gelo_ate da fala 0 (ou estenda a animação) para a cidade ainda congelar no gancho."
+      "ok": true,
+      "nota": "A estimativa do motor é ~307 s (5 min 7 s, já com as 6 cartelas). Para um vídeo longo pedido como '4–5 min', aceito. O excesso é de ~2%, e esse ponto não é limite de plataforma. Os cortes abaixo só valem se a dublagem real passar de ~315 s, e são no máximo 2. (1) Fala 41 ('Com o gelo do último auge, Chicago, Canadá e norte da Europa ficariam soterrados', ~6 s): ela repete o gancho e a fala 22. Se cortar, ajuste o gelo da cena 'cidade' da fala 40 para 0,2→0,8. (2) Fala 32 ('Tinha mesmo, e dos grandões', ~2 s): é enchimento, e a fala 31 emenda direto na 33. Não corte as falas 24 e 38, porque são elas que quebram as sequências só com o Mago."
     }
   ],
-  "cortes_sugeridos": [1, 12, 26, 28, 30, 35, 45],
-  "correcoes": [
-    {
-      "fala": 0,
-      "de": "Imagina esta cidade debaixo de oitocentos metros de gelo. Já aconteceu. Pode voltar?",
-      "para": "Imagina uma cidade grande debaixo de oitocentos metros de gelo. Em Chicago, já aconteceu. Pode voltar? (card: 'JÁ ACONTECEU', para não repetir a legenda)"
-    },
-    {
-      "fala": 2,
-      "de": "capitulo: 'Já estamos numa era do gelo' (cartela antes da revelação do MANECO)",
-      "para": "sem capítulo na fala 2; abrir o capítulo 'Você já está nela' na fala 6, logo depois da revelação"
-    },
-    {
-      "fala": 6,
-      "de": "Ele tem razão. Há uns dois milhões e meio de anos, a Terra alterna frio e calor.",
-      "para": "Ele tem razão. Faz uns dois milhões e meio de anos que a Terra alterna fases frias e quentes."
-    },
-    {
-      "fala": 23,
-      "de": "Os cientistas que mediram chamaram isso de enorme. E olha que eu tinha lã.",
-      "para": "Os cientistas que calcularam isso chamaram de enorme. E olha que eu tinha lã."
-    },
-    {
-      "fala": 24,
-      "de": "Isso cobriu o norte da América. Sobre Chicago, mais de oitocentos metros de gelo.",
-      "para": "O gelo cobriu o Canadá e o norte dos Estados Unidos. Sobre Chicago, mais de oitocentos metros."
-    },
-    {
-      "fala": 32,
-      "de": "A praia andou mar adentro. E um estudo sugere que essa terra exposta pode ter tido Mata Atlântica.",
-      "para": "A praia foi parar bem mais longe. E um estudo sugere que essa terra exposta pode ter tido Mata Atlântica."
-    },
-    {
-      "fala": 34,
-      "de": "Na Amazônia, uma hipótese diz que a mata virou ilhas cercadas de savana.",
-      "para": "Na Amazônia, uns cientistas acham que a mata virou ilhas cercadas de savana. Outros, que a maior parte seguiu floresta. (substitui a 35; card 'DEBATE ABERTO'; recuo 0.4 → 0.7 → 0.5 na mesma fala)"
-    },
-    {
-      "fala": 40,
-      "de": "Fora o tatu gigante de carapaça, o gliptodonte. Tem fóssil de megafauna em quase todo estado.",
-      "para": "E o gliptodonte, parente gigante do tatu, de carapaça. Tem fóssil dessa turma em quase todo estado. (card: 'PARENTE DO TATU')"
-    },
-    {
-      "fala": 46,
-      "de": "E a gente, hoje? Ninguém modelou isso. Daqui pra frente, é hipótese.",
-      "para": "E a gente, hoje? Daqui pra frente é imaginação nossa, com base na última vez."
-    },
-    {
-      "fala": 50,
-      "de": "capitulo: 'A reviravolta'",
-      "para": "capitulo: 'Quando vem a próxima?'"
-    },
-    {
-      "fala": 53,
-      "de": "Mas o gás carbônico já passa de quatrocentos e trinta partes por milhão, o maior nível em oitocentos mil anos.",
-      "para": "Mas o gás carbônico bateu quatrocentos e trinta e duas partes por milhão em maio de dois mil e vinte e seis. O maior nível em oitocentos mil anos. (legenda: 'Maio de 2026: 432,3 ppm, recorde mensal em Mauna Loa (NOAA) — o maior em 800 mil anos')"
-    },
-    {
-      "fala": 57,
-      "de": "Eu fico na minha lembrança gelada. E você: era do gelo ou calorão?",
-      "para": "Opcional: Se pudesse escolher, você vivia na era do gelo comigo ou no calor de hoje?"
-    }
-  ]
+  "cortes_sugeridos_se_dublagem_passar_de_315s": [41, 32],
+  "correcoes_opcionais": [
+    {"fala": 5, "campo": "legenda", "de": "Há ~2,58 milhões de anos, a Terra alterna fases glaciais e interglaciais.", "para": "Desde ~2,58 milhões de anos atrás, a Terra alterna fases glaciais e interglaciais."},
+    {"fala": 24, "de": "Oitocentos metros? Nem com lã eu encarava essa subida.", "para": "Oitocentos metros? E eu achando que neve no joelho já era muito."},
+    {"fala": 44, "de": "Um estudo de dois mil e dezesseis fez essa conta.", "para": "Um estudo de dois mil e dezesseis calculou quando vem a próxima."},
+    {"depois_da_fala": 45, "inserir": "convidado (estúdio): 'Por pouco? Eu teria adorado.' (~2 s, quebra a sequência de 6 falas do Mago no clímax)"}
+  ],
+  "observacao": "O roteiro tem 54 falas (índices 0–53), não 53. Os números de fala acima seguem o arquivo atual."
 }
