@@ -1,0 +1,107 @@
+{
+ "agente": "algoritmo",
+ "propostas": [
+  {
+   "id": "AL-1",
+   "titulo": "Entrevista Impossível: a Lua está terminando com a Terra (3,8 cm por ano)",
+   "formato": "Podcast do Mago / Entrevistas Impossíveis (convidado-personagem, loop) — convidada inédita no catálogo: a Lua",
+   "gancho_2s": "A Lua está terminando com a Terra. Três vírgula oito centímetros por ano.",
+   "roteiro_resumido": [
+    "0–2 s: close na Lua em pixel art, olhos marejados, microfone neon; legenda '3,8 cm/ano'. Ela diz o gancho.",
+    "2–8 s: Mago, incrédulo: 'Como assim terminando?' Lua: 'Todo ano eu me afasto um pouquinho. Mediram com laser.'",
+    "8–15 s: corte para o espelho refletor deixado pela Apollo 11 em 1969 (pixel art); um feixe de laser vai e volta. Legenda: 'Laser medido desde 1969'.",
+    "15–22 s: Mago: 'E de quem é a culpa?' Lua aponta para os oceanos: 'Das marés. Elas me empurram e ainda deixam o dia de vocês mais longo.'",
+    "22–28 s: Lua, dramática: 'Um dia, lá no futuro distante, eu vou parecer pequena demais pra cobrir o Sol inteiro num eclipse.' Legenda: 'estimativa, daqui a centenas de milhões de anos'.",
+    "28–32 s: Mago vira para a câmera: 'E aí, a culpa é da Terra ou da Lua?' Lua começa a frase do gancho de novo (loop)."
+   ],
+   "duracao_s": 32,
+   "audio": "Trilha original synth lo-fi melancólica (estilo 'música de término'), vozes Chatterbox próprias (Mago e Lua); efeito de 'pew' do laser com eco de ida e volta no segundo 9; pausa de silêncio de 0,5 s antes de 'Das marés'; a trilha termina no mesmo acorde em que começa para o loop ficar sem emenda.",
+   "por_que_viraliza": "Hipótese: o gancho junta um enquadramento emocional conhecido (término de relacionamento) a um número concreto e conferível (3,8 cm/ano), o que dá motivo para não deslizar nos primeiros 2 s. Motivo concreto de COMPARTILHAMENTO: piada pronta para mandar a alguém ('a Lua fazendo o que seu ex fez: se afastando devagar'). Motivo concreto de COMENTÁRIO: a pergunta final 'a culpa é da Terra ou da Lua?' é uma disputa de dois lados com resposta científica (as marés), e quem sabe corrige quem erra. 32 s é coerente com a promessa: o gancho promete um número e uma causa, e o vídeo entrega os dois mais uma consequência, sem enrolar até 60 s. O final volta à primeira fala, favorecendo replays (que, desde 31/03/2025, contam como views no Shorts — ver evidências). Sem métricas reais do canal, nada disso é previsão de desempenho.",
+   "titulo_publicacao": "A Lua está indo embora 3,8 cm por ano 🌙 #shorts",
+   "descricao": "Entrevista Impossível com a Lua. Ela se afasta da Terra cerca de 3,8 cm por ano, medido com laser desde que a Apollo 11 deixou espelhos refletores lá em 1969. A culpa é das marés. E aí: culpa da Terra ou da Lua? Fontes: NASA Goddard (eclipse.gsfc.nasa.gov/help/ApolloLaser.html) e NASA JPL. O fim dos eclipses totais é estimativa de longuíssimo prazo.",
+   "evidencias": [
+    {
+     "tipo": "fato",
+     "texto": "Desde 31/03/2025 a contagem de views de Shorts registra cada vez que o Short começa ou é reassistido, sem tempo mínimo; a métrica anterior passou a se chamar 'visualizações engajadas' (engaged views), que continua valendo para monetização e YPP. Relevância: o loop final gera replays contados como views. Confirmado pelo trecho da página da Ajuda exibido na busca; o acesso direto ao support.google.com foi bloqueado pela rede desta sessão.",
+     "fonte": "https://support.google.com/youtube/answer/2991785?hl=en"
+    },
+    {
+     "tipo": "fato",
+     "texto": "A Ajuda do YouTube define 'Visualizados (x deslizados)' como a porcentagem de vezes em que os espectadores assistiram ao Short em vez de deslizar para longe, ao lado de 'Mostrado no feed' (vezes em que o Short apareceu no feed). Fica em YouTube Studio > Análises > Conteúdo > filtro Shorts. Confirmado pelo trecho da página exibido na busca; acesso direto bloqueado pela rede.",
+     "fonte": "https://support.google.com/youtube/answer/12220281?hl=en"
+    },
+    {
+     "tipo": "hipotese",
+     "texto": "Que 'visualizados x deslizados' tem peso no ranking do Shorts é afirmação de blogs de terceiros (Buffer, vidIQ etc.). Não encontrei documentação oficial que dê peso ou limite numérico a essa métrica: não confirmado. Uso a métrica só como diagnóstico do gancho.",
+     "fonte": "não confirmado em fonte oficial"
+    },
+    {
+     "tipo": "hipotese",
+     "texto": "O enquadramento 'término de relacionamento' e a pergunta final de dois lados aumentam compartilhamentos e comentários. O canal não tem métricas reais, então não há dado próprio que sustente isso.",
+     "fonte": "experiência geral de criadores, sem fonte oficial"
+    },
+    {
+     "tipo": "fato",
+     "texto": "Conteúdo: a Lua se afasta cerca de 3,8 cm por ano (a JPL cita ~3,7 cm), medido por laser em refletores deixados a partir da Apollo 11 (1969); a causa são as marés, que também desaceleram a rotação da Terra. Dizer 'cerca de' no vídeo.",
+     "fonte": "https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html ; https://www.jpl.nasa.gov/news/earth-moon-system/"
+    },
+    {
+     "tipo": "hipotese",
+     "texto": "O prazo exato para o fim dos eclipses solares totais não foi conferido em fonte oficial nesta fase. Precisa ser falado só como estimativa ('daqui a centenas de milhões de anos') ou cortado se ninguém confirmar a fonte.",
+     "fonte": "não confirmado"
+    }
+   ]
+  },
+  {
+   "id": "AL-2",
+   "titulo": "Árvores na Terra x estrelas na Via Láctea: quem tem mais? (escolha um lado antes de ver)",
+   "formato": "Short interativo (variação do 'Pare o vídeo'/'Ache o diferente'): disputa de dois lados com o Mago como juiz e revelação rápida",
+   "gancho_2s": "Tem mais árvores na Terra ou estrelas na Via Láctea?",
+   "roteiro_resumido": [
+    "0–2 s: tela dividida em pixel art: à esquerda uma árvore, à direita uma estrela, com a pergunta em legenda cinética. O Mago faz a pergunta.",
+    "2–6 s: 'Comenta ÁRVORE ou ESTRELA antes da resposta. Três, dois, um...' Contagem com barra neon.",
+    "6–11 s: lado da estrela: a galáxia em pixel art se enche de pontos; legenda 'Via Láctea: ~100 bilhões de estrelas (estimativa NASA; outras chegam a 400 bi)'.",
+    "11–17 s: lado da árvore: a floresta pixel cresce até estourar a tela; legenda '~3 trilhões de árvores (estudo na Nature, 2015)'.",
+    "17–21 s: Mago bate o martelo: 'Árvores ganham. Mesmo na estimativa mais alta de estrelas, são umas 7 vezes mais árvores.'",
+    "21–24 s: 'Quem você conhece que ia errar essa? Manda pra ele.' O corte volta para a tela dividida inicial (loop)."
+   ],
+   "duracao_s": 24,
+   "audio": "Trilha original chiptune em tensão crescente durante a contagem; tique-taque nos 3 segundos; silêncio total de 0,4 s antes do martelo; 'plim' estelar no lado da estrela e farfalhar de folhas 8-bit no lado da árvore; acorde de vitória curto. Vozes Chatterbox próprias. Sem música de terceiros.",
+   "por_que_viraliza": "Hipótese: a pergunta binária é entendida em menos de 2 s sem contexto, e a resposta é contraintuitiva (a maioria tende a apostar em 'estrelas'), o que segura até a revelação. Motivo concreto de COMENTÁRIO: o pedido explícito 'comenta ÁRVORE ou ESTRELA' gera um comentário de uma palavra, fácil de fazer, e a revelação gera réplicas ('mas e as estrelas de outras galáxias?'). Motivo concreto de COMPARTILHAMENTO: virar teste para outra pessoa ('manda pra quem ia errar'). 24 s é coerente: uma pergunta, dois números, um veredito; esticar além disso trairia a promessa de resposta rápida. A revelação rápida e os números na tela favorecem replays para conferir. Produção simples (pixel art, sem mídia de terceiros) e diferente do catálogo (nenhum vídeo compara árvores e estrelas). Sem métricas reais do canal: nenhuma previsão de views.",
+   "titulo_publicacao": "Mais ÁRVORES ou mais ESTRELAS? Comenta antes de ver 🌳⭐ #shorts",
+   "descricao": "Escolha um lado antes da resposta! A Terra tem cerca de 3 trilhões de árvores (Crowther et al., Nature, 2015). A Via Láctea tem por volta de 100 bilhões de estrelas pela estimativa da NASA, e outras estimativas chegam a 400 bilhões. Mesmo assim, as árvores ganham. Os números de estrelas são estimativas: ninguém conta uma por uma.",
+   "evidencias": [
+    {
+     "tipo": "fato",
+     "texto": "Hoje o Shorts aceita vídeos de até 3 minutos (verticais ou quadrados), desde 15/10/2024; antes o limite era 1 minuto. Para este formato a escolha de 24 s é editorial, não uma exigência. Confirmado pelo título e trecho da página oficial na busca; acesso direto ao support.google.com e ao blog.youtube bloqueado pela rede desta sessão.",
+     "fonte": "https://support.google.com/youtube/answer/15424877?hl=en"
+    },
+    {
+     "tipo": "fato",
+     "texto": "Shorts com mais de 1 minuto e reivindicação ativa do Content ID, de qualquer política, são bloqueados. Para músicas da biblioteca de áudio do Shorts o limite é de até 1 minuto; vídeos mais longos devem usar música livre de royalties. Esta proposta usa trilha própria e fica bem abaixo de 1 min, então não corre esse risco.",
+     "fonte": "https://support.google.com/youtube/answer/13053317 ; https://support.google.com/youtube/answer/13486873?hl=en"
+    },
+    {
+     "tipo": "fato",
+     "texto": "A métrica 'Visualizados (x deslizados)' mede a porcentagem de vezes em que as pessoas assistiram em vez de deslizar. É a métrica a acompanhar para saber se a pergunta-gancho funciona, quando houver dados reais.",
+     "fonte": "https://support.google.com/youtube/answer/12220281?hl=en"
+    },
+    {
+     "tipo": "hipotese",
+     "texto": "Um blog do YouTube de agosto de 2026, citado num resumo de busca, diria que a partir de 24/08/2026 as views em todo o YouTube passaram a contar desde o primeiro frame. Não consegui abrir a fonte oficial: não confirmado. Não usar como base de decisão até alguém conferir.",
+     "fonte": "não confirmado"
+    },
+    {
+     "tipo": "hipotese",
+     "texto": "Pedidos explícitos de comentário de uma palavra e perguntas binárias aumentam o número de comentários. Isso não está documentado pelo YouTube e não há métricas do canal que sustentem.",
+     "fonte": "experiência geral de criadores, sem fonte oficial"
+    },
+    {
+     "tipo": "fato",
+     "texto": "Conteúdo: cerca de 3,04 trilhões de árvores na Terra (Crowther et al., Nature 525, 2015). A Via Láctea tem cerca de 100 bilhões de estrelas pela estimativa da NASA, e outras fontes dão de 100 a 400 bilhões. 3,04 tri ÷ 400 bi ≈ 7,6, então 'umas 7 vezes mais' vale até no pior caso. Falar como estimativa.",
+     "fonte": "https://pubmed.ncbi.nlm.nih.gov/26331545/ ; https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html"
+    }
+   ]
+  }
+ ]
+}

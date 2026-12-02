@@ -67,7 +67,7 @@
     {
       "id": "CD-2",
       "titulo": "Entrevista Impossível: a Lua está terminando com a Terra (3,8 cm por ano)",
-      "formato": "Podcast do Mago / Entrevistas Impossíveis (motor 7, roteiro corte3_*), com uma convidada nova: a Lua em pixel art. Variação de tom: a entrevista é encenada como uma 'DR' (discussão de relação) — a Lua chega com uma caixa de mudança no colo, anunciando que está indo embora. Precisa: retrato novo da Lua via repaint.py (rosto de crateras, olheiras, segurando caixa de papelão com objetos: a bandeira? não — só itens genéricos: um espelhinho, uma pedra, um lenço), json do rig, voz sintética nova em tts/refs/, fotos NASA (domínio público).",
+      "formato": "Podcast do Mago / Entrevistas Impossíveis (motor 7, roteiro corte3_*), com uma convidada nova: a Lua em pixel art. Variação de tom: a entrevista é encenada como uma 'DR' (discussão de relação) — a Lua chega com uma caixa de mudança no colo, anunciando que está indo embora. Precisa: retrato novo da Lua via repaint.py (rosto de crateras, olheiras, segurando uma caixa de papelão com itens genéricos: um espelhinho, uma pedra, um lenço), json do rig, voz sintética nova em tts/refs/, fotos NASA (domínio público).",
       "gancho_2s": "Terra, a gente precisa conversar. Eu tô indo embora.",
       "roteiro_resumido": [
         "QUADRO 0 (imagem): estúdio neon roxo e rosa do podcast; na cadeira do convidado, a Lua em pixel art, cinza-perolada, com crateras e olheiras, abraçada a uma caixa de mudança de papelão escrita 'COISAS DA LUA'. Legenda já na tela: 'ELA TÁ INDO EMBORA: 3,8 CM POR ANO'. SOM: motivo do Mago cortado por um suspiro longo da Lua.",
