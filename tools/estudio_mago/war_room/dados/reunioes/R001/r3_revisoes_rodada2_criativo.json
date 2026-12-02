@@ -1,0 +1,124 @@
+{
+  "agente": "criativo",
+  "revisoes": [
+    {
+      "proposta": "CD-1",
+      "mudancas": [
+        "Cortei a parada do DNA (33–37 s). Era a batida que a retenção apontou como 'lista' logo depois da pausa do microscópio. A queda de 100 nm para 0,1 nm virou 2 s sem fala, com linhas de velocidade e três tiques do contador (100 → 10 → 1 → 0,1 nm). A duração caiu de 56 para 52 s, e o render tem teto de 54 s.",
+        "Cortei o cartão separado do estádio. A analogia agora acontece dentro da própria cena do átomo: a nuvem de elétrons é desenhada como anéis concêntricos de neon que lembram arquibancadas vistas de cima, com a legenda 'SE O ÁTOMO FOSSE UM ESTÁDIO…'. A câmera empurra até o pontinho central e revela que ele é a Formiga do catálogo, acenando. São um cenário e uma troca de câmera a menos, sem perder a imagem.",
+        "Troquei a frase vaga 'mundo micro novo' por um inventário do que precisa ser construído, levantado lendo o código (jornada.py e trilha.py). A lista está no campo 'formato', para a produção orçar antes de aprovar.",
+        "A hipótese sobre trilha.py virou fato parcial, conferido no código. A bateria já sai sozinha com a API atual. O baixo, o arpejo e o pad só atenuam, não zeram, e por isso a mudança necessária é um parâmetro opcional de ganho por camada, sem estilo novo. O estilo 'quantum' saiu da proposta.",
+        "Os tamanhos do poro e da escama deixaram de sustentar alguma fala. O contador mede o TAMANHO DO MAGO, que é uma escolha de roteiro, e nenhuma fala diz o tamanho do poro ou da escama. A hipótese desses tamanhos só afeta a proporção do desenho, e o '~' continua no contador."
+      ],
+      "resposta_objecoes": [
+        {
+          "objecao": "trend / concorrencia / algoritmo: é o episódio mais caro da leva (mundo micro novo em jornada.py, sons novos, moldura de celular).",
+          "resposta": "ACEITO EM PARTE. O custo era real e estava mal descrito. Cortei dois assets (o DNA e o cartão do estádio) e escrevi o inventário com base no código: a paleta 'micro' em PAL; um ramo de draw_world com 4 objetos (poro, escama, cocos e fago) mais o átomo-arquibancada; fmt_value com submúltiplos (mm, µm, nm) e '~', já que hoje ele só formata m e km inteiros; em build_audio, intensidade invertida e climax=None para 'micro', porque hoje a intensidade SOBE com o progresso e o clímax dispara taiko e bumbo, o que é o oposto do que este vídeo quer; o mapeamento 'micro' para o estilo 'abismo'; amb_micro em sons2.py (pulso cardíaco); e a moldura de celular como overlay. REBATO a ideia de que isso desqualifica a proposta. O motor 8 já interpola o valor em escala log, e a bolha, o Mago, a física de mola, a câmera, o contador e a mixagem são reaproveitados sem mudança. O que se constrói é um mundo, e não um motor. A moldura de celular é o pagamento da lacuna aberta no segundo 1, e cortá-la para economizar destruiria o vídeo. Se a produção, com este inventário na mão, achar o custo alto para esta leva, a decisão certa é adiar CD-1 para a próxima leva, e não tirar o 'O SEU'."
+        },
+        {
+          "objecao": "trend / algoritmo / concorrencia: os tamanhos do poro e da escama estão como hipótese e precisam de '~'.",
+          "resposta": "ACEITO a conferência e mantenho o '~'. Mas a objeção pesa menos do que parece. O contador mostra o tamanho do Mago (0,1 mm e 0,03 mm), um valor de roteiro e não uma afirmação sobre a pele. As falas dessas paradas ('Um poro. Esse dedo tá suando agora.' e 'Pele morta. Ele tá trocando essa camada o tempo todo.') não têm número. Se a conferência mostrar outras proporções, muda o desenho do poro em relação à bolha, e não o roteiro. Não tive busca na web nesta rodada para conferir, por isso os dois valores continuam marcados como hipótese."
+        },
+        {
+          "objecao": "algoritmo / concorrencia: a trilha que perde camadas ainda é hipotética; confirmar que trilha.py desliga faixas antes de começar.",
+          "resposta": "CONFERIDO NO CÓDIGO, e o resultado é parcial. Em trilha.render(), o bumbo e a bateria são multiplicados por 'rhythm', que zera quando a intensidade fica em 0,25 ou abaixo, ou dentro de uma pausa. A bateria sair 'nas bactérias' já funciona hoje. O baixo cai no mínimo para cerca de 12% (0,3 × 0,4 numa pausa com I=0), o arpejo para 25% e o pad para 55%. Ou seja, eles ATENUAM, mas não zeram. Os sinos FM não passam pela automação, e o 'sobra um sino' sai de graça. Para zerar baixo, arpejo e pad, basta um parâmetro opcional (por exemplo, layer_gain={'bass': fn, 'pad': fn}) com padrão None, que não muda os vídeos já feitos. Não precisa de estilo novo. Se essa mudança não entrar, o vídeo sai com o pad baixo sob o sino, e o recurso continua audível."
+        },
+        {
+          "objecao": "retencao: com 56 s e 7 paradas, o trecho do DNA (33–37 s) pode soar como lista; se passar de 56 s, cortar o DNA.",
+          "resposta": "ACEITO e antecipo o corte, sem esperar o render. A sua regra ('corto o DNA antes de qualquer silêncio') estava certa: a pausa do microscópio e o silêncio antes do átomo são os dois momentos de tensão, e o DNA era a única parada sem relação com o dedo, porque não é 'desse dedo' no mesmo sentido do poro, da pele e da bactéria. Agora são 6 paradas e 52 s, e o meio vai da pausa (25–28 s) direto ao fago e ao átomo."
+        },
+        {
+          "objecao": "algoritmo: render final abaixo de 58 s.",
+          "resposta": "ACEITO, com margem maior: o alvo é 52 s e o teto de render, 54 s. O end card do motor 8 (END_CARD = 3,2 s em jornada.py) já está dentro desse teto, porque o loop 49–52 s substitui o cartão padrão."
+        },
+        {
+          "objecao": "trend / concorrencia: a originalidade tem teto porque a viagem de escala é um gênero clássico.",
+          "resposta": "ACEITO e não vou forçar. O gênero é conhecido, e o que é do Mago Pixel aqui é a lacuna 'de quem é o dedo?', paga com o 'O SEU' na moldura de celular, a trilha que se esvazia e agora a Formiga do catálogo no centro de um átomo-arquibancada. Não adiciono um gimmick só para subir a nota."
+        }
+      ],
+      "nova_versao": {
+        "formato": "Portal do Mago (motor 8), mundo novo 'micro', em fusão com a PR-1 (crédito: pausa do microscópio de luz). O contador gigante mostra o TAMANHO DO MAGO, com '~'. INVENTÁRIO A CONSTRUIR (levantado em jornada.py e trilha.py): (1) jornada.py: entrada 'micro' em PAL; ramo 'micro' em draw_world com 4 objetos em pixel art (poro com gota, escama que descola, cachos de cocos, fago) e o átomo desenhado como anéis-arquibancada com a Formiga no centro; fmt_value com mm/µm/nm e '~' (hoje só formata m e km inteiros); em build_audio, para 'micro', intensidade INVERTIDA (cai com o progresso) e climax=None, para não disparar taiko e bumbo no átomo; o estilo 'micro' mapeado para 'abismo'; (2) trilha.py: parâmetro opcional de ganho por camada (padrão None, compatível com os vídeos existentes) para zerar baixo, arpejo e pad; a bateria já sai com a API atual; (3) sons2.py: amb_micro (pulso cardíaco grave) e efeitos (blob, rangido, cliques, baque do fago com Doppler); (4) overlay da moldura de celular para a revelação. São reaproveitados sem mudança: a bolha e a física de mola, o Mago, a câmera, o contador, as legendas, dub2.py, capa.py, a mixagem e o rig da Formiga. Saíram do escopo: a parada do DNA, o cartão separado do estádio e o estilo novo 'quantum'.",
+        "roteiro_resumido": [
+          "QUADRO 0 (imagem): a Bolha do Portal, do tamanho de um grão de sal, pousada entre dunas rosadas iluminadas de neon roxo; são os sulcos de uma digital, mas ainda não dá para saber. Contador no topo: '1,7 m'. Legenda: 'ISSO NÃO É UM DESERTO'. Nenhuma moldura de celular visível. SOM: motivo do Mago (harpa + sino) e um 'tum' grave que faz as dunas vibrarem.",
+          "0–2 s: Mago, de dentro da bolha: 'Isso não é um deserto. É um dedo.' A câmera sobe 1 segundo e mostra que as dunas fazem curvas de digital. SOM: obturador + pulso grave.",
+          "2–7 s: a runa acende e o contador desaba em cascata, de 1,7 m para ~0,1 mm. Fala: 'Vou encolher 17 bilhões de vezes. Segura.' O chão treme no ritmo de um coração. Fala: 'Esse tremor? É o coração do dono desse dedo.' (a lacuna 'de quem é o dedo?' fica aberta). SOM: whoosh descendente com o tom subindo e o batimento como terremoto.",
+          "7–13 s, Mago ~0,1 mm: um poro de suor vira uma cratera, e uma gota sobe dela como uma bolha de lava transparente. Fala: 'Um poro. Esse dedo tá suando agora.' A física de mola da bolha balança no pulso. SOM: 'blob' líquido grave.",
+          "13–19 s, Mago ~0,03 mm: uma escama de pele morta se descola do chão como uma placa tectônica e a bolha desliza pela beirada. Fala: 'Pele morta. Ele tá trocando essa camada o tempo todo.' SOM: rangido seco de papel.",
+          "19–25 s, Mago ~0,001 mm: cachos de esferas lilás, como uvas do tamanho de pedregulhos. A bolha bate numa delas. Fala: 'Bactérias. Moram na pele. Em todo dedo… inclusive nesse.' SOM: cliques de vidro contra borracha; a bateria sai (intensidade abaixo de 0,25).",
+          "25–28 s, PAUSA (crédito PR-1): o contador trava, o som cai, o Mago sussurra: 'Daqui pra baixo, nenhum microscópio de luz enxerga.' SOM: 1 s de quase silêncio e um tique.",
+          "28–33 s, ~100 nm: um vírus com cabeça geométrica e pernas, igual a um módulo lunar, pousa em cima da bactéria ao lado da bolha. Fala: 'Um vírus que só caça bactéria.' SOM: baque metálico com Doppler, e o baixo sai.",
+          "33–35 s, QUEDA SEM FALA: linhas de velocidade, a bolha achata, e o contador dá três tiques secos (100 → 10 → 1 → 0,1 nm). SOM: só os tiques e o whoosh subindo de tom; o arpejo sai.",
+          "35–43 s, 0,1 nm, CLÍMAX: tudo escurece. Restam a bolha, anéis concêntricos de neon muito tênues (a nuvem de elétrons, com cara de arquibancada vista de cima) e um pontinho de luz no centro; contador '~0,000 000 000 1 m'. 1 s de silêncio total. Sussurro: 'Isso é um átomo. Se ele fosse um estádio, o núcleo seria uma formiga no meio do campo.' Legenda: 'SE O ÁTOMO FOSSE UM ESTÁDIO…'. A câmera empurra até o pontinho, e ele é a Formiga do catálogo, minúscula, acenando. SOM: só um sino FM e eco.",
+          "43–49 s: o Mago olha a própria mão ficar translúcida. Fala: 'Esse dedo é quase só vazio. E sabe de quem ele é?' Corte seco: o contador dispara de 0,1 nm para 1,7 m em meio segundo, a câmera abre e mostra uma moldura de celular em pixel art com este vídeo rodando e um dedo tocando a tela. Legenda gigante: 'O SEU.' SOM: implosão invertida e motivo do Mago.",
+          "49–52 s: legenda de comentário: 'SE VOCÊ É QUASE SÓ VAZIO, POR QUE NÃO ATRAVESSA A PAREDE?' (crédito AL). A câmera mergulha de volta na digital e o último quadro é idêntico ao quadro 0 (loop)."
+        ],
+        "duracao_s": 52,
+        "audio": "Trilha original de trilha.py no estilo existente 'abismo' (ré menor, escuro, lento), com intensidade INVERTIDA para o mundo micro: começa cheia e vai PERDENDO camadas conforme o Mago encolhe. A bateria sai nas bactérias (já funciona com a API atual), o baixo sai no vírus e o arpejo e o pad saem na queda (com o novo parâmetro opcional de ganho por camada). No átomo sobra só o sino FM, que já fica fora da automação. Sem taiko nem bumbo de clímax (climax=None). O som se esvaziar é a mensagem. Assinatura: whoosh com o tom subindo a cada ordem de grandeza e três tiques secos na queda de 33–35 s. Efeitos sintetizados em sons2.py: pulso cardíaco grave (amb_micro, 2–13 s), 'blob' da gota, rangido da pele, cliques nos cocos, baque do fago com Doppler, tique de contador. Pausas: ~1 s na frase do microscópio e 1 s de silêncio total antes do átomo. Corte seco no retorno a 1,7 m. Voz do Mago com dub2.py, sussurrada a partir da pausa. Mixagem padrão do motor 8 (trilha -15 dB da fala, ambiência -24 dB, -14 LUFS). Nenhum áudio de terceiros. Render final com alvo de 52 s e teto de 54 s.",
+        "descricao": "O Mago entrou na Bolha do Portal e encolheu do tamanho de uma pessoa (1,7 m) até o tamanho de um átomo (0,1 nanômetro) sem sair de um dedo: um poro de suor, pele morta se soltando, as bactérias que vivem normalmente na pele, um vírus que ataca bactérias e, por fim, um átomo. O contador mostra o tamanho aproximado do Mago; a comparação do estádio com a formiga é uma aproximação de escala. Tudo em pixel art, com trilha e efeitos originais. Se você é quase só vazio, por que não atravessa a parede? Comenta. #PortalDoMago #ciencia #curiosidades",
+        "evidencias": [
+          {
+            "tipo": "fato",
+            "texto": "1,7 m ÷ 0,1 nm = 1,7 × 10^10, ou seja, cerca de 17 bilhões de vezes; o diâmetro de um átomo é da ordem de 0,1 nm.",
+            "fonte": "https://en.wikipedia.org/wiki/Atomic_radius"
+          },
+          {
+            "tipo": "fato",
+            "texto": "A pele da ponta dos dedos é glabra (sem pelos) e tem alta densidade de glândulas sudoríparas écrinas.",
+            "fonte": "https://en.wikipedia.org/wiki/Glabrousness ; https://en.wikipedia.org/wiki/Eccrine_sweat_gland"
+          },
+          {
+            "tipo": "fato",
+            "texto": "Staphylococcus epidermidis faz parte da flora normal da pele humana e forma cocos de cerca de 0,5 a 1,5 µm, agrupados em cachos.",
+            "fonte": "https://en.wikipedia.org/wiki/Staphylococcus_epidermidis"
+          },
+          {
+            "tipo": "fato",
+            "texto": "O limite de resolução do microscópio óptico é de cerca de 0,2 µm (200 nm), e por isso a pausa fica entre a bactéria (~1 µm) e o vírus (~100 nm).",
+            "fonte": "https://en.wikipedia.org/wiki/Optical_microscope"
+          },
+          {
+            "tipo": "fato",
+            "texto": "Bacteriófagos são vírus que infectam bactérias. Muitos têm cabeça icosaédrica, cauda e fibras que lembram pernas, com tamanho na faixa de dezenas a ~200 nm.",
+            "fonte": "https://en.wikipedia.org/wiki/Bacteriophage"
+          },
+          {
+            "tipo": "fato",
+            "texto": "O núcleo é de 10 mil a 100 mil vezes menor que o átomo. Num estádio de ~200 m, isso dá um núcleo de ~2 a 20 mm, a faixa de tamanho de uma formiga (conta da equipe, dita como aproximação).",
+            "fonte": "https://en.wikipedia.org/wiki/Atomic_nucleus"
+          },
+          {
+            "tipo": "fato",
+            "texto": "A matéria não se atravessa por causa da repulsão eletromagnética e do princípio de exclusão de Pauli. É a resposta científica da pergunta de comentário.",
+            "fonte": "https://en.wikipedia.org/wiki/Pauli_exclusion_principle"
+          },
+          {
+            "tipo": "fato",
+            "texto": "Em trilha.render(), o bumbo e a bateria são multiplicados por 'rhythm' = clip((I-0,25)/0,5)·(1-pausa), que zera com intensidade de 0,25 ou menos ou dentro de uma pausa. O baixo (0,3+0,7I), o arpejo (piso 0,25) e o pad (0,55+0,45I) só atenuam, e os sinos não passam pela automação. Zerar baixo, arpejo e pad exige um parâmetro opcional de ganho por camada.",
+            "fonte": "/home/user/Gamemake/tools/estudio_mago/geracao2/trilha.py (linhas 101-179)"
+          },
+          {
+            "tipo": "fato",
+            "texto": "No motor 8, a intensidade da trilha SOBE com o progresso da viagem (inten = 0,25 + 0,55·P + …) e o clímax dispara taiko e bumbo no ponto mais profundo; o mapeamento de estilo só conhece oceano, espaço e centro; fmt_value só formata m e km inteiros. Por isso o mundo 'micro' exige ramos próprios nesses três pontos.",
+            "fonte": "/home/user/Gamemake/tools/estudio_mago/geracao2/jornada.py (linhas 122-131, 425-428, 567-579)"
+          },
+          {
+            "tipo": "hipotese",
+            "texto": "O poro de suor fica na faixa de décimos de milímetro e a escama de pele morta (corneócito) tem algumas dezenas de micrômetros. Os valores só afetam a proporção do desenho, porque o contador mostra o tamanho do Mago e as falas não citam esses números. Conferir antes do render. Sem busca na web nesta rodada.",
+            "fonte": ""
+          },
+          {
+            "tipo": "hipotese",
+            "texto": "'Quase só vazio' é uma simplificação clássica (os elétrons ocupam o espaço como nuvens de probabilidade); a fala usa 'quase' e nenhum percentual.",
+            "fonte": ""
+          },
+          {
+            "tipo": "hipotese",
+            "texto": "O custo do inventário (paleta, 4 objetos e o átomo-arquibancada, formatador, ramo de áudio, parâmetro de trilha, amb_micro e moldura) é uma estimativa de direção criativa, sem medição de horas do estúdio.",
+            "fonte": ""
+          }
+        ]
+      },
+      "retirada": false
+    }
+  ]
+}

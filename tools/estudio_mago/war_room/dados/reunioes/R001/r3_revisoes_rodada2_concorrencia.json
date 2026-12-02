@@ -1,0 +1,106 @@
+{
+ "agente": "concorrencia",
+ "nota_de_pesquisa": "Buscas feitas em 2026-12-02 para a rodada 2. (1) A comparação de Antonio Nobre entre a água que a floresta solta por dia (~20 bilhões de t) e a vazão do rio Amazonas (~17 bilhões de t) aparece de forma consistente na Agência FAPESP, em ((o))eco e no relatório 'O Futuro Climático da Amazônia' (2014). É uma estimativa de divulgação, não um dado de monitoramento. (2) A altitude dos rios voadores (jato de baixos níveis) fica em ~1–2 km, segundo o INPA e a Revista Brasileira de Climatologia. Outras fontes falam em até 3 km. O YouTube continua inacessível neste ambiente, e não há métricas reais do canal no contexto.",
+ "revisoes": [
+  {
+   "proposta": "CI-1",
+   "mudancas": [
+    "A promessa mudou. A versão anterior prometia chuva na cidade do espectador e só tinha um dado de umidade (Ribeirão Preto). A nova promete 'a floresta joga mais água pro céu que o Amazonas pro mar' e paga isso com números que valem para qualquer espectador: ~20 bilhões contra ~17 bilhões de toneladas por dia, ditos como estimativa de Antonio Nobre.",
+    "A torneira, o mapa do Brasil, a cidade e a parede dos Andes como cenário próprio saíram. Ficam dois mundos, como o CD pediu: o tronco por dentro e o céu sobre a floresta. O rio Amazonas e a silhueta dos Andes passam a ser camadas desse mesmo cenário do céu.",
+    "O percurso horizontal ('km desde o oceano') virou eixo vertical de altitude: 0 m na raiz, ~40 m na copa, ~1.500 m no rio voador. É o eixo nativo do motor 8, e as camadas de céu podem ser reaproveitadas do Portal #2 ('subi do chão até o espaço').",
+    "Os 26–34 s, que eram uma legenda densa, viraram uma recompensa visual: o rio no céu em cima, o rio Amazonas embaixo e duas barras de 'toneladas por dia' disputando uma corrida. Antes delas, a legenda fixa 'Quem ganha? Palpite!' fica 1 s na tela.",
+    "Saíram o 'Será que a sua chuva veio de lá?' e o 'Comenta sua cidade'. O fecho afirma só o que a fonte sustenta: 'parte disso volta como chuva no Centro-Oeste, Sudeste e Sul' (CPI), sem porcentagem e sem cidade.",
+    "Uma legenda por batida, com um único dado em cada uma.",
+    "Duração: de 44 s para 40 s. O loop agora é raiz → raiz: Pingo cai como chuva e pousa no mesmo ponto do quadro 0."
+   ],
+   "resposta_objecoes": [
+    {
+     "objecao": "PR: o trecho de 26–34 s troca o clímax por uma estatística de Ribeirão Preto, que é tempo morto para quem não mora lá. Precisa de uma recompensa visual ou de um número que valha para qualquer cidade.",
+     "resposta": "Aceito integralmente. A legenda de Ribeirão Preto saiu. No lugar dela entra a corrida de barras entre o rio Amazonas, visível embaixo no mesmo quadro, e a água que a floresta solta para o céu, com ~17 contra ~20 bilhões de t por dia. É um número nacional, e cada barra é uma imagem, não uma leitura. A pausa de 1 s com 'Quem ganha? Palpite!' antes do resultado recria a lacuna logo depois da revelação do rio aos 14–22 s, em vez de deixá-la morrer."
+    },
+    {
+     "objecao": "PR e AL: o gancho afirma, o fim ressalva ('talvez'), e a promessa de chuva ('pode chover na sua cidade') não é paga por um dado que é de umidade.",
+     "resposta": "Aceito o diagnóstico, mas não a solução que o AL sugeriu. Trocar 'chuva' por 'umidade' no título deixaria a promessa honesta e fraca, porque 'o ar da sua cidade fica 20% mais úmido' não é algo que se mande para um amigo. Preferi trocar a promessa por outra que a fonte sustenta por inteiro. O gancho afirma uma comparação (floresta contra Amazonas), e o vídeo a paga com os dois números aos 22–30 s. A ressalva fica onde precisa estar, na palavra 'estimativa' da legenda, e não no clímax. O fecho sobre chuva diz só 'parte', o que a síntese da CPI sustenta, e deixou de ser a promessa do vídeo."
+    },
+    {
+     "objecao": "AL: a legenda de 26–34 s junta 35 dias, uma cidade e uma faixa percentual em ~8 s.",
+     "resposta": "Aceito. O dado do Inpe sobre Ribeirão Preto saiu do vídeo e da descrição, até porque o texto completo da FAPESP nunca chegou a ser conferido. Agora cada legenda tem um só dado: ~1.000 L/dia, ~1–2 km de altura e 'estimativas de A. Nobre' sob as barras."
+    },
+    {
+     "objecao": "CD: 5 ambientes novos e um eixo horizontal no motor 8 são um custo desproporcional para 44 s. Eu aprovaria com dois mundos: tronco e rio no céu.",
+     "resposta": "Aceito a proposta dos dois mundos e rebato o adiamento para uma rodada futura. Sem o percurso horizontal, o vídeo não precisa de um modo novo no motor 8: o contador volta a ser de altitude, como no Portal #2, e o céu reaproveita aquelas camadas. O que é realmente novo é o interior do tronco, a copa, o sprite da gota Pingo com poses, a fita neon rosa do rio (partículas que o motor já faz) e a faixa do rio Amazonas com a silhueta dos Andes como camadas estáticas de fundo. Ainda é mais caro que um convidado do Podcast, e não escondo isso. Mas deixou de ser desproporcional."
+    },
+    {
+     "objecao": "TH: o dado novo era de umidade, ainda estava marcado como 'conferir', e a legenda não podia ficar longa.",
+     "resposta": "Aceito. Esse dado saiu. Os números novos foram conferidos em mais de uma fonte (Agência FAPESP, ((o))eco, relatório de 2014), mas são estimativas de um pesquisador, e o vídeo diz isso na tela. Há um limite que assumo: os 20 bilhões de t são a transpiração da floresta inteira, não uma medida do fluxo do rio voador. Por isso o texto diz 'a floresta joga pro céu' e nunca 'o rio voador carrega'."
+    },
+    {
+     "objecao": "Risco competitivo, objeção minha a mim mesmo: a comparação de Nobre circula em reportagens desde 2014 (FAPESP, ((o))eco, O Liberal em 2025).",
+     "resposta": "Registro com honestidade. A comparação é conhecida no jornalismo ambiental, mas não sei se é conhecida em Shorts. Essa é uma hipótese que não consigo checar com o YouTube bloqueado. O diferencial está na imagem: os dois rios, um em cima do outro e no mesmo quadro, disputando uma corrida de barras. Nenhuma das matérias que encontrei mostra isso. A troca tem um custo real: perdi o 'até a sua torneira', que era o elo pessoal. Compenso com o motivo de compartilhamento 'Manda pra quem acha que o maior rio do Brasil corre no chão', que é hipótese de compartilhamento, sem métrica."
+    }
+   ],
+   "nova_versao": {
+    "titulo": "Portal do Mago: subi com uma gota da Amazônia até o rio que corre no céu",
+    "formato": "portal do mago (motor 8: o Mago na Bolha encolhida, eixo vertical de altitude, contador 'altitude', 2 mundos: tronco por dentro e céu sobre a floresta; camadas de céu reaproveitadas do Portal #2)",
+    "gancho_2s": "A floresta joga mais água pro céu que o Amazonas pro mar.",
+    "roteiro_resumido": [
+     "0–2 s: close na raiz de uma árvore pixel art, com a gota 'Pingo' (rostinho) no chão úmido. Texto e fala do Mago: 'A floresta joga mais água pro céu que o Amazonas pro mar.' Contador: 'altitude: 0 m'.",
+     "2–12 s (clímax visual 1): a Bolha do Mago encolhe e segue Pingo, que sobe pelo tronco por dentro como num elevador ('gluglu'). O contador vai até ~40 m. Legenda única: 'Árvore grande: ~1.000 litros por dia (estimativa, A. Nobre)'.",
+     "12–14 s: Pingo sai por uma folha e vira vapor. 0,5 s de silêncio total.",
+     "14–22 s (clímax visual 2): o contador dispara até ~1.500 m. A câmera abre, e milhões de pontinhos de vapor formam uma fita neon rosa sobre a floresta. O Mago: 'Um rio. No céu.' Legenda: 'rio voador: ~1 a 2 km de altura (INPA)'.",
+     "22–30 s (recompensa do meio): o Mago olha para baixo, e lá está o rio Amazonas cortando a floresta, no mesmo quadro. Legenda fixa por 1 s: 'Quem ganha? Palpite!'. Duas barras de 'toneladas por dia' correm: Amazonas → mar ~17 bilhões; floresta → céu ~20 bilhões. A barra da floresta passa a do Amazonas. Legenda pequena: 'estimativas de Antonio Nobre'.",
+     "30–36 s: a fita rosa bate na silhueta dos Andes, ao fundo do mesmo cenário, e faz a curva com a seta '→ Centro-Oeste, Sudeste, Sul'. O Mago: 'E parte disso volta como chuva lá embaixo.' (sem porcentagem e sem cidade).",
+     "36–40 s: chuva pixel. Pingo cai e pousa na mesma raiz do quadro 0. O Mago: 'Manda pra quem acha que o maior rio do Brasil corre no chão.' Ploc, e o vídeo volta ao primeiro frame (loop)."
+    ],
+    "duracao_s": 40,
+    "audio": "Trilha original de synth (trilha.py), que ganha uma camada a cada subida: percussão de gotas no tronco e pad aéreo no céu. Efeitos: o 'gluglu' de elevador no tronco, o 'whoosh' na curva dos Andes, um 'tick-tick' crescente nas barras e o mesmo 'ploc' no primeiro e no último frame para costurar o loop. Pausa de 0,5 s antes da revelação do rio e 1 s de silêncio no 'Quem ganha?'. Vozes Chatterbox do Mago e de Pingo (aguda, só interjeições).",
+    "por_que_viraliza": "O gancho é uma comparação concreta e contraintuitiva (a floresta contra o maior rio do mundo), paga com duas barras no mesmo quadro, o que dá um motivo de compartilhamento pronto ('o maior rio do Brasil não corre no chão'). Isso é hipótese, sem métrica do canal. O palpite antes das barras gera comentários sem pedir que a pessoa saia do vídeo. Até onde as buscas alcançam, a comparação de Nobre circula em reportagens, mas não como Short animado em pixel art em pt-BR. Essa é uma hipótese que não consegui verificar, porque o YouTube está bloqueado aqui.",
+    "titulo_publicacao": "A floresta joga mais água pro céu que o rio Amazonas pro mar 🌳💧 #portaldomago",
+    "descricao": "O Mago seguiu a gota Pingo da raiz de uma árvore da Amazônia até um 'rio voador', a cerca de 1 a 2 km de altura (INPA). Uma árvore grande pode transpirar cerca de mil litros por dia, e a floresta inteira, cerca de 20 bilhões de toneladas de água por dia, mais que os ~17 bilhões que o rio Amazonas despeja no oceano. Esses números são estimativas do pesquisador Antonio Nobre. Parte dessa umidade volta como chuva no Centro-Oeste, no Sudeste e no Sul. Seu palpite foi certo? Comenta.",
+    "evidencias": [
+     {
+      "tipo": "fato",
+      "texto": "Estimativa de Antonio Nobre: a floresta amazônica transpira ~20 bilhões de toneladas de água por dia, mais que os ~17 bilhões de toneladas por dia que o rio Amazonas despeja no oceano. Dizer como estimativa.",
+      "fonte": "https://agencia.fapesp.br/danca-da-chuva/20488"
+     },
+     {
+      "tipo": "fato",
+      "texto": "A mesma comparação (evaporação de ~20 bilhões de t, maior que a vazão do Amazonas) aparece no relatório 'O Futuro Climático da Amazônia' (2014), em matéria de ((o))eco.",
+      "fonte": "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/28749-temos-que-zerar-o-desmatamento-agora-diz-antonio-nobre.pdf"
+     },
+     {
+      "tipo": "fato",
+      "texto": "O jato de baixos níveis sul-americano (o 'rio voador') fica em uma faixa de ~1–2 km acima do nível do mar. Outras fontes de divulgação falam em até ~3 km, por isso o vídeo diz '~1 a 2 km'.",
+      "fonte": "https://inct-servamb.inpa.gov.br/publ_livres/2015/Rios_voadores-3-A_sazonalidade_do_transporte.pdf"
+     },
+     {
+      "tipo": "fato",
+      "texto": "Rios voadores levam umidade da Amazônia que contribui para chuvas no Centro-Oeste, no Sul e em boa parte do Sudeste. O fecho diz só 'parte'.",
+      "fonte": "https://www.climatepolicyinitiative.org/wp-content/uploads/2025/10/REL-Sintese-Rios-Voadores.pdf"
+     },
+     {
+      "tipo": "fato",
+      "texto": "Estimativa de Antonio Nobre: uma árvore grande transpira cerca de mil litros de água por dia.",
+      "fonte": "https://www.nationalgeographicbrasil.com/meio-ambiente/2024/08/o-que-sao-rios-voadores-e-qual-e-a-sua-importancia"
+     },
+     {
+      "tipo": "hipotese",
+      "texto": "Os 20 bilhões de t são a transpiração total da floresta, e não o fluxo medido do rio voador. O roteiro evita dizer que 'o rio no céu carrega mais que o Amazonas'.",
+      "fonte": ""
+     },
+     {
+      "tipo": "hipotese",
+      "texto": "A comparação floresta contra Amazonas circula no jornalismo ambiental desde 2014, mas eu não sei o quanto ela está saturada em Shorts, porque o YouTube está bloqueado neste ambiente.",
+      "fonte": ""
+     },
+     {
+      "tipo": "hipotese",
+      "texto": "Reaproveitar as camadas de céu do Portal #2 reduz o custo. Isso depende de como os assets do motor 8 estão organizados, e a produção precisa confirmar.",
+      "fonte": ""
+     }
+    ]
+   },
+   "retirada": false
+  }
+ ]
+}
