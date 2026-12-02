@@ -67,7 +67,6 @@ def decidir(C, gravar=True, catalogo=None):
     faltas = [f'rodada {ult}: {AGENTES[ag]["sigla"]} não avaliou' for ag in AGENTES if ult and ag not in C['rodadas'][ult]]
     ocorr = []; res = []
     for iid, idea in I.items():
-        if idea['retirada']: res.append(dict(id=iid, titulo=idea.get('titulo'), status='retirada', motivo='retirada na revisão')); continue
         votos = {}; ultima = None
         for n in rodadas:                                                                     # most recent round that scored this idea wins
             for ag, obj in C['rodadas'][n].items():
@@ -79,6 +78,8 @@ def decidir(C, gravar=True, catalogo=None):
                     if sim >= WR.PARECIDO and notas['originalidade'] > teto:
                         ocorr.append(f'{iid} parece "{tit}" (semelhança {sim:.2f}): originalidade de {AGENTES[ag]["sigla"]} limitada a {teto}'); notas['originalidade'] = teto
                     votos[ag] = dict(total=sum(notas.values()), notas=notas, voto=av['voto'], justificativa=av.get('justificativa', ''), pontos_fracos=av.get('pontos_fracos', []), rodada=n); ultima = n
+        if idea['retirada']:                                                                   # votes cast before the withdrawal stay on record
+            h = idea.get('historico') or [{}]; res.append(dict(id=iid, titulo=idea.get('titulo'), status='retirada', motivo='retirada na revisão: ' + (h[-1].get('mudancas') or h[-1].get('resposta') or '')[:300], votos=votos, ultima_rodada=ultima)); continue
         validos = {ag: v for ag, v in votos.items() if ag != AUTOR}
         if len(validos) < 3: res.append(dict(id=iid, titulo=idea.get('titulo'), status='nao_avaliada', motivo=f'só {len(validos)} avaliações válidas', votos=votos)); continue
         tots = [v['total'] for v in validos.values()]; media = statistics.mean(tots); dp = statistics.pstdev(tots)

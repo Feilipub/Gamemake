@@ -12,7 +12,7 @@ def tabela(cab, linhas):
     if not linhas: return vazio('sem dados')
     return '<div class="tw"><table><thead><tr>' + ''.join(f'<th>{e(c)}</th>' for c in cab) + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in l) + '</tr>' for l in linhas) + '</tbody></table></div>'
 def selo(s):
-    cls = {'aprovada': 'ok', 'aprovado': 'ok', 'APROVADO': 'ok', 'concluido': 'ok', 'revisar': 'warn', 'aguardando_humano': 'warn', 'aguardando_agente': 'info', 'pronto': 'info', 'executando': 'info',
+    cls = {'aprovada': 'ok', 'aprovado': 'ok', 'APROVADO': 'ok', 'concluido': 'ok', 'revisar': 'warn', 'aguardando_humano': 'warn', 'aguardando_agente': 'info', 'confirmada': 'ok', 'hipotese': 'warn', 'experimental': 'info', 'pronto': 'info', 'executando': 'info',
            'rejeitada': 'bad', 'falhou': 'bad', 'REPROVADO': 'bad', 'retirada': 'mut', 'nao_avaliada': 'na', 'NÃO AVALIADO': 'na', 'NÃO AVALIADA': 'na'}.get(str(s), 'mut')
     return f'<span class="selo {cls}">{e(s)}</span>'
 
@@ -43,7 +43,7 @@ def aba_dashboard(D, acoes):
     return h
 
 def aba_agentes(D):
-    h = '<div class="ag">' + ''.join(f'<div class="agc" style="border-color:{a["cor"]}"><b style="color:{a["cor"]}">{e(a["sigla"])} · {e(a["nome"])}</b><p>{e(a["papel"])}</p><code>.claude/agents/{e(a["arquivo"])}.md</code></div>' for a in K.AGENTES.values()) + '</div>'
+    h = '<div class="ag">' + ''.join(f'<div class="agc" style="border-color:{a["cor"]};border-left-width:6px"><b>{e(a["sigla"])} · {e(a["nome"])}</b><p>{e(a["papel"])}</p><code>.claude/agents/{e(a["arquivo"])}.md</code></div>' for a in K.AGENTES.values()) + '</div>'
     for c in D['ciclos']:
         if not c['D']: h += f'<h3>{e(c["id"])}</h3>' + vazio('consenso ainda não rodou neste ciclo'); continue
         linhas = []

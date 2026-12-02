@@ -53,3 +53,10 @@ class T(Base):
         self.rodada(1, self.todos('I1', [84, 86, 82, 88])); D = K.decidir(K.carregar(self.c), catalogo=[])
         self.assertLessEqual(len(D['selecionadas']), N.cfg()['producao']['videos_por_ciclo'])
 if __name__ == '__main__': unittest.main()
+class Retirada(Base):
+    def test_ideia_retirada_mantem_os_votos_dados_antes(self):
+        self.rodada(1, self.todos('I1', [70, 70, 70, 70]))
+        N.gravar(os.path.join(K.pasta(self.c), 'revisao1.json'), dict(revisoes=[dict(ideia='I1', retirada=True, mudancas='sem fonte primária')]))
+        r = next(x for x in K.decidir(K.carregar(self.c), catalogo=[])['resultados'] if x['id'] == 'I1')
+        self.assertEqual(r['status'], 'retirada'); self.assertEqual(len(r['votos']), 5); self.assertIn('sem fonte', r['motivo'])
+
