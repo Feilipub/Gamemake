@@ -210,10 +210,36 @@
    "etapa": "qa",
    "para": "revisao_final",
    "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T14:57:02",
+   "tipo": "transicao",
+   "etapa": "revisao_final",
+   "para": "aguardando_aprovacao",
+   "motivo": "limite de revisões: decisão final documentada (O defeito que bloqueava na rodada 1 foi corrigido e conferido nos quadros. Em 26,5 s, o FLÁVIO aparece no holofote, com a sala escura, a etiqueta 'FLÁVIO FLAMINGO' e a legenda 'MEU FILHO.'. A virada cai no rosto certo, e não há card por cima. Em 27,5 s, o MAGO aparece com '?!' e 'COMO ASSIM?', também sem card: o 'LADRÃO DE ROSA' não atravessa mais o corte. O diagnóstico do orquestrador mudou o meu entendimento da rodada 1: a causa era o card de 1,8 s numa fala de cerca de 1,38 s, não o holofote. Errei na hipótese, e a correção aplicada é a correta. O 'LADRÃO DE ROSA' agora está em 33,0 s, no plano do FLÁVIO, sobre as pernas, longe do rosto. Ele aparece durante a fala do leite de papo ('E PELA MÃE'), logo antes das partículas de 'o meu rosa vai junto'. O sentido se mantém: o filho leva o rosa. A legenda da fala 14 não tem mais parêntese órfão. Em 45,0 s aparece 'DOENÇA' sem ')'. O selo mostra #30 em todos os quadros. O técnico continua aprovado: 50,0 s, -14,1 LUFS, pico de -1,4 dBTP, 0 trechos parados, 0 trechos pretos e 98,3% da fala reconhecida. Gancho (0,5 s), 'MAQUIAGEM DE VERDADE' (14 s), 'SOL = DEMAQUILANTE' (22 s), 'ROSA GARANTIDO?' (25 s), 'NADA DE ROSA' (36 s), 'OU MÃE!' (45 s) e 'MARCA ESSA PESSOA' (49,5 s): todos estão legíveis, na base, sem cobrir o rosto. NÃO AVALIADO: o véu branco 'tinta' 0,5 da fala 12 e o card amarelo 'O PREÇO DE CRIAR'. Nenhum quadro da folha cai em fala 12 + 2,3 a 3,5 s. Em 36,0 s ainda se vê 'NADA DE ROSA' (começo da fala 12), e em 40,0 s já é o MAGO na fala 13. Também não vi 'A COR VOLTA'. Aprovo mesmo assim porque não é um defeito medido. O card amarelo tem a caixa escura de fundo que aparece nos outros cards, e um véu de 50% sobre o fundo roxo-escuro tende a dar um cinza médio, não branco puro. Isso, porém, é inferência, não conferência. A ressalva para a aprovação humana: extrair 1 quadro em fala 12 + 2,8 s antes de publicar. Se o card estiver ilegível ou o véu não aparecer, não publique.)"
+  },
+  {
+   "quando": "2026-12-02T14:57:58",
+   "tipo": "correcao",
+   "etapa": "aguardando_aprovacao",
+   "motivo": "veredito \"aprovar\" (fora do vocabulário) foi lido como revisão no limite; bug corrigido — volta para revisão final aguardando veredito válido"
+  },
+  {
+   "quando": "2026-12-02T14:57:58",
+   "tipo": "transicao",
+   "etapa": "aguardando_aprovacao",
+   "para": "revisao_final",
+   "motivo": "correção do orquestrador"
+  },
+  {
+   "quando": "2026-12-02T14:57:58",
+   "tipo": "veredito_invalido",
+   "etapa": "revisao_final",
+   "valor": "aprovar"
   }
  ],
  "criado": "2026-12-02T13:17:04",
- "atualizado": "2026-12-02T14:34:34",
+ "atualizado": "2026-12-02T14:57:58",
  "retencao_estimada": {
   "duracao_estimada_s": 48.6,
   "hook_s": 1.6,
@@ -344,5 +370,9 @@
  "qa_audio": [
   "QA áudio: voz -20.0 dB | música sob a fala -34.0 dB (voz 14.0 dB acima) | efeitos sob a fala -36.8 dB"
  ],
- "qa": "APROVADO"
+ "qa": "APROVADO",
+ "conferencia_orquestrador": "véu da fala 12 e \"A COR VOLTA\" conferidos em quadros (ver relatorios/P3-003_conferencia_orquestrador.json)",
+ "pendencia": [
+  "revisao_final: veredito \"aprovar\" inválido (use aprovado|revisar) — NÃO AVALIADO"
+ ]
 }

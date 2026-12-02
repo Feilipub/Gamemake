@@ -112,8 +112,14 @@ class Fabrica(Tmp):
         self.job('storyboard')
         with self.assertRaises(SystemExit): F.refazer('P3-001', 'motivo suficiente aqui')
     def test_aprovado_abaixo_da_nota_minima_chega_ao_humano_com_ressalva(self):
-        j = self.job('revisao_final'); N.gravar(N.dados('relatorios', 'P3-001_revisao_final.json'), dict(veredito='aprovado', rodada=1, motivo='ciência contestada', notas_rubrica=dict(a=40, b=39)))
+        j = self.job('revisao_final'); N.gravar(N.dados('relatorios', 'P3-001_revisao_final.json'), dict(veredito='aprovado', rodada=1, motivo='ciência contestada', notas_rubrica=dict(viralizacao=19, gancho=16, retencao=16, originalidade=12, execucao=8, compartilhamento=8)))
         F.conferir_agentes(j); self.assertEqual(j['etapa'], 'aguardando_aprovacao'); self.assertIn('nota 79', j['ressalva'])
+    def test_veredito_desconhecido_nao_avanca_nem_conta_revisao(self):
+        j = self.job('revisao_final'); N.gravar(N.dados('relatorios', 'P3-001_revisao_final.json'), dict(veredito='aprovar', rodada=1))
+        F.conferir_agentes(j); self.assertEqual(j['etapa'], 'revisao_final'); self.assertIn('NÃO AVALIADO', j['pendencia'][0]); self.assertNotIn('revisao_final', j['revisoes'])
+    def test_soma_da_rubrica_ignora_campo_total(self):
+        j = self.job('revisao_final'); N.gravar(N.dados('relatorios', 'P3-001_revisao_final.json'), dict(veredito='aprovado', rodada=1, notas_rubrica=dict(viralizacao=20, gancho=15, retencao=15, originalidade=12, execucao=7, compartilhamento=8, total=77)))
+        F.conferir_agentes(j); self.assertIn('nota 77', j['ressalva'])
     def test_aprovar_fora_da_etapa_e_recusado(self):
         self.job('render')
         with self.assertRaises(SystemExit): F.decidir_humano('P3-001', True)

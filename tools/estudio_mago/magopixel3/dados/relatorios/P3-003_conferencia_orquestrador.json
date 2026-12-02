@@ -1,0 +1,10 @@
+{
+ "feito_por": "orquestrador",
+ "quando": "2026-12-02T14:57:02",
+ "pendencia_do_QA": "NÃO AVALIADO: véu branco da fala 12 + card \"O PREÇO DE CRIAR\"; \"A COR VOLTA\"",
+ "resultado": "CONFERIDO em quadros: véu branco visível de 37,8 a 38,3 s com card amarelo legível \"O PREÇO DE CRIAR\" (37,8–38,8 s); card \"A COR VOLTA\" com brilho rosa de 41,4 a 42,6 s, na fala 15 (\"Não, a cor volta.\").",
+ "quadros": [
+  "scratchpad/veu3.jpg",
+  "scratchpad/cor3.jpg"
+ ]
+}
