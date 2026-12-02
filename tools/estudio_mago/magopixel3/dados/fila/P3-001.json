@@ -4,8 +4,8 @@
  "ideia": "I1",
  "titulo": "Acharam sinais de sangue de dinossauro… no Brasil",
  "nota_consenso": 85.2,
- "etapa": "revisao_final",
- "estado": "aguardando_agente",
+ "etapa": "aguardando_aprovacao",
+ "estado": "aguardando_humano",
  "tentativas": {},
  "revisoes": {
   "revisao_roteiro": 1,
@@ -315,10 +315,17 @@
    "etapa": "qa",
    "para": "revisao_final",
    "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T14:30:23",
+   "tipo": "transicao",
+   "etapa": "revisao_final",
+   "para": "aguardando_aprovacao",
+   "motivo": "Quality Analyst aprovou com ressalva"
   }
  ],
  "criado": "2026-12-02T13:13:36",
- "atualizado": "2026-12-02T14:29:03",
+ "atualizado": "2026-12-02T14:30:23",
  "retencao_estimada": {
   "duracao_estimada_s": 45.9,
   "hook_s": 2.5,
@@ -421,5 +428,6 @@
  "qa_audio": [
   "QA áudio: voz -19.9 dB | música sob a fala -33.9 dB (voz 14.0 dB acima) | efeitos sob a fala -37.8 dB"
  ],
- "qa": "APROVADO"
+ "qa": "APROVADO",
+ "ressalva": "aprovado pelo Quality Analyst com nota 79 (< 80): Os dois defeitos de edição da rodada 2 foram corrigidos e conferidos nos quadros do render r3. (1) Sobreposição: aos 31 s aparece só 'O FÓSSIL ESCAPOU', legível, sob a legenda 'NUM ANEXO POUPADO'. Aos 32 s e aos 33 s aparece só 'CHUTA AÍ!' no plano do Mago, sem sobra do card anterior. O 'O FOCHUTA AÍPOU' sumiu, e a virada do incêndio agora se acompanha sem som. (2) Aos 26 s o card diz 'LEMBRA DE 2"
 }

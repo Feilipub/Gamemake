@@ -111,6 +111,9 @@ class Fabrica(Tmp):
         with self.assertRaises(SystemExit): F.refazer('P3-001', '')
         self.job('storyboard')
         with self.assertRaises(SystemExit): F.refazer('P3-001', 'motivo suficiente aqui')
+    def test_aprovado_abaixo_da_nota_minima_chega_ao_humano_com_ressalva(self):
+        j = self.job('revisao_final'); N.gravar(N.dados('relatorios', 'P3-001_revisao_final.json'), dict(veredito='aprovado', rodada=1, motivo='ciência contestada', notas_rubrica=dict(a=40, b=39)))
+        F.conferir_agentes(j); self.assertEqual(j['etapa'], 'aguardando_aprovacao'); self.assertIn('nota 79', j['ressalva'])
     def test_aprovar_fora_da_etapa_e_recusado(self):
         self.job('render')
         with self.assertRaises(SystemExit): F.decidir_humano('P3-001', True)

@@ -118,7 +118,11 @@ def conferir_agentes(j):
         nome = 'revisao_roteiro' if j['etapa'] == 'revisao_roteiro' else 'revisao_final'
         rv = N.ler(N.dados('relatorios', f'{jid}_{nome}.json'))
         if not rv or rv.get('rodada', 1) <= j['revisoes'].get(nome, 0): return
-        if rv.get('veredito') == 'aprovado': avancar_para(j, 'storyboard' if nome == 'revisao_roteiro' else 'aguardando_aprovacao', 'Quality Analyst aprovou')
+        if rv.get('veredito') == 'aprovado':
+            nr = rv.get('notas_rubrica') or {}; tot = sum(v for v in nr.values() if isinstance(v, (int, float))) if nr else None
+            if nome == 'revisao_final' and tot is not None and tot < N.cfg()['consenso']['nota_minima']:
+                j['ressalva'] = f'aprovado pelo Quality Analyst com nota {tot} (< {N.cfg()["consenso"]["nota_minima"]}): ' + str(rv.get('motivo', ''))[:400]   # shown to the human, never hidden
+            avancar_para(j, 'storyboard' if nome == 'revisao_roteiro' else 'aguardando_aprovacao', 'Quality Analyst aprovou' + (' com ressalva' if j.get('ressalva') else ''))
         else:
             j['revisoes'][nome] = rv.get('rodada', 1)
             if j['revisoes'][nome] >= max_rev:                                                  # limit reached: final decision, documented, never an endless loop
