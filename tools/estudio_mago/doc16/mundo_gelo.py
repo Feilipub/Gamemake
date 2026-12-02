@@ -138,6 +138,11 @@ def geleira(t, u, p):
         if (x * 7) % 23 == 0: d.line([(x, top + 6), (x + 1, chao)], fill='#6a9cc8')
     for i in range(9):                                                                                          # tiny generic town at its foot (no size claim)
         bx = 18 + i * 11; bh = 4 + (i * 5) % 7; d.rectangle([bx, chao - bh, bx + 7, chao], fill='#3a4660'); d.point((bx + 3, chao - bh + 2), fill='#ffd27a')
+    if p.get('predio_m'):                                                                                       # a real building at TRUE scale (height from the script, with source)
+        hb = p['predio_m'] * esc; bx = 70
+        d.rectangle([bx, chao - hb, bx + 14, chao], fill='#2a3450'); d.rectangle([bx + 4, chao - hb - 3, bx + 10, chao - hb], fill='#2a3450')
+        for wy in range(int(chao - hb) + 3, chao - 2, 4):
+            for wx in (bx + 2, bx + 6, bx + 10): d.point((wx, wy), fill='#ffd27a' if (wx + wy) % 3 else '#3a4660')
     d.rectangle([0, chao, W, H], fill='#e8f0f8')
     for m in geleira_marcas(alt): y = chao - m * esc; d.line([(358, y), (368, y)], fill='#20304a'); d.line([(368, y), (368, chao)], fill='#20304a')
     neve(img, t, 0.35, vento=0.6, seed=5)

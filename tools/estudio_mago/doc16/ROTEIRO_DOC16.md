@@ -33,7 +33,7 @@ Várias falas seguidas com a mesma cena formam **uma tomada contínua**. A anima
 | `cidade` | Cidade moderna anoitecendo: neve, rio e telhados congelando, céu cinza | `gelo_de`, `gelo_ate` (0 a 1) |
 | `orbita` | Sol, Terra na órbita: a órbita se alonga e o eixo balança (ciclos de Milankovitch) | `ciclo`: `"excentricidade"`, `"inclinacao"` ou `"precessao"` |
 | `globo` | Terra girando, capa de gelo descendo do polo; com `albedo`, mostra raios de sol refletidos | `gelo_de`, `gelo_ate`, `albedo`: true/false |
-| `geleira` | Muralha de gelo ao lado de arranha-céus, com régua de altura | `altura_m` (ex.: 3000) |
+| `geleira` | Muralha de gelo com régua de altura; opcionalmente um prédio real em escala verdadeira | `altura_m`; `predio_m` e `predio_nome` (só com fonte) |
 | `mar` | Corte do litoral: o mar desce e expõe a costa; píer e barcos no seco | `metros` (ex.: 120) |
 | `beringia` | Mapa estilizado de ÁSIA e AMÉRICA: a água baixa e surge a ponte de terra; humanos e mamutes atravessam | (nenhum) |
 | `estepe` | Estepe gelada com manada de mamutes, neve e aurora | `maneco`: true (o MANECO em primeiro plano, falando) |

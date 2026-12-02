@@ -50,7 +50,7 @@ def validar(R):
         if f.get('card') and len(f['card'].split()) > 5: A.append(f'fala {i}: card com {len(f["card"].split())} palavras')
         n = f.get('numero')
         if n and not isinstance(n.get('ate'), (int, float)): E.append(f'fala {i}: numero sem "ate" numérico')
-    dur = sum(len(f.get('texto', '')) for f in falas) / 14.5 + 0.45 * len(falas) + 2.4 * sum(1 for f in falas if f.get('capitulo'))
+    dur = sum(len(f.get('texto', '')) for f in falas) / 14.5 + 0.45 * len(falas) + 2.0 * sum(1 for f in falas if f.get('capitulo'))
     return E, A, round(dur, 1)
 
 # ---------------------------------------------------------------- compile: script JSON -> dubbing module
@@ -60,7 +60,7 @@ def compilar(rpath):
     for k, f in enumerate(falas):
         fl = {}
         if f.get('pausa'): fl['pause'] = float(f['pausa'])
-        if k + 1 < len(falas) and falas[k + 1].get('capitulo'): fl['pause'] = fl.get('pause', 0) + 2.2          # room for the chapter card
+        if k + 1 < len(falas) and falas[k + 1].get('capitulo'): fl['pause'] = fl.get('pause', 0) + 1.8          # room for the chapter card
         if f.get('risada'): fl['laugh'] = f['risada']
         L.append(('M' if f['quem'] == 'M' else g, f['texto'], f['emocao'], f['gesto'], fl))
     src = [f'"""MOTOR 9 · {R["id"]} — gerado de {os.path.basename(rpath)}. Não edite: edite o roteiro e recompile."""',
@@ -192,6 +192,7 @@ class Motor:
         if tipo == 'geleira':
             alt = self._p.get('altura_m', 800); esc = MG.geleira_esc(alt)
             rot += [(f'{m:,} M'.replace(',', '.'), 340, MG.CHAO_G - m * esc) for m in MG.geleira_marcas(alt)]
+            if self._p.get('predio_m'): rot.append((self._p.get('predio_nome', 'PRÉDIO').upper(), 77, MG.CHAO_G - self._p['predio_m'] * esc - 14))
         for txt, x, y in rot:
             if tipo == 'orbita': continue
             X = WW / 2 + (x - 192) * 5 * z; Y = WH / 2 + (y - 108) * 5 * z; texto(d, (X, Y), txt, 54, (240, 248, 255), stroke=7)
