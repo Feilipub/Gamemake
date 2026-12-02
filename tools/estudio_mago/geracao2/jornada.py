@@ -21,6 +21,13 @@ HERE = os.path.dirname(os.path.abspath(__file__)); REELS = os.path.join(HERE, '.
 sys.path[:0] = [HERE, POD, REELS, os.path.join(REELS, '..')]
 import estudio as ST, voz as VZ, media as MD, sons as S1, sons2 as S2, trilha as TR
 from scipy.signal import butter, sosfilt
+def _safe(fn):                                                                                   # shapes partly/fully off-screen: skip degenerate boxes instead of crashing
+    def g(self, xy, *a, **k):
+        x0, y0, x1, y1 = (xy[0][0], xy[0][1], xy[1][0], xy[1][1]) if isinstance(xy[0], (tuple, list)) else xy
+        if x1 < x0 or y1 < y0: return
+        return fn(self, [x0, y0, x1, y1], *a, **k)
+    return g
+ImageDraw.ImageDraw.rectangle = _safe(ImageDraw.ImageDraw.rectangle); ImageDraw.ImageDraw.ellipse = _safe(ImageDraw.ImageDraw.ellipse)
 E = importlib.import_module(sys.argv[1]); ARGS = sys.argv[2:]; KIND = E.KIND
 VOZD = os.path.join(REELS, E.VOZ); TL = json.load(open(os.path.join(VOZD, 'timeline.json')))
 SR = 44100; FPS = 30; W, H = 1080, 1920; WI, HI = 296, 526; VW, VH = 270, 480; SC = W / VW
