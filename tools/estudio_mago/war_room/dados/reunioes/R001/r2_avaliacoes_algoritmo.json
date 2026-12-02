@@ -1,0 +1,164 @@
+{
+ "agente": "algoritmo",
+ "nota_metodologica": "Não há métricas reais do canal no contexto (metricas_reais: nenhuma). Toda nota abaixo é estimativa estratégica, não previsão de views, e nenhuma conclusão se apoia em vídeos do canal porque não há dados. Fatos de plataforma usados (via busca; support.google.com não abriu diretamente nesta sessão, pois o domínio está fora da rede permitida): (1) Shorts aceitam até 3 minutos desde 15/10/2024 (https://support.google.com/youtube/answer/15424877); (2) Shorts com mais de 1 minuto e reivindicação ativa do Content ID, de qualquer tipo, inclusive manual, são bloqueados globalmente (https://support.google.com/youtube/answer/13053317 ; https://support.google.com/youtube/answer/15424877); (3) 'Visualizados (x deslizados)' é a porcentagem de vezes em que o Short foi assistido em vez de deslizado (https://support.google.com/youtube/answer/12220281). O peso dessa métrica no ranking NÃO está documentado: não confirmado. Conflitos detectados: PR-1 e CD-1 são praticamente a mesma ideia (encolher até o átomo, com a mesma analogia do estádio e da ervilha); CD-2 é praticamente a mesma ideia da minha AL-1 (Lua terminando com a Terra, 3,8 cm/ano), então registro o conflito de interesse e avalio CD-2 só pelos méritos dela. Quatro propostas (PR-1, CD-1, TH-2, CI-1) se apresentam como 'Portal do Mago #4'; a numeração precisa ser resolvida pelo orquestrador.",
+ "avaliacoes": [
+  {
+   "proposta": "PR-1",
+   "notas": {
+    "gancho": 15,
+    "retencao": 13,
+    "compartilhamento": 10,
+    "originalidade": 9,
+    "interesse": 8,
+    "reassistir": 7,
+    "comentarios": 5
+   },
+   "justificativa": "O gancho 'Cada segundo eu fico dez vezes menor. Conta comigo.' cria uma regra clara e um contador visível, bom para a decisão dos 2 primeiros segundos, que é o que a métrica 'Visualizados (x deslizados)' mede (fato: support.google.com/youtube/answer/12220281). O problema é que a regra prometida não fecha com a duração: de ~1,7 m até ~0,1 nm são cerca de 10 ordens de grandeza, então 'dez vezes por segundo' acabaria em uns 10 s, mas o vídeo dura 55 s e o roteiro faz o contador 'acelerar' e depois 'travar'. Quem levar a regra a sério percebe a quebra, e isso é desperdiçar a força do gancho. A frase do estádio e da ervilha e a virada da 'mão vazia' dão um motivo concreto de compartilhamento (hipótese). A pergunta 'Em que segundo você ficou com medo?' é fraca para comentários, porque nada no roteiro é assustador; ela pede um sentimento que o vídeo não provocou. Os 55 s de trilha original ficam abaixo de 1 min, sem risco de bloqueio por Content ID (fato acima).",
+   "objecoes": [
+    "A promessa '10x por segundo' contradiz os 55 s: a viagem real de ~10 ordens de grandeza dura ~10 s nessa regra, e o roteiro quebra a própria regra com contador que acelera e trava.",
+    "Duplica CD-1 quase por inteiro (mesma viagem, mesma analogia estádio/ervilha, mesmo final 'você é quase vazio'); só uma das duas pode ir para a série.",
+    "A pergunta 'Em que segundo você ficou com medo?' não tem gatilho no vídeo; tende a gerar pouco comentário (hipótese, sem métrica do canal).",
+    "O formato 'zoom por potências de dez' é um tema clássico de divulgação; a originalidade depende só da execução do Mago (hipótese)."
+   ],
+   "melhoria_sugerida": "Fundir com CD-1: manter o gancho numérico do CD-1 ('17 bilhões de vezes'), que não promete um ritmo impossível, e trazer de PR-1 a pausa 'daqui pra frente nenhum microscópio de luz enxerga', que é um bom ponto de virada no meio. Trocar a pergunta final por uma disputa com resposta, por exemplo 'Se você é quase só vazio, por que não atravessa a parede?', que gera correções nos comentários."
+  },
+  {
+   "proposta": "PR-2",
+   "notas": {
+    "gancho": 16,
+    "retencao": 15,
+    "compartilhamento": 9,
+    "originalidade": 11,
+    "interesse": 8,
+    "reassistir": 7,
+    "comentarios": 9
+   },
+   "justificativa": "O gancho 'Meu olho é do tamanho de uma bola. Adivinha quem sou.' é um desafio direto, e os 42 s combinam com a promessa: são 3 pistas numeradas e uma revelação, sem enchimento. O motivo para comentar é o mais concreto da rodada: o palpite é pedido antes da revelação, e é provável a disputa 'lula-gigante x lula-colossal', que é uma confusão comum e boa para correções nos comentários (hipótese). A virada 'quando me filmaram eu era um filhote de 30 cm' (fato: primeira filmagem in situ em março de 2025, NPR/National Geographic) é recente e dá motivo de reassistir as pistas. O compartilhamento é mais fraco: o vídeo funciona como quiz para quem assiste, mas não traz uma frase pronta para mandar a alguém. Os 42 s com trilha própria não têm risco de Content ID ligado à duração.",
+   "objecoes": [
+    "O 'Comenta seu palpite AGORA' aos 26–30 s pode tirar a pessoa do vídeo antes da revelação; não há dado oficial nem do canal sobre esse efeito (hipótese, testar).",
+    "'Do tamanho de uma bola' é vago: o número 27 cm só aparece na pista 1 e deveria estar no gancho, porque é o elemento concreto.",
+    "Falta um motivo explícito de compartilhamento (ex.: 'manda pra quem acha que lula-gigante e lula-colossal são a mesma coisa')."
+   ],
+   "melhoria_sugerida": "Pôr o número no gancho ('Meu olho tem 27 centímetros. Adivinha quem sou.'). Mover o pedido de palpite para a tela já na pista 1, como legenda fixa, em vez de uma pausa de 4 s antes da revelação. Fechar com a disputa 'lula-gigante ou lula-colossal: qual é maior?' para gerar correções nos comentários."
+  },
+  {
+   "proposta": "TH-1",
+   "notas": {
+    "gancho": 15,
+    "retencao": 13,
+    "compartilhamento": 11,
+    "originalidade": 11,
+    "interesse": 8,
+    "reassistir": 5,
+    "comentarios": 7
+   },
+   "justificativa": "Tem o motivo de compartilhamento mais utilitário da rodada: a data 13–14/12 vira um convite concreto ('vamos ver dia 13?'), e a correção 'a estrela cadente vem de um asteroide, e não de um cometa' gera o comentário 'eu achava que era estrela' (hipótese). Os 38 s são coerentes com o gancho 'essa pedra pegando fogo é a culpada', que entrega causa, número (750 °C, dito como estimativa) e chamada útil. O risco de distribuição é o calendário: hoje é 02/12, a janela proposta de publicação é de 5 a 11/12, e o valor de 'notícia' cai depois do dia 15. Que o YouTube distribua mais conteúdo sazonal NÃO está documentado: não confirmado. O público é pt-BR, e no hemisfério sul o radiante de Gêmeos fica baixo, então a taxa vista no Brasil tende a ser bem menor que '75 a 150 por hora'. Prometer isso a quem for olhar o céu pode gerar comentários de frustração e corrói a regra 'fatos conferíveis' (é preciso conferir em fonte para o hemisfério sul). Reassistir é baixo: o loop do 'pedido negado' é piada, não revelação que mude o sentido do começo.",
+   "objecoes": [
+    "A taxa '75 a 150 por hora' vale para céu escuro e radiante alto (hemisfério norte); para o público brasileiro ela é enganosa sem a ressalva de hemisfério. É preciso conferir e dizer a taxa esperada no Brasil.",
+    "O prazo de produção é apertado (3 a 9 dias até a janela), e depois de 15/12 o gancho de data perde força até dezembro de 2027 (hipótese de calendário).",
+    "Não fica claro a que horas e para que direção olhar no Brasil, que é exatamente a informação que transforma o vídeo em algo para mandar a alguém."
+   ],
+   "melhoria_sugerida": "Trocar o número de meteoros por uma orientação verificada para o Brasil (horário depois da meia-noite, direção norte, taxa menor que a do hemisfério norte), dita por Phaethon como 'dica do culpado'. Publicar até 10/12 e escrever o roteiro de modo que funcione também como perene ('toda vez que você vê estrela cadente em dezembro, sou eu') para não morrer depois do dia 15."
+  },
+  {
+   "proposta": "TH-2",
+   "notas": {
+    "gancho": 15,
+    "retencao": 10,
+    "compartilhamento": 8,
+    "originalidade": 11,
+    "interesse": 7,
+    "reassistir": 5,
+    "comentarios": 7
+   },
+   "justificativa": "O gancho 'Marte deveria estar morto. Então por que está soltando gás?' é forte e tem base recente e conferida (Science Advances, novembro de 2026, via National Geographic e Smithsonian). Os 58 s não combinam com a promessa: a pergunta 'por que está soltando gás' é respondida aos 25–38 s com 'talvez magma, talvez água', e os 20 s seguintes são ressalva ('ninguém viu lava') e piada do chapéu. É o ponto em que, por hipótese, a curva de retenção cai, porque a recompensa já veio e era incerta. O motivo de comentário existe ('então tem vida?'), mas o de compartilhamento é fraco: não há número nem frase pronta para mandar a alguém. Pelo próprio autor, a notícia já passou do pico. Os 58 s estão perto do limite de 1 min; com trilha original não há reivindicação esperada, mas qualquer imagem da ESA precisa de licença compatível conferida antes, e o vídeo deve ser fechado com margem abaixo de 60 s para não entrar na regra de bloqueio por Content ID de Shorts com mais de 1 minuto (fato: support.google.com/youtube/answer/13053317).",
+   "objecoes": [
+    "A duração excede a promessa: a resposta ao gancho chega aos ~38 s e é inconclusiva; os últimos ~20 s são ressalva e não uma revelação.",
+    "Não há número concreto no roteiro (concentração, tamanho, data) que funcione como frase de compartilhamento; 'centenas de metros' é vago.",
+    "Notícia de ~4 semanas: o próprio autor classifica como fim de ciclo, então o ganho de 'tendência' é hipótese fraca.",
+    "Disputa a numeração 'Portal #4' com PR-1, CD-1 e CI-1."
+   ],
+   "melhoria_sugerida": "Cortar para ~40 s: gancho, viagem curta, as fissuras, 'ninguém viu lava, só o gás', e fechar na pergunta de disputa 'se tem calor lá embaixo, pode ter água… e vida?' como pergunta para comentários. Pôr um dado concreto do estudo (ex.: quantas vezes o gás foi detectado no mesmo lugar), conferido no artigo."
+  },
+  {
+   "proposta": "CD-1",
+   "notas": {
+    "gancho": 16,
+    "retencao": 15,
+    "compartilhamento": 11,
+    "originalidade": 10,
+    "interesse": 8,
+    "reassistir": 8,
+    "comentarios": 6
+   },
+   "justificativa": "O gancho 'Encolhi 17 bilhões de vezes. Isso aqui é o seu dedo.' tem número concreto e correto (1,7 m ÷ 0,1 nm ≈ 1,7 × 10^10) e põe quem assiste dentro do vídeo; não promete um ritmo que o vídeo depois quebra, ao contrário de PR-1. Os 60 s combinam com a promessa: são 6 paradas, cada uma com um objeto concreto (cabelo, hemácia, bactéria, vírus, DNA, átomo), e o clímax é o próprio fim do contador. A revelação 'a digital era o dedo de quem assiste tocando a tela' é o motivo de compartilhamento e de reassistir mais forte desta ideia (hipótese). O motivo para comentar é fraco: não há pergunta nem disputa; 'você é quase só vazio' pode gerar debate, mas isso fica por conta do acaso. Risco de distribuição: 60 s está exatamente no limite. A regra oficial bloqueia Shorts com MAIS de 1 minuto que tenham reivindicação ativa do Content ID (fato: support.google.com/youtube/answer/13053317), e a trilha é original, mas um render de 60,x s entra na faixa de risco se qualquer foto ou som for reivindicado. É praticamente a mesma ideia que PR-1; das duas, esta é a versão mais consistente.",
+   "objecoes": [
+    "60 s colado no limite de 1 minuto: qualquer frame a mais coloca o Short na faixa em que uma reivindicação do Content ID (mesmo indevida) bloqueia o vídeo globalmente. Fechar em ≤58 s.",
+    "Não há pedido de comentário nem disputa; o potencial de comentários depende de a frase do 'vazio' provocar debate por conta própria.",
+    "Mesma ideia de PR-1; a equipe precisa escolher uma só, ou fundir as duas, para não queimar o tema duas vezes.",
+    "As fotos de microscopia com licença livre ainda não foram conferidas uma a uma (o próprio autor marca como hipótese)."
+   ],
+   "melhoria_sugerida": "Fechar em 55–58 s, cortando a batida da bactéria (que é a que menos conversa com o gancho do dedo). Absorver de PR-1 a pausa do 'microscópio de luz' como quebra no meio. Terminar com uma disputa de uma linha na tela, por exemplo 'Se você é quase só vazio, por que não atravessa a parede?', que tem resposta científica e gera correções."
+  },
+  {
+   "proposta": "CD-2",
+   "notas": {
+    "gancho": 16,
+    "retencao": 14,
+    "compartilhamento": 12,
+    "originalidade": 10,
+    "interesse": 8,
+    "reassistir": 8,
+    "comentarios": 6
+   },
+   "justificativa": "Conflito de interesse declarado: esta é praticamente a mesma ideia da minha AL-1 (Lua terminando com a Terra, 3,8 cm/ano, espelhos da Apollo 11, fim dos eclipses), então avalio só pelos méritos dela e não a comparo para me favorecer. O gancho 'Terra, a gente precisa conversar. Eu tô indo embora.' é uma frase de término que todo mundo reconhece, e a caixa de mudança é uma imagem nova para miniatura; o motivo de compartilhamento ('mandar para o ex', 'a Lua tá certa') é concreto (hipótese). Os 42 s carregam mais conteúdo, mas a batida dos dinossauros e dos 372 dias (22–31 s) desvia da promessa de 'término' para outro fato e alonga o meio, onde por hipótese há mais risco de abandono. O mini-eclipse com a luminária do estúdio é um final forte para reassistir. Para comentários falta um pedido ou uma disputa: o vídeo termina com '…ela vai voltar, né?', que é emotivo, mas não pede resposta. O áudio usa trilha Mixkit do music_lib em vez de trilha original. Abaixo de 1 min uma reivindicação não bloqueia, mas trilha de banco de terceiros às vezes recebe reivindicação indevida, o que desviaria a receita (hipótese), e contraria a identidade do canal ('trilhas e efeitos originais').",
+   "objecoes": [
+    "É a mesma ideia de AL-1: só uma versão deve seguir, e as duas precisam ser comparadas pelos outros agentes, não por mim.",
+    "A batida 4 (372 dias, dia mais curto) desvia da promessa do gancho e alonga o meio; dá para cortar ~8 s sem perder o arco.",
+    "Não há pergunta de comentário; o final emotivo não pede resposta.",
+    "A trilha Mixkit do music_lib é de terceiros: contraria 'trilhas originais' no contexto e abre risco de reivindicação indevida (hipótese)."
+   ],
+   "melhoria_sugerida": "Trocar a trilha Mixkit por trilha original, que o canal já produz. Cortar ou encurtar a batida dos dinossauros para ficar em ~34–36 s. Fechar com uma disputa de dois lados ('de quem é a culpa: da Terra ou da Lua?'), que tem resposta científica (as marés) e gera correções. Manter a caixa de mudança e o mini-eclipse, que são os diferenciais visuais desta versão."
+  },
+  {
+   "proposta": "CI-1",
+   "notas": {
+    "gancho": 15,
+    "retencao": 12,
+    "compartilhamento": 11,
+    "originalidade": 12,
+    "interesse": 8,
+    "reassistir": 6,
+    "comentarios": 7
+   },
+   "justificativa": "O gancho 'A água da sua torneira pode ter vindo de uma árvore.' liga um fenômeno amazônico à casa de quem assiste, e esse é o motivo de compartilhamento mais 'brasileiro' da rodada (hipótese). Os 58 s cabem numa viagem de 7 etapas, mas a promessa do gancho é respondida aos ~22–32 s (rio voador), e o trecho da represa e da estação de tratamento (42–52 s) é o mais burocrático. Por hipótese, é onde a curva cai. A pergunta final 'e se a floresta parar de suar?' gera comentário, mas puxa para debate político/ambiental, o que pode trazer comentários hostis. O próprio autor descartou o número sem fonte ('20 bilhões de toneladas') e marcou como estimativa os 'mil litros por dia', o que está correto. Os 58 s estão perto do limite de 1 min; com trilha original não há reivindicação esperada, mas convém fechar com margem (fato: regra de bloqueio de Shorts com mais de 1 minuto e reivindicação ativa, support.google.com/youtube/answer/13053317). A evidência de demanda (The Deep Sea, 3 milhões de views) é de um site, não de Shorts, então não transfere para o YouTube: é hipótese, embora esteja marcada como fato.",
+   "objecoes": [
+    "O trecho represa → estação de tratamento → cano (42–52 s) não traz surpresa e alonga a duração além do que o gancho precisa.",
+    "'Pode ter vindo' é verdadeiro mas fraco: a proposta não diz que fração da chuva do Sudeste vem da Amazônia (precisa de fonte para virar número concreto).",
+    "A evidência 'The Deep Sea passou de 3 milhões de visualizações' é de um site interativo, não de Shorts; usá-la como prova de demanda no YouTube é hipótese.",
+    "Disputa a numeração 'Portal #4' com PR-1, CD-1 e TH-2."
+   ],
+   "melhoria_sugerida": "Comprimir a parte da represa e do cano para ~4 s (um corte rápido até a torneira) e fechar em ~48–50 s. Trocar a pergunta final por uma de resposta concreta e menos polarizada, por exemplo 'Sua cidade recebe chuva da Amazônia? Comenta a cidade', o que gera comentários de uma palavra e localiza o público."
+  },
+  {
+   "proposta": "CI-2",
+   "notas": {
+    "gancho": 16,
+    "retencao": 14,
+    "compartilhamento": 11,
+    "originalidade": 13,
+    "interesse": 8,
+    "reassistir": 6,
+    "comentarios": 8
+   },
+   "justificativa": "O gancho 'Eu caí do espaço, e o fogo não me derreteu.' junta duas surpresas em menos de 2 s, e o personagem é inédito no catálogo e brasileiro. O motivo de comentário é concreto e local: 'eu vi ele lá', 'eu toquei nele', 'está na entrada do museu' (hipótese, sem métrica do canal). Os 40 s são apertados para três reviravoltas mais uma viagem de carroça, trem e navio: o trecho 8–24 s tem informação demais e pode confundir antes da virada do incêndio. O risco principal é de tom: abrir com o estúdio pegando fogo como piada visual, num vídeo sobre o incêndio do Museu Nacional, pode gerar reação negativa nos comentários. Ninguém documenta o efeito disso na distribuição; é risco de reputação, não regra do YouTube. O loop 'de onde você veio antes de cair?' deixa uma pergunta aberta que dá motivo de reassistir só em parte, porque não há revelação escondida no começo. Os 40 s com trilha original não têm risco ligado à duração.",
+   "objecoes": [
+    "O gancho visual do 'estúdio pegando fogo' fica perto demais da tragédia real do Museu Nacional; o próprio autor pede respeito, e o quadro 0 vai contra isso.",
+    "O detalhe da carroça desgovernada e do riacho ainda não foi conferido (marcado como hipótese pelo autor) e é uma das três reviravoltas.",
+    "8–24 s concentram duas viagens e duas datas: densidade alta para 16 s; por hipótese é um ponto de abandono.",
+    "A pesquisa de criadores da Adobe Express é opinião, não dado de retenção; não sustenta os 40 s como fato."
+   ],
+   "melhoria_sugerida": "Trocar o quadro 0 por Bendegó intacto, de óculos, com brasas apagadas ao redor e sem o estúdio em chamas, e falar do incêndio com tom sério e uma pausa. Comprimir a viagem ao Rio para uma linha ('Dom Pedro II mandou me buscar: levou anos'). Fechar com uma pergunta de resposta local: 'Você já viu o Bendegó de perto? Comenta.'"
+  }
+ ]
+}

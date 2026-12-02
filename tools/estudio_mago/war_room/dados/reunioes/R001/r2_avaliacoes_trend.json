@@ -1,0 +1,161 @@
+{
+  "agente": "trend",
+  "nota_de_pesquisa": "Buscas feitas em 2026-12-02. Lula-colossal: não achei nenhuma novidade de 2026. A cobertura deste ano só repercute a filmagem de março de 2025 e o centenário da descrição da espécie (post da NC Sea Grant Coastwatch, inverno de 2026: https://ncseagrant.ncsu.edu/coastwatch/winter-2026-colossal-squid-video). Museu Nacional: a reabertura foi parcial em julho de 2025, e para a reabertura total as fontes falam em 2027, 2028 ou 2029 (https://agenciagov.ebc.com.br/noticias/202507/museu-nacional-do-rio-renasce-apos-incendio-e-volta-a-receber-visitantes ; https://brasilturis.com.br/2026/06/15/museu-nacional-planeja-reabertura-em-2029-com-areas-expositivas-tres-vezes-maiores/). Não há gancho de data agora em dezembro. Rios voadores: não achei notícia de novembro de 2026. As peças mais recentes são o alerta de seca mais longa em 2026–2027 com previsão de 'super El Niño' (Agência FAPESP, abril de 2026: https://agencia.fapesp.br/57792) e o relatório da Amazon Conservation (maio de 2026). Não há métricas reais do canal nem dados de busca (Google Trends), então todo 'subindo, no pico ou saturado' abaixo é hipótese de timing.",
+  "avaliacoes": [
+    {
+      "proposta": "PR-1",
+      "notas": {
+        "gancho": 15,
+        "retencao": 15,
+        "compartilhamento": 10,
+        "originalidade": 8,
+        "interesse": 7,
+        "reassistir": 8,
+        "comentarios": 6
+      },
+      "justificativa": "Do ponto de vista de tendência, 'zoom até o átomo' é perene, mas é um dos formatos de divulgação mais batidos que existem (a linhagem do Powers of Ten de 1977 e incontáveis vídeos de 'zoom' depois dele). Não é nada atual, e o próprio gancho já anuncia que o destino é o átomo. O contador neon e a virada da 'mão que é quase vazia' dão a cara do Mago e um bom motivo para reassistir. Mesmo assim, a analogia do estádio com a ervilha é exatamente a que todo vídeo desse tipo usa, então quem já viu um 'zoom' não vai sentir novidade. A pergunta 'Em que segundo você ficou com medo?' gera comentário fácil, mas raso: não abre discussão.",
+      "objecoes": [
+        "PR-1 e CD-1 são praticamente a mesma ideia: Portal do Mago #4 encolhendo até o átomo, passando por cabelo, hemácia, vírus e DNA, com a mesma analogia do estádio e da ervilha e o mesmo final da 'mão quase vazia'. Só uma pode seguir. CD-1 tem o gancho mais concreto ('Isso aqui é o seu dedo', '17 bilhões') e o final mais forte (a digital era o dedo de quem assiste). PR-1 tem o contador por segundo e a pergunta de comentário, que podem ser enxertados na CD-1.",
+        "A promessa do gancho não fecha com a duração. Do tamanho humano (~1,7 m) ao átomo (~0,1 nm) são cerca de 10 ordens de grandeza, então 'dez vezes menor a cada segundo' chega ao átomo em ~10 s, e não entre 24 e 40 s. Quem contar com o Mago vai perceber o ritmo quebrado, ou o roteiro precisa mudar para 'a cada batida'.",
+        "Tema perene e saturado: o diferencial não pode ser o fato (que todo mundo já viu), tem que ser a encenação. Nesta versão a encenação ainda é a padrão do gênero.",
+        "Conflito de série: há mais três propostas desta reunião se chamando 'Portal do Mago #4' (CD-1, CI-1 e TH-2, esta minha). A numeração precisa ser resolvida pelo orquestrador."
+      ],
+      "melhoria_sugerida": "Fundir com a CD-1 e manter a versão do CD como base. Trocar 'a cada segundo' por 'a cada pulso' para a conta fechar. Usar uma parada surpresa que fuja do roteiro clássico de zoom, como uma bactéria que vive na pele do próprio espectador naquele momento, para o vídeo não parecer mais um Powers of Ten."
+    },
+    {
+      "proposta": "PR-2",
+      "notas": {
+        "gancho": 15,
+        "retencao": 15,
+        "compartilhamento": 9,
+        "originalidade": 11,
+        "interesse": 7,
+        "reassistir": 7,
+        "comentarios": 9
+      },
+      "justificativa": "A variação 'às cegas', com 3 pistas e o olho de ~27 cm acendendo no escuro, é a melhor inovação de formato desta reunião para o motor 3/7. O palpite antes da revelação é um gatilho de comentário concreto. O problema é de timing: o roteiro vende a filmagem de 'março de 2025' como novidade ('a pessoa sente que está sabendo uma novidade'), mas o fato tem ~20 meses. Na minha busca não apareceu nenhuma notícia nova de 2026 sobre a lula-colossal, só repercussão e o centenário de 1925. Como novidade ele já esfriou; ele só se sustenta como fato perene pouco conhecido em pt-BR, o que é hipótese.",
+      "objecoes": [
+        "A frase 'até março de 2025' é tratada como notícia quente, mas em dezembro de 2026 não é. Se o vídeo se vender como 'novidade', quem acompanha ciência vai comentar 'isso é velho'.",
+        "O catálogo já está cheio de bichos do mar (polvo, tubarão-da-groenlândia, baleia-azul, tamarutaca, água-viva). Outro cefalópode logo depois do polvo dilui a sensação de novidade do canal.",
+        "Na pista 1, muita gente vai chutar 'lula-gigante', e a resposta é lula-colossal. Isso pode gerar discussão boa nos comentários, mas também a sensação de pegadinha se a diferença entre as duas não for explicada em uma frase."
+      ],
+      "melhoria_sugerida": "Manter o formato 'às cegas' e tirar o peso da data: trocar a pista 3 por 'Faz 100 anos que sabem que eu existo, e só me filmaram vivo UMA vez: eu era um bebê'. O fato vira perene e a virada do filhote de 30 cm continua. Na revelação, diferenciar em uma linha a lula-colossal da lula-gigante para transformar o erro previsível em comentário."
+    },
+    {
+      "proposta": "CD-1",
+      "notas": {
+        "gancho": 16,
+        "retencao": 16,
+        "compartilhamento": 11,
+        "originalidade": 10,
+        "interesse": 7,
+        "reassistir": 8,
+        "comentarios": 6
+      },
+      "justificativa": "Entre as duas versões do 'encolher até o átomo', esta é a melhor. O quadro 0 com a Bolha pousada numa digital que parece um deserto, junto com a fala 'Isso aqui é o seu dedo', põe o espectador dentro da cena, e '17 bilhões' é um número concreto e conferível (1,7 m ÷ 0,1 nm). A trilha que vai perdendo camadas até sobrar um sino FM no átomo é um recurso de direção que eu ainda não vi em zoom de escala, o que é hipótese. Pelo meu critério, o tema continua perene e saturado: a sequência cabelo → hemácia → bactéria → vírus → DNA → átomo, com a ervilha no estádio, é o roteiro canônico do gênero e não tem nenhum gancho atual.",
+      "objecoes": [
+        "Esta proposta e a PR-1 são a mesma ideia (Portal #4, mesma escada de escalas, mesma analogia, mesmo final da mão 'quase vazia'). Considero a CD-1 superior no gancho e no final, mas as duas não podem ocupar vagas separadas entre as 5.",
+        "Custo de produção alto para um tema não atual: mundo 'micro' novo em jornada.py, estilo novo de trilha, ambiência nova e fotos de microscopia com licença ainda não conferida. A própria proposta diz que o Openverse ainda precisa ser checado.",
+        "Misturar foto real de microscópio eletrônico com pixel art no meio da viagem pode quebrar a linguagem do Portal, que nos #1–#3 é toda desenhada. Isso é hipótese de estilo, mas pesa.",
+        "Comentário fraco: não há uma pergunta nem uma disputa. 'Você é quase só espaço vazio' tende a render 'que viagem' e não uma conversa."
+      ],
+      "melhoria_sugerida": "Ficar com esta versão como a única de escala e enxertar a pergunta de comentário da PR-1. Pôr no lugar de uma parada óbvia algo menos visto, como um ácaro dos cílios (Demodex) na pele, para quebrar o roteiro canônico. Se as fotos licenciadas não aparecerem, fazer tudo em pixel art em vez de atrasar a produção."
+    },
+    {
+      "proposta": "CD-2",
+      "notas": {
+        "gancho": 17,
+        "retencao": 15,
+        "compartilhamento": 12,
+        "originalidade": 11,
+        "interesse": 8,
+        "reassistir": 7,
+        "comentarios": 8
+      },
+      "justificativa": "O fato da Lua se afastando ~3,8 cm por ano é perene e bastante conhecido (é hipótese, mas aparece com frequência em listas de curiosidades). O que salva a ideia é a encenação: a Lua com uma caixa de mudança escrita 'COISAS DA LUA' e a frase 'Terra, a gente precisa conversar' formam uma imagem de miniatura que o catálogo não tem. Esta versão entrega mais camadas que a AL-1: a comparação com a unha, os espelhos de 1969 com foto NASA de domínio público, o ano de 372 dias no Cretáceo, com DOI, e o mini-eclipse com a luminária do estúdio. O eclipse final ainda conversa com o vídeo longo 'O Eclipse do Século' do canal. Do ponto de vista de timing, não há data quente agora, mas o tema é perene de verdade.",
+      "objecoes": [
+        "CD-2 e AL-1 são a mesma ideia (Entrevista Impossível com a Lua 'terminando' com a Terra, 3,8 cm por ano, espelhos da Apollo, laser, fim dos eclipses). Só uma deve seguir. Considero a CD-2 melhor pelo cenário (caixa de mudança), pelo dado dos 372 dias e pelo final visual do eclipse. A AL-1 ganha na concisão (32 s) e na pergunta de dois lados.",
+        "O áudio cita 'MUSIC/MUSIC2 licenciadas do music_lib, Mixkit', mas a identidade do canal no contexto diz 'trilhas e efeitos originais'. Mesmo que a licença do Mixkit permita, isso vai contra a identidade declarada e precisa ser confirmado ou trocado por trilha própria.",
+        "Ponto de saturação: o enquadramento 'Lua se afastando como um ex' é uma piada que provavelmente já circula em memes (hipótese, sem dado). O diferencial tem que ser a caixa de mudança e o eclipse, e não o trocadilho do término."
+      ],
+      "melhoria_sugerida": "Usar esta versão como base da ideia da Lua, com trilha original no lugar do Mixkit e a pergunta final 'a culpa é da Terra ou da Lua?' da AL-1 para gerar disputa nos comentários. Tirar uns 5 s das batidas 3 e 4 para chegar mais perto de 35 s."
+    },
+    {
+      "proposta": "AL-1",
+      "notas": {
+        "gancho": 15,
+        "retencao": 14,
+        "compartilhamento": 11,
+        "originalidade": 9,
+        "interesse": 8,
+        "reassistir": 8,
+        "comentarios": 8
+      },
+      "justificativa": "É a versão enxuta da mesma ideia da Lua: 32 s, com um número (3,8 cm por ano), uma causa (as marés) e uma consequência (o fim dos eclipses). A pergunta 'a culpa é da Terra ou da Lua?' é um gatilho de comentário melhor que o da CD-2, porque tem uma resposta científica que permite corrigir quem erra. Pelo meu critério de timing, falta o elemento visual memorável: os olhos marejados com microfone neon é uma imagem mais genérica que a caixa de mudança da CD-2. Além disso, o gancho põe o número logo no segundo 1 ('Três vírgula oito centímetros por ano'), o que deixa a frase longa para 2 s.",
+      "objecoes": [
+        "Duplicata da CD-2 (mesmo convidado, mesmo enquadramento de término, mesmos espelhos da Apollo, mesmo fim dos eclipses). A CD-2 é superior na imagem e no final, e esta só é superior na pergunta de comentário e na duração. Não devem entrar as duas.",
+        "O fato de base é muito difundido (hipótese). Sem uma imagem própria forte, o vídeo corre o risco de soar como 'mais um vídeo de que a Lua está se afastando'.",
+        "O gancho tem 12 palavras faladas, no limite. Dito em 2 s fica corrido, e 'Três vírgula oito' por extenso pesa no áudio."
+      ],
+      "melhoria_sugerida": "Não seguir como proposta separada: doar à CD-2 a pergunta final 'culpa da Terra ou da Lua?' e o corte para ~32–35 s. Se for mantida sozinha, encurtar o gancho para 'A Lua está terminando com a Terra' e deixar o 3,8 cm para a legenda."
+    },
+    {
+      "proposta": "AL-2",
+      "notas": {
+        "gancho": 14,
+        "retencao": 12,
+        "compartilhamento": 9,
+        "originalidade": 5,
+        "interesse": 7,
+        "reassistir": 5,
+        "comentarios": 8
+      },
+      "justificativa": "Pelo meu critério, este é o tema mais saturado da reunião. 'Tem mais árvores na Terra do que estrelas na Via Láctea' circula como curiosidade viral desde o estudo de Crowther na Nature, em 2015, e virou figurinha de lista de fatos e de posts de divulgação. Muita gente vai responder 'árvore' por já saber a pegadinha, o que mata a surpresa da revelação. Essa é uma hipótese de saturação, sem dado de busca. A produção é simples e o pedido 'comenta ÁRVORE ou ESTRELA' gera comentários de uma palavra, mas a revelação de 17–21 s não tem virada além do número, e 24 s com um único fato deixa pouco para reassistir.",
+      "objecoes": [
+        "Fato batido: a dupla 'árvores x estrelas' já é conhecida justamente por ser contraintuitiva. Quando o público já conhece a contradição, o efeito de 'não sabia' some (hipótese, sem métrica).",
+        "Não usa o Mago como personagem: ele é só juiz numa tela dividida. O formato não tem nada que um canal genérico de quiz não faça igual, e o catálogo já tem 5 shorts interativos.",
+        "A faixa de estrelas (100 a 400 bilhões) e o 'umas 7 vezes mais' estão corretos e bem ressalvados. Mesmo assim, o comentário previsível 'e as estrelas do universo?' leva para outra comparação famosa (estrelas x grãos de areia), que também está saturada."
+      ],
+      "melhoria_sugerida": "Se o formato de disputa binária for mantido, trocar o par por uma comparação que ainda não virou meme e que tenha número conferível, e dar ao Mago um papel com risco: ele aposta e perde, com consequência física na cena. Do jeito que está, eu não colocaria esta ideia entre as 5."
+    },
+    {
+      "proposta": "CI-1",
+      "notas": {
+        "gancho": 16,
+        "retencao": 14,
+        "compartilhamento": 12,
+        "originalidade": 13,
+        "interesse": 8,
+        "reassistir": 6,
+        "comentarios": 7
+      },
+      "justificativa": "Dá um gancho local e cotidiano ('a água da sua torneira pode ter vindo de uma árvore') a um tema brasileiro que volta à pauta a cada seca. A Agência FAPESP (abril de 2026) noticiou a previsão de estações secas mais longas em 2026–2027 com 'super El Niño', então o assunto é semi-perene com picos sazonais. Na minha busca não apareceu notícia de novembro de 2026, o que indica que o assunto não está no pico agora (hipótese). O Mago virando gota com chapéu e o rio voador em neon rosa no céu são imagens que o catálogo não tem, e o loop da torneira fecha bem. O cuidado em descartar o número '20 bilhões de toneladas' por falta de fonte primária mostra rigor.",
+      "objecoes": [
+        "Timing: o pico de interesse em seca e rios voadores costuma vir em setembro e outubro, nas notícias de estiagem e queimadas (hipótese, sem dados de busca). Em dezembro o Sudeste está no período de chuvas, então o vídeo chega fora da janela quente. Ele funciona como perene, mas não pega onda agora.",
+        "A cadeia 'oceano → árvore → rio voador → represa → SUA torneira' é uma simplificação. Dizer 'pode ter vindo' é honesto, mas a legenda precisa deixar claro que a contribuição varia por região, ou nos comentários vai surgir o 'minha água vem do rio X'.",
+        "O título de série 'Portal do Mago #4' colide com PR-1, CD-1 e TH-2 (esta minha). Não dá para haver quatro #4.",
+        "Com 58 s e 6 etapas (oceano, floresta, tronco, rio voador, Andes, represa, estação de tratamento), cada etapa fica com ~8 s. Há risco de abandono no trecho 'represa → estação de tratamento', que é o menos surpreendente (hipótese)."
+      ],
+      "melhoria_sugerida": "Cortar a estação de tratamento (ir direto da chuva na represa para a torneira) e usar o tempo ganho na imagem do rio voador batendo nos Andes, que é a parte mais surpreendente. Para timing, prender o fechamento na previsão de seca mais longa de 2026–2027 com fonte (FAPESP), em vez da pergunta genérica 'e se a floresta parar de suar?'."
+    },
+    {
+      "proposta": "CI-2",
+      "notas": {
+        "gancho": 16,
+        "retencao": 14,
+        "compartilhamento": 11,
+        "originalidade": 14,
+        "interesse": 7,
+        "reassistir": 6,
+        "comentarios": 9
+      },
+      "justificativa": "Bendegó é um convidado brasileiro, real e com três viradas concretas (caiu do espaço, ficou num riacho por ~100 anos, sobreviveu ao incêndio de 2/9/2018), e o catálogo não tem nenhum convidado nacional. 'Eu caí do espaço, e o fogo não me derreteu' é um gancho forte e conferível. Em timing, o assunto não está quente: a reabertura parcial do Museu Nacional foi em julho de 2025, e as fontes jogam a reabertura total para 2027 a 2029. A matéria do Diário do Rio de 5/11/2026 citada pela proposta mostra que o tema reaparece na imprensa de vez em quando, mas sem um evento marcado. Ele vale como perene e tem bom potencial de comentário ('eu já toquei nele'), o que é hipótese.",
+      "objecoes": [
+        "O gancho visual 'estúdio do podcast pegando fogo' com o Mago 'tossindo fumaça neon' faz humor perto de uma tragédia nacional recente (perda de ~80% do acervo). A própria proposta pede respeito, mas a abertura é cômica. Há risco real de comentários negativos.",
+        "Não há gancho de data agora: o aniversário do incêndio (2/9) já passou e a reabertura total não tem data confirmada. Postado em dezembro, o vídeo depende só da força do fato.",
+        "Muita coisa para 40 s: 1784, carroça, riacho, Dom Pedro II, trem, navio, incêndio e a ressalva dos 1.500 °C. A parte da viagem de 16–24 s tende a virar uma lista (hipótese de retenção)."
+      ],
+      "melhoria_sugerida": "Abrir com o Bendegó intacto entre escombros desenhados e a frase do gancho, sem o estúdio em chamas nem a tosse cômica. O humor fica na carroça desembestada e no riacho. Uma sugestão de timing: dezembro é mês de chuva de meteoros, e o Bendegó pode ser apresentado como 'a estrela cadente que chegou inteira', o que dá um gancho sazonal agora sem depender de data do museu."
+    }
+  ]
+}
