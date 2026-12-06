@@ -1,0 +1,141 @@
+{
+  "id": "BAT-001",
+  "formato": "batalha",
+  "titulo": "Socarão x Tardigrau: o soco mais rápido do mar contra o bicho quase indestrutível",
+  "titulo_publicacao": "O soco que FERVE a água contra o bicho que sobreviveu ao ESPAÇO #shorts",
+  "descricao": "Batalha de monstrinhos originais do Mago Pixel. Socarão é inspirado no camarão-louva-a-deus (tamarutaca), cujo soco chega a cerca de 80 km/h e forma bolhas de cavitação que estouram com clarão e calor. Tardigrau é inspirado no tardígrado (urso-d'água), que vira um barrilzinho seco e já sobreviveu a cerca de 10 dias no espaço, em órbita (missão FOTON-M3, 2007). Todos os fatos têm fonte. Quem ganha a revanche? Comenta!",
+  "fontes": [
+    "https://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml",
+    "https://doi.org/10.1038/428819a",
+    "https://www.nationalgeographic.com/science/article/the-mantis-shrimp-has-the-worlds-fastest-punch",
+    "https://research-information.bris.ac.uk/en/publications/a-different-form-of-color-vision-in-mantis-shrimp/",
+    "https://www.livescience.com/57985-tardigrade-facts.html",
+    "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space",
+    "https://en.wikipedia.org/wiki/Tardigrades_in_space"
+  ],
+  "notas_fatos": {
+    "velocidade_soco": "Patek et al., Nature 2004: pico de 14 a 23 m/s (23 m/s ≈ 83 km/h); NatGeo: cerca de 50 mph (≈ 80 km/h). Usado o conservador 'cerca de 80 km/h'.",
+    "cavitacao": "Nature 2004 e NatGeo: bolhas de vapor que colapsam junto à presa, com pequenos clarões; temperatura estimada em milhares de kelvin dentro da bolha. Fontes divergem no número exato (uma cita mais de 4000 °C), por isso a fala diz só 'milhares de graus'.",
+    "fotorreceptores": "Thoen et al., Science 2014: 12 tipos de fotorreceptores (outras fontes citam 12 a 16). Usado 12.",
+    "barril": "Live Science: para entrar em criptobiose o tardígrado expulsa mais de 95% da água do corpo e vira um 'tun' (barrilzinho); revive ao reidratar.",
+    "espaco": "ESA/FOTON-M3, setembro de 2007: tardígrados secos expostos ao vácuo do espaço; Live Science e Wikipedia falam em 10 dias de exposição, a ESA em 12 dias de órbita da cápsula. Usado o conservador 10 dias.",
+    "tamanho": "Live Science: 0,05 a 1,2 mm, em geral não passam de 1 mm. Fala: 'menos de um milímetro'.",
+    "concha": "UC Berkeley 2004: o golpe serve para estilhaçar as conchas duras das presas.",
+    "humor": "Danos, o 'Abraço de Urso-d'Água' e o soco que erra são ficção da batalha, não fatos; o 'sumir de vista' é piada de escala."
+  },
+  "gancho_tela": ["SOCO QUE FERVE A ÁGUA", "x BICHO QUE FOI AO ESPAÇO"],
+  "trilha": "magma",
+  "falas": [
+    {
+      "quem": "M",
+      "texto": "Um soco que ferve a água contra um bicho que sobreviveu ao espaço.",
+      "emocao": "wide",
+      "gesto": "point",
+      "acao": {"tipo": "entrada", "quem": "socarao"}
+    },
+    {
+      "quem": "tardigrau",
+      "texto": "Esse bicho sou eu: Tardigrau, o urso-d'água. Pode vir.",
+      "emocao": "happy",
+      "gesto": "chest",
+      "acao": {"tipo": "entrada", "quem": "tardigrau"},
+      "card": "URSO-D'ÁGUA"
+    },
+    {
+      "quem": "M",
+      "texto": "Socarão, Soco Relâmpago! Cerca de oitenta quilômetros por hora, debaixo d'água!",
+      "legenda": "Socarão, Soco Relâmpago! Cerca de 80 km/h, debaixo d'água!",
+      "emocao": "angry",
+      "gesto": "cast",
+      "acao": {"tipo": "ataque", "de": "socarao", "golpe": "Soco Relâmpago", "dano": 30, "fx": "soco"},
+      "card": "~80 KM/H"
+    },
+    {
+      "quem": "tardigrau",
+      "texto": "Ai! Por que a água tá brilhando?",
+      "emocao": "scared",
+      "gesto": "shrug",
+      "acao": {"tipo": "bolha_cavitacao", "de": "socarao"}
+    },
+    {
+      "quem": "M",
+      "texto": "Cavitação! O soco forma bolhas que estouram com clarão e calor de milhares de graus.",
+      "emocao": "mystic",
+      "gesto": "hand",
+      "acao": {"tipo": "nenhuma"},
+      "card": "MILHARES DE GRAUS"
+    },
+    {
+      "quem": "tardigrau",
+      "texto": "Relaxa. Modo barrilzinho: espremo mais de noventa e cinco por cento da minha água.",
+      "legenda": "Relaxa. Modo barrilzinho: espremo mais de 95% da minha água.",
+      "emocao": "happy",
+      "gesto": "count",
+      "acao": {"tipo": "forma_barril", "quem": "tardigrau"},
+      "card": "+95% DA ÁGUA FORA"
+    },
+    {
+      "quem": "M",
+      "texto": "Virou barril! Socarão, de novo!",
+      "emocao": "wide",
+      "gesto": "slap",
+      "acao": {"tipo": "ataque", "de": "socarao", "golpe": "Soco Duplo", "dano": 2, "fx": "soco"}
+    },
+    {
+      "quem": "tardigrau",
+      "texto": "Cosquinha. Já fiquei dez dias no espaço, em órbita. Minha vez!",
+      "legenda": "Cosquinha. Já fiquei 10 dias no espaço, em órbita. Minha vez!",
+      "emocao": "happy",
+      "gesto": "chest",
+      "acao": {"tipo": "sai_barril", "quem": "tardigrau"},
+      "card": "10 DIAS NO ESPAÇO"
+    },
+    {
+      "quem": "M",
+      "texto": "Ele se reidrata e volta inteirinho!",
+      "emocao": "scared",
+      "gesto": "facepalm",
+      "acao": {"tipo": "cura", "quem": "tardigrau", "valor": 20}
+    },
+    {
+      "quem": "tardigrau",
+      "texto": "Abraço de Urso-d'Água! Chora, Socarão.",
+      "emocao": "angry",
+      "gesto": "clap",
+      "acao": {"tipo": "ataque", "de": "tardigrau", "golpe": "Abraço de Urso", "dano": 1, "fx": "investida"}
+    },
+    {
+      "quem": "M",
+      "texto": "Um de dano?! Socarão tem doze tipos de fotorreceptores. Mira... cadê ele?",
+      "legenda": "1 de dano?! Socarão tem 12 tipos de fotorreceptores. Mira... cadê ele?",
+      "emocao": "curious",
+      "gesto": "think",
+      "acao": {"tipo": "ataque", "de": "socarao", "golpe": "Soco Final", "dano": 0, "fx": "soco"},
+      "card": "12 FOTORRECEPTORES"
+    },
+    {
+      "quem": "tardigrau",
+      "texto": "Aqui embaixo! Tenho menos de um milímetro. Teu soco é pra quebrar concha, não pra mim.",
+      "legenda": "Aqui embaixo! Tenho menos de 1 mm. Teu soco é pra quebrar concha, não pra mim.",
+      "emocao": "happy",
+      "gesto": "point",
+      "acao": {"tipo": "nenhuma"},
+      "card": "MENOS DE 1 MM"
+    },
+    {
+      "quem": "M",
+      "texto": "Ele não quebra, você não machuca. Empate?",
+      "emocao": "serious",
+      "gesto": "shrug",
+      "acao": {"tipo": "empate"}
+    },
+    {
+      "quem": "tardigrau",
+      "texto": "Empate nada! Comenta: quem ganha a revanche?",
+      "emocao": "angry",
+      "gesto": "point",
+      "acao": {"tipo": "nenhuma"},
+      "card": "QUEM GANHA?"
+    }
+  ]
+}
