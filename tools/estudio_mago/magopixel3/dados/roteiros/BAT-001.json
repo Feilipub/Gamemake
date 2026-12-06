@@ -3,7 +3,7 @@
   "formato": "batalha",
   "titulo": "Socarão x Tardigrau: o soco mais rápido do mar contra o bicho quase indestrutível",
   "titulo_publicacao": "O soco que FERVE a água contra o bicho que sobreviveu ao ESPAÇO #shorts",
-  "descricao": "Batalha de monstrinhos originais do Mago Pixel. Socarão é inspirado no camarão-louva-a-deus (tamarutaca), cujo soco chega a cerca de 80 km/h e forma bolhas de cavitação que estouram com clarão e calor. Tardigrau é inspirado no tardígrado (urso-d'água), que vira um barrilzinho seco e já sobreviveu a cerca de 10 dias no espaço, em órbita (missão FOTON-M3, 2007). Todos os fatos têm fonte. Quem ganha a revanche? Comenta!",
+  "descricao": "Batalha de monstrinhos originais do Mago Pixel. Socarão é inspirado no camarão-louva-a-deus (tamarutaca), cujo soco chega a cerca de 80 km/h e faz a água virar bolhas de vapor que estouram (cavitação). Tardigrau é inspirado no tardígrado (urso-d'água): quando o ambiente seca, ele vira um barrilzinho seco, e assim já sobreviveu a cerca de 10 dias no espaço, em órbita (missão FOTON-M3, 2007). O ringue mágico que seca a água e os danos da luta são ficção; os fatos têm fonte. Quem ganha a revanche? Comenta!",
   "fontes": [
     "https://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml",
     "https://doi.org/10.1038/428819a",
@@ -11,17 +11,18 @@
     "https://research-information.bris.ac.uk/en/publications/a-different-form-of-color-vision-in-mantis-shrimp/",
     "https://www.livescience.com/57985-tardigrade-facts.html",
     "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space",
-    "https://en.wikipedia.org/wiki/Tardigrades_in_space"
+    "https://elib.dlr.de/55523/"
   ],
   "notas_fatos": {
     "velocidade_soco": "Patek et al., Nature 2004: pico de 14 a 23 m/s (23 m/s ≈ 83 km/h); NatGeo: cerca de 50 mph (≈ 80 km/h). Usado o conservador 'cerca de 80 km/h'.",
-    "cavitacao": "Nature 2004 e NatGeo: bolhas de vapor que colapsam junto à presa, com pequenos clarões; temperatura estimada em milhares de kelvin dentro da bolha. Fontes divergem no número exato (uma cita mais de 4000 °C), por isso a fala diz só 'milhares de graus'.",
-    "fotorreceptores": "Thoen et al., Science 2014: 12 tipos de fotorreceptores (outras fontes citam 12 a 16). Usado 12.",
-    "barril": "Live Science: para entrar em criptobiose o tardígrado expulsa mais de 95% da água do corpo e vira um 'tun' (barrilzinho); revive ao reidratar.",
-    "espaco": "ESA/FOTON-M3, setembro de 2007: tardígrados secos expostos ao vácuo do espaço; Live Science e Wikipedia falam em 10 dias de exposição, a ESA em 12 dias de órbita da cápsula. Usado o conservador 10 dias.",
+    "cavitacao": "Nature 2004 (Patek, Korff & Caldwell) e Berkeley 2004: o golpe é tão rápido que forma bolhas de vapor junto à presa, que colapsam (cavitação). Rodada 2: removidos 'clarão' e 'calor de milhares de graus' (o número é do camarão-pistola, Lohse et al. 2001). Conferi Patek & Caldwell 2005 (J Exp Biol 208:3655, doi 10.1242/jeb.01831) por WebSearch: o resumo trata de forças de impacto e de cavitação, sem confirmar emissão de luz; por isso o clarão NÃO voltou e a fala 3 deixou de dizer 'a água tá brilhando'.",
+    "golpe": "'Soco Martelo': o camarão-louva-a-deus do tipo 'smasher' golpeia com um porrete em forma de martelo (Berkeley 2004). Nome original, substitui 'Soco Relâmpago'.",
+    "fotorreceptores": "Thoen et al., Science 2014 (Universidade de Bristol entre os autores): 12 tipos de fotorreceptores de cor; humanos têm 3 tipos de cones. Usado 12 x 3.",
+    "barril": "Live Science: quando o ambiente seca, o tardígrado expulsa mais de 95% da água do corpo e vira um 'tun' (barrilzinho, anidrobiose); revive ao reidratar. FICÇÃO da luta: o 'ringue mágico' que seca a água a pedido do Tardigrau e o barril aguentando o soco ('Cosquinha'). FATO: secou, vira barril; molhou, volta.",
+    "espaco": "Jönsson, Rabbow, Schill, Harms-Ringdahl & Rettberg, Current Biology 18: R729-R731 (2008), registro no repositório do DLR (elib.dlr.de/55523): tardígrados secos sobreviveram ao vácuo do espaço em órbita baixa na missão FOTON-M3 (setembro de 2007). Exposição de 10 dias (a ESA fala em 12 dias de voo da cápsula). Usado o conservador 10 dias. O DOI 10.1016/j.cub.2008.06.048 não pôde ser conferido (doi.org bloqueado na sessão), por isso entrou a URL do DLR, e não o DOI.",
     "tamanho": "Live Science: 0,05 a 1,2 mm, em geral não passam de 1 mm. Fala: 'menos de um milímetro'.",
     "concha": "UC Berkeley 2004: o golpe serve para estilhaçar as conchas duras das presas.",
-    "humor": "Danos, o 'Abraço de Urso-d'Água' e o soco que erra são ficção da batalha, não fatos; o 'sumir de vista' é piada de escala."
+    "humor": "Danos, o ringue mágico que seca, o 'Abraço de Urso-d'Água' e o soco que erra são ficção da batalha, não fatos; o 'sumir de vista' é piada de escala."
   },
   "gancho_tela": ["SOCO QUE FERVE A ÁGUA", "x BICHO QUE FOI AO ESPAÇO"],
   "trilha": "magma",
@@ -43,36 +44,36 @@
     },
     {
       "quem": "M",
-      "texto": "Socarão, Soco Relâmpago! Cerca de oitenta quilômetros por hora, debaixo d'água!",
-      "legenda": "Socarão, Soco Relâmpago! Cerca de 80 km/h, debaixo d'água!",
+      "texto": "Socarão, Soco Martelo! Cerca de oitenta quilômetros por hora, debaixo d'água!",
+      "legenda": "Socarão, Soco Martelo! Cerca de 80 km/h, debaixo d'água!",
       "emocao": "angry",
       "gesto": "cast",
-      "acao": {"tipo": "ataque", "de": "socarao", "golpe": "Soco Relâmpago", "dano": 30, "fx": "soco"},
+      "acao": {"tipo": "ataque", "de": "socarao", "golpe": "Soco Martelo", "dano": 30, "fx": "soco"},
       "card": "~80 KM/H"
     },
     {
       "quem": "tardigrau",
-      "texto": "Ai! Por que a água tá brilhando?",
+      "texto": "Ai! Que bolhas são essas?",
       "emocao": "scared",
       "gesto": "shrug",
       "acao": {"tipo": "bolha_cavitacao", "de": "socarao"}
     },
     {
       "quem": "M",
-      "texto": "Cavitação! O soco forma bolhas que estouram com clarão e calor de milhares de graus.",
+      "texto": "Cavitação! O soco é tão rápido que a água vira bolhas de vapor, e elas estouram!",
       "emocao": "mystic",
       "gesto": "hand",
       "acao": {"tipo": "nenhuma"},
-      "card": "MILHARES DE GRAUS"
+      "card": "ÁGUA VIRA VAPOR"
     },
     {
       "quem": "tardigrau",
-      "texto": "Relaxa. Modo barrilzinho: espremo mais de noventa e cinco por cento da minha água.",
-      "legenda": "Relaxa. Modo barrilzinho: espremo mais de 95% da minha água.",
+      "texto": "Ringue mágico, seca tudo! Seco, viro barrilzinho: perco mais de noventa e cinco por cento da água.",
+      "legenda": "Ringue mágico, seca tudo! Seco, viro barrilzinho: perco mais de 95% da água.",
       "emocao": "happy",
       "gesto": "count",
       "acao": {"tipo": "forma_barril", "quem": "tardigrau"},
-      "card": "+95% DA ÁGUA FORA"
+      "card": "SECOU: +95% DA ÁGUA FORA"
     },
     {
       "quem": "M",
@@ -106,12 +107,12 @@
     },
     {
       "quem": "M",
-      "texto": "Um de dano?! Socarão tem doze tipos de fotorreceptores. Mira... cadê ele?",
-      "legenda": "1 de dano?! Socarão tem 12 tipos de fotorreceptores. Mira... cadê ele?",
+      "texto": "Um de dano?! Socarão vê doze tipos de receptores de cor; a gente, três. Mira... cadê ele?",
+      "legenda": "1 de dano?! Socarão vê 12 tipos de receptores de cor; a gente, 3. Mira... cadê ele?",
       "emocao": "curious",
       "gesto": "think",
       "acao": {"tipo": "ataque", "de": "socarao", "golpe": "Soco Final", "dano": 0, "fx": "soco"},
-      "card": "12 FOTORRECEPTORES"
+      "card": "12 RECEPTORES DE COR (NÓS: 3)"
     },
     {
       "quem": "tardigrau",
