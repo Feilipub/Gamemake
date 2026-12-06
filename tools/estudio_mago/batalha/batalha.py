@@ -219,7 +219,7 @@ class Motor:
             if fx[0] == 'dano':
                 u = fx[2]; alvo = fx[1]; X = (POS[alvo] / W) * WW; Y = (FLOOR - 60) / H * WH - u * 120
                 if fx[4] and u < 1.4: pilula(im, WW / 2, 560, fx[4].upper(), 76, (255, 120, 170), min(1, u / 0.15, (1.4 - u) / 0.3))
-                if u > 0.35: texto(d, (X, Y), f'-{int(fx[3])}', 110, (255, 90, 90), stroke=10)
+                if u > 0.35: texto(d, (X, Y), f'-{int(fx[3])}' if fx[3] >= 1 else 'ERROU!', 110 if fx[3] >= 1 else 96, (255, 90, 90) if fx[3] >= 1 else (200, 220, 255), stroke=10)
             if fx[0] == 'nome' and fx[2] < 1.4:
                 q = fx[1]; X = (POS[q] / W) * WW; pilula(im, X, 1180, ('SOCARÃO' if q == 'socarao' else 'TARDIGRAU'), 60, (120, 220, 255), min(1, fx[2] / 0.2, (1.4 - fx[2]) / 0.3))
             if fx[0] == 'empate': texto(d, (WW / 2, 880), 'EMPATE?', 170, (255, 215, 30), stroke=14)
