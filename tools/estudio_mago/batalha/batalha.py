@@ -17,7 +17,7 @@ from doc16 import F, texto, pilula, bolha, follower
 WW, WH, FPS, SR = 1080, 1920, 30, 44100; W, H = 216, 384; FLOOR = 262
 VOZ_T = 'D'                                                                                         # TARDIGRAU's voice: the library's tardigrade voice
 EMO = D16.EMOCOES; GES = D16.GESTOS
-ACOES = {'entrada', 'ataque', 'bolha_cavitacao', 'forma_barril', 'sai_barril', 'cura', 'desmaio', 'empate', 'nenhuma'}
+ACOES = {'entrada', 'ataque', 'bolha_cavitacao', 'forma_barril', 'sai_barril', 'cura', 'desmaio', 'empate', 'escala_real', 'nenhuma'}
 def ler(p): return json.load(open(p, encoding='utf-8'))
 def slug(x): return x.lower().replace('-', '_')
 def ease(x): x = max(0.0, min(1.0, x)); return x * x * (3 - 2 * x)
@@ -91,7 +91,7 @@ class Plano:
     def estado(self, t):
         """battle state at time t: presence, hp (animated), barrel, damage flashes, attack phases"""
         st = dict(pres={'socarao': 0.0, 'tardigrau': 0.0}, hp={'socarao': 100.0, 'tardigrau': 100.0}, barril=0.0, ko={'socarao': 0.0, 'tardigrau': 0.0},
-                  soco=0.0, lunge={'socarao': 0.0, 'tardigrau': 0.0}, hit={'socarao': 0.0, 'tardigrau': 0.0}, fx=[], cura=None, agua=1.0)
+                  soco=0.0, lunge={'socarao': 0.0, 'tardigrau': 0.0}, hit={'socarao': 0.0, 'tardigrau': 0.0}, fx=[], cura=None, agua=1.0, mini=0.0)
         for t0, e, a in self.acoes:
             u = t - t0
             if u < 0: break
@@ -113,6 +113,7 @@ class Plano:
             elif tp == 'cura': st['hp'][a['quem']] = min(100, st['hp'][a['quem']] + float(a.get('valor', 0)) * ease(u / 0.8)); st['cura'] = (a['quem'], u) if u < 1.2 else None
             elif tp == 'desmaio': st['ko'][a['quem']] = ease(u / 0.8)
             elif tp == 'empate': st['fx'].append(('empate', None, u))
+            elif tp == 'escala_real': st['mini'] = ease(u / 0.6)                                                  # true scale: < 1 mm
         for k in st['hp']: st['hp'][k] = max(0.0, st['hp'][k])
         return st
 
@@ -167,6 +168,9 @@ class Motor:
         shake = 0
         for fx in st['fx']:
             if fx[0] == 'dano' and fx[2] < 0.5 and fx[2] > 0.3: shake = max(shake, 3 * (1 - (fx[2] - 0.3) / 0.2))
+        sil = st['pres']['tardigrau'] <= 0                                                                     # hook: mystery opponent as a silhouette
+        if sil: st['pres']['tardigrau'] = 1.0
+        if t < 1.6: st['pres']['socarao'] = max(st['pres']['socarao'], ease(t / 0.3)); st['soco'] = 1.0 if 0.5 < t < 0.9 else st['soco']
         for q in ('socarao', 'tardigrau'):
             pres = st['pres'][q]
             if pres <= 0: continue
@@ -177,12 +181,23 @@ class Motor:
             if q == 'socarao': CR.socarao(dl, x, y, t, s=1.45, soco=st['soco'], dano=st['hit'][q])
             else:
                 talk = P.TALK[VOZ_T][min(int(t * FPS), P.NF - 1)] if st['barril'] < 0.5 else 0
-                CR.tardigrau(dl, x, y - talk * 0.6, t, s=1.45, barril=st['barril'], dano=st['hit'][q])
+                CR.tardigrau(dl, x, y - talk * 0.6, t, s=1.45 * (1 - 0.95 * st['mini']), barril=st['barril'], dano=st['hit'][q])
+                if sil:                                                                                          # silhouette: solid dark shape + '?'
+                    a_ = np.asarray(lay).copy(); m_ = a_[..., 3] > 0; a_[m_, :3] = (30, 18, 50); lay = Image.fromarray(a_)
             if st['hit'][q] > 0.5:                                                                               # damage flash: white tint, 2 blinks
                 a = np.asarray(lay).copy(); m = a[..., 3] > 0; a[m, :3] = (a[m, :3] * 0.3 + 255 * 0.7).astype(np.uint8); lay = Image.fromarray(a)
             if ko > 0: a = np.asarray(lay).copy(); a[..., 3] = (a[..., 3] * (1 - 0.7 * ko)).astype(np.uint8); lay = Image.fromarray(a)
             im = im.convert('RGBA'); im.alpha_composite(lay); im = im.convert('RGB')
         d = ImageDraw.Draw(im, 'RGBA')
+        if 0.5 < t < 1.3:                                                                                      # hook: cavitation flash at the club
+            u = t - 0.5; cx = POS['socarao'] + 40; cy = FLOOR - 16; r = 4 + u * 40
+            if u < 0.15: d.ellipse([cx - 30, cy - 30, cx + 30, cy + 30], fill=(255, 255, 230, int(230 * (1 - u / 0.15))))
+            d.ellipse([cx - r, cy - r * 0.8, cx + r, cy + r * 0.8], outline=(190, 240, 255, int(255 * (1 - u / 0.8))), width=2)
+        if st['mini'] > 0.3:                                                                                   # spotlight on the dot
+            k = (st['mini'] - 0.3) / 0.7; cx = POS['tardigrau']; cy = FLOOR + 2
+            sp = Image.new('RGBA', (W, H), (0, 0, 0, int(150 * k))); ds = ImageDraw.Draw(sp); ds.ellipse([cx - 22, cy - 14, cx + 22, cy + 10], fill=(0, 0, 0, 0))
+            im = im.convert('RGBA'); im.alpha_composite(sp); im = im.convert('RGB'); d = ImageDraw.Draw(im, 'RGBA')
+            d.ellipse([cx - 22, cy - 14, cx + 22, cy + 10], outline=(255, 240, 160, int(255 * k)), width=1)
         for fx in st['fx']:                                                                                    # world-space effects
             if fx[0] == 'cavitacao':
                 u = fx[2]; cx = POS['tardigrau'] - 40; cy = FLOOR - 18; r = 4 + u * 30; a = int(255 * max(0, 1 - u / 1.4))
@@ -224,6 +239,9 @@ class Motor:
                 q = fx[1]; X = (POS[q] / W) * WW; pilula(im, X, 1180, ('SOCARÃO' if q == 'socarao' else 'TARDIGRAU'), 60, (120, 220, 255), min(1, fx[2] / 0.2, (1.4 - fx[2]) / 0.3))
             if fx[0] == 'empate': texto(d, (WW / 2, 880), 'EMPATE?', 170, (255, 215, 30), stroke=14)
         if st['barril'] > 0.6: pilula(im, (POS['tardigrau'] / W) * WW, 1180, 'MODO BARRIL', 56, (140, 230, 255), min(1, (st['barril'] - 0.6) / 0.3))
+        if st['mini'] > 0.5: pilula(im, (POS['tardigrau'] / W) * WW - 60, 1180, 'MENOS DE 1 MM', 56, (255, 240, 160), min(1, (st['mini'] - 0.5) / 0.3))
+        if t < 1.8 and st['pres'].get('tardigrau', 0) and not any(a['tipo'] == 'entrada' and a.get('quem') == 'tardigrau' and t0 <= t for t0, e, a in P.acoes):
+            texto(d, ((POS['tardigrau'] / W) * WW, 1000), '?', 160, (255, 255, 255), stroke=12)
         e = P.fala_em(t)
         if e and t <= e['b'] + 0.3:
             f = P.F[e['i']]

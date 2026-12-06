@@ -1,0 +1,30 @@
+{
+  "agente": "analista",
+  "video": "BAT-001",
+  "veredito": "revisar",
+  "rodada": 1,
+  "voltar_para": "storyboard",
+  "motivo": "O técnico passa sem problema: 1080x1920, -14 LUFS, 0 trechos parados, 93,3% da fala reconhecida, lâmina de água seca na fala 5 e volta na 7, ERROU! aparece. Mas a piada que fecha o clímax não aparece na imagem: nas falas 11 e 12 (t38.8 e t45.4) o Mago pergunta 'cadê ele?' e o Tardigrau diz 'aqui embaixo, tenho menos de 1 mm', enquanto o sprite do Tardigrau é o MAIOR corpo da tela, cara a cara com o Socarão. O espectador vê o personagem bem ali, a imagem desmente a fala e o momento mais compartilhável vira confusão. Problema secundário: nos primeiros 2 s só há meio Socarão entrando pela esquerda e nada mostra o 'soco que ferve'. O 'x bicho que foi ao espaço' só aparece por volta de 5 s.",
+  "itens": [
+    {"criterio": "hook 0-2s", "ok": false, "nota": "t00.5: Socarão cortado na borda esquerda, ringue vazio, sem golpe, sem bolha, sem adversário. Quem segura a atenção é o texto do topo (bom, 2 linhas legíveis). Sugestão: já em 0-1,5 s, um flash ou bolha de cavitação no Socarão e a silhueta do Tardigrau visível do lado direito, para o 'x' existir na imagem."},
+    {"criterio": "clareza de quem é quem", "ok": true, "nota": "Rótulos SOCARÃO/TARDIGRAU nas barras, etiqueta na entrada e retratos com nome deixam claro quem é quem. O retrato de quem fala (Mago à esquerda, Tardigrau à direita) funciona."},
+    {"criterio": "clareza de quem está ganhando (barras)", "ok": true, "nota": "As barras batem com os golpes: -30 (100 a 70), -2 (68), cura +20 (88), -1 no Socarão (99). Ressalva: no final está 99 x 88 com 'EMPATE?' grande na tela. É defensável (ninguém foi nocauteado) e pode render comentário do tipo 'o Socarão tá na frente', mas é uma incoerência visível. Se a intenção é empate, deixar as barras mais próximas ou dizer 'ninguém cai'."},
+    {"criterio": "piada de escala (falas 11-12)", "ok": false, "nota": "DEFEITO PRINCIPAL. 'Mira... cadê ele?' e 'Aqui embaixo! Tenho menos de 1 mm' com o Tardigrau grande e encostado no Socarão (t38.8, t45.4). Corrigir no storyboard: na fala 11, o Tardigrau some ou encolhe a um ponto (ou cai para fora do quadro) quando sai o ERROU!. Na fala 12, holofote ou zoom num pontinho no chão junto com o card MENOS DE 1 MM. Se a fábrica não consegue encolher o sprite, use holofote num ponto minúsculo e esconda o sprite grande por trás do flash."},
+    {"criterio": "legibilidade de cards/golpes/números", "ok": true, "nota": "No quadro de 360 px, os cards (URSO-D'ÁGUA, ~80 KM/H, SECOU: +95% DA ÁGUA FORA, 10 DIAS NO ESPAÇO, 12 RECEPTORES DE COR (NÓS: 3), MENOS DE 1 MM), os nomes de golpe e os danos (-30, -2, -1) se leem. Os números de HP (100/70/88) são os menores elementos e estão no limite, mas a barra já comunica. Na fala 11 ficam empilhados SOCO FINAL, o card de 12 receptores e ERROU!: são três textos ao mesmo tempo, no limite do que se lê num quadro."},
+    {"criterio": "sobreposições", "ok": true, "nota": "Nada essencial fica coberto. Menores: o rabo do Socarão sai pela borda esquerda em todo o vídeo, a cabeça do Socarão invade o focinho do Tardigrau, e o retrato do Tardigrau encosta nas patas do sprite. Os cards ficam acima dos personagens e não cobrem rostos."},
+    {"criterio": "originalidade / franquia (veto)", "ok": true, "nota": "Os monstrinhos são pixel art própria, com nomes e golpes originais. A interface (nome + barra de HP + golpe + dano) é convenção genérica de jogo de luta e RPG, não o layout de nenhuma franquia específica. Não vi personagem, logo ou elemento reconhecível de Pokémon ou de outra franquia. Sem veto."},
+    {"criterio": "fatos na tela", "ok": true, "nota": "~80 km/h (Patek 2004 / NatGeo), +95% da água (Live Science), 10 dias no espaço (FOTON-M3, DLR), 12 vs 3 receptores (Thoen 2014) e <1 mm (Live Science) têm fonte no roteiro. Ressalva: 'ferve' para cavitação é simplificação (vaporização por queda de pressão, não por calor). A fala 5 explica 'bolhas de vapor', então é aceitável. O tamanho na tela é ficção da luta, mas ver o item da piada de escala."},
+    {"criterio": "ritmo/duração", "ok": false, "nota": "57,3 s, acima do alvo de 35–50 s do protocolo, para 14 falas. Não há trecho parado, mas o meio (falas 5 a 9) é longo. Não reprovo só por isso; se a revisão do storyboard permitir, tirar respiros e encurtar as pausas."},
+    {"criterio": "final", "ok": true, "nota": "'Empate nada! Comenta: quem ganha a revanche?' + card QUEM GANHA? + cartela final 'QUEM GANHA A REVANCHE? COMENTA AQUI!' (t56.5). É um convite claro a comentar e divide opiniões. A cartela fica parada cerca de 2 s (mudança 0,0 nos últimos segundos): aceitável."},
+    {"criterio": "fala reconhecida ('Ringue')", "ok": true, "nota": "NÃO AVALIADO quanto à pronúncia: não dá para julgar áudio pelos quadros. Para o espectador não compromete, porque a legenda mostra 'RINGUE MÁGICO, SECA TUDO!' (t22.4) e o chão seca na mesma hora, então o sentido chega pela imagem e pela legenda."}
+  ],
+  "notas_rubrica": {
+    "viralizacao": 18,
+    "gancho": 14,
+    "retencao": 13,
+    "originalidade": 12,
+    "execucao": 6,
+    "compartilhamento": 7
+  },
+  "previsao": "Hipótese, sem métrica real: a premissa (o soco mais rápido do mar contra o bicho quase indestrutível) e o fim em aberto devem render comentários de torcida. O risco maior é o espectador sair nos 2 primeiros segundos, porque a imagem de abertura é fraca, e depois o clímax: 'cadê ele?' com o Tardigrau visível tende a gerar comentários de 'ele tá bem ali' em vez de compartilhamento pela piada. Corrigindo a escala nas falas 11-12 e dando ação visual ao gancho, espero uma retenção melhor no trecho final. Sem dados não dá para estimar números."
+}
