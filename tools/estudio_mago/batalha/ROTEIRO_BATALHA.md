@@ -38,6 +38,7 @@ Gênero: batalha em turnos de criaturas. **Tudo é original**: criaturas, nomes,
 | `cura` | `quem`, `valor` | Barra sobe, brilho verde |
 | `desmaio` | `quem` | Cai e esmaece |
 | `empate` | (nenhum) | Os dois exaustos, cartela "EMPATE?" |
+| `escala_real` | `quem` | Encolhe ao tamanho real relativo (pontinho com holofote e rótulo) até o fim |
 | `nenhuma` | (nenhum) | Só fala, com as criaturas em pose de espera |
 
 ## Regras do Storytelling Master

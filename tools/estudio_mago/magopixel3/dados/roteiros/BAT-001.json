@@ -20,7 +20,7 @@
     "fotorreceptores": "Thoen et al., Science 2014 (Universidade de Bristol entre os autores): 12 tipos de fotorreceptores de cor; humanos têm 3 tipos de cones. Usado 12 x 3.",
     "barril": "Live Science: quando o ambiente seca, o tardígrado expulsa mais de 95% da água do corpo e vira um 'tun' (barrilzinho, anidrobiose); revive ao reidratar. FICÇÃO da luta: o 'ringue mágico' que seca a água a pedido do Tardigrau e o barril aguentando o soco ('Cosquinha'). FATO: secou, vira barril; molhou, volta.",
     "espaco": "Jönsson, Rabbow, Schill, Harms-Ringdahl & Rettberg, Current Biology 18: R729-R731 (2008), registro no repositório do DLR (elib.dlr.de/55523): tardígrados secos sobreviveram ao vácuo do espaço em órbita baixa na missão FOTON-M3 (setembro de 2007). Exposição de 10 dias (a ESA fala em 12 dias de voo da cápsula). Usado o conservador 10 dias. O DOI 10.1016/j.cub.2008.06.048 não pôde ser conferido (doi.org bloqueado na sessão), por isso entrou a URL do DLR, e não o DOI.",
-    "tamanho": "Live Science: 0,05 a 1,2 mm, em geral não passam de 1 mm. Fala: 'menos de um milímetro'.",
+    "tamanho": "Live Science: 0,05 a 1,2 mm, em geral não passam de 1 mm. Fala: 'menos de um milímetro'. Na tela, a ação 'escala_real' encolhe o Tardigrau a um pontinho com o rótulo 'MENOS DE 1 MM' (revisão final do QA); o card da fala passou a ser 'SOCO FEITO PRA CONCHA' para não repetir o rótulo.",
     "concha": "UC Berkeley 2004: o golpe serve para estilhaçar as conchas duras das presas.",
     "humor": "Danos, o ringue mágico que seca, o 'Abraço de Urso-d'Água' e o soco que erra são ficção da batalha, não fatos; o 'sumir de vista' é piada de escala."
   },
@@ -120,8 +120,8 @@
       "legenda": "Aqui embaixo! Tenho menos de 1 mm. Teu soco é pra quebrar concha, não pra mim.",
       "emocao": "happy",
       "gesto": "point",
-      "acao": {"tipo": "nenhuma"},
-      "card": "MENOS DE 1 MM"
+      "acao": {"tipo": "escala_real", "quem": "tardigrau"},
+      "card": "SOCO FEITO PRA CONCHA"
     },
     {
       "quem": "M",

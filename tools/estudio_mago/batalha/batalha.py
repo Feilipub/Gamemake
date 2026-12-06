@@ -249,11 +249,13 @@ class Motor:
             self.legenda(im, f, e, t)
         quem = e['who'] if e and e['a'] - 0.05 <= t <= e['b'] + 0.2 else None                                    # speaker bubbles
         bolha(im, self.mago_crop(t), 200, 1480, 150 if quem == 'M' else 120, (140, 110, 255), 'MAGO', t)
-        if st['pres']['tardigrau'] > 0.5:
+        entrou = any(a['tipo'] == 'entrada' and a.get('quem') == 'tardigrau' and t0 <= t for t0, e, a in P.acoes)
+        if st['pres']['tardigrau'] > 0.5 and entrou:
             lay = Image.new('RGBA', (68, 68), (60, 40, 90, 255)); dl = ImageDraw.Draw(lay)
             talk = P.TALK[VOZ_T][min(int(t * FPS), P.NF - 1)] if quem == VOZ_T else 0
             CR.tardigrau(dl, 50, 52 - talk * 1.2, t, s=1.25, barril=min(st['barril'], 0.6))
             bolha(im, lay.convert('RGB'), WW - 200, 1480, 150 if quem == VOZ_T else 120, (255, 170, 110), 'TARDIGRAU', t)
+            if st['mini'] > 0.5: pilula(im, WW - 470, 1480, 'AMPLIADO 100x', 44, (255, 240, 160))
         if t > P.fim + 0.2:
             a = min(1, (t - P.fim - 0.2) / 0.4); d = ImageDraw.Draw(im, 'RGBA'); d.rectangle([0, 0, WW, WH], fill=(6, 4, 18, int(200 * a)))
             texto(d, (WW / 2, 820), 'QUEM GANHA', 150, (255, 255, 255, int(255 * a)), stroke=12); texto(d, (WW / 2, 990), 'A REVANCHE?', 150, (255, 215, 30, int(255 * a)), stroke=12)
