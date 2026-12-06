@@ -1,89 +1,57 @@
 {
-  "veredito": "revisar",
-  "rodada": 1,
-  "motivo": "A estrutura é boa: monstrinhos e golpes originais, alternância perfeita, humor e reviravolta de escala. Dois problemas de fato impedem a aprovação. (1) A fala 4 diz 'clarão e calor de milhares de graus', mas nenhuma das fontes citadas sustenta isso de forma verificável. O brief da Nature de 2004 trata de força e cavitação; o clarão (sonoluminescência) do camarão-louva-a-deus aparece em Patek & Caldwell 2005 (J Exp Biol), que não está em 'fontes'. A estimativa de ~5000 K é o fato clássico do camarão-pistola (Lohse et al., Nature 2001), outro animal. As próprias notas admitem que 'as fontes divergem' e não dizem qual URL traz o número. (2) A fala 5 ensina a criptobiose fora de contexto. O tun se forma quando o ambiente SECA (anidrobiose); não é um modo que o tardígrado liga quando quer, debaixo d'água, para se defender de soco. Como a luta acontece explicitamente na água (falas 2 e 3), a cena ensina o mecanismo errado. Os dois pontos se corrigem com troca de texto, sem mudar o arco.",
+  "veredito": "aprovado",
+  "rodada": 2,
+  "motivo": "Os dois bloqueios da rodada 1 foram corrigidos de verdade, não maquiados. (1) Cavitação: a fala 4 agora diz só o que as fontes sustentam ('a água vira bolhas de vapor, e elas estouram'), o card virou 'ÁGUA VIRA VAPOR', a fala 3 perdeu 'a água tá brilhando' e a descrição perdeu 'clarão e calor'. As notas registram que Patek & Caldwell 2005 foi consultado e não confirmou luz no resumo, por isso o clarão ficou de fora. Essa é a decisão conservadora correta. (2) Barril: a fala 5 põe a secagem antes do barril ('Ringue mágico, seca tudo! Seco, viro barrilzinho'). O ringue que seca é ficção declarada e o mecanismo ensinado ficou certo: secou, vira barril. As notas_fatos separam ficção e fato. Nada novo quebrou: as barras fecham (100−30−2+20 = 88; Socarão 99), a alternância M/Tardigrau continua perfeita, nenhuma fala passa de 17 palavras e o total (~146 palavras) é o mesmo da rodada 1. Ficam três ressalvas que não bloqueiam (ver itens): continuidade da reidratação, duração acima do alvo de 35–50 s e card da fala 5 um pouco truncado.",
   "itens": [
     {
       "criterio": "franquia/terceiros",
       "ok": true,
-      "nota": "Socarão, Tardigrau, barras próprias, 'EMPATE?' e nenhuma frase-marca ('é super efetivo', 'eu escolho você', 'volte'). O padrão 'Criatura, Golpe!' é convenção do gênero e passa. Ressalva leve: o nome 'Soco Relâmpago' fica perto de 'Soco Trovão' (Thunder Punch na dublagem brasileira). Sugiro 'Soco Martelo', que é original e ainda ensina (o camarão-louva-a-deus do tipo 'smasher' golpeia com um porrete em forma de martelo; fonte: Berkeley 2004). 'fx: investida' é parâmetro interno e não vai para a tela."
+      "nota": "'Soco Martelo' substituiu 'Soco Relâmpago' na fala, na legenda e em acao.golpe, e agora ensina algo (porrete do tipo 'smasher', Berkeley 2004). 'Soco Duplo', 'Soco Final' e 'Abraço de Urso' são genéricos e não têm marca. Nenhuma frase-marca de franquia."
     },
     {
       "criterio": "hook 0–2s",
       "ok": true,
-      "nota": "'Um soco que ferve a água' cabe em ~1,8 s e o gancho_tela mostra o confronto desde o quadro 0. A fala inteira (12 palavras) leva ~4 s e é uma afirmação, não a pergunta que o ROTEIRO_BATALHA pede; o 'contra' já cria o 'quem ganha?'. Aceito. 'Ferve' é defensável porque a cavitação é a água virando vapor por queda de pressão, mas a fala 4 precisa ancorar isso (ver correção)."
+      "nota": "Continua igual e forte. 'Ferve' agora é ancorado pela fala 4 ('a água vira vapor'): ferver é a água mudando para vapor, e aqui isso vem da queda de pressão, não de calor. Sem o 'milhares de graus', o gancho deixou de prometer algo que o vídeo não sustenta. Aceito."
     },
     {
-      "criterio": "fatos: velocidade do soco",
+      "criterio": "fatos: cavitação",
       "ok": true,
-      "nota": "Patek et al. 2004 (Nature 428:819): pico de 23 m/s ≈ 83 km/h. 'Cerca de oitenta' é conservador e correto, e 'debaixo d'água' é o detalhe que impressiona."
-    },
-    {
-      "criterio": "fatos: cavitação/clarão/calor",
-      "ok": false,
-      "nota": "'Calor de milhares de graus' não tem fonte rastreável entre as URLs. É a sonoluminescência do camarão-pistola (Lohse 2001) transplantada. Mesmo que exista estimativa para o louva-a-deus, o calor fica dentro de uma bolha microscópica por nanossegundos, e o card 'MILHARES DE GRAUS' junto com 'ferve a água' leva o espectador a imaginar água a milhares de graus, o que exagera. O clarão só entra se Patek & Caldwell 2005 (doi 10.1242/jeb.01831) for adicionado às fontes depois de conferido."
+      "nota": "Corrigido. Fala 4 e descrição batem com Patek, Korff & Caldwell 2004 (Nature) e Berkeley 2004. Clarão e calor saíram de fala, card, fala 3 e descrição. Não restou nenhuma menção a luz ou temperatura no roteiro."
     },
     {
       "criterio": "fatos: criptobiose/barril",
-      "ok": false,
-      "nota": "'Mais de 95% da água' bate com a Live Science. O erro é o contexto: 'Modo barrilzinho: espremo...' dito no meio da água, como defesa contra o soco. O tun é resposta à secagem. Corrigir para que a fala diga quando isso acontece de verdade ('quando seca tudo'). A blindagem contra o soco seguinte ('Cosquinha') fica como ficção. Se quiserem que ela vire fato, há um estudo de impacto com tardígrados em tun disparados por canhão de gás (Traspas & Burchell, Astrobiology, 2021); só usar depois de conferir o número na fonte."
+      "ok": true,
+      "nota": "Corrigido. A ordem 'seca tudo → seco, viro barrilzinho → perco mais de 95% da água' ensina a anidrobiose certa (Live Science). A blindagem contra o soco ('Cosquinha') continua ficção, e notas_fatos e descrição ('O ringue mágico que seca a água e os danos da luta são ficção') dizem isso. Ressalva leve: o card 'SECOU: +95% DA ÁGUA FORA' fica truncado. 'SECOU = BARRIL (−95% DE ÁGUA)' lê melhor em 1 s. Não bloqueia."
+    },
+    {
+      "criterio": "continuidade da ficção (novo)",
+      "ok": true,
+      "nota": "Ponto novo criado pela correção: o ringue secou na fala 5, e na fala 8 'Ele se reidrata e volta inteirinho!' sem que a água volte em cena. O fato está certo (molhou, volta), mas falta mostrar a água. Resolver no storyboard, sem mudar texto: na ação 'sai_barril'/'cura', o ringue volta a encher (gota ou onda entrando) antes da cura. Isso também mantém o Soco Final 'debaixo d'água' coerente. Ganho extra: o 'Soco Duplo' com dano 2 cai no ringue seco, onde não há água para cavitar, e a piada fica coerente sem querer."
     },
     {
       "criterio": "fatos: espaço",
       "ok": true,
-      "nota": "10 dias de exposição na FOTON-M3 (2007) é o número conservador (a ESA fala em 12 dias de voo). Recomendo trocar ou complementar a Wikipedia pelo artigo primário: Jönsson et al. 2008, Current Biology. Não bloqueia."
+      "nota": "Fonte primária adicionada: Jönsson et al. 2008 (Current Biology) via repositório do DLR, FOTON-M3, setembro de 2007. '10 dias' é o número conservador. As notas explicam por que entrou a URL do DLR e não o DOI. Correto."
     },
     {
-      "criterio": "fatos: fotorreceptores e tamanho",
+      "criterio": "fatos: receptores de cor e tamanho",
       "ok": true,
-      "nota": "12 tipos (Thoen et al., Science 2014) e menos de 1 mm (Live Science: 0,05–1,2 mm; a maioria abaixo de 1 mm) estão corretos. Problema de clareza, não de fato: 'fotorreceptores' é jargão que ninguém entende em 1 s. Comparar com os 3 tipos humanos deixa o dado compartilhável."
+      "nota": "Fala 10: 'vê doze tipos de receptores de cor; a gente, três', com card '12 RECEPTORES DE COR (NÓS: 3)'. O jargão saiu e a comparação deixa o dado compartilhável. Bate com Thoen et al. 2014. A ironia do 'Mira... cadê ele?' (12 receptores e ainda não acha o alvo) funciona. 'Menos de 1 mm' continua correto."
     },
     {
       "criterio": "ritmo",
       "ok": true,
-      "nota": "14 falas, ~145 palavras: ≈ 52–55 s de voz no ritmo do TTS, dentro de 45–60 s, mas sem folga. As animações de ataque, barril e cura não podem acrescentar mais de ~5 s. Alternância M/Tardigrau perfeita e nenhuma fala passa de 20 palavras (a maior tem 18). Não há trecho sem acontecimento: toda fala tem ação ou card. A reviravolta (soco errado, 'cadê ele?') cai em ~75%: ok."
-    },
-    {
-      "criterio": "clareza da ficção",
-      "ok": true,
-      "nota": "Dano 1 do 'Abraço de Urso-d'Água', 'Cosquinha', 'Chora, Socarão' e o soco que erra são lidos como piada sem esforço. O único ponto em que a ficção passa por fato é o barril-escudo debaixo d'água, já coberto acima. As barras fecham: Tardigrau 100−30−2+20 = 88; Socarão 99."
+      "nota": "~146 palavras, ≈ 52–55 s de voz. Fica acima do alvo de 35–50 s do PROTOCOLO e abaixo do limite de 60 s. Risco real: as animações de ataque, barril, reidratação e cura não podem somar mais de ~4 s. Se o corte medido passar de 58 s, o primeiro corte é 'Cerca de oitenta quilômetros por hora' → 'Oitenta por hora' na fala 2, e o segundo é 'Pode vir.' na fala 1. Fora isso, toda fala tem ação ou card, e a reviravolta cai em ~75%."
     },
     {
       "criterio": "final",
       "ok": true,
-      "nota": "'Empate nada! Comenta: quem ganha a revanche?' fecha com pergunta e conflito vivo. Bom gatilho de comentário."
+      "nota": "Sem mudanças: 'Empate nada! Comenta: quem ganha a revanche?' fecha com conflito vivo e gatilho de comentário."
     },
     {
       "criterio": "descricao",
-      "ok": false,
-      "nota": "Repete 'estouram com clarão e calor'. Ajustar junto com a fala 4."
-    }
-  ],
-  "correcoes": [
-    {
-      "fala": 4,
-      "de": "Cavitação! O soco forma bolhas que estouram com clarão e calor de milhares de graus.",
-      "para": "Cavitação! O soco é tão rápido que a água vira bolhas de vapor, e elas estouram! (card: 'ÁGUA VIRA VAPOR' no lugar de 'MILHARES DE GRAUS'. Só acrescentar 'com um clarãozinho' se Patek & Caldwell 2005 entrar em fontes, conferido.)"
-    },
-    {
-      "fala": 5,
-      "de": "Relaxa. Modo barrilzinho: espremo mais de noventa e cinco por cento da minha água.",
-      "para": "Relaxa. Quando seca tudo, viro barrilzinho: perco mais de noventa e cinco por cento da minha água. (legenda com '95%')"
-    },
-    {
-      "fala": 10,
-      "de": "Um de dano?! Socarão tem doze tipos de fotorreceptores. Mira... cadê ele?",
-      "para": "Um de dano?! Socarão enxerga com doze tipos de receptores de cor. A gente, três. Mira... cadê ele? (card: '12 RECEPTORES DE COR')"
-    },
-    {
-      "fala": 2,
-      "de": "Socarão, Soco Relâmpago! Cerca de oitenta quilômetros por hora, debaixo d'água!",
-      "para": "Socarão, Soco Martelo! Cerca de oitenta quilômetros por hora, debaixo d'água! (acao.golpe: 'Soco Martelo'. Recomendado, não obrigatório.)"
-    },
-    {
-      "fala": "descricao",
-      "de": "forma bolhas de cavitação que estouram com clarão e calor.",
-      "para": "faz a água virar bolhas de vapor que estouram (cavitação)."
+      "ok": true,
+      "nota": "Corrigida: 'faz a água virar bolhas de vapor que estouram (cavitação)', a secagem como gatilho do barril e a separação explícita entre ficção e fato."
     }
   ]
 }

@@ -91,7 +91,7 @@ class Plano:
     def estado(self, t):
         """battle state at time t: presence, hp (animated), barrel, damage flashes, attack phases"""
         st = dict(pres={'socarao': 0.0, 'tardigrau': 0.0}, hp={'socarao': 100.0, 'tardigrau': 100.0}, barril=0.0, ko={'socarao': 0.0, 'tardigrau': 0.0},
-                  soco=0.0, lunge={'socarao': 0.0, 'tardigrau': 0.0}, hit={'socarao': 0.0, 'tardigrau': 0.0}, fx=[], cura=None)
+                  soco=0.0, lunge={'socarao': 0.0, 'tardigrau': 0.0}, hit={'socarao': 0.0, 'tardigrau': 0.0}, fx=[], cura=None, agua=1.0)
         for t0, e, a in self.acoes:
             u = t - t0
             if u < 0: break
@@ -108,8 +108,8 @@ class Plano:
                 if u < 1.6: st['fx'].append(('dano', alvo, u, dano, a.get('golpe', ''), a.get('fx', 'investida')))
             elif tp == 'bolha_cavitacao':
                 if u < 1.4: st['fx'].append(('cavitacao', a.get('de', 'socarao'), u))
-            elif tp == 'forma_barril': st['barril'] = ease(u / 0.7)
-            elif tp == 'sai_barril': st['barril'] = 1 - ease(u / 0.7)
+            elif tp == 'forma_barril': st['agua'] = 1 - ease(u / 0.6); st['barril'] = ease((u - 0.3) / 0.7)          # the ring dries first, then the barrel
+            elif tp == 'sai_barril': st['agua'] = ease(u / 0.6); st['barril'] = 1 - ease((u - 0.2) / 0.7)              # water back → rehydrates
             elif tp == 'cura': st['hp'][a['quem']] = min(100, st['hp'][a['quem']] + float(a.get('valor', 0)) * ease(u / 0.8)); st['cura'] = (a['quem'], u) if u < 1.2 else None
             elif tp == 'desmaio': st['ko'][a['quem']] = ease(u / 0.8)
             elif tp == 'empate': st['fx'].append(('empate', None, u))
@@ -155,6 +155,15 @@ class Motor:
         return self.ST.scene(t, sp, guest=self.GF).crop((40, 40, 108, 108))
     def frame(self, t):
         P = self.P; st = P.estado(t); im = arena(t); d = ImageDraw.Draw(im, 'RGBA')
+        ag = st['agua']                                                                                     # shallow water in the ring: drains (dry, cracked) and refills
+        if ag > 0.02:
+            d.ellipse([-6, FLOOR - 18 + (1 - ag) * 8, W + 6, FLOOR + 20], fill=(70, 150, 230, int(110 * ag)))
+            for k in range(14):
+                px = (k * 17 + t * 12) % W; py = FLOOR - 8 + (k % 4) * 6; d.line([(px, py), (px + 6, py)], fill=(200, 240, 255, int(170 * ag)))
+        if ag < 0.6:
+            r = random.Random(9)
+            for k in range(16):
+                x0 = r.uniform(20, W - 20); y0 = FLOOR + r.uniform(-12, 14); d.line([(x0, y0), (x0 + r.uniform(-8, 8), y0 + r.uniform(-3, 3))], fill=(40, 26, 60, int(200 * (1 - ag / 0.6))))
         shake = 0
         for fx in st['fx']:
             if fx[0] == 'dano' and fx[2] < 0.5 and fx[2] > 0.3: shake = max(shake, 3 * (1 - (fx[2] - 0.3) / 0.2))
