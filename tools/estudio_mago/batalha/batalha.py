@@ -64,6 +64,10 @@ class Plano:
         for e in self.ev:
             a = self.F[e['i']].get('acao') or {'tipo': 'nenhuma'}
             if a['tipo'] != 'nenhuma': self.acoes.append((e['a'] + 0.25, e, a))
+        for k in range(1, len(self.acoes)):                                                                  # a miss right before 'escala_real': it vanishes ON the miss
+            (t0p, ep, ap), (t0, e, a) = self.acoes[k - 1], self.acoes[k]
+            if a['tipo'] == 'escala_real' and ap['tipo'] == 'ataque' and float(ap.get('dano', 0)) < 1: self.acoes[k] = (t0p + 0.4, e, a)
+        self.acoes.sort(key=lambda x: x[0])
         import voz as VZ
         NF = int(self.DUR * FPS) + 2; self.NF = NF; RAW = {'M': np.zeros(NF), VOZ_T: np.zeros(NF)}
         epm = importlib.import_module(f'ep_{self.sid}')
@@ -113,7 +117,9 @@ class Plano:
             elif tp == 'cura': st['hp'][a['quem']] = min(100, st['hp'][a['quem']] + float(a.get('valor', 0)) * ease(u / 0.8)); st['cura'] = (a['quem'], u) if u < 1.2 else None
             elif tp == 'desmaio': st['ko'][a['quem']] = ease(u / 0.8)
             elif tp == 'empate': st['fx'].append(('empate', None, u))
-            elif tp == 'escala_real': st['mini'] = ease(u / 0.6)                                                  # true scale: < 1 mm
+            elif tp == 'escala_real':
+                st['mini'] = ease(u / 0.35)                                                                        # true scale: < 1 mm
+                if u < 0.6: st['fx'].append(('puf', 'tardigrau', u))
         for k in st['hp']: st['hp'][k] = max(0.0, st['hp'][k])
         return st
 
@@ -191,13 +197,19 @@ class Motor:
         d = ImageDraw.Draw(im, 'RGBA')
         if 0.5 < t < 1.3:                                                                                      # hook: cavitation flash at the club
             u = t - 0.5; cx = POS['socarao'] + 40; cy = FLOOR - 16; r = 4 + u * 40
-            if u < 0.15: d.ellipse([cx - 30, cy - 30, cx + 30, cy + 30], fill=(255, 255, 230, int(230 * (1 - u / 0.15))))
+            if u < 0.25: d.ellipse([cx - 60, cy - 60, cx + 60, cy + 60], fill=(255, 255, 230, int(240 * (1 - u / 0.25)))); d.ellipse([cx - 26, cy - 26, cx + 26, cy + 26], fill=(255, 255, 255, int(255 * (1 - u / 0.25))))
             d.ellipse([cx - r, cy - r * 0.8, cx + r, cy + r * 0.8], outline=(190, 240, 255, int(255 * (1 - u / 0.8))), width=2)
         if st['mini'] > 0.3:                                                                                   # spotlight on the dot
             k = (st['mini'] - 0.3) / 0.7; cx = POS['tardigrau']; cy = FLOOR + 2
             sp = Image.new('RGBA', (W, H), (0, 0, 0, int(150 * k))); ds = ImageDraw.Draw(sp); ds.ellipse([cx - 22, cy - 14, cx + 22, cy + 10], fill=(0, 0, 0, 0))
             im = im.convert('RGBA'); im.alpha_composite(sp); im = im.convert('RGB'); d = ImageDraw.Draw(im, 'RGBA')
             d.ellipse([cx - 22, cy - 14, cx + 22, cy + 10], outline=(255, 240, 160, int(255 * k)), width=1)
+        for fx in st['fx']:
+            if fx[0] == 'puf':                                                                                  # smoke puff hides the shrink
+                u = fx[2]; cx = POS['tardigrau']; cy = FLOOR - 10
+                for j in range(9):
+                    ang = j * 0.7; rr = 6 + u * 40; px = cx + math.cos(ang) * rr; py = cy + math.sin(ang) * rr * 0.6; rad = 12 * (1 - u / 0.6) + 3
+                    d.ellipse([px - rad, py - rad, px + rad, py + rad], fill=(235, 230, 245, int(230 * (1 - u / 0.6))))
         for fx in st['fx']:                                                                                    # world-space effects
             if fx[0] == 'cavitacao':
                 u = fx[2]; cx = POS['tardigrau'] - 40; cy = FLOOR - 18; r = 4 + u * 30; a = int(255 * max(0, 1 - u / 1.4))
@@ -233,7 +245,7 @@ class Motor:
         for fx in st['fx']:                                                                                     # move name + damage number
             if fx[0] == 'dano':
                 u = fx[2]; alvo = fx[1]; X = (POS[alvo] / W) * WW; Y = (FLOOR - 60) / H * WH - u * 120
-                if fx[4] and u < 1.4: pilula(im, WW / 2, 560, fx[4].upper(), 76, (255, 120, 170), min(1, u / 0.15, (1.4 - u) / 0.3))
+                if fx[4] and u < 1.4 and fx[3] >= 1: pilula(im, WW / 2, 560, fx[4].upper(), 76, (255, 120, 170), min(1, u / 0.15, (1.4 - u) / 0.3))
                 if u > 0.35: texto(d, (X, Y), f'-{int(fx[3])}' if fx[3] >= 1 else 'ERROU!', 110 if fx[3] >= 1 else 96, (255, 90, 90) if fx[3] >= 1 else (200, 220, 255), stroke=10)
             if fx[0] == 'nome' and fx[2] < 1.4:
                 q = fx[1]; X = (POS[q] / W) * WW; pilula(im, X, 1180, ('SOCARÃO' if q == 'socarao' else 'TARDIGRAU'), 60, (120, 220, 255), min(1, fx[2] / 0.2, (1.4 - fx[2]) / 0.3))
