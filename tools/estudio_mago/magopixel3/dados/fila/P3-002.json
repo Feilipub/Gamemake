@@ -1,0 +1,362 @@
+{
+ "id": "P3-002",
+ "ciclo": "C001",
+ "ideia": "I4",
+ "titulo": "Formigas que fazem curativo nas colegas",
+ "nota_consenso": 80.2,
+ "etapa": "aguardando_aprovacao",
+ "estado": "aguardando_humano",
+ "tentativas": {},
+ "revisoes": {
+  "revisao_roteiro": 1,
+  "revisao_final": 1
+ },
+ "historico": [
+  {
+   "quando": "2026-12-02T13:13:36",
+   "tipo": "criado",
+   "etapa": "roteiro",
+   "ideia": "I4"
+  },
+  {
+   "quando": "2026-12-02T13:16:30",
+   "tipo": "transicao",
+   "etapa": "roteiro",
+   "para": "revisao_roteiro",
+   "motivo": "roteiro válido"
+  },
+  {
+   "quando": "2026-12-02T13:18:09",
+   "tipo": "transicao",
+   "etapa": "revisao_roteiro",
+   "para": "roteiro",
+   "motivo": "Quality Analyst pediu revisão: A estrutura está certa e atende às condições da ideia: o gancho usa o diagnóstico pelo cheiro, o conflito com os cupins aparece cedo e a ordem é cheiro, remédio e números. Três defeitos concretos, de correção barata, impedem a aprovação. (1) O hook leva 3,1 s e a palavra que prende ('cheiro') chega depois dos 2 s, porque 'diagnostica' gasta 5 sílabas. (2) No clímax, 'Só vinte e dois por cento.' (fala 12) e a legenda 'COM AS COLEGAS: 22%' não dizem se 22% morreram ou sobreviveram. Quem lê só a legenda pode entender o contrário. (3) O número é dito como regra geral, sem 'no teste', que era uma das minhas condições. A revelação dos 22% também cai por volta de 80% do texto, no limite da regra."
+  },
+  {
+   "quando": "2026-12-02T13:18:09",
+   "tipo": "transicao",
+   "etapa": "roteiro",
+   "para": "revisao_roteiro",
+   "motivo": "roteiro válido"
+  },
+  {
+   "quando": "2026-12-02T13:18:47",
+   "tipo": "transicao",
+   "etapa": "revisao_roteiro",
+   "para": "roteiro",
+   "motivo": "correção: a versão revisada do roteiro ainda não foi entregue (bug do avanço imediato corrigido)"
+  },
+  {
+   "quando": "2026-12-02T13:19:52",
+   "tipo": "transicao",
+   "etapa": "roteiro",
+   "para": "revisao_roteiro",
+   "motivo": "roteiro válido"
+  },
+  {
+   "quando": "2026-12-02T13:20:33",
+   "tipo": "transicao",
+   "etapa": "revisao_roteiro",
+   "para": "storyboard",
+   "motivo": "Quality Analyst aprovou"
+  },
+  {
+   "quando": "2026-12-02T13:47:19",
+   "tipo": "transicao",
+   "etapa": "storyboard",
+   "para": "compilar",
+   "motivo": "storyboard entregue (visual + som)"
+  },
+  {
+   "quando": "2026-12-02T13:47:19",
+   "tipo": "inicio",
+   "etapa": "compilar"
+  },
+  {
+   "quando": "2026-12-02T13:47:19",
+   "tipo": "ok",
+   "etapa": "compilar",
+   "segundos": 0.0
+  },
+  {
+   "quando": "2026-12-02T13:47:19",
+   "tipo": "transicao",
+   "etapa": "compilar",
+   "para": "dublagem",
+   "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T13:47:19",
+   "tipo": "inicio",
+   "etapa": "dublagem"
+  },
+  {
+   "quando": "2026-12-02T13:56:47",
+   "tipo": "ok",
+   "etapa": "dublagem",
+   "segundos": 567.7
+  },
+  {
+   "quando": "2026-12-02T13:56:47",
+   "tipo": "transicao",
+   "etapa": "dublagem",
+   "para": "render",
+   "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T13:56:47",
+   "tipo": "inicio",
+   "etapa": "render"
+  },
+  {
+   "quando": "2026-12-02T14:01:01",
+   "tipo": "ok",
+   "etapa": "render",
+   "segundos": 253.9
+  },
+  {
+   "quando": "2026-12-02T14:01:01",
+   "tipo": "transicao",
+   "etapa": "render",
+   "para": "qa",
+   "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T14:01:01",
+   "tipo": "inicio",
+   "etapa": "qa"
+  },
+  {
+   "quando": "2026-12-02T14:01:24",
+   "tipo": "ok",
+   "etapa": "qa",
+   "segundos": 22.9
+  },
+  {
+   "quando": "2026-12-02T14:01:24",
+   "tipo": "transicao",
+   "etapa": "qa",
+   "para": "revisao_final",
+   "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T14:03:22",
+   "tipo": "transicao",
+   "etapa": "revisao_final",
+   "para": "storyboard",
+   "motivo": "Quality Analyst pediu revisão: A parte técnica passou e os cards ficaram bons: 84 na base, legíveis no celular, sem cobrir olhos ou boca nem a legenda, e sem repetir a legenda. Faltam dois defeitos de storyboard, os dois baratos de corrigir. (1) Os três contadores, com y 560, caem sobre as antenas da FÁTIMA. No quadro de 23,5 s, o '78' cobre a antena esquerda. Em 31,1 s ('90% MORRERAM') e 35,0 s ('41% MORRERAM'), o texto fica sobre as duas antenas e encosta no topo do capacete. É justamente no clímax, o momento em que o personagem mais precisa ser lido inteiro, e a silhueta de formiga perde a sua marca. (2) O card da fala 13, 'VERGONHA, HUMANOS!', passa da piada para a bronca: chama o público de vergonhoso 2 s antes de o Mago pedir que ele comente. A fala já é a piada (humanos brigam pra tomar remédio); o card deve rir junto, não acusar. O resto está aprovado. O clímax 90% → 22% fica claro: o par SEM/COM TRATAMENTO aparece no mesmo lugar, a cor passa de vermelho para verde e o sufixo 'MORRERAM' está nos dois. Os primeiros 2 s prendem: o gancho_tela e a fala 'Minha prima fareja infecção' abrem uma pergunta. O ritmo tem 0 trechos parados, e o final traz CTA de comentário mais o próximo convidado. Os fatos batem com Frank et al. 2023 (Nature Communications): 112 substâncias, 90% contra 22% em 36 h."
+  },
+  {
+   "quando": "2026-12-02T14:19:20",
+   "tipo": "transicao",
+   "etapa": "storyboard",
+   "para": "compilar",
+   "motivo": "storyboard entregue (visual + som)"
+  },
+  {
+   "quando": "2026-12-02T14:19:20",
+   "tipo": "inicio",
+   "etapa": "compilar"
+  },
+  {
+   "quando": "2026-12-02T14:19:20",
+   "tipo": "ok",
+   "etapa": "compilar",
+   "segundos": 0.0
+  },
+  {
+   "quando": "2026-12-02T14:19:20",
+   "tipo": "transicao",
+   "etapa": "compilar",
+   "para": "dublagem",
+   "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T14:19:20",
+   "tipo": "inicio",
+   "etapa": "dublagem"
+  },
+  {
+   "quando": "2026-12-02T14:19:24",
+   "tipo": "ok",
+   "etapa": "dublagem",
+   "segundos": 4.1
+  },
+  {
+   "quando": "2026-12-02T14:19:24",
+   "tipo": "transicao",
+   "etapa": "dublagem",
+   "para": "render",
+   "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T14:19:24",
+   "tipo": "inicio",
+   "etapa": "render"
+  },
+  {
+   "quando": "2026-12-02T14:23:48",
+   "tipo": "ok",
+   "etapa": "render",
+   "segundos": 263.2
+  },
+  {
+   "quando": "2026-12-02T14:23:48",
+   "tipo": "transicao",
+   "etapa": "render",
+   "para": "qa",
+   "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T14:23:48",
+   "tipo": "inicio",
+   "etapa": "qa"
+  },
+  {
+   "quando": "2026-12-02T14:24:11",
+   "tipo": "ok",
+   "etapa": "qa",
+   "segundos": 23.7
+  },
+  {
+   "quando": "2026-12-02T14:24:11",
+   "tipo": "transicao",
+   "etapa": "qa",
+   "para": "revisao_final",
+   "motivo": ""
+  },
+  {
+   "quando": "2026-12-02T14:25:27",
+   "tipo": "transicao",
+   "etapa": "revisao_final",
+   "para": "aguardando_aprovacao",
+   "motivo": "Quality Analyst aprovou"
+  }
+ ],
+ "criado": "2026-12-02T13:13:36",
+ "atualizado": "2026-12-02T14:25:27",
+ "retencao_estimada": {
+  "duracao_estimada_s": 44.2,
+  "hook_s": 2.0,
+  "falas": 15,
+  "achados": [],
+  "linha_do_tempo": [
+   {
+    "i": 0,
+    "a": 0.05,
+    "b": 1.98,
+    "quem": "convidado",
+    "bloco": "hook"
+   },
+   {
+    "i": 1,
+    "a": 2.23,
+    "b": 3.82,
+    "quem": "M",
+    "bloco": "desenvolvimento"
+   },
+   {
+    "i": 2,
+    "a": 4.07,
+    "b": 7.93,
+    "quem": "convidado",
+    "bloco": "desenvolvimento"
+   },
+   {
+    "i": 3,
+    "a": 8.18,
+    "b": 9.14,
+    "quem": "M",
+    "bloco": "progressao"
+   },
+   {
+    "i": 4,
+    "a": 9.39,
+    "b": 13.39,
+    "quem": "convidado",
+    "bloco": "progressao"
+   },
+   {
+    "i": 5,
+    "a": 13.64,
+    "b": 15.44,
+    "quem": "M",
+    "bloco": "progressao"
+   },
+   {
+    "i": 6,
+    "a": 15.69,
+    "b": 19.48,
+    "quem": "convidado",
+    "bloco": "progressao"
+   },
+   {
+    "i": 7,
+    "a": 19.73,
+    "b": 20.56,
+    "quem": "M",
+    "bloco": "progressao"
+   },
+   {
+    "i": 8,
+    "a": 20.81,
+    "b": 24.6,
+    "quem": "convidado",
+    "bloco": "progressao"
+   },
+   {
+    "i": 9,
+    "a": 24.85,
+    "b": 25.61,
+    "quem": "M",
+    "bloco": "climax"
+   },
+   {
+    "i": 10,
+    "a": 25.86,
+    "b": 30.69,
+    "quem": "convidado",
+    "bloco": "climax"
+   },
+   {
+    "i": 11,
+    "a": 30.94,
+    "b": 32.66,
+    "quem": "M",
+    "bloco": "climax"
+   },
+   {
+    "i": 12,
+    "a": 33.41,
+    "b": 35.83,
+    "quem": "convidado",
+    "bloco": "climax"
+   },
+   {
+    "i": 13,
+    "a": 36.08,
+    "b": 39.46,
+    "quem": "convidado",
+    "bloco": "recompensa"
+   },
+   {
+    "i": 14,
+    "a": 40.16,
+    "b": 43.95,
+    "quem": "M",
+    "bloco": "recompensa"
+   }
+  ]
+ },
+ "aguardando_nova_versao": {},
+ "modulo": "p3_p3_002",
+ "avisos": [],
+ "dublagem": [
+  "DUR 42.8 s = 0.7 min; falas 15"
+ ],
+ "video": "/tmp/claude-0/-home-user-Gamemake/c7fa80bb-2f1a-52d8-8917-ca913c38c19e/scratchpad/reels/MAGOPIXEL_3/P3-002/P3-002.mp4",
+ "qa_audio": [
+  "QA áudio: voz -19.7 dB | música sob a fala -33.7 dB (voz 14.0 dB acima) | efeitos sob a fala -34.3 dB"
+ ],
+ "qa": "APROVADO"
+}

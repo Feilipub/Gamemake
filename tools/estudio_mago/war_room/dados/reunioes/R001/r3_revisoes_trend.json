@@ -1,0 +1,197 @@
+{
+  "agente": "trend",
+  "revisoes": [
+    {
+      "proposta": "TH-1",
+      "mudancas": [
+        "Saiu a taxa '75 a 150 por hora'. Entrou uma orientação honesta para o Brasil: daqui se vê menos que no hemisfério norte, e a melhor janela é entre meia-noite e 3h.",
+        "O gancho agora traz o número: 'Essa pedra a 750 graus é quem faz chover estrelas cadentes.' A data saiu do gancho para o vídeo não vencer no dia 15.",
+        "A batida de 2–8 s ('estrela cadente não é estrela?') foi cortada, e o 750 °C entra já no segundo 3, com o pixel derretendo.",
+        "No lugar da explicação 'asteroide ≠ cometa' entrou uma imagem física. Phaethon espirra poeira pelo estúdio, cada grão que bate na luminária vira um mini-meteoro no fundo neon e, num mapa simples, a Terra atravessa esse rastro de migalhas toda metade de dezembro.",
+        "O roteiro ficou perene ('toda vez que você vê estrela cadente em dezembro, sou eu'). A data de 2026 aparece só num bloco de legenda e fala no último terço, que pode ser trocado.",
+        "Meta de publicação: até 10/12/2026. A duração caiu de 38 para ~34 s."
+      ],
+      "resposta_objecoes": [
+        {
+          "objecao": "AL e CI: '75 a 150 por hora' é número do hemisfério norte e engana o público brasileiro.",
+          "resposta": "ACEITO. A busca de hoje confirma que, no hemisfério sul, o radiante sobe pouco e o número de meteoros visíveis cai. Não achei nenhuma fonte com taxa para cidades brasileiras, então o vídeo não dá número nenhum. Ele diz 'daqui do Brasil dá pra ver menos, mas dá pra ver', e a frase vira comentário em vez de frustração."
+        },
+        {
+          "objecao": "AL: falta dizer a que horas e para que direção olhar no Brasil.",
+          "resposta": "ACEITO EM PARTE. Entrou o horário, entre meia-noite e 3h (hora local), que tem fonte. A direção (o lado norte do céu) vem da posição de Gêmeos, mas não achei uma fonte em pt-BR que diga isso com todas as letras. Fica marcada como hipótese, e a produção precisa conferir no Stellarium antes do render. Se não confirmar, a fala vira 'procure Gêmeos num app de céu'."
+        },
+        {
+          "objecao": "AL, CI, CD e PR: a validade é curta, e depois de 14–15/12 o vídeo perde o motivo de ser compartilhado.",
+          "resposta": "ACEITO O RISCO, MAS NÃO A CONCLUSÃO. A data é justamente o valor de timing da ideia, e tirá-la de vez jogaria fora a única proposta da leva presa a um evento. Por isso a solução tem duas camadas. O núcleo (a pedra a 750 °C que solta a poeira) é perene. A data fica só num bloco removível, então o vídeo continua valendo em dezembro de 2027. Se tiver que sair só depois do dia 14, publica sem o bloco."
+        },
+        {
+          "objecao": "CD: o prazo de produção é apertado, e é preciso garantir retrato, voz e render a tempo.",
+          "resposta": "REBATO EM PARTE. É o motor 3/7 já produzido 20 vezes no catálogo, e o convidado é uma rocha: sem membros, sem rig de boca complexo, só um sprite com borda incandescente e partículas. É o convidado mais barato possível. O risco de prazo existe, mas é menor que o de qualquer Portal novo da leva."
+        },
+        {
+          "objecao": "PR: o gancho 'culpada pelas estrelas cadentes' não carrega nem o número nem a data.",
+          "resposta": "ACEITO O NÚMERO, NÃO A DATA. O 750 °C entrou no gancho. A data fica fora porque prenderia o vídeo a dezembro de 2026, e a revisão foi para o outro lado (perene), como pediram AL e CI. As duas sugestões se contradizem, e escolhi a de vida útil maior."
+        },
+        {
+          "objecao": "PR: os trechos de 2–8 s ('estrela cadente não é estrela?') e de 8–16 s ('asteroide ≠ cometa') são tempo morto e explicação.",
+          "resposta": "ACEITO. A pergunta inicial foi cortada. A diferença asteroide/cometa virou imagem: a poeira que vira meteoro no estúdio e a Terra atravessando o rastro. Sobra uma única frase de contraste ('quase toda chuva vem de cometa; a minha vem de uma pedra'), dita por cima da imagem e sem tela de texto."
+        },
+        {
+          "objecao": "CD: falta uma imagem-símbolo entre 8 e 24 s, e 'o pixel derrete um pouco' é sutil.",
+          "resposta": "ACEITO. Usei a sugestão do espirro de poeira que vira mini-meteoros riscando o fundo neon. É física de partículas, que o motor já faz, e dá ao meio uma recompensa visual. O derretimento passou para o segundo 3 e está mais exagerado: a borda do sprite escorre em pixels."
+        },
+        {
+          "objecao": "CI e CD: sobreposição com a CI-2 (Bendegó), porque as duas têm uma pedra quente como convidada.",
+          "resposta": "REBATO A SOBREPOSIÇÃO DE TEMA E ACEITO A DE CALENDÁRIO. O Bendegó é um meteorito que caiu e está no museu, e a história dele é a sobrevivência ao incêndio. O Phaethon nunca caiu: ele é a fonte que solta poeira em órbita, e a história é a origem das estrelas cadentes. O visual se parece (rocha + calor), então, se as duas forem aprovadas, elas devem sair afastadas no calendário. A TH-1 vai primeiro por causa da data."
+        }
+      ],
+      "nova_versao": {
+        "gancho_2s": "Essa pedra a 750 graus é quem faz chover estrelas cadentes.",
+        "roteiro_resumido": [
+          "0–3 s: estúdio neon. Phaethon, uma rocha pixel art de ~5 km com a borda incandescente, já está no sofá, e a borda escorre em pixels. Legenda: '750 °C (estimativa)'. O Mago abana o convidado com o chapéu.",
+          "3–10 s: Phaethon: 'Quase toda chuva de meteoros vem de cometa. A minha vem de uma pedra.' Ele espirra uma nuvem de poeira, e cada grão que bate na luminária vira um mini-meteoro riscando o fundo neon.",
+          "10–18 s: mapa simples em pixel. A órbita do Phaethon deixa um rastro de migalhas, e a Terra passa por ele. Phaethon: 'Toda metade de dezembro vocês atravessam a minha sujeira. Cada estrela cadente é um grão meu queimando no ar.'",
+          "18–24 s: o motivo do fogo. 'Eu passo tão perto do Sol que chego a uns 750 graus.' Pausa seca. O Mago encosta o dedo e o dedo solta fumacinha.",
+          "24–30 s: bloco de data, que é removível. Legenda: 'Noite de 13 para 14/12'. Phaethon: 'Daqui do Brasil dá pra ver menos que lá em cima, mas dá. Melhor depois da meia-noite, até umas 3h.' Para a direção do céu, ver a nota de conferência nas evidências.",
+          "30–34 s: o loop. Phaethon: 'Faz um pedido.' Mago: 'Quero que você pare de pegar fogo.' Phaethon: 'Pedido negado.' Corte seco de volta para a borda escorrendo do frame inicial."
+        ],
+        "duracao_s": 34,
+        "audio": "Trilha original synth calma de 'céu noturno', no padrão do podcast. A voz do Phaethon é uma Chatterbox grave e chiada, com estalo de brasa. O espirro tem um 'atchim' sintético e um cascata de 'whoosh' curtos, um por mini-meteoro. Pausa seca de 0,4 s antes do '750 graus'. 'Ding' de desejo no pedido, e corte seco no loop.",
+        "por_que_viraliza": "O núcleo é perene e contraintuitivo: cada estrela cadente de dezembro é um grão de uma pedra que passa a ~750 °C, e não de um cometa. O bloco de data dá o empurrão de timing. Ao ser publicado até 10/12, antes do pico de 13–14/12 (Lua crescente, que não atrapalha), o vídeo chega na subida da curiosidade sazonal. A frase honesta 'do Brasil dá pra ver menos, mas dá' evita a frustração do dia seguinte e convida a comentar ('vi 3!', 'aqui nublou'). A pergunta fixada é 'Quantas você contou?'. Não há métricas reais do canal; tudo isso é hipótese estratégica.",
+        "titulo_publicacao": "Essa pedra a 750 °C é quem faz as estrelas cadentes ☄️ #geminideas",
+        "descricao": "Entrevista Impossível com o asteroide 3200 Phaethon, a origem da chuva de meteoros Geminídeas. Em 2026, o pico é na noite de 13 para 14 de dezembro. Do Brasil se vê menos que do hemisfério norte, e a melhor janela é entre meia-noite e 3h. Os 750 °C são uma estimativa científica para quando ele passa mais perto do Sol. Conta aqui quantas você viu! Fontes: EarthSky, Star Walk, Wikipedia/3200 Phaethon. #MagoPixel #estrelacadente #astronomia",
+        "evidencias": [
+          {
+            "tipo": "fato",
+            "texto": "Pico das Geminídeas de 2026 na noite de 13 para 14/12, com a Lua crescente sem atrapalhar muito. A origem é o asteroide 3200 Phaethon.",
+            "fonte": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/ ; https://starwalk.space/pt/news/december-meteor-showers (consultados em 2026-12-02)"
+          },
+          {
+            "tipo": "fato",
+            "texto": "No hemisfério sul, o radiante sobe pouco e o número de meteoros visíveis é menor que no norte. O radiante aparece por volta da meia-noite e culmina perto das 2h (hora local), e a melhor janela fica entre meia-noite e 3h. As guias brasileiras apontam o Nordeste como a região mais favorável. Não encontrei taxa por cidade brasileira, então o vídeo não dá número.",
+            "fonte": "https://starwalk.space/pt/news/geminid-meteor-shower ; https://www.metropoles.com/ciencia/como-ver-geminideas-chuva-de-meteoros (resumo de busca de 2026-12-02; páginas não abertas por inteiro)"
+          },
+          {
+            "tipo": "hipotese",
+            "texto": "A direção 'lado norte do céu' para quem está no Brasil é dedução minha a partir da posição da constelação de Gêmeos (declinação norte). Não achei uma fonte em pt-BR explícita, então a produção precisa conferir no Stellarium antes de gravar a fala. Se não confirmar, a fala vira 'procure Gêmeos num app de céu'.",
+            "fonte": ""
+          },
+          {
+            "tipo": "fato",
+            "texto": "O periélio do Phaethon é de ~0,14 UA e a temperatura da superfície estimada é de ~1.000–1.025 K (~750 °C). O diâmetro é de ~5–6 km.",
+            "fonte": "https://en.wikipedia.org/wiki/3200_Phaethon ; https://arxiv.org/pdf/2208.12089"
+          },
+          {
+            "tipo": "hipotese",
+            "texto": "Estado da tendência: SUBINDO até 13/12 e despencando depois de 15/12, pela lógica do calendário. Não tenho Google Trends deste ano. Os veículos brasileiros (Metrópoles, Canaltech, Olhar Digital) publicam o guia todo ano, o que confirma o padrão sazonal, mas não mede a curva.",
+            "fonte": ""
+          }
+        ]
+      },
+      "retirada": false
+    },
+    {
+      "proposta": "TH-2",
+      "mudancas": [
+        "Saiu a viagem Terra→Marte. O vídeo agora é um Portal VERTICAL dentro de Marte, que reaproveita o motor de subsolo do Portal #3 com outra paleta. O contador gigante mostra a profundidade sob Alba Mons, como o CD sugeriu.",
+        "O vídeo abre já no chão de Alba Mons, e o gás aparece com a legenda 'representação'. Na realidade ele é invisível e está em partes por bilhão.",
+        "O HCl é explicado em uma frase de quem não é cientista: 'o mesmo gás que vulcão solta aqui na Terra; dissolvido em água vira o ácido muriático de limpar piscina'.",
+        "Entrou uma batida sensorial e concreta, que é também um número: o Mago fareja e não sente cheiro nenhum, porque em Marte o gás está em partes por BILHÃO, e na Terra metade das pessoas só sente o cheiro a uns 5 partes por MILHÃO. A outra cifra é a estimativa do estudo para o vazamento: menos de 3 kg de gás por segundo.",
+        "Saiu o final 'onde tem água…'. O fecho agora é uma pergunta de dois lados com ressalva explícita: 'Magma ou gelo: em qual você aposta? (E não, ninguém achou vida.)'",
+        "A duração caiu de 58 para ~42 s."
+      ],
+      "resposta_objecoes": [
+        {
+          "objecao": "CD: o motor 8 não tem mundo de Marte nem eixo interplanetário; é construção nova.",
+          "resposta": "ACEITO. A viagem interplanetária saiu. O Portal agora é vertical, sob Alba Mons, e reaproveita a lógica de contador de profundidade e as camadas do Portal #3 (centro da Terra). O que muda é a paleta (vermelho/ocre em vez de terra) e as paradas. O custo novo se resume a uma paleta e três cenários de parada."
+        },
+        {
+          "objecao": "CD: entre 12 e 50 s o contador fica parado num lugar só.",
+          "resposta": "ACEITO. Com o Portal vertical, o contador volta a andar: 0 m na superfície, as fissuras, a faixa de gelo próxima da superfície (que o estudo propõe sublimar no começo do verão e liberar o gás) e, por fim, a câmara de magma com o contador travado em '? km'. A profundidade da câmara não é conhecida, e o '?' é a forma honesta de mostrar isso."
+        },
+        {
+          "objecao": "PR: a viagem de 2–12 s é transição sem recompensa, e a resposta só chega aos 12 s.",
+          "resposta": "ACEITO. O vídeo abre no chão, com a rachadura soltando o gás (representação), e a primeira recompensa (o chapéu inflando sobre a fissura) chega entre 6 e 9 s."
+        },
+        {
+          "objecao": "PR: o HCl em traço não é uma fumacinha visível; mostrar fumaça sem legenda contradiz os 'fatos conferidos'.",
+          "resposta": "ACEITO, e transformei a objeção em conteúdo. O gás aparece com a legenda 'representação', e a batida do farejar explica que ele é invisível e tão diluído que nem daria cheiro. A correção virou piada e dado ao mesmo tempo."
+        },
+        {
+          "objecao": "PR: o jargão 'ácido clorídrico' aos 8 s pesa.",
+          "resposta": "ACEITO. O nome técnico só aparece na legenda. A fala diz 'o mesmo gás que vulcão solta na Terra — com água vira ácido de piscina', o que dá um objeto que o público conhece (o ácido muriático)."
+        },
+        {
+          "objecao": "AL e CI: os últimos ~20 s são ressalva sem revelação, e o payoff é inconclusivo.",
+          "resposta": "ACEITO EM PARTE. Cortei o trecho para ~42 s e pus dois dados concretos no lugar da ressalva longa: menos de 3 kg/s de vazamento (estimativa do estudo) e ppb contra ppm no farejar. Rebato a ideia de que o fim inconclusivo é defeito em si. 'Ninguém sabe ainda: magma ou gelo?' é a pergunta de dois lados que gera comentário. O problema estava no tempo gasto antes de chegar a ela, não na dúvida."
+        },
+        {
+          "objecao": "AL: não há número concreto; 'centenas de metros' é vago.",
+          "resposta": "ACEITO. Entraram 'menos de 3 kg de gás por segundo' (estimativa do estudo, dita como estimativa) e o contraste ppb/ppm. Não achei uma contagem de detecções com fonte aberta: os resumos dizem só que o pico se repetiu na mesma estação e no mesmo lugar. Por isso a fala é 'sempre no mesmo lugar, na mesma época do ano', sem número inventado."
+        },
+        {
+          "objecao": "CI e CD: o final 'onde tem água…' insinua vida e encosta no exagero.",
+          "resposta": "ACEITO. Os resumos de cobertura confirmam que o estudo não demonstra água líquida nem ambiente habitável. A fala final agora nega vida de forma explícita, e o gancho de comentário passou a ser 'magma ou gelo'."
+        },
+        {
+          "objecao": "AL e CI: a notícia tem ~4 semanas e o canal chega na cauda do ciclo.",
+          "resposta": "ACEITO O DIAGNÓSTICO, que já estava na minha proposta ('no pico, indo para o fim'), e REBATO A CONSEQUÊNCIA. O enquadramento é 'o planeta que deveria estar morto', que é semi-perene, e não 'notícia da semana'. Vídeos rápidos de manchete repetem 'Marte pode estar vivo'. O ângulo do Mago (descer por baixo da rachadura, farejar um gás que não dá cheiro) não depende de ser o primeiro. Mesmo assim, rebaixo a tendência para 'pós-pico' e não uso o timing como argumento de viralização."
+        },
+        {
+          "objecao": "CD: as evidências vêm de páginas não conferidas (ScienceDaily bloqueado).",
+          "resposta": "ACEITO EM PARTE. A busca de hoje confirmou o artigo (Trokhimovskiy et al., Science Advances, 4/11/2026, DOI 10.1126/sciadv.aeb9422), a estimativa de menos de 3 kg/s e a ressalva sobre vida. Tentei abrir o EurekAlert e o sci.news, mas os dois domínios estão bloqueados na rede desta sessão. Os números vêm do resumo da busca, e o roteiro final precisa conferir o 3 kg/s no artigo ou no release antes de gravar."
+        },
+        {
+          "objecao": "AL: disputa a numeração 'Portal #4' com PR-1, CD-1 e CI-1.",
+          "resposta": "SEM AÇÃO. O orquestrador definiu que a numeração é decidida na produção. Registro apenas que é o único Portal da leva fora da Terra e o único preso a uma notícia, o que o diferencia dos dois 'encolhi' (PR-1 e CD-1) e da gota (CI-1)."
+        }
+      ],
+      "nova_versao": {
+        "titulo": "Portal do Mago: desci por baixo da rachadura de Marte que está soltando gás",
+        "formato": "Portal do Mago VERTICAL (motor 8 no modo subsolo do Portal #3, nova paleta marciana, contador de profundidade, ~42 s)",
+        "gancho_2s": "Marte deveria estar morto. Mas essa rachadura está soltando gás.",
+        "roteiro_resumido": [
+          "0–3 s: o Mago em pé no chão vermelho de Alba Mons, ao lado de uma fissura com uma faixa de cor diferente. Um fio de gás sobe (legenda pequena: 'representação'). Contador: 0 m. 'Marte deveria estar morto. Mas essa rachadura está soltando gás.'",
+          "3–9 s: o Mago tenta tampar a fissura com o chapéu, e o chapéu infla e sai voando. É a imagem de capa. 'Uma sonda em órbita farejou esse gás, sempre no mesmo lugar, na mesma época do ano.'",
+          "9–17 s: o farejar. O Mago cheira o ar com força: nada. 'É o mesmo gás que vulcão solta na Terra. Com água vira o ácido de limpar piscina. Mas aqui tem tão pouco que nem daria cheiro.' Legenda: 'Marte: partes por BILHÃO / nariz humano: ~5 por MILHÃO'.",
+          "17–24 s: o portal se abre no chão e o Mago desce. O contador corre, passando pela fissura e entrando na faixa de gelo (legenda: 'hipótese: o gelo derrete no verão e solta o gás'). 'Estimativa: menos de 3 quilos de gás por segundo.'",
+          "24–32 s: o contador desacelera e TRAVA em '? km'. Aparece um brilho laranja de câmara de magma, com contorno tracejado e um '?' piscando. Silêncio de 0,5 s. 'Ninguém viu lava. Ninguém sabe a que profundidade isso está. Só o gás.'",
+          "32–42 s: o portal devolve o Mago à superfície, e o chapéu cai de volta na cabeça dele. 'Magma ou gelo: em qual você aposta? E não, ninguém achou vida.' Corte para a rachadura soltando o fio de gás, igual ao frame inicial (loop)."
+        ],
+        "duracao_s": 42,
+        "audio": "Trilha original ambiente grave de 'deserto vermelho' (drone + arpejo lento), com o padrão sonoro dos Portais. Foley de vento fino e chiado de gás. Um 'fffuuump' cômico quando o chapéu infla. Fungada longa e um silêncio de 'nada' no farejar. Tique de contador acelerando na descida e desacelerando antes de travar. 'Tum' grave de batimento quando aparece a câmara. Silêncio de 0,5 s antes de 'Ninguém viu lava'. Narração Chatterbox do Mago.",
+        "por_que_viraliza": "O choque de crença 'o planeta morto está soltando gás' é a porta de entrada, e o vídeo entrega duas imagens que outros vídeos sobre o estudo não têm: o chapéu inflando na rachadura e o Mago farejando um gás tão diluído que nem dá cheiro (ppb contra ppm). O fim com a pergunta de dois lados ('magma ou gelo?') convida a comentar, e a negação explícita de vida protege a credibilidade. Estado da tendência: pós-pico (estudo de 4/11/2026). O vídeo se apoia no enquadramento semi-perene, não no timing. Não há métricas reais do canal; tudo isso é hipótese.",
+        "titulo_publicacao": "Marte deveria estar MORTO… mas essa rachadura solta gás 🔴 Portal do Mago",
+        "descricao": "O Mago desceu por baixo das fissuras do vulcão Alba Mons, em Marte, onde a sonda ExoMars Trace Gas Orbiter detectou cloreto de hidrogênio (HCl), sempre no mesmo lugar e na mesma época do ano. A suspeita é de magma adormecido, com o gás liberado quando o gelo derrete no verão. NINGUÉM viu lava, ninguém sabe a profundidade e ninguém achou vida. O gás no vídeo é uma representação: na realidade ele é invisível e diluidíssimo. Estudo: Trokhimovskiy et al., Science Advances, 4/11/2026. Magma ou gelo: em qual você aposta? #MagoPixel #Marte #espaço",
+        "evidencias": [
+          {
+            "tipo": "fato",
+            "texto": "Trokhimovskiy et al., 'Enigmatic HCl detections as a potential signature of igneous activity on Mars', Science Advances, 4/11/2026 (DOI 10.1126/sciadv.aeb9422). O HCl foi visto em partes por bilhão pelo instrumento ACS do Trace Gas Orbiter, numa exceção sazonal que se repetiu sempre na mesma estação e no mesmo lugar, sobre fissuras no flanco de Alba Mons. A câmera CaSSIS mostra fissuras estreitas, algumas com centenas de metros, cercadas de descoloração.",
+            "fonte": "https://www.eurekalert.org/news-releases/1150079 ; https://www.thebrighterside.news/post/hydrogen-chloride-gas-found-above-martian-fissures-points-to-new-volcanic-activity/ (resumo de busca de 2026-12-02; o EurekAlert não abriu porque o domínio está bloqueado nesta sessão)"
+          },
+          {
+            "tipo": "fato",
+            "texto": "Supondo uma vida atmosférica de um sol para o HCl, os autores estimam o vazamento em menos de 3 kg/s. O mecanismo proposto é o gás subindo do magma pelas fissuras, com gelo que sublima no começo do verão e o libera. O sistema subterrâneo não foi observado diretamente, e o estudo não demonstra água líquida nem ambiente habitável.",
+            "fonte": "resumo de busca citando https://www.eurekalert.org/news-releases/1150079 e https://www.martincid.com/science/mars-alba-mons-hydrogen-chloride-fissures-dormant-volcano-exomars/ (conferir o '3 kg/s' no artigo ou no release antes de gravar)"
+          },
+          {
+            "tipo": "fato",
+            "texto": "O HCl tem odor forte e pungente. Em solução aquosa é o ácido clorídrico/muriático, usado em limpeza de piscina, e surge naturalmente em erupções vulcânicas. No limite de exposição de 5 ppm, só cerca de metade das pessoas sente o cheiro, e partes por bilhão ficam ~1.000 vezes abaixo disso.",
+            "fonte": "https://cameochemicals.noaa.gov/chemical/8731 ; https://osha.gov/chemicaldata/620 ; https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=758&toxid=147 (resumo de busca de 2026-12-02)"
+          },
+          {
+            "tipo": "hipotese",
+            "texto": "Estado da tendência: PÓS-PICO. O estudo tem ~4 semanas e a onda de imprensa passou. O valor da ideia está no enquadramento semi-perene ('o planeta que deveria estar morto') e nas duas imagens próprias (chapéu inflando e farejar), não em chegar primeiro. Não tenho dados de busca que meçam a curva.",
+            "fonte": ""
+          },
+          {
+            "tipo": "hipotese",
+            "texto": "Para a produção, o Portal vertical reaproveita o contador de profundidade e as camadas do Portal #3 e só troca a paleta e três paradas. É uma estimativa de esforço, não confirmada com o estúdio.",
+            "fonte": "contexto.json (catálogo: Portal do Mago #3; limites_de_producao)"
+          }
+        ]
+      },
+      "retirada": false
+    }
+  ]
+}

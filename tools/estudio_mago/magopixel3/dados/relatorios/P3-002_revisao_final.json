@@ -1,0 +1,23 @@
+{
+  "veredito": "aprovado",
+  "rodada": 2,
+  "motivo": "Os quatro pedidos da rodada 1 foram atendidos, e conferi cada um no quadro. (1) Fala 8, contador com y 470: no quadro de 23,5 s, o '78' fica acima das antenas e não toca nelas. As duas pontas aparecem inteiras, e o número não encosta na borda do palco nem no neon 'DO MAGO'. (2) Fala 10, com y 480: em 31,0 s, '90% MORRERAM' fica numa linha só, acima das antenas. As duas antenas e o capacete aparecem inteiros. (3) Fala 12, com y 480: em 35,0 s, o número fica no mesmo lugar e no mesmo tamanho do 90%. Em 33,0 s ('41%', contagem em andamento) a queda acontece no mesmo ponto, e a cor passa de vermelho para verde. Por isso a comparação SEM/COM TRATAMENTO se lê de um olhar, e a silhueta da formiga fica limpa no clímax. (4) Fala 13: o card agora diz 'FORMIGA NÃO FAZ MANHA' (38,0 s). Fica na base, com o mesmo estilo e o tamanho dos demais, não cobre rosto nem legenda e não repete o texto da legenda ('TOMAR REMÉDIO...'). Ri junto em vez de acusar o público. Nada novo quebrou. O técnico está aprovado: 43,1 s, -14,0 LUFS, pico -1,3 dBTP, 0 trechos parados, 0 quadros pretos e 95,5% da fala. Os cards 'ALERTA QUÍMICO', 'FARMÁCIA NO CORPO' e 'MARCA ELA AQUI' continuam legíveis e fora dos olhos e da boca. O borrão em 4,0 s e em 42,5 s é o corte do motor para o próximo a falar, em quadro de transição: não fica na tela tempo suficiente para ser visto como defeito. Os fatos não mudaram (Frank et al. 2023, Nature Communications: 112 substâncias, 90% contra 22% em 36 h). A nota sobe de 78 para 81 porque o único item que segurava a execução foi corrigido.",
+  "voltar_para": null,
+  "mudancas_pedidas": [],
+  "observacoes_sem_bloqueio": [
+    "Continua igual à rodada 1: a legenda da fala 8 já mostra '112 SUBSTÂNCIAS' com o contador ainda em 78 (23,5 s). Adiantar o offset do contador para ~0,6 s deixaria a contagem mais forte, mas é opcional.",
+    "A etiqueta 'MAGO' sobre o plano da FÁTIMA no chicote final (42,5 s) é comportamento do motor. Não bloqueia.",
+    "Documentação: os campos 'motivo' dos sons no storyboard ainda citam textos antigos de cards, e agora também 'VERGONHA, HUMANOS!' deve estar desatualizado. Não aparece no vídeo."
+  ],
+  "notas_rubrica": {
+    "viralizacao": 20,
+    "gancho": 16,
+    "retencao": 16,
+    "originalidade": 12,
+    "execucao": 9,
+    "compartilhamento": 8,
+    "total": 81,
+    "justificativa": "Viralização 20: o tema é surpreendente, verdadeiro e tem fonte. O formato podcast limita o alcance fora do público do canal. Gancho 16: o gancho na tela é claro e a fala 'Minha prima fareja' abre a pergunta em menos de 2 s. Não passa disso porque o primeiro quadro é um plano parado da formiga no microfone. Retenção 16: 0 trechos parados, falas curtas e alternadas, e o clímax começa por volta de 60% do vídeo. A fala 2, com o nome científico, continua sendo o trecho mais fraco. Originalidade 12: a prima-enfermeira e a contagem de mortes que desce. Execução 9 (antes 6): os contadores saíram de cima das antenas nos três momentos e o tom do card da fala 13 foi corrigido. Perde 1 ponto porque o número aparece na legenda antes de a contagem terminar e por causa da etiqueta no chicote final. Compartilhamento 8: o CTA 'marca ela aqui', para marcar a amiga 'enfermeira' do grupo, é um convite natural para marcar alguém, e o novo card é uma frase fácil de citar. Passa do mínimo de 80 por pouco: é um vídeo sólido, não excepcional."
+  },
+  "previsao": "Hipótese, sem métricas reais: quem passar dos primeiros 2 s deve ficar até o par 90% → 22% (31–35 s), que agora aparece limpo e é o momento mais compartilhável. O ponto de abandono mais provável continua sendo a fala 2 (cerca de 3–6 s). O CTA 'marca ela aqui' deve gerar comentários com menções mais do que compartilhamentos. Nada disso foi medido."
+}

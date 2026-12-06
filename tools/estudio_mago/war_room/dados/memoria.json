@@ -1,0 +1,115 @@
+{
+ "licoes": [],
+ "previsoes": [
+  {
+   "proposta": "R001:PR-2",
+   "titulo": "Entrevista Impossível às cegas: quem é o convidado de olho de 27 cm que ninguém filmou vivo por 100 anos?",
+   "nota": 82.8,
+   "criterios": {
+    "gancho": 17.2,
+    "retencao": 16.8,
+    "compartilhamento": 11.5,
+    "originalidade": 11.8,
+    "interesse": 8,
+    "reassistir": 8.2,
+    "comentarios": 9.2
+   },
+   "por_agente": {
+    "trend": 82,
+    "algoritmo": 82,
+    "criativo": 85,
+    "concorrencia": 82
+   },
+   "video_id": "2_lula_colossal_as_cegas",
+   "status": "produzido (2026-12-02), aguardando publicação e métricas"
+  },
+  {
+   "proposta": "R001:CD-2",
+   "titulo": "Entrevista Impossível: a Lua fez as malas (3,8 cm por ano)",
+   "nota": 81.2,
+   "criterios": {
+    "gancho": 17.2,
+    "retencao": 15.8,
+    "compartilhamento": 12.2,
+    "originalidade": 11,
+    "interesse": 8.5,
+    "reassistir": 8,
+    "comentarios": 8.5
+   },
+   "por_agente": {
+    "trend": 81,
+    "retencao": 84,
+    "algoritmo": 78,
+    "concorrencia": 82
+   },
+   "video_id": "3_lua_fez_as_malas",
+   "status": "produzido (2026-12-02), aguardando publicação e métricas"
+  },
+  {
+   "proposta": "R001:CI-2",
+   "titulo": "Entrevista Impossível: o meteorito Bendegó, a pedra de 5 toneladas que caiu do espaço e sobreviveu ao incêndio do Museu Nacional",
+   "nota": 80.2,
+   "criterios": {
+    "gancho": 17,
+    "retencao": 15,
+    "compartilhamento": 12,
+    "originalidade": 13.2,
+    "interesse": 8,
+    "reassistir": 6.2,
+    "comentarios": 8.8
+   },
+   "por_agente": {
+    "trend": 81,
+    "retencao": 78,
+    "algoritmo": 80,
+    "criativo": 82
+   },
+   "video_id": "4_bendego_meteorito",
+   "status": "produzido (2026-12-02), aguardando publicação e métricas"
+  },
+  {
+   "proposta": "R001:TH-1",
+   "titulo": "Entrevista Impossível: o asteroide que faz chover estrelas cadentes (3200 Phaethon)",
+   "nota": 81.5,
+   "criterios": {
+    "gancho": 16.5,
+    "retencao": 16,
+    "compartilhamento": 12,
+    "originalidade": 11,
+    "interesse": 9,
+    "reassistir": 8,
+    "comentarios": 9
+   },
+   "por_agente": {
+    "retencao": 81,
+    "algoritmo": 82,
+    "criativo": 82,
+    "concorrencia": 81
+   },
+   "video_id": "1_phaethon_geminideas",
+   "status": "produzido (2026-12-02), aguardando publicação e métricas"
+  },
+  {
+   "proposta": "R001:CD-1",
+   "titulo": "Portal do Mago: encolhi 17 bilhões de vezes dentro de um dedo",
+   "nota": 81,
+   "criterios": {
+    "gancho": 16.8,
+    "retencao": 16.5,
+    "compartilhamento": 12,
+    "originalidade": 11,
+    "interesse": 8,
+    "reassistir": 8.8,
+    "comentarios": 8
+   },
+   "por_agente": {
+    "trend": 81,
+    "retencao": 82,
+    "algoritmo": 81,
+    "concorrencia": 80
+   },
+   "video_id": "5_portal4_encolhi_no_dedo",
+   "status": "produzido (2026-12-02), aguardando publicação e métricas"
+  }
+ ]
+}

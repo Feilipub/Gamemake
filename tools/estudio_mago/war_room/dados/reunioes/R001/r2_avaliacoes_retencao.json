@@ -1,0 +1,166 @@
+{
+  "agente": "retencao",
+  "avaliacoes": [
+    {
+      "proposta": "TH-1",
+      "notas": {
+        "gancho": 13,
+        "retencao": 12,
+        "compartilhamento": 11,
+        "originalidade": 11,
+        "interesse": 7,
+        "reassistir": 5,
+        "comentarios": 6
+      },
+      "justificativa": "O visual da rocha incandescente suando faísca na cadeira do convidado é estranho o bastante para parar o dedo, e o '750 °C' com a pausa seca de 0,4 s é a melhor batida do roteiro. O problema é que a lacuna de curiosidade aberta pelo gancho ('culpada pelas estrelas cadentes') se fecha já em 2–8 s com 'é poeira minha', e a fala 'Estrela cadente não é estrela?' entrega um fato que boa parte do público já sabe. A virada de 8–16 s ('asteroide e não cometa') é uma distinção de astrônomo: para o público leigo ela não muda nada, então é aí que prevejo o primeiro abandono. A chamada da data (13 para 14/12) dá motivo real de compartilhamento ('vamos ver?'), mas prende o vídeo a uma janela de poucos dias. Avaliação de retenção é hipótese: não há métricas reais do canal.",
+      "objecoes": [
+        "Gancho fraco: 'culpada pelas estrelas cadentes' não carrega o número nem a data, que são os dois elementos concretos da ideia. Versão melhor (11 palavras): 'Essa pedra a 750 graus vai fazer chover estrelas dia 13.'",
+        "Ponto de abandono previsto em 2–8 s: 'Estrela cadente não é estrela?' é pergunta cuja resposta o espectador já conhece, logo é tempo morto logo depois do gancho.",
+        "Ponto de abandono previsto em 8–16 s: 'asteroide ≠ cometa' não é surpresa para quem não sabe o que diferencia os dois; a batida explica em vez de mostrar.",
+        "Vida útil curta: postado depois de 14/12 o CTA da data vira informação velha, e a peça perde o motivo de compartilhamento que sustenta a nota."
+      ],
+      "melhoria_sugerida": "Abrir com o número e a data no gancho, cortar a batida 2–8 s e ir direto para o 750 °C com o pixel derretendo no segundo 3. Trocar 'asteroide ≠ cometa' por uma imagem: Phaethon deixando um rastro de migalhas de pedra pela órbita, e a Terra passando por elas toda metade de dezembro. Fechar com o 'Pedido negado' (bom) e uma pergunta numérica nos comentários: 'Quantas você contou na noite do dia 13?'."
+    },
+    {
+      "proposta": "TH-2",
+      "notas": {
+        "gancho": 15,
+        "retencao": 12,
+        "compartilhamento": 9,
+        "originalidade": 12,
+        "interesse": 7,
+        "reassistir": 5,
+        "comentarios": 7
+      },
+      "justificativa": "'Marte deveria estar morto. Então por que está soltando gás?' é um gancho de quebra de crença com pergunta explícita, e a fumacinha saindo da rachadura no quadro 0 é uma imagem que contradiz o que a pessoa espera de Marte. Depois disso o roteiro gasta 2–12 s numa viagem Terra–Marte que o espectador do Portal já viu e que não acrescenta informação: é o maior ponto de abandono previsto. O fechamento honesto ('Ninguém viu lava. Só o gás.') é correto, mas deixa a lacuna do gancho sem resposta, e pela teoria da lacuna de informação (Loewenstein, 1994) a recompensa que não chega frustra em vez de puxar o replay. A gag do chapéu que infla é a melhor imagem do meio e devia vir antes. O loop 'onde tem água…' puxa comentário sobre vida em Marte, o que sustenta a nota de comentários.",
+      "objecoes": [
+        "Ponto de abandono previsto em 2–12 s: a viagem do portal é transição, não recompensa; a resposta ao gancho só começa em 12 s.",
+        "Ponto de abandono previsto em 25–38 s: corte transversal com câmara de magma e ponto de interrogação é explicação longa sem imagem nova.",
+        "Risco de precisão visual: HCl em concentração de traço não é uma 'fumacinha' visível; mostrar fumaça saindo da rachadura sem legenda de 'representação' contradiz o 'fatos conferidos' do canal.",
+        "O jargão 'ácido clorídrico' aos 8 s pesa; o público leigo não sabe por que esse gás importa.",
+        "Gancho reescrito para eliminar a viagem (12 palavras): 'Isso é Marte agora. Esse planeta morto acabou de soltar gás.'"
+      ],
+      "melhoria_sugerida": "Começar o vídeo já no chão de Alba Mons (sem viagem), com legenda 'representação' sobre o gás. Pôr o chapéu inflando em 6–10 s como primeira recompensa. Explicar o HCl em uma frase ('o mesmo gás que vulcão solta na Terra') e reduzir para ~40 s. Terminar com uma pergunta de dois lados: 'magma ou água: em qual você aposta?'."
+    },
+    {
+      "proposta": "CD-1",
+      "notas": {
+        "gancho": 16,
+        "retencao": 14,
+        "compartilhamento": 11,
+        "originalidade": 11,
+        "interesse": 8,
+        "reassistir": 8,
+        "comentarios": 5
+      },
+      "justificativa": "Declaração de conflito: CD-1 é praticamente a mesma ideia da minha PR-1 (Portal do Mago #4 encolhendo até o átomo, mesma analogia do estádio com a ervilha, mesma virada 'você é quase só vazio'); avalio pelo mérito e comparo as versões abaixo. O quadro 0 do Mago numa digital que parece duna é uma imagem mais forte que a mão genérica da PR-1, e 'Isso aqui é o seu dedo' coloca o espectador dentro do vídeo. Mas o roteiro entrega a revelação final no gancho: se aos 2 s já foi dito que é o dedo de quem assiste, o 'corte seco revela que a digital era o dedo de QUEM ESTÁ ASSISTINDO' aos 52–60 s não surpreende mais. As paradas têm 8–10 s cada (cabelo, hemácia, bactéria, vírus+DNA), ritmo lento para um contador que promete queda vertiginosa. A trilha perdendo camadas até sobrar um sino no átomo é a melhor ideia sonora da reunião. Não há pedido de comentário nem pergunta, então comentários ficam baixos.",
+      "objecoes": [
+        "Duplicata: mesma premissa, mesma analogia e mesma virada da PR-1. Comparação: a CD-1 tem o melhor quadro 0 (digital) e o melhor desenho de som; a PR-1 tem ritmo mais rápido (uma escala por segundo no início) e pergunta para comentários. A reunião deve escolher uma só ou fundir.",
+        "O gancho estraga a revelação final: 'Isso aqui é o seu dedo' aos 2 s e 'revela que era o dedo de quem assiste' aos 52 s são a mesma informação.",
+        "'17 bilhões de vezes' é um número grande demais para o cérebro sentir (hipótese); a frase forte é a segunda. Gancho reescrito (8 palavras): 'Isso não é um deserto. É o seu dedo.'",
+        "Ponto de abandono previsto em 6–24 s: cada parada dura 8–10 s, enquanto o contador visual promete velocidade; o tempo de cada parada deve encurtar até o clímax.",
+        "Comentários sem gatilho: falta pergunta fácil de responder no final."
+      ],
+      "melhoria_sugerida": "Usar 'Isso não é um deserto. É o seu dedo.' como gancho e guardar a moldura de celular com o dedo do espectador para o fim, onde ela vira a confirmação visual. Acelerar as paradas (4–6 s cada) e manter o silêncio de 1 s antes do átomo. Adicionar pergunta numérica ou de escolha no fim. Se a reunião aprovar esta, absorver o ritmo de contagem da PR-1 e descartar a PR-1 para não produzir duas vezes o mesmo episódio."
+    },
+    {
+      "proposta": "CD-2",
+      "notas": {
+        "gancho": 17,
+        "retencao": 15,
+        "compartilhamento": 13,
+        "originalidade": 12,
+        "interesse": 9,
+        "reassistir": 7,
+        "comentarios": 8
+      },
+      "justificativa": "'Terra, a gente precisa conversar. Eu tô indo embora.' é a frase de término que quase todo mundo reconhece em 1 s, e a Lua com caixa de mudança escrita 'COISAS DA LUA' é uma imagem que não precisa de áudio para funcionar no feed; a legenda '3,8 CM POR ANO' já entrega o concreto. A comparação com a unha (o Mago olhando a própria unha) transforma um número abstrato numa sensação física, e os espelhos de 1969 com a foto NASA dão a prova que gera 'não sabia'. O mini-eclipse com a luminária do estúdio é uma recompensa visual no fim, que é onde vídeos de 40 s costumam perder gente. A batida dos dinossauros (372 dias, dia meia hora mais curto) exige raciocínio inverso em 9 s e é o ponto de abandono que prevejo. É a mesma ideia da AL-1, e esta versão é a mais forte das duas.",
+      "objecoes": [
+        "Duplicata da AL-1 (mesmo tema, mesmo número, mesmos espelhos, mesmo fim dos eclipses). Comparação: a CD-2 tem gancho em primeira pessoa, imagem de miniatura (caixa de mudança) e final visual (eclipse); a AL-1 é 10 s mais curta e tem pergunta de dois lados para comentários. Produzir só uma.",
+        "Ponto de abandono previsto em 22–31 s: '372 dias por ano, então o dia era mais curto' pede conta mental; trocar por uma imagem direta (relógio do dino marcando 23h30).",
+        "Falta gatilho de comentário explícito; o 'a Lua tá certa' é esperado, mas não é pedido.",
+        "Trilha do Mixkit em vez de trilha original foge da identidade 'trilhas originais' do canal; sem risco de direitos, mas vale manter a trilha própria."
+      ],
+      "melhoria_sugerida": "Manter o gancho e o eclipse; mostrar o dia de 23h30 como relógio em vez da conta dos 372 dias; incorporar a pergunta da AL-1 ('a culpa é da Terra ou da Lua?') antes do loop; mirar 35 s."
+    },
+    {
+      "proposta": "AL-1",
+      "notas": {
+        "gancho": 14,
+        "retencao": 15,
+        "compartilhamento": 12,
+        "originalidade": 11,
+        "interesse": 9,
+        "reassistir": 6,
+        "comentarios": 8
+      },
+      "justificativa": "A ideia é boa e a duração de 32 s é coerente com a promessa (um número, uma causa, uma consequência), o que reduz pontos de abandono. O gancho, porém, coloca a Lua falando dela mesma em terceira pessoa ('A Lua está terminando com a Terra') e soletra 'três vírgula oito centímetros por ano', o que passa de 2 s de fala antes de qualquer imagem nova; a legenda já mostra o número, então falar o número desperdiça o segundo mais caro do vídeo. O close de 'olhos marejados' é menos legível no feed que a caixa de mudança da CD-2. A pergunta final 'a culpa é da Terra ou da Lua?' é o melhor gatilho de comentário entre as duas versões. É duplicata da CD-2.",
+      "objecoes": [
+        "Duplicata da CD-2; ver comparação lá. Esta versão perde em gancho e imagem e ganha em duração e pergunta final.",
+        "Gancho fraco: terceira pessoa e número falado por extenso. Versão melhor (9 palavras): 'Terra, eu tô indo embora. Três centímetros por ano.' ou adotar o da CD-2.",
+        "Ponto de abandono previsto em 15–22 s: 'Das marés. Elas me empurram' explica o mecanismo sem imagem que surpreenda; é a parte mais didática e menos emocional."
+      ],
+      "melhoria_sugerida": "Fundir com a CD-2: gancho e caixa de mudança da CD-2, duração e pergunta de dois lados da AL-1. Mostrar o oceano 'puxando' a Lua com uma corda de maré em pixel art em vez de só dizer 'marés'."
+    },
+    {
+      "proposta": "AL-2",
+      "notas": {
+        "gancho": 15,
+        "retencao": 15,
+        "compartilhamento": 11,
+        "originalidade": 7,
+        "interesse": 8,
+        "reassistir": 5,
+        "comentarios": 9
+      },
+      "justificativa": "A pergunta binária 'mais árvores na Terra ou estrelas na Via Láctea?' é entendida em menos de 2 s e coloca o espectador para apostar, que é o mecanismo mais simples de retenção; com 24 s quase não há espaço para tempo morto. O pedido 'comenta ÁRVORE ou ESTRELA' é um comentário de uma palavra, por isso a nota alta em comentários. O ponto fraco é a originalidade: 'há mais árvores na Terra do que estrelas na galáxia' é um fato de divulgação muito repetido, e quem já ouviu sabe a resposta no segundo 1 e desliza (hipótese, sem dado de busca). Também falta a identidade do canal: o Mago só arbitra e não há humor nem virada além do número.",
+      "objecoes": [
+        "Quem já conhece o fato desliza imediatamente: o gancho só funciona para quem não sabe a resposta, e esse fato circula muito em listas de curiosidades.",
+        "Ponto de abandono previsto em 2–6 s: a contagem 'três, dois, um' é espera sem informação nova logo depois do gancho.",
+        "Sem humor nem personagem: o Mago é juiz neutro, então nada diferencia isto de um short de curiosidades genérico.",
+        "Gancho reescrito para dar conflito (11 palavras): 'O Mago apostou nas estrelas. Ele perdeu feio. Você apostaria em quê?'"
+      ],
+      "melhoria_sugerida": "Dar ao Mago uma aposta errada e confiante (estrelas) e ao público a chance de 'ganhar do Mago'; substituir a contagem por uma imagem que cresce (floresta engolindo a galáxia). Para escapar do fato manjado, terminar com uma segunda pergunta menos conhecida (ex.: 'e árvores contra estrelas do universo inteiro?'), conferindo a fonte antes."
+    },
+    {
+      "proposta": "CI-1",
+      "notas": {
+        "gancho": 14,
+        "retencao": 11,
+        "compartilhamento": 11,
+        "originalidade": 12,
+        "interesse": 8,
+        "reassistir": 6,
+        "comentarios": 7
+      },
+      "justificativa": "Ligar a torneira do espectador a uma árvore da Amazônia cria uma lacuna pessoal ('a MINHA água?'), e o rio voador em neon rosa no céu é a imagem mais bonita do roteiro. Mas o 'pode ter vindo' do gancho enfraquece a promessa, e o roteiro rebobina aos 2 s para o Oceano Atlântico, adiando a árvore prometida até 10 s. A revelação mais forte (o rio invisível no céu) acontece em 22–32 s e depois o vídeo segue mais 26 s com Andes, represa e estação de tratamento, que é a parte que o espectador já conhece: o clímax vem cedo e o final arrasta. A promessa da torneira vale para Centro-Oeste, Sudeste e Sul; quem está no Nordeste ou no Norte urbano pode não se reconhecer.",
+      "objecoes": [
+        "Gancho com hedge: 'pode ter vindo' reduz a surpresa. Versão melhor (10 palavras): 'Essa gota já foi suor de uma árvore da Amazônia.'",
+        "Ponto de abandono previsto em 2–10 s: o oceano e os ventos alísios são preâmbulo; a árvore do gancho só aparece em 10 s.",
+        "Ponto de abandono previsto em 42–52 s: represa e estação de tratamento são anticlímax depois do rio voador.",
+        "58 s é longo para uma única ideia; o mesmo arco cabe em ~40 s."
+      ],
+      "melhoria_sugerida": "Começar pela árvore (gota subindo pelo tronco como elevador), ir direto para o rio voador e para os Andes, e cortar represa e estação de tratamento numa transição de 2 s até a torneira. Terminar com pergunta local: 'Comenta sua cidade: a sua chuva vem da Amazônia?', o que puxa comentário e localiza a promessa."
+    },
+    {
+      "proposta": "CI-2",
+      "notas": {
+        "gancho": 15,
+        "retencao": 11,
+        "compartilhamento": 12,
+        "originalidade": 13,
+        "interesse": 8,
+        "reassistir": 5,
+        "comentarios": 8
+      },
+      "justificativa": "'Eu caí do espaço, e o fogo não me derreteu' junta duas surpresas numa frase, e uma pedra de óculos escuros no estúdio em chamas é uma imagem que para o dedo; Bendegó é um convidado inédito e brasileiro, o que dá chance de comentário ('eu vi ele lá'). O problema de retenção é a ordem: o gancho promete o incêndio e a resposta só chega em 24–34 s, depois de 16 s de 1784, carroça, riacho, Dom Pedro II, trem e navio. Datas e logística seguidas são o ponto de abandono mais claro desta reunião. O tema também é sensível: abrir com o estúdio pegando fogo pode ser lido como piada com a perda do acervo de 2018, e o próprio autor pede respeito. O final ('de onde você veio?') deixa pergunta sem resposta, mas não reinterpreta o começo, por isso a reassistibilidade é baixa.",
+      "objecoes": [
+        "Promessa adiada: o incêndio do gancho só é explicado em 24 s; o espectador sai antes.",
+        "Ponto de abandono previsto em 8–24 s: 1784, carroça, riacho, Dom Pedro II e três meios de transporte em sequência é aula de história sem recompensa.",
+        "Risco de tom: estúdio em chamas no quadro 0 aproxima a piada do incêndio real do Museu Nacional.",
+        "Gancho reescrito, sem cenário em chamas (12 palavras): 'O museu inteiro queimou. Eu fiquei. Já tinha atravessado coisa pior.'"
+      ],
+      "melhoria_sugerida": "Inverter a ordem: incêndio e '1.500 °C para derreter ferro' em 2–10 s, depois a queda do espaço, e só uma batida cômica de transporte (o riacho). Trocar o estúdio em chamas por Bendegó coberto de cinza pixel, tirando a poeira do ombro. Fechar com 'Você já tocou em mim?' para puxar comentário de quem visitou."
+    }
+  ]
+}

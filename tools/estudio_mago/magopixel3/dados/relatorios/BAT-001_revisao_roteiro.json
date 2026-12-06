@@ -1,0 +1,57 @@
+{
+  "veredito": "aprovado",
+  "rodada": 2,
+  "motivo": "Os dois bloqueios da rodada 1 foram corrigidos de verdade, não maquiados. (1) Cavitação: a fala 4 agora diz só o que as fontes sustentam ('a água vira bolhas de vapor, e elas estouram'), o card virou 'ÁGUA VIRA VAPOR', a fala 3 perdeu 'a água tá brilhando' e a descrição perdeu 'clarão e calor'. As notas registram que Patek & Caldwell 2005 foi consultado e não confirmou luz no resumo, por isso o clarão ficou de fora. Essa é a decisão conservadora correta. (2) Barril: a fala 5 põe a secagem antes do barril ('Ringue mágico, seca tudo! Seco, viro barrilzinho'). O ringue que seca é ficção declarada e o mecanismo ensinado ficou certo: secou, vira barril. As notas_fatos separam ficção e fato. Nada novo quebrou: as barras fecham (100−30−2+20 = 88; Socarão 99), a alternância M/Tardigrau continua perfeita, nenhuma fala passa de 17 palavras e o total (~146 palavras) é o mesmo da rodada 1. Ficam três ressalvas que não bloqueiam (ver itens): continuidade da reidratação, duração acima do alvo de 35–50 s e card da fala 5 um pouco truncado.",
+  "itens": [
+    {
+      "criterio": "franquia/terceiros",
+      "ok": true,
+      "nota": "'Soco Martelo' substituiu 'Soco Relâmpago' na fala, na legenda e em acao.golpe, e agora ensina algo (porrete do tipo 'smasher', Berkeley 2004). 'Soco Duplo', 'Soco Final' e 'Abraço de Urso' são genéricos e não têm marca. Nenhuma frase-marca de franquia."
+    },
+    {
+      "criterio": "hook 0–2s",
+      "ok": true,
+      "nota": "Continua igual e forte. 'Ferve' agora é ancorado pela fala 4 ('a água vira vapor'): ferver é a água mudando para vapor, e aqui isso vem da queda de pressão, não de calor. Sem o 'milhares de graus', o gancho deixou de prometer algo que o vídeo não sustenta. Aceito."
+    },
+    {
+      "criterio": "fatos: cavitação",
+      "ok": true,
+      "nota": "Corrigido. Fala 4 e descrição batem com Patek, Korff & Caldwell 2004 (Nature) e Berkeley 2004. Clarão e calor saíram de fala, card, fala 3 e descrição. Não restou nenhuma menção a luz ou temperatura no roteiro."
+    },
+    {
+      "criterio": "fatos: criptobiose/barril",
+      "ok": true,
+      "nota": "Corrigido. A ordem 'seca tudo → seco, viro barrilzinho → perco mais de 95% da água' ensina a anidrobiose certa (Live Science). A blindagem contra o soco ('Cosquinha') continua ficção, e notas_fatos e descrição ('O ringue mágico que seca a água e os danos da luta são ficção') dizem isso. Ressalva leve: o card 'SECOU: +95% DA ÁGUA FORA' fica truncado. 'SECOU = BARRIL (−95% DE ÁGUA)' lê melhor em 1 s. Não bloqueia."
+    },
+    {
+      "criterio": "continuidade da ficção (novo)",
+      "ok": true,
+      "nota": "Ponto novo criado pela correção: o ringue secou na fala 5, e na fala 8 'Ele se reidrata e volta inteirinho!' sem que a água volte em cena. O fato está certo (molhou, volta), mas falta mostrar a água. Resolver no storyboard, sem mudar texto: na ação 'sai_barril'/'cura', o ringue volta a encher (gota ou onda entrando) antes da cura. Isso também mantém o Soco Final 'debaixo d'água' coerente. Ganho extra: o 'Soco Duplo' com dano 2 cai no ringue seco, onde não há água para cavitar, e a piada fica coerente sem querer."
+    },
+    {
+      "criterio": "fatos: espaço",
+      "ok": true,
+      "nota": "Fonte primária adicionada: Jönsson et al. 2008 (Current Biology) via repositório do DLR, FOTON-M3, setembro de 2007. '10 dias' é o número conservador. As notas explicam por que entrou a URL do DLR e não o DOI. Correto."
+    },
+    {
+      "criterio": "fatos: receptores de cor e tamanho",
+      "ok": true,
+      "nota": "Fala 10: 'vê doze tipos de receptores de cor; a gente, três', com card '12 RECEPTORES DE COR (NÓS: 3)'. O jargão saiu e a comparação deixa o dado compartilhável. Bate com Thoen et al. 2014. A ironia do 'Mira... cadê ele?' (12 receptores e ainda não acha o alvo) funciona. 'Menos de 1 mm' continua correto."
+    },
+    {
+      "criterio": "ritmo",
+      "ok": true,
+      "nota": "~146 palavras, ≈ 52–55 s de voz. Fica acima do alvo de 35–50 s do PROTOCOLO e abaixo do limite de 60 s. Risco real: as animações de ataque, barril, reidratação e cura não podem somar mais de ~4 s. Se o corte medido passar de 58 s, o primeiro corte é 'Cerca de oitenta quilômetros por hora' → 'Oitenta por hora' na fala 2, e o segundo é 'Pode vir.' na fala 1. Fora isso, toda fala tem ação ou card, e a reviravolta cai em ~75%."
+    },
+    {
+      "criterio": "final",
+      "ok": true,
+      "nota": "Sem mudanças: 'Empate nada! Comenta: quem ganha a revanche?' fecha com conflito vivo e gatilho de comentário."
+    },
+    {
+      "criterio": "descricao",
+      "ok": true,
+      "nota": "Corrigida: 'faz a água virar bolhas de vapor que estouram (cavitação)', a secagem como gatilho do barril e a separação explícita entre ficção e fato."
+    }
+  ]
+}

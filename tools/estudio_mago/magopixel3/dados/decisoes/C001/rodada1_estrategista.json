@@ -1,0 +1,103 @@
+{
+ "agente": "estrategista",
+ "rodada": 1,
+ "avaliacoes": [
+  {
+   "ideia": "I1",
+   "notas": {"viralizacao": 21, "gancho": 17, "retencao": 16, "originalidade": 13, "execucao": 8, "compartilhamento": 9},
+   "voto": "aprovo",
+   "justificativa": "É a única ideia do ciclo com um 'por que agora' de verdade: estudo na PNAS de novembro de 2026, fóssil do Ceará e a história do Museu Nacional, que o público pt-BR conhece. O orgulho nacional dá motivo para mandar a um amigo. O gancho 'sinal de sangue... aqui no Brasil' junta duas surpresas em 2 s. Perde pontos porque a notícia esfria a cada semana e porque o achado é contestado, o que obriga a uma linguagem cuidadosa que enfraquece um pouco o choque.",
+   "pontos_fracos": [
+    "Timing é decrescente: a notícia saiu no início de novembro e o valor cai se a publicação for no fim do ciclo.",
+    "O gancho fala em 'sangue', mas o roteiro precisa dizer 'sinais químicos': risco de o espectador achar que foi enganado se a ressalva vier tarde demais.",
+    "REX não é o Aratasaurus: duas espécies em 40 s podem confundir; o vídeo do T. rex já existe no catálogo.",
+    "A 'reviravolta' do incêndio é forte, mas a etimologia 'nascido do fogo' precisa ser conferida (Arata, do tupi, e museunacionali como homenagem), sem exagerar a ligação com o incêndio de 2018."
+   ],
+   "sugestoes": [
+    "Publicar primeiro no ciclo.",
+    "Pôr a ressalva logo depois do gancho, em tom de humor (REX: 'não é sangue de verdade, é a assinatura química dele').",
+    "Usar o incêndio como clímax ('esse osso sobreviveu ao fogo duas vezes'), mas só se a fonte confirmar que o fóssil estava fora do prédio ou foi salvo.",
+    "Ter uma fonte em português (ex.: UFRJ ou Museu Nacional) na descrição para dar credibilidade local."
+   ]
+  },
+  {
+   "ideia": "I2",
+   "notas": {"viralizacao": 17, "gancho": 17, "retencao": 15, "originalidade": 9, "execucao": 9, "compartilhamento": 8},
+   "voto": "rejeito",
+   "justificativa": "Como autor, reconheço que o gancho em 1ª pessoa ('Eu nasci cinza. Esse rosa aqui? Eu comi.') é dos melhores do lote e que FLÁVIO é o único convidado inédito, fácil de produzir. Mas 'o flamingo é rosa porque come camarão' é das curiosidades de animal mais repetidas da internet: parte do público pula achando que já sabe. Não há timing de dezembro. A ideia fica abaixo de 80 enquanto a reviravolta não for nova para quem já conhece o fato da cor.",
+   "pontos_fracos": [
+    "Fato principal muito conhecido: originalidade baixa.",
+    "Sem motivo para ser agora; desempenho é só hipótese.",
+    "Dois fatos (cor + perna) podem dividir o vídeo em duas metades sem clímax único."
+   ],
+   "sugestoes": [
+    "Inverter a ordem: abrir com o fato menos conhecido (pose numa perna passiva, quase sem músculo) e usar a cor como piada final, ou trocar o gancho por um que desafie o 'já sei' ('Você acha que sabe por que eu sou rosa. Sabe pela metade.').",
+    "Ligar ao verão: o flamingo de zoológico que desbota, ou a pergunta 'qual cor você teria depois das festas de fim de ano', para dar um gancho de calendário.",
+    "Conferir em fonte primária o detalhe do flamingo morto equilibrado e dizer 'um estudo de 2017'."
+   ]
+  },
+  {
+   "ideia": "I3",
+   "notas": {"viralizacao": 15, "gancho": 15, "retencao": 14, "originalidade": 11, "execucao": 7, "compartilhamento": 6},
+   "voto": "rejeito",
+   "justificativa": "O tom de obituário é diferente e o A23a tem uma boa história (preso por mais de 30 anos, lagos azuis, vida microscópica). Mas o fim foi noticiado em abril de 2026 e o gancho de 'retrospectiva' ou de solstício é forçado: ninguém procura iceberg em dezembro no Brasil. Também não vejo o gesto de compartilhar: é um vídeo que se assiste, não um que se manda. BERG já foi usado e o 'primo' ainda é preciso explicar. As fontes divergem sobre as áreas e uma fonte-chave é em francês e não foi conferida.",
+   "pontos_fracos": [
+    "Timing fraco: notícia de oito meses atrás.",
+    "Compartilhamento baixo: emoção triste sem gatilho de 'olha isso'.",
+    "Números do iceberg divergem entre fontes; a fonte da vida microscópica não foi conferida."
+   ],
+   "sugestoes": [
+    "Se mantida, abrir com escala concreta e verificável (comparar o tamanho original a uma cidade ou estado brasileiro, com uma única fonte).",
+    "Fazer da vida microscópica o clímax ('morri e virei restaurante'), com mais humor e menos luto.",
+    "Considerar retirar a ideia em favor de um tema com timing."
+   ]
+  },
+  {
+   "ideia": "I4",
+   "notas": {"viralizacao": 18, "gancho": 15, "retencao": 16, "originalidade": 13, "execucao": 8, "compartilhamento": 8},
+   "voto": "rejeito",
+   "justificativa": "O conteúdo é forte e pouco conhecido em pt-BR, e o contraste de 90% contra 22% de mortalidade é um número de verdade e fácil de entender. A ideia não tem timing (é aposta experimental), mas é perene. O que segura a nota é o gancho: 'tem enfermeira no formigueiro' é fofo, sem choque. 'Ela sabe quando a ferida infeccionou' é longo para 2 s. Fica perto de 80, mas não chega.",
+   "pontos_fracos": [
+    "Gancho longo e sem impacto imediato.",
+    "FÁTIMA já fez o vídeo de força; a 'prima africana' acrescenta explicação.",
+    "Paper de 2023: sem 'por que agora'."
+   ],
+   "sugestoes": [
+    "Gancho mais curto e com risco: 'Se eu me machucar, minha colega me opera.' ou 'Formiga sabe tratar infecção. E você nem lava o machucado.'",
+    "Usar o contador para 90% contra 22% no clímax.",
+    "Citar o que a pesquisa conta sobre as feridas: elas vêm de caçadas a cupins, um detalhe que acrescenta ação, desde que confirmado no paper."
+   ]
+  },
+  {
+   "ideia": "I5",
+   "notas": {"viralizacao": 16, "gancho": 16, "retencao": 14, "originalidade": 9, "execucao": 8, "compartilhamento": 7},
+   "voto": "rejeito",
+   "justificativa": "O humor do MANECO reclamando do atraso funciona e o debate sim ou não gera comentários. Porém a base é fraca: os prazos são declarações de uma empresa, a notícia é de agosto, e o camundongo peludo é de março de 2025, já muito explorado. A fonte da Bloomberg entrou nas ideias sem estar na pesquisa, e a dexerto não é fonte científica. Com um 'atrasou' sem data firme, o vídeo depende de prometer e desmentir hype, que é exatamente o que o canal não deve fazer.",
+   "pontos_fracos": [
+    "Fontes fracas ou secundárias (site de entretenimento, matéria sem data exata confirmada).",
+    "Fato central é promessa corporativa, não descoberta.",
+    "Segundo vídeo do MANECO; o camundongo peludo é um tema antigo."
+   ],
+   "sugestoes": [
+    "Só seguir se houver fonte primária ou jornalística sólida com a data da mudança de prazo.",
+    "Caso contrário, mandar para a reserva até haver um marco real (ex.: gravidez confirmada)."
+   ]
+  },
+  {
+   "ideia": "I6",
+   "notas": {"viralizacao": 19, "gancho": 16, "retencao": 15, "originalidade": 12, "execucao": 7, "compartilhamento": 9},
+   "voto": "rejeito",
+   "justificativa": "A metáfora de 'hit que viraliza' fala direto com quem está no Shorts e no TikTok. A pergunta 'qual música você não aguenta mais' é das mais fáceis de comentar do lote, e com o fim de ano chegam as músicas repetidas de Natal, o que dá um pouco de timing. Ainda assim, o fato central ('abandonam a canção antiga inteira') não foi conferido no paper. O vídeo depende de som: sem canto real de baleia, só com os sons da casa, a execução fica mais difícil e a promessa 'música' pode decepcionar.",
+   "pontos_fracos": [
+    "Fato da troca total de canção ainda não verificado.",
+    "Execução sonora: falar de música sem poder tocar a música.",
+    "MARINA precisa virar jubarte; outra explicação de 'prima'."
+   ],
+   "sugestoes": [
+    "Conferir no paper de 2022 e em fonte secundária confiável a afirmação da troca completa, antes da rodada 2.",
+    "AU pode compor um 'canto' original da casa (swell + sonar) como 'o hit dela', o que transforma a limitação em piada.",
+    "Ancorar no fim de ano: 'a música chiclete do fim de ano de vocês? A gente também tem.'"
+   ]
+  }
+ ]
+}

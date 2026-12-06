@@ -1,0 +1,42 @@
+{
+ "veredito": "aprovado",
+ "rodada": 2,
+ "motivo": "As três trocas obrigatórias e a opcional da rodada 1 estão no roteiro, com o texto que pedi. Medidas da fábrica: ~44,2 s, hook ~2,0 s, nenhum alerta, validação limpa. O clímax ganhou folga e o número final tem uma leitura só. Aprovo com uma condição que já estava registrada e não é defeito do roteiro: antes de renderizar, confirmar 90% e 22% e o rótulo dos grupos numa fonte legível da lista (Würzburg ou Smithsonian).",
+ "itens": [
+  {
+   "criterio": "hook 0–2s",
+   "ok": true,
+   "nota": "A fala 0 virou 'Minha prima fareja infecção.' (28 caracteres) e foi medida em ~2,0 s, contra 3,1 s antes. O gancho_tela e o título continuam como estavam, como pedi."
+  },
+  {
+   "criterio": "clareza",
+   "ok": true,
+   "nota": "A fala 12 agora diz 'Só vinte e dois por cento morreram.' e a legenda diz 'COM AS COLEGAS: 22% morreram'. A legenda da fala 10, 'SOZINHAS: 90% morreram em 36 h', ficou como estava. O número do clímax tem uma leitura só, e as duas legendas usam o mesmo verbo."
+  },
+  {
+   "criterio": "fatos",
+   "ok": true,
+   "nota": "A fala 10 virou 'No teste, sozinhas, noventa por cento morreram em trinta e seis horas.' Isso atende à condição do 'no teste', e a descrição também fala 'No experimento'. Os dados batem com Frank et al., Nature Communications, dez/2023: cerca de 90% das isoladas morreram em 36 h, contra 22% das tratadas pelas colegas. Também batem a glândula, as 112 substâncias e o cheiro da cutícula. A condição de verificação continua em aberto: o pedido não diz se o orquestrador já conferiu os números numa fonte legível. Se não conferiu, tem de fazer isso antes do render."
+  },
+  {
+   "criterio": "conflito com cupins",
+   "ok": true,
+   "nota": "Também foi aplicada a troca opcional: a fala 4 virou 'Cupim soldado tem mandíbula afiada. Arranca pata na briga!' A ponte para 'E se a ferida infeccionar?' continua funcionando."
+  },
+  {
+   "criterio": "clímax antes de 80%",
+   "ok": true,
+   "nota": "Os cortes nas falas 0, 4 e 10 tiraram ~30 caracteres antes do clímax. A revelação dos 22% agora fecha abaixo de 80% do texto. A pausa de 0,5 s na fala 11 continua lá."
+  },
+  {
+   "criterio": "metadados",
+   "ok": true,
+   "nota": "O campo 'proximo' agora traz um convidado definido (FLÁVIO FLAMINGO), não mais o convite genérico. As fontes, a data do artigo e o aviso 'não é tratamento para gente' continuam na descrição."
+  },
+  {
+   "criterio": "regressão",
+   "ok": true,
+   "nota": "Nada novo quebrou. A alternância de vozes se manteve: a única dupla seguida é 12–13 do convidado, já aceita. A passagem de 'minha prima' (fala 0) para 'minhas primas Matabele' (fala 2) é coerente, porque fala da espécie e não de uma formiga só. O final 'Comenta aí: quem é a enfermeira do seu grupo de amigos?' não mudou e bate com a descrição."
+  }
+ ]
+}

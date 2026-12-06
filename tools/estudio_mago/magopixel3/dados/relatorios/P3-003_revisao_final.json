@@ -1,0 +1,25 @@
+{
+  "veredito": "aprovado",
+  "rodada": 2,
+  "motivo": "O defeito que bloqueava na rodada 1 foi corrigido e conferido nos quadros. Em 26,5 s, o FLÁVIO aparece no holofote, com a sala escura, a etiqueta 'FLÁVIO FLAMINGO' e a legenda 'MEU FILHO.'. A virada cai no rosto certo, e não há card por cima. Em 27,5 s, o MAGO aparece com '?!' e 'COMO ASSIM?', também sem card: o 'LADRÃO DE ROSA' não atravessa mais o corte. O diagnóstico do orquestrador mudou o meu entendimento da rodada 1: a causa era o card de 1,8 s numa fala de cerca de 1,38 s, não o holofote. Errei na hipótese, e a correção aplicada é a correta. O 'LADRÃO DE ROSA' agora está em 33,0 s, no plano do FLÁVIO, sobre as pernas, longe do rosto. A legenda da fala 14 não tem mais parêntese órfão: em 45,0 s aparece 'DOENÇA' sem ')'. O selo mostra #30 em todos os quadros. O clímax visual, que na primeira versão desta rodada marquei como NÃO AVALIADO, foi conferido por mim nos quadros que o orquestrador extraiu (scratchpad/veu3.jpg e cor3.jpg; relatorios/P3-003_conferencia_orquestrador.json). Em 37,8 s e 38,3 s, o véu branco cobre o quadro todo, e o card amarelo 'O PREÇO DE CRIAR', em caixa escura, está legível sobre o véu. O card ainda aparece em 38,8 s, já sem véu, e em 39,3 s o MAGO está sem card: não atravessa o corte. 'A COR VOLTA' aparece de 41,4 a 42,6 s nas pernas do FLÁVIO, com o brilho rosa visível em 41,4 s. Está legível e cumpre o papel de resposta ao 'O PREÇO DE CRIAR'. O técnico continua aprovado: 50,0 s, -14,1 LUFS, pico de -1,4 dBTP, 0 trechos parados, 0 trechos pretos e 98,3% da fala reconhecida. Não restam defeitos que bloqueiem.",
+  "voltar_para": null,
+  "mudancas_pedidas": [],
+  "observacoes_sem_bloqueio": [
+    "O 'OU MÃE!' aparece em 43,8 s, com a legenda 'IDADE, MUDA OU', e ainda está na tela em 45,0 s, com 'DOENÇA'. Quem assiste sem som pode juntar o card com o fim da legenda ('...MUDA OU / OU MÃE!', 'DOENÇA / OU MÃE!'). Com som, o 'Às vezes é pai' falado resolve. É um risco pequeno, para avaliar em vídeos futuros: um card que completa uma frase falada não deve ficar ao lado de uma legenda que diz outra coisa.",
+    "Em 33,0 s, 'LADRÃO DE ROSA' aparece enquanto a legenda diz 'E PELA MÃE'. A piada do filho entra alguns décimos antes de 'o meu rosa vai junto'. Funciona, mas o melhor encaixe seria junto das partículas (+ 3,4 s).",
+    "O véu da fala 12 fica visível por cerca de 0,5 a 1,0 s (37,8 a 38,3 s nos quadros, e já sumiu em 38,8 s). É curto, mas a legenda 'PAIS: PÁLIDOS / NO FIM DA TEMPORADA' segura o sentido.",
+    "Em 49,5 s, a etiqueta 'MAGO' aparece sobre o plano do FLÁVIO durante o CTA. É o comportamento do motor já anotado no P3-002.",
+    "No storyboard, os 'motivo' dos sons continuam citando cards antigos ('FLAMINGO MAQUIADO?', 'TEM QUE RETOCAR', 'FILHOTE ROSA?', 'FILHOTE CINZA POR ANOS', 'ÀS VEZES É PAI'), e o som da fala 8 ainda diz 'junto do card', que não existe mais. É só documentação."
+  ],
+  "notas_rubrica": {
+    "viralizacao": 21,
+    "gancho": 17,
+    "retencao": 17,
+    "originalidade": 13,
+    "execucao": 8,
+    "compartilhamento": 8,
+    "total": 84,
+    "justificativa": "Viralização 21: a escada comida → maquiagem da glândula → sol → pais que desbotam pelo filho leva uma curiosidade conhecida a duas viradas menos conhecidas e com fonte. O formato podcast limita o alcance fora do público do canal. Gancho 17: 'O ROSA DO FLAMINGO / É MAQUIAGEM' e 'Esse rosa?' abrem a pergunta antes de 1 s, mas a imagem de abertura é o plano de sempre. Retenção 17 (+1): 'Meu filho.' agora cai no FLÁVIO iluminado, com a reação '?!' do MAGO logo depois, e seguem 0 trechos parados e o ping-pong curto. O ponto fraco continua na fala 4, com 'GLÂNDULA UROPIGIAL: SECREÇÃO'. Originalidade 13: a escada de sons que sobe e desce com a cor é uma construção própria. Execução 8 (+2): o corte errado, o parêntese órfão e o selo foram corrigidos, e o véu e os dois cards do clímax estão conferidos e legíveis. Não chega a mais que 8 porque o 'OU MÃE!' encosta numa legenda que diz outra coisa e a etiqueta 'MAGO' segue no plano do FLÁVIO no CTA. Compartilhamento 8: 'quem perdeu a cor pra cuidar de você?' tem peso emocional, mas o card 'MARCA ESSA PESSOA' é genérico."
+  },
+  "previsao": "Hipótese, sem métricas reais. Com 'Meu filho.' no rosto do FLÁVIO e o véu do clímax legível, quem passar do gancho tem um motivo claro para ficar até a revelação dos pais pálidos. Esse é o trecho mais compartilhável, e a pergunta final tende a gerar comentários marcando pai ou mãe. O abandono mais provável continua na fala 4 (cerca de 9 a 13 s, termo 'uropigial'). Nada disso foi medido."
+}

@@ -1,0 +1,166 @@
+{
+ "feita_em": "2026-12-02",
+ "achados": [
+  {
+   "tema": "Sinais químicos de hemácias em osso de dinossauro brasileiro (Aratasaurus museunacionali, 115 milhões de anos)",
+   "classe": "confirmada",
+   "evidencia": "Estudo na PNAS (publicado em 2 nov 2026, vol. 123, n. 46) relata estruturas mineralizadas semelhantes a hemácias com assinatura química de heme nos canais vasculares de um osso da perna de Aratasaurus, terópode jovem da Formação Romualdo (Santana do Cariri, Ceará). O fóssil estava no Museu Nacional e escapou do incêndio de 2018; o nome significa algo como 'lagarto nascido do fogo do Museu Nacional'. Especialistas como Mary Schweitzer contestam a interpretação; o estudo não mostra proteína ou sangue intactos.",
+   "fontes": [
+    "https://www.livescience.com/animals/dinosaurs/traces-of-ancient-blood-found-in-115-million-year-old-dinosaur-fossil-new-study-claims",
+    "https://cyprus-mail.com/2026/11/08/evidence-of-red-blood-cells-seen-in-dinosaur-fossil-from-brazil",
+    "https://www.sciencenews.org/article/evidence-dinosaur-blood-fossilize",
+    "https://connectsci.au/news/news-parent/10348/Red-blood-cells-preserved-in-115-million-year-old",
+    "https://en.wikipedia.org/wiki/Aratasaurus"
+   ],
+   "data_da_fonte": "2026-11-08",
+   "por_que_agora": "Notícia de um mês atrás, com ângulo brasileiro (Ceará + Museu Nacional) que a imprensa internacional cobriu e que o público pt-BR tende a querer compartilhar.",
+   "risco": "Achado contestado: falar em 'sinais químicos de hemácias', nunca 'sangue de dinossauro intacto'. A notícia pode já ter esfriado em dezembro."
+  },
+  {
+   "tema": "Tecido mole em osso de T. rex (Schweitzer et al., 2005)",
+   "classe": "hipotese",
+   "evidencia": "Science 307:1952-1955 (2005): ao remover o mineral de um fêmur de T. rex (MOR 1125, Montana, ~68 milhões de anos) apareceram vasos transparentes, flexíveis e ocos, com microestruturas redondas; identificação como células foi cautelosa.",
+   "fontes": [
+    "https://phys.org/news/2005-03-scientists-t-rex-dinosaur-soft-tissue.html",
+    "https://www.pbs.org/wgbh/nova/nature/schweitzer-bones.html"
+   ],
+   "data_da_fonte": "2005-03-24",
+   "por_que_agora": "Contexto perene que conecta o convidado REX à notícia do Aratasaurus.",
+   "risco": "Fato antigo; serve só de apoio."
+  },
+  {
+   "tema": "Geminídeas 2026 com céu escuro (pico 13-14 dez)",
+   "classe": "confirmada",
+   "evidencia": "Pico previsto 05:44 UTC de 14 dez 2026, Lua crescente fina não atrapalha; Monocerotídeas e Sigma-Hidrídeas menores em 8-9 dez.",
+   "fontes": [
+    "https://starwalk.space/pt/news/december-meteor-showers",
+    "https://earthsky.org/space/everything-you-need-to-know-geminid-meteor-shower"
+   ],
+   "data_da_fonte": "2026-12-02",
+   "por_que_agora": "Principal evento astronômico do mês.",
+   "risco": "Tema já usado no catálogo (Phaethon/Geminídeas) — NÃO repetir. Página sem data visível; data = acesso. Parte do texto do EarthSky ainda cita 2025."
+  },
+  {
+   "tema": "Solstício de verão no Hemisfério Sul: 21 dez 2026, 17h50 (Brasília)",
+   "classe": "confirmada",
+   "evidencia": "20h50 UTC de 21 dez 2026 = 17h50 em Brasília; início astronômico do verão no Sul e dia mais longo do ano. Uma fonte (Toda Matéria) diverge (18h50).",
+   "fontes": [
+    "https://starwalk.space/pt/news/what-is-a-solstice",
+    "https://olhardigital.com.br/curiosidades/?p=41010"
+   ],
+   "data_da_fonte": "2026-12-02",
+   "por_que_agora": "Efeméride de data fixa no meio do ciclo; serve de gancho de timing para temas polares/de verão.",
+   "risco": "Sem convidado natural para o solstício em si; usar como contexto (ex.: verão antártico). Data da fonte = acesso."
+  },
+  {
+   "tema": "Ursídeas 21-22 dez 2026",
+   "classe": "hipotese",
+   "evidencia": "Pico ~20:59 UTC de 22 dez, cerca de 10 meteoros/h, Lua ~95% iluminada; cometa-mãe 8P/Tuttle. Radiante na Ursa Menor.",
+   "fontes": [
+    "https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-wintter-sosltic",
+    "https://starwalk.space/en/news/december-2019-ursid-meteor-shower"
+   ],
+   "data_da_fonte": "2026-12-02",
+   "por_que_agora": "Evento do mês, mas fraco.",
+   "risco": "Radiante muito ao norte: inferência nossa de que é pouco ou nada visível na maior parte do Brasil. Baixo valor; descartado."
+  },
+  {
+   "tema": "Vênus como 'estrela da manhã' em dezembro 2026",
+   "classe": "confirmada",
+   "evidencia": "Vênus atingiu brilho máximo do ano no fim de novembro e em dezembro aparece antes do amanhecer a sudeste, não à noite.",
+   "fontes": [
+    "https://www.skyatnightmagazine.com/news/venus-morning-star-november-december-2026",
+    "https://www.telescopeadvisor.com/christmas-star-2026/"
+   ],
+   "data_da_fonte": "2026-12-02",
+   "por_que_agora": "Céu do mês; pergunta comum de 'que estrela é essa?'.",
+   "risco": "Convidada Vênus já usada; magnitude diverge entre fontes. Datas = acesso."
+  },
+  {
+   "tema": "Fim do iceberg A23a (o 'maior do mundo') em 2026",
+   "classe": "hipotese",
+   "evidencia": "A23a se soltou da plataforma Filchner em 1986, ficou encalhado no Mar de Weddell por mais de 30 anos, derivou desde 2020, encheu-se de lagos azuis de degelo em jan 2026 e, em mar 2026, tinha ~170 km² (pequeno demais para rastrear); NASA anunciou o fim em abr 2026. Reportagem belga relata explosão de vida microscópica ao redor do iceberg em desintegração.",
+   "fontes": [
+    "https://www.nationalgeographic.com/environment/article/the-extraordinary-life-and-quiet-death-of-the-worlds-largest-iceberg",
+    "https://science.nasa.gov/earth/earth-observatory/megaberg-ends-its-long-odyssey-at-sea/",
+    "https://usicecenter.gov/PressRelease/IcebergA23J",
+    "https://eo.belspo.be/fr/news/ailing-megaberg-sparks-surge-microscopic-life",
+    "https://en.wikipedia.org/wiki/A23a"
+   ],
+   "data_da_fonte": "2026-04-13",
+   "por_que_agora": "Não está em alta hoje; o timing seria 'retrospectiva de 2026' + verão antártico (solstício 21/12).",
+   "risco": "Áreas divergem muito entre fontes; usar só números de uma fonte. Convidado iceberg já usado (Titanic)."
+  },
+  {
+   "tema": "Ressurreição do mamute-lanoso atrasou",
+   "classe": "hipotese",
+   "evidencia": "Reportagens de ago 2026: meta antiga era gravidez em 2027 e nascimento em 2028; agora a empresa fala em início dos anos 2030, porque as edições passaram de ~60 para ~150 genes. Gestação de elefante-asiático ~22 meses. Nenhuma gravidez confirmada.",
+   "fontes": [
+    "https://www.dexerto.com/entertainment/scientists-are-using-ai-to-bring-back-the-woolly-mammoth-but-itll-take-longer-than-planned-3412814/",
+    "https://bioethics.com/?p=103879"
+   ],
+   "data_da_fonte": "2026-08-01",
+   "por_que_agora": "Assunto recorrente; não confirmei pico de interesse em dezembro.",
+   "risco": "Dados vêm de declarações da empresa (promessa, não fato científico). Data exata do artigo não confirmada (agosto 2026)."
+  },
+  {
+   "tema": "Mosquitos de espécies diferentes preferem cheiros humanos diferentes",
+   "classe": "hipotese",
+   "evidencia": "Listagem do ScienceDaily de 10 nov 2026 cita estudo sobre preferências por misturas de odores de pele; não li o artigo original.",
+   "fontes": ["https://www.sciencedaily.com/news/plants_animals/animals"],
+   "data_da_fonte": "2026-11-10",
+   "por_que_agora": "Recente e verão (época de mosquito no Brasil).",
+   "risco": "Não verificado na fonte primária; convidado mosquito já usado. Não proposto."
+  },
+  {
+   "tema": "Flamingo nasce cinza; o rosa vem da comida",
+   "classe": "hipotese",
+   "evidencia": "Filhotes nascem com penugem cinza; carotenoides de algas e pequenos crustáceos são depositados nas penas; leva cerca de 2-3 anos para ficar rosa; em cativeiro, com menos carotenoides, desbotam.",
+   "fontes": [
+    "https://www.britannica.com/story/why-are-flamingos-pink",
+    "https://www.livescience.com/32968-why-are-flamingos-pink.html",
+    "https://www.discoverwildlife.com/animal-facts/birds/why-are-flamingos-pink"
+   ],
+   "data_da_fonte": "2026-01-19",
+   "por_que_agora": "Perene; flamingo é o único convidado da biblioteca ainda inédito no catálogo. (Data = matéria do Deccan Herald de jan 2026 sobre o tema; Britannica sem data.)",
+   "risco": "Tema conhecido de parte do público; precisa de reviravolta forte."
+  },
+  {
+   "tema": "Flamingo em uma perna gasta quase nenhum músculo",
+   "classe": "hipotese",
+   "evidencia": "Estudo de 2017 (Biology Letters, Georgia Tech/Emory): até um flamingo morto fica equilibrado numa perna quando posicionado; postura passiva, quase sem atividade muscular.",
+   "fontes": [
+    "https://www.news.gatech.edu/2017/05/24/tech-study-stands-flamingos-unique-pose",
+    "https://www.npr.org/sections/thetwo-way/2017/05/25/530046238/scientists-pinpoint-how-a-flamingo-balances-on-one-leg"
+   ],
+   "data_da_fonte": "2017-05-24",
+   "por_que_agora": "Perene; complementa o tema do flamingo.",
+   "risco": "'Morto' pode soar mórbido; usar com leveza."
+  },
+  {
+   "tema": "Formigas Matabele tratam feridas infectadas das colegas",
+   "classe": "experimental",
+   "evidencia": "Nature Communications (dez 2023): operárias de Megaponera analis reconhecem feridas infectadas pela mudança de hidrocarbonetos da cutícula e aplicam secreção da glândula metapleural (112 compostos, 41 proteínas, ~metade antimicrobiana ou cicatrizante). Mortalidade em 36 h: 90% isoladas vs 22% com a colônia.",
+   "fontes": [
+    "https://www.nature.com/articles/s41467-023-43885-w",
+    "https://www.smithsonianmag.com/smart-news/these-ants-can-diagnose-and-treat-their-comrades-infected-wounds-180983526/"
+   ],
+   "data_da_fonte": "2023-12-29",
+   "por_que_agora": "Não há timing; aposta deliberada em tema perene de 'animal médico'.",
+   "risco": "Convidada formiga já usada (força); data exata do paper a confirmar (dez 2023)."
+  },
+  {
+   "tema": "Canções de baleia-jubarte se espalham entre populações como 'hits'",
+   "classe": "hipotese",
+   "evidencia": "Royal Society Open Science (ago 2022): 'revoluções' de canto se espalham de forma unidirecional para leste, do leste da Austrália até a Polinésia Francesa.",
+   "fontes": [
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9428538/",
+    "https://doaj.org/article/e5a10e58b1ae4c62804a20d786c1dfa6"
+   ],
+   "data_da_fonte": "2022-08-31",
+   "por_que_agora": "Perene; metáfora de 'música viral' combina com o público de Shorts.",
+   "risco": "Convidada baleia já usada (baleia-azul); o personagem precisa virar jubarte. Data exata do paper a confirmar."
+  }
+ ],
+ "observacoes": "youtube.com está bloqueado neste ambiente: não foi possível medir tendências, views ou concorrência no YouTube/TikTok; nenhuma métrica de desempenho foi usada e nenhum número de views foi presumido. WebFetch falhou para www.sci.news e science.nasa.gov (hosts fora da rede permitida); fatos dessas páginas vêm de resumos da busca e de fontes alternativas. Várias páginas de calendário astronômico não mostram data de publicação: nesses casos data_da_fonte é a data de acesso (2026-12-02). 'confirmada' aqui significa evento/notícia datado e atual, não que o tema esteja medido como em alta nas redes. Não achei nenhuma 'superlua' em dezembro 2026 (a lua cheia é ~23-24 dez; fontes divergem em um dia)."
+}

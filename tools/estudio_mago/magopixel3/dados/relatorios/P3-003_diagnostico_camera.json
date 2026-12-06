@@ -1,0 +1,8 @@
+{
+ "feito_por": "orquestrador",
+ "quando": "2026-12-02T14:18:39",
+ "pergunta": "QA (revisão final P3-003): \"Meu filho.\" aparece no rosto do Mago em 27,2 s — holofote?",
+ "medicao": "quadros a cada 0,1 s entre 26,9 e 27,6 s: Flávio até 27,0; chicote de câmera em 27,1; Mago em 27,2 com a legenda ainda \"MEU FILHO.\"; legenda \"COMO ASSIM?\" em 27,3",
+ "conclusao": "o motor 7 corta para o próximo a falar ~0,1–0,2 s antes da troca de legenda (comportamento de todos os vídeos anteriores); não é efeito do holofote. Defeito real: o card \"LADRÃO DE ROSA\" (1,8 s) é mais longo que a fala 8 e atravessa o corte, ficando sobre o Mago.",
+ "quadros": "scratchpad/cam3c_folha.jpg"
+}

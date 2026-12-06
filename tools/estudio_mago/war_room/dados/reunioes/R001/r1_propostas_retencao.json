@@ -1,0 +1,99 @@
+{
+  "agente": "retencao",
+  "propostas": [
+    {
+      "id": "PR-1",
+      "titulo": "Portal do Mago #4: encolhi 10 vezes por segundo até caber num átomo",
+      "formato": "Portal do Mago (viagem narrada em tela cheia, série), variação para baixo na escala: a série já foi para baixo (fossa), para cima (espaço) e para dentro (núcleo da Terra), mas nunca para o muito pequeno",
+      "gancho_2s": "Cada segundo eu fico dez vezes menor. Conta comigo.",
+      "roteiro_resumido": [
+        "0–2 s: Mago em pé numa mão gigante em pixel art; contador neon no canto marca '1x'. Fala: 'Cada segundo eu fico dez vezes menor. Conta comigo.' MOTIVO: promessa concreta + contagem cria uma lacuna de curiosidade pequena e mensurável ('até onde ele vai?'). Lacunas pequenas e bem definidas geram mais curiosidade que perguntas vagas (Loewenstein, 1994).",
+        "2–8 s: três batidas rápidas, um pulso de câmera por segundo: 'formiga' → 'grão de sal' → 'um fio de cabelo virou um tronco'. MOTIVO: a recompensa vem logo, antes do primeiro ponto de abandono; cada corte cumpre um pedaço da promessa.",
+        "8–20 s: célula do sangue como uma 'boia vermelha' gigante, depois 'um vírus do tamanho de um carro'. O contador acelera. MOTIVO: contraste entre algo familiar e algo monstruoso; o contador funciona como barra de progresso e prende quem quer ver o número final.",
+        "20–24 s: PAUSA. O contador trava, o som cai e o Mago sussurra: 'Daqui pra frente nenhum microscópio de luz enxerga.' MOTIVO: quebra de padrão no ponto de abandono típico do meio; o silêncio é a surpresa.",
+        "24–40 s: fita de DNA como uma escada torta, depois chegada ao átomo, onde o mundo fica quase vazio. A analogia é dita como analogia: 'Se este átomo fosse um estádio, o núcleo seria uma ervilha no meio do campo.' MOTIVO: escala absurda e visual simples; a frase é fácil de repetir para outra pessoa, o que ajuda no compartilhamento.",
+        "40–50 s: virada que muda o sentido do começo: 'E a mão onde eu estava no começo? Ela também é feita disso. É quase tudo vazio.' A câmera mostra a mão do segundo 0 reconstruída com átomos. MOTIVO: a revelação reinterpreta a primeira imagem e dá motivo para reassistir.",
+        "50–55 s: loop. O contador volta a '1x', o Mago reaparece na mão e a última fala termina em '...conta comigo', que encaixa na primeira fala. Na tela, uma pergunta para os comentários: 'Em que segundo você ficou com medo?'. MOTIVO: loop sem costura e pergunta fácil de responder com um número."
+      ],
+      "duracao_s": 55,
+      "audio": "Trilha original sintetizada com pulso a cada segundo, sincronizado ao contador; o tom do sintetizador sobe um semitom a cada nível de escala. Efeito 'whoosh' curto a cada encolhimento. Silêncio total de cerca de 1,5 s em 20–22 s. Voz Chatterbox do Mago; o sussurro também é Chatterbox, mas com outro preset. Nenhuma música de terceiros.",
+      "por_que_viraliza": "HIPÓTESE: o contador visível transforma o vídeo numa contagem que a pessoa quer ver terminar, uma lacuna explícita que só se fecha no átomo. A frase do estádio e da ervilha é concreta e fácil de repetir, o que favorece o compartilhamento. A virada da 'mão vazia' muda o sentido da primeira imagem e o loop faz o fim encaixar no começo. Continua uma série que o canal já tem, mas em uma direção ainda não explorada (o muito pequeno).",
+      "titulo_publicacao": "Encolhi 10x por segundo até virar um átomo 🔬 #Shorts",
+      "descricao": "O Mago encolhe dez vezes a cada segundo: formiga, fio de cabelo, glóbulo vermelho, vírus, DNA... até o átomo. Escalas aproximadas; a comparação do estádio é uma analogia e a proporção real depende do elemento. Portal do Mago #4.",
+      "evidencias": [
+        {
+          "tipo": "fato",
+          "texto": "Pela teoria da lacuna de informação (Loewenstein, 1994), a curiosidade surge quando a atenção se volta para uma lacuna no que a pessoa sabe e motiva a fechá-la. Exige algum conhecimento prévio, e lacunas menores tendem a gerar mais curiosidade.",
+          "fonte": "https://www.pbs.org/wgbh/nova/article/how-to-stimulate-curiosity/ ; https://escholarship.org/content/qt9t43x6z1/qt9t43x6z1.pdf"
+        },
+        {
+          "tipo": "fato",
+          "texto": "O raio do núcleo é de 10 mil a 100 mil vezes menor que o do átomo, conforme o elemento; no carbono, cerca de 26 mil vezes. A comparação do estádio com a ervilha é uma analogia didática usada por fontes educativas.",
+          "fonte": "https://zimmer.fresnostate.edu/~davidz/Chem3AF97/ChA/atomsize.html ; https://www.pbs.org/newshour/science/just-ask-what-would-a-baseball-sized-atom-look-like"
+        },
+        {
+          "tipo": "fato",
+          "texto": "O YouTube Studio mede 'Viewed (vs. swiped away)': a porcentagem de vezes em que o Short foi visto, contra as vezes em que a pessoa deslizou. Por isso os 2 primeiros segundos são o ponto de decisão. O YouTube não publica benchmarks oficiais para essa métrica.",
+          "fonte": "https://support.google.com/youtube/answer/12220281"
+        },
+        {
+          "tipo": "hipotese",
+          "texto": "Uma pausa de silêncio por volta de 20 s quebra o padrão rítmico e reduz o abandono no meio do vídeo. Não há métrica real do canal que confirme isso; deve ser testado com a curva de retenção quando houver dados.",
+          "fonte": ""
+        },
+        {
+          "tipo": "hipotese",
+          "texto": "Os tamanhos intermediários (fio de cabelo, glóbulo vermelho de cerca de 7–8 µm, vírus de cerca de 100 nm, largura do DNA de cerca de 2 nm) são ordens de grandeza conhecidas, mas precisam ser conferidos com fonte antes da produção e ditos como aproximações.",
+          "fonte": ""
+        }
+      ]
+    },
+    {
+      "id": "PR-2",
+      "titulo": "Entrevista Impossível às cegas: quem é o convidado de olho de 27 cm que ninguém filmou vivo por 100 anos?",
+      "formato": "Podcast do Mago / Entrevistas Impossíveis, variação 'convidado misterioso': silhueta escura, 3 pistas e revelação no fim. Usa as poses, os cenários e as vozes que o motor 3/7 já tem; muda só a ordem da informação.",
+      "gancho_2s": "Meu olho é do tamanho de uma bola. Adivinha quem sou.",
+      "roteiro_resumido": [
+        "0–2 s: estúdio do podcast no escuro; só um olho enorme em pixel art acende na cadeira do convidado. Fala do convidado: 'Meu olho é do tamanho de uma bola. Adivinha quem sou.' MOTIVO: imagem estranha + desafio direto. A pessoa já tem um palpite (conhecimento prévio), então a lacuna é pequena e a curiosidade é alta.",
+        "2–6 s: o Mago reage ('Ninguém acende a luz?') e na tela aparece 'PISTA 1/3: olho de ~27 cm, o maior já medido num animal'. MOTIVO: o contador de pistas promete exatamente 3 recompensas e uma revelação; quem dá palpite cedo quer conferir.",
+        "6–16 s: PISTA 2: 'Fui descrito em 1925 a partir de restos achados no estômago de uma baleia cachalote.' Mago: 'Então você é comida de baleia?' (humor). MOTIVO: surpresa e humor no ponto em que, por hipótese, há mais risco de abandono depois da primeira recompensa.",
+        "16–26 s: PISTA 3: 'Por 100 anos ninguém me filmou vivo na minha casa... até março de 2025.' MOTIVO: suspense temporal, porque o fato é recente e a pessoa sente que está sabendo uma novidade.",
+        "26–30 s: pausa de 1 s e a tela pede 'Comenta seu palpite AGORA'. MOTIVO: chamada para comentário antes da revelação, quando a vontade de responder está no pico.",
+        "30–38 s: a luz acende: lula-colossal em pixel art. Virada: 'E quando me filmaram... eu era um filhote de 30 cm.' MOTIVO: a pessoa esperava um monstro gigante e vê um bebê. A expectativa quebrada dá vontade de reassistir as pistas, que agora fazem outro sentido.",
+        "38–42 s: loop. A luz apaga e só o olho volta a brilhar, como no segundo 0. O Mago pergunta: 'Próximo convidado... você adivinha?' A última imagem é idêntica à primeira. MOTIVO: o loop deixa uma nova lacuna aberta, que se fecha no próximo episódio da série."
+      ],
+      "duracao_s": 42,
+      "audio": "Trilha original grave e lenta com um pulso de 'sonar' a cada pista. Efeito de interruptor de luz (sintetizado) na revelação. Silêncio de 1 s antes da revelação. Voz Chatterbox grave e com eco para o convidado e a voz habitual do Mago. Nenhuma música nem efeito de terceiros.",
+      "por_que_viraliza": "HIPÓTESE: o formato 'adivinhe quem é' transforma quem assiste em participante. O palpite vira comentário e a revelação vira motivo para reassistir as pistas. O fato de 2025 (primeira filmagem in situ) é recente e pouco conhecido em pt-BR, segundo a hipótese. O contraste 'olho gigante x filhote de 30 cm' é uma virada concreta que dá vontade de compartilhar. A variação 'às cegas' reaproveita toda a produção do motor 3/7 e diferencia o episódio do catálogo, que tem polvo mas não tem lula-colossal.",
+      "titulo_publicacao": "Esse convidado tem um olho de 27 cm. Adivinha quem é 👁️ #Shorts",
+      "descricao": "Entrevista Impossível às cegas: 3 pistas, 1 convidado misterioso. Comente seu palpite antes da revelação! Fatos: olho de cerca de 27 cm (Te Papa, via National Geographic); primeira filmagem confirmada no habitat natural em março de 2025, um filhote de cerca de 30 cm (Schmidt Ocean Institute / Ocean Census).",
+      "evidencias": [
+        {
+          "tipo": "fato",
+          "texto": "A primeira filmagem confirmada de uma lula-colossal viva no habitat natural foi feita em março de 2025 pelo ROV SuBastian, do Schmidt Ocean Institute, perto das Ilhas Sandwich do Sul. Era um juvenil de cerca de 30 cm. A espécie foi descrita em 1925 a partir de restos no estômago de um cachalote.",
+          "fonte": "https://www.npr.org/2025/04/15/nx-s1-5364855/colossal-squid-filmed-camera ; https://www.nationalgeographic.com/animals/article/colossal-squid-sighting-deep-sea"
+        },
+        {
+          "tipo": "fato",
+          "texto": "A lula-colossal tem os maiores olhos já medidos num animal, com cerca de 27 cm de diâmetro segundo o Te Papa. A ideia de que seriam os maiores de qualquer animal que já existiu é só hipótese de alguns cientistas e não deve ser dita como fato.",
+          "fonte": "https://www.nbcnewyork.com/news/national-international/colossal-squid-alive-filmed-first-time/6226169/"
+        },
+        {
+          "tipo": "fato",
+          "texto": "Pela teoria da lacuna de informação, a curiosidade precisa de algum conhecimento prévio e cresce quando a lacuna é pequena. Um 'adivinhe quem é' com pistas progressivas reduz a lacuna passo a passo.",
+          "fonte": "https://www.pbs.org/wgbh/nova/article/how-to-stimulate-curiosity/ ; https://escholarship.org/content/qt9t43x6z1/qt9t43x6z1.pdf"
+        },
+        {
+          "tipo": "hipotese",
+          "texto": "Pedir o palpite antes da revelação gera mais comentários do que uma pergunta no final. Não há métricas reais do canal; para testar, compare os comentários deste episódio com os de uma Entrevista Impossível comum quando houver dados.",
+          "fonte": ""
+        },
+        {
+          "tipo": "hipotese",
+          "texto": "As fontes divergem na profundidade da filmagem (cerca de 600 m segundo NPR e National Geographic, cerca de 690 m segundo afiliadas da NBC). Por isso o roteiro não cita a profundidade.",
+          "fonte": "https://www.npr.org/2025/04/15/nx-s1-5364855/colossal-squid-filmed-camera"
+        }
+      ]
+    }
+  ]
+}

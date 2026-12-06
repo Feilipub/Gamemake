@@ -1,0 +1,215 @@
+{
+ "agente": "concorrencia",
+ "nota_de_pesquisa": "Buscas novas feitas em 2026-12-02 para responder às objeções: (1) a fração da chuva do Sudeste que vem da Amazônia; (2) o episódio da carroça e do riacho no Bendegó. O YouTube continua inacessível neste ambiente. Não há métricas reais do canal no contexto.",
+ "revisoes": [
+  {
+   "proposta": "CI-1",
+   "mudancas": [
+    "O Mago volta para dentro da Bolha do Portal e acompanha uma gota-personagem. Ele não vira mais uma gota.",
+    "O contador ganha um eixo único: 'km desde o oceano'.",
+    "O vídeo abre na árvore e não no oceano. O oceano vira um flashback de 2 s.",
+    "A represa, a estação de tratamento e o cano viram uma transição de 2 s até a torneira. A duração cai de 58 s para 44 s.",
+    "Gancho sem o 'pode ter'. A afirmação passa a ser sobre a gota da história, e o vídeo traz uma legenda de ressalva regional.",
+    "O fechamento genérico 'e se a floresta parar de suar?' vira uma pergunta local ('comenta sua cidade'), mantendo o corte para o primeiro pingo.",
+    "Evidências corrigidas: The Deep Sea passa a ser hipótese de transferência para Shorts. Entra um dado conferível do Inpe sobre umidade no lugar de uma porcentagem de chuva que não existe nas fontes."
+   ],
+   "resposta_objecoes": [
+    {
+     "objecao": "Represa, estação de tratamento e cano (42–52 s) não surpreendem e alongam o vídeo. (AL, PR, TH, CD)",
+     "resposta": "Aceito. Os quatro avaliadores apontaram o mesmo trecho como ponto de abandono, e ele não traz fato novo. Ficou só um corte de 2 s: a chuva cai no mapa pixel da cidade e aparece o pingo na torneira."
+    },
+    {
+     "objecao": "'Pode ter vindo' é fraco e dilui a promessa. Falta o número de qual fração da chuva do Sudeste vem da Amazônia. (AL, CD, PR)",
+     "resposta": "Aceito a parte do gancho e rebato a do número. O novo gancho afirma algo sobre a gota que estamos seguindo, o que é verdadeiro dentro da narrativa, e não sobre toda a água do espectador. Quanto ao número: busquei e não encontrei uma porcentagem confiável de chuva. Segundo a Revista Pesquisa FAPESP, os pesquisadores ainda estão medindo quanto dessa umidade vira chuva. Por isso não vou inventar uma porcentagem. O dado concreto que existe e cabe no vídeo é de umidade, não de chuva: em cerca de 35 dias por ano o rio voador passa pelo Centro-Sul, e em Ribeirão Preto a umidade do ar sobe em média 20–30% (estudo do Inpe citado pela FAPESP). O roteiro usa esse dado e o diz como medição de umidade."
+    },
+    {
+     "objecao": "The Deep Sea (3 milhões de visualizações) é um site interativo, não Shorts. Usá-lo como prova de demanda no YouTube é hipótese. (AL)",
+     "resposta": "Aceito. A evidência foi reclassificada como hipótese. Ela mostra apetite por 'viagem por escala' na web, não desempenho em Shorts."
+    },
+    {
+     "objecao": "O Mago-gota descaracteriza o personagem e a série, porque o Portal é o Mago dentro da Bolha. (CD)",
+     "resposta": "Aceito. Rebato só um ponto: a gota precisa ser uma personagem, senão a ideia perde o fio. A solução é o Mago, na Bolha encolhida, seguir uma gota com rostinho ('Pingo'). A identidade da série fica preservada, e o boneco novo é só um sprite simples de gota com poses."
+    },
+    {
+     "objecao": "A produção fica muito acima do motor 8: vários mundos novos e um percurso horizontal sem um número único no contador. (CD)",
+     "resposta": "Aceito em parte. O contador agora tem eixo único ('km desde o oceano', com valores arredondados e ditos como aproximados), o que encaixa o percurso no motor 8. Os cenários caíram de 7 para 5 (tronco, céu com rio voador, Andes, mapa do Brasil, torneira), e o oceano virou um flashback de 2 s. Rebato a ideia de que um percurso horizontal é inviável: o mapa pixel do Brasil é uma camada estática com a câmera em pan, mais barata que os cenários de profundidade do Portal #1."
+    },
+    {
+     "objecao": "O oceano e os ventos alísios em 2–10 s são preâmbulo, e a árvore só aparece em 10 s. (PR)",
+     "resposta": "Aceito. A abertura agora é a gota subindo pelo tronco, que é o visual mais estranho. O oceano aparece só como lembrança de 2 s ('eu vim do mar, empurrada pelo vento')."
+    },
+    {
+     "objecao": "Timing: o pico de interesse em seca e rios voadores é em setembro e outubro, e dezembro fica fora da janela. Sugestão de prender o vídeo à previsão de seca de 2026–2027 com fonte da FAPESP. (TH)",
+     "resposta": "Rebato. O próprio avaliador marcou o pico como hipótese sem dados. Além disso, dezembro é a estação chuvosa do Sudeste, então 'a chuva que está caindo aí agora' é uma ponte direta com o momento do espectador (hipótese de interesse, não de algoritmo). Também não adoto a previsão de seca de 2026–2027: não tenho essa fonte em mãos, e prender o fechamento a uma previsão que não conferi violaria a regra de fatos conferíveis. A ideia é perene, e assumo isso."
+    },
+    {
+     "objecao": "Simplificação: a contribuição varia por região, e vão aparecer comentários do tipo 'minha água vem do rio X'. (TH)",
+     "resposta": "Aceito. Entra uma legenda de ressalva ('a contribuição varia por região; caminho simplificado'). A pergunta final transforma esse comentário em resposta desejada: 'comenta sua cidade' convida justamente quem quer dizer de onde vem a própria água."
+    },
+    {
+     "objecao": "Colisão da numeração 'Portal do Mago #4' com PR-1, CD-1 e TH-2. (AL, TH)",
+     "resposta": "Não resolvo aqui. Por orientação do orquestrador, a numeração será decidida na produção. Tirei o número do título."
+    }
+   ],
+   "nova_versao": {
+    "titulo": "Portal do Mago: segui uma gota da Amazônia até a sua torneira",
+    "formato": "portal do mago (motor 8: o Mago na Bolha encolhida, viagem narrada em tela cheia, contador único 'km desde o oceano')",
+    "gancho_2s": "Essa gota já foi suor de uma árvore da Amazônia.",
+    "roteiro_resumido": [
+     "0–2 s: close de uma torneira pixel art. A gota 'Pingo' cai, congela no ar e o quadro rebobina. Texto: 'Essa gota já foi suor de uma árvore da Amazônia.'",
+     "2–4 s: flashback rápido. Pingo sai do Atlântico como vapor, empurrada pelo vento. Contador: 'km desde o oceano: 0'.",
+     "4–16 s (clímax visual 1): a Bolha do Mago acompanha Pingo subindo pelo tronco de uma árvore gigante como num elevador. Contador secundário de litros girando. Legenda: 'Uma árvore grande pode transpirar cerca de mil litros por dia (estimativa, Antonio Nobre).'",
+     "16–26 s (clímax visual 2): Pingo sai pela folha. 0,5 s de silêncio, a câmera abre e revela um rio de vapor neon rosa sobre a floresta. O Mago: 'Um rio. No céu.'",
+     "26–34 s: o rio voador bate na parede dos Andes e faz a curva para o sul. Pan sobre o mapa pixel do Brasil até o Centro-Sul, com o contador em milhares de km (valor aproximado). Legenda: 'Em ~35 dias por ano ele passa por aqui; em Ribeirão Preto a umidade do ar sobe em média 20–30% (Inpe).'",
+     "34–38 s: chuva sobre o mapa da cidade, depois um corte de 2 s pela represa e pelo cano até a torneira. Legenda pequena: 'A contribuição varia por região; caminho simplificado.'",
+     "38–44 s: Pingo cai da mesma torneira do início. O Mago: 'Será que a sua chuva veio de lá? Comenta sua cidade.' Ploc, e a imagem volta ao primeiro pingo (loop)."
+    ],
+    "duracao_s": 44,
+    "audio": "Trilha original de synth que sobe de tom por etapa: percussão de gotas no tronco, pad aéreo no céu. Efeitos: o mesmo 'ploc' no primeiro e no último frame para costurar o loop, 'gluglu' de elevador no tronco, 'whoosh' na curva dos Andes. Pausa de 0,5 s de silêncio total antes da revelação do rio voador. Vozes Chatterbox do Mago e de Pingo (aguda e curta).",
+    "por_que_viraliza": "O vídeo liga um fenômeno amazônico à casa do espectador e termina pedindo a cidade dele, o que gera comentários de uma palavra e localiza o público (hipótese). A revelação do 'rio no céu' aos 16 s é o momento compartilhável. Até onde consegui buscar, não há versão curta animada em pixel art sobre o tema em pt-BR (hipótese: o YouTube está bloqueado neste ambiente). O loop costura torneira com torneira.",
+    "titulo_publicacao": "Existe um rio no céu, e ele pode chover na sua cidade 💧🌳 #portaldomago",
+    "descricao": "O Mago seguiu a gota Pingo: do oceano para dentro de uma árvore da Amazônia, por um 'rio voador' até os Andes e de volta ao Centro-Sul. Uma árvore grande pode transpirar cerca de mil litros por dia (estimativa de Antonio Nobre). Em cerca de 35 dias por ano, esse rio de vapor passa pelo Centro-Sul e aumenta a umidade do ar (Inpe, via Revista Pesquisa FAPESP). Quanto disso vira chuva em cada cidade ainda é estudado, e o caminho mostrado é simplificado. Comenta sua cidade!",
+    "evidencias": [
+     {
+      "tipo": "fato",
+      "texto": "Rios voadores levam umidade da Amazônia que contribui para chuvas no Centro-Oeste, Sul e boa parte do Sudeste.",
+      "fonte": "https://www.climatepolicyinitiative.org/wp-content/uploads/2025/10/REL-Sintese-Rios-Voadores.pdf"
+     },
+     {
+      "tipo": "fato",
+      "texto": "Estudo de Demerval Moreira e Wagner Soares (Inpe): em cerca de 35 dias por ano o rio voador passa pelo Centro-Sul, e em Ribeirão Preto a umidade do ar sobe em média 20–30%. A mesma matéria diz que quanto disso vira chuva ainda estava sendo medido. Conferir o texto completo antes da gravação.",
+      "fonte": "https://revistapesquisa.fapesp.br/um-rio-que-flui-pelo-ar/"
+     },
+     {
+      "tipo": "fato",
+      "texto": "Estimativa de Antonio Nobre: uma árvore grande transpira cerca de mil litros de água por dia. Dizer como estimativa.",
+      "fonte": "https://www.nationalgeographicbrasil.com/meio-ambiente/2024/08/o-que-sao-rios-voadores-e-qual-e-a-sua-importancia"
+     },
+     {
+      "tipo": "hipotese",
+      "texto": "The Deep Sea (Neal Agarwal, mais de 3 milhões de visualizações) mostra apetite por 'viagem por escala' em um site interativo. A transferência desse interesse para Shorts não está comprovada.",
+      "fonte": "https://ca.news.yahoo.com/life-under-sea-uwindsor-researcher-090000489.html"
+     },
+     {
+      "tipo": "hipotese",
+      "texto": "Há pouca oferta de Shorts animados em pt-BR sobre rios voadores. Não verifiquei no YouTube, que está bloqueado neste ambiente.",
+      "fonte": ""
+     },
+     {
+      "tipo": "hipotese",
+      "texto": "Publicar em dezembro, na estação chuvosa do Sudeste, aproxima o tema da experiência atual do espectador. Não há dado de busca que confirme isso.",
+      "fonte": ""
+     }
+    ]
+   },
+   "retirada": false
+  },
+  {
+   "proposta": "CI-2",
+   "mudancas": [
+    "O quadro 0 deixa de mostrar o estúdio em chamas, o Mago tossindo e os óculos escuros. Agora é um estúdio escuro com cinzas caindo como neve e o Bendegó intacto, brilhando metálico, com tom sóbrio.",
+    "O gancho foi reescrito e junta as duas promessas (espaço e incêndio) em 8 palavras.",
+    "A ordem foi invertida: o incêndio e os 1.500 °C vêm em 2–10 s, depois a queda do espaço. A viagem até o Rio virou uma linha.",
+    "A explicação científica passou a ser a temperatura de fusão do ferro-níquel. O argumento 'já atravessei a atmosfera' saiu da fala principal.",
+    "O episódio da carroça e do riacho foi conferido em fontes e deixou de ser hipótese.",
+    "O final agora tem uma imagem (Bendegó olha para um ponto de luz no céu) e uma pergunta de resposta local.",
+    "A pesquisa da Adobe foi reclassificada como opinião (hipótese) e não sustenta mais a duração."
+   ],
+   "resposta_objecoes": [
+    {
+     "objecao": "O tom do quadro 0 (estúdio pegando fogo, Mago tossindo fumaça, pedra de óculos) faz humor perto da tragédia real do Museu Nacional. (AL, CD, PR, TH)",
+     "resposta": "Aceito sem ressalva. Os quatro apontaram o mesmo problema, e ele contradizia a minha própria evidência sobre tratar o tema com respeito. O incêndio agora aparece com cinzas caindo, uma pausa e voz grave. O humor fica restrito à carroça desembestada, que é um episódio de 1784 sem vítimas."
+    },
+    {
+     "objecao": "O detalhe da carroça desgovernada e do riacho não foi conferido e é uma das três reviravoltas. (AL)",
+     "resposta": "Resolvido com fontes. Olhar Digital, Gazeta do Povo e o trabalho da UFMG relatam que o governo da Bahia mandou levar a pedra a Salvador numa carreta de madeira puxada por bois. Na descida de um morro a carreta desembestou, e a pedra parou no leito do riacho Bendegó, a cerca de 180–200 m do local do achado. As distâncias variam entre as fontes, então o vídeo não cita metros."
+    },
+    {
+     "objecao": "A lógica 'atravessei a atmosfera, por isso o fogo não me derreteu' é cientificamente fraca. A explicação conferível é a temperatura de fusão do ferro-níquel. (CD)",
+     "resposta": "Aceito a troca e rebato um ponto. O argumento da atmosfera foi dito por um paleontólogo em matéria da Folha Vitória, então não era invenção. Mas concordo que, como explicação causal, ele é fraco: o aquecimento na entrada é superficial e breve. A fala principal passa a ser 'ferro e níquel só derretem perto de 1.500 °C', com a ressalva 'pode ter sofrido pequenas alterações'. A atmosfera fica só como piada de personalidade ('e eu já passei por coisa pior'), sem valor de explicação."
+    },
+    {
+     "objecao": "Promessa adiada: o incêndio do gancho só é explicado em 24 s. O trecho de 8–24 s (1784, carroça, riacho, Dom Pedro II, trem, navio) é aula de história com ponto de abandono. (PR, AL, TH)",
+     "resposta": "Aceito. O incêndio e os 1.500 °C vêm logo em 2–10 s, pagando o gancho. Depois vem 'eu caí do espaço', depois uma única batida cômica (a carroça e o riacho), e Dom Pedro II vira uma linha: 'Cem anos depois, Dom Pedro II mandou me buscar.' Trem e navio saem."
+    },
+    {
+     "objecao": "Sobreposição com a TH-1 (pedra do espaço como convidada). As duas não devem sair em sequência. (CD)",
+     "resposta": "Aceito sobre o calendário e rebato sobre o conteúdo. São personagens diferentes: o Phaethon é um asteroide no espaço, ligado a uma chuva de meteoros, e o Bendegó é uma pedra em solo brasileiro, com história humana (Bahia, Dom Pedro II, Museu Nacional). Recomendo publicar com pelo menos um vídeo de outro formato entre as duas."
+    },
+    {
+     "objecao": "Sugestão de gancho sazonal: dezembro tem chuva de meteoros, e o Bendegó seria 'a estrela cadente que chegou inteira'. (TH)",
+     "resposta": "Rebato. A chuva de meteoros de dezembro é justamente o gancho da TH-1, que trata do asteroide de origem das Geminídeas. Usar o mesmo gancho sazonal no Bendegó aumentaria a sobreposição que o CD apontou. Além disso, chamar um meteorito de ferro de 'estrela cadente' confunde mais do que esclarece. Assumo que o Bendegó é um tema perene, sustentado pela força do fato e pela memória coletiva do incêndio."
+    },
+    {
+     "objecao": "Sem gancho de data, porque o aniversário do incêndio (2/9) já passou. (TH)",
+     "resposta": "Aceito como fato e não vejo nisso um defeito. Um tema perene pode ser publicado em qualquer semana, e prender o vídeo à data de 2/9 teria o custo de aproximar o tom do luto, que acabei de retirar."
+    },
+    {
+     "objecao": "O final 'de onde você veio?' não deixa imagem nenhuma. (CD)",
+     "resposta": "Aceito. O vídeo agora fecha com o Bendegó olhando para um ponto de luz no céu (a origem desconhecida) antes do corte para o loop."
+    },
+    {
+     "objecao": "A pesquisa da Adobe Express é opinião de criadores, não dado de retenção. (AL)",
+     "resposta": "Aceito. Ela foi reclassificada como hipótese. A duração de 40 s se justifica pelo formato do canal (35–45 s no motor 3/7), não por essa pesquisa."
+    }
+   ],
+   "nova_versao": {
+    "gancho_2s": "Caí do espaço. O museu queimou. Eu continuei inteiro.",
+    "roteiro_resumido": [
+     "0–2 s: estúdio do podcast escuro, cinzas pixel caindo devagar como neve. No meio, o Bendegó intacto, brilhando metálico, diz em voz grave: 'Caí do espaço. O museu queimou. Eu continuei inteiro.'",
+     "2–10 s: o Mago, sério, apresenta: '2 de setembro de 2018, Museu Nacional. Como você aguentou?' Bendegó: 'Ferro e níquel só derretem perto de 1.500 °C.' Pausa de 1 s. Legenda: 'Especialistas dizem que pode ter sofrido pequenas alterações.'",
+     "10–16 s: 'E eu já passei por coisa pior.' Flashback: a pedra atravessa a atmosfera em brasa e cai no sertão da Bahia. Legenda: 'Achado em 1784, mais de 5 toneladas de ferro e níquel: o maior meteorito já achado no Brasil.'",
+     "16–28 s (batida cômica): 'Tentaram me levar numa carreta puxada por bois.' Física: a carreta desce o morro, desembesta e cai no riacho Bendegó, com splash. Bendegó, molhado: 'Fiquei lá cem anos.'",
+     "28–33 s: 'Até Dom Pedro II mandar me buscar.' Um único corte do mapa da Bahia para o Rio, sem lista de transportes.",
+     "33–40 s: o Mago pergunta: 'Quem aí já te tocou no museu?' Bendegó: 'Comenta. Mas de onde eu vim antes de cair… nem eu sei.' Ele olha para um ponto de luz no céu, e corte seco para o primeiro frame (loop)."
+    ],
+    "audio": "Trilha original de podcast lo-fi com baixo metálico. Nos primeiros 10 s, só pad grave sem batida (respeito ao tema), e a batida entra na carroça. Efeitos: 'clang' metálico como assinatura de fala do Bendegó, cinzas com sopro suave (sem crepitar de fogo), 'splash' no riacho, mugido curto dos bois. Pausa de 1 s de silêncio total depois dos 1.500 °C. Voz Chatterbox grave e lenta para o Bendegó, e o Mago contido no início e agitado só na batida cômica.",
+    "titulo_publicacao": "Essa pedra caiu do espaço e sobreviveu ao incêndio do Museu Nacional ☄️ #entrevistaimpossivel",
+    "descricao": "Entrevistamos o meteorito Bendegó. Ele foi achado em 1784 no sertão da Bahia. Na primeira tentativa de transporte, a carreta desembestou e ele parou no riacho Bendegó, onde ficou cerca de cem anos, até ser levado ao Rio por ordem de Dom Pedro II. Foi encontrado inteiro depois do incêndio do Museu Nacional, em 2 de setembro de 2018. Massa: as fontes variam entre cerca de 5.260 e 5.360 kg. Ferro e níquel derretem perto de 1.500 °C, e especialistas dizem que ele pode ter sofrido pequenas alterações. Você já viu o Bendegó de perto? Comenta.",
+    "evidencias": [
+     {
+      "tipo": "fato",
+      "texto": "Bendegó: encontrado em 1784 no sertão da Bahia, ferro e níquel, massa informada como 5.360 kg (outra fonte dá 5.260 kg).",
+      "fonte": "https://en.wikipedia.org/wiki/Bendeg%C3%B3_meteorite"
+     },
+     {
+      "tipo": "fato",
+      "texto": "Primeira tentativa de transporte: carreta de madeira puxada por bois desembestou na descida de um morro, e a pedra parou no leito do riacho Bendegó, onde ficou por cerca de um século. A remoção ocorreu em 1887, e a chegada ao Rio, em 1888. As distâncias (180–200 m) variam entre as fontes e não serão citadas.",
+      "fonte": "https://olhardigital.com.br/2023/01/24/ciencia-e-espaco/a-epica-jornada-do-meteorito-bendego/"
+     },
+     {
+      "tipo": "fato",
+      "texto": "Confirmação do episódio da carreta e do riacho, e da história do transporte, em trabalho acadêmico.",
+      "fonte": "https://repositorio.ufmg.br/bitstream/1843/37188/2/A%20pedra%20que%20veio%20l%c3%a1%20do%20infinito%20%281%29.pdf"
+     },
+     {
+      "tipo": "fato",
+      "texto": "O meteorito foi encontrado ainda na base, entre os escombros, após o incêndio de 2 de setembro de 2018.",
+      "fonte": "https://revistapesquisa.fapesp.br/2018/10/22/memorias-que-o-fogo-nao-apagou/"
+     },
+     {
+      "tipo": "fato",
+      "texto": "Ressalva de que pode ter sofrido alterações. O argumento da atmosfera, citado por um paleontólogo, fica só como piada de personagem e não como explicação.",
+      "fonte": "https://www.folhavitoria.com.br/geral/museu-nacional-abre-as-portas-pela-primeira-vez-apos-incendio/"
+     },
+     {
+      "tipo": "hipotese",
+      "texto": "A faixa de fusão do ferro-níquel ('perto de 1.500 °C') é conhecimento geral de metalurgia. Conferir em fonte técnica antes da gravação e manter o 'perto de'.",
+      "fonte": ""
+     },
+     {
+      "tipo": "hipotese",
+      "texto": "A pesquisa da Adobe Express com 507 criadores é opinião sobre duração, não dado de retenção. Os 40 s seguem a faixa do formato do próprio canal (35–45 s).",
+      "fonte": "https://www.adobe.com/br/express/learn/blog/youtube-shorts-length-study"
+     },
+     {
+      "tipo": "hipotese",
+      "texto": "O incêndio de 2018 é uma memória coletiva no Brasil, e a pergunta 'quem já te tocou?' tende a gerar comentários de visitantes. O tempo verbal está no passado porque não verifiquei se o acesso atual do público ao meteorito permite tocá-lo.",
+      "fonte": ""
+     }
+    ]
+   },
+   "retirada": false
+  }
+ ]
+}

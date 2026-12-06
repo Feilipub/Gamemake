@@ -1,0 +1,50 @@
+{
+  "agente": "algoritmo",
+  "votos": [
+    {
+      "proposta": "CD-1",
+      "notas": {
+        "gancho": 17,
+        "retencao": 16,
+        "compartilhamento": 12,
+        "originalidade": 11,
+        "interesse": 8,
+        "reassistir": 9,
+        "comentarios": 8
+      },
+      "voto": "aprovo",
+      "justificativa": "Na rodada 1 eu aprovei com duas condições, e as duas foram cumpridas. O render agora tem alvo de 52 s e teto de 54 s, abaixo da margem de 58 s que pedi. A trilha que perde camadas foi conferida no código: a bateria já sai com a API atual, e baixo, arpejo e pad precisam de um parâmetro opcional. Isso deixou de ser hipótese e virou um item com escopo definido. O corte do DNA tirou a única parada que não era 'desse dedo', e a queda de 33–35 s ficou sem fala, com três tiques. O meio agora vai da pausa do microscópio direto ao fago e ao átomo, sem a batida de lista. Subo reassistir para 9 porque a duração menor e o quadro final idêntico ao quadro 0 deixam o loop mais curto até a revelação 'O SEU', que muda o sentido do 'é um dedo' do segundo 1. O motivo para compartilhar continua sendo o mais concreto da leva: a moldura de celular com o dedo de quem assiste. O motivo para comentar ('por que não atravessa a parede?') tem resposta científica com fonte (Pauli). Fato x hipótese ficou mais limpo: o poro e a escama deixaram de sustentar alguma fala, e o contador mede o tamanho do Mago, com '~'. Pelos documentos oficiais, os 52 s são escolha editorial: o Shorts aceita até 3 min (support.google.com/youtube/answer/15424877), e o vídeo não usa áudio de terceiros. Que 52 s retenham bem é hipótese, porque o canal não tem métricas reais.",
+      "objecao": "Não impede o voto. Continua sendo a peça mais cara da leva (paleta, 4 objetos, átomo-arquibancada, fmt_value, ramo de áudio invertido, layer_gain, amb_micro e moldura), e esse custo é estimativa sem horas medidas. Se a produção não couber nesta leva, adiar é melhor que cortar a moldura 'O SEU'."
+    },
+    {
+      "proposta": "TH-1",
+      "notas": {
+        "gancho": 17,
+        "retencao": 16,
+        "compartilhamento": 12,
+        "originalidade": 11,
+        "interesse": 9,
+        "reassistir": 8,
+        "comentarios": 9
+      },
+      "voto": "aprovo",
+      "justificativa": "A condição que deixei na rodada 1 era a direção 'lado norte do céu', que dependia do Stellarium. O autor a resolveu do jeito certo: sem fonte, a fala saiu e entrou 'depois da meia-noite, longe da luz da cidade, olhando pro céu todo', que não afirma nada sem fonte. Agora nenhuma frase do bloco de data fica pendente de conferência. Minha outra crítica era que reassistir dependia só da piada do 'pedido negado'. O risco de luz plantado na janela no segundo 1, com o mesmo 'whoosh' dos mini-meteoros, dá uma reinterpretação real no replay: na primeira vez é cenário, na segunda é 'um grão dele'. Por isso subo reassistir de 7 para 8, e não mais, porque o detalhe é pequeno e pode passar despercebido. Os 34 s continuam coerentes com o gancho 'Essa pedra a 750 graus é quem faz chover estrelas cadentes'. A cena de 10–18 s, com a Terra atravessando o rastro e o Mago de guarda-chuva, tira a batida mais didática do meio sem acrescentar fala. O motivo para compartilhar é o mais acionável da leva ('vamos olhar dia 13 depois da meia-noite?'), e o motivo para comentar ('Quantas você contou?') se verifica fora do vídeo. Que o YouTube dê mais distribuição a conteúdo sazonal não está confirmado em documentação oficial, então o timing é hipótese de demanda. O canal não tem métricas reais.",
+      "objecao": "Não impede o voto, mas é condição: publicar até 10/12. Se o render passar de 12/12, sair sem o bloco de 24–30 s. A evidência sobre o hemisfério sul vem de resumo de busca, com páginas não abertas por inteiro. A frase 'dá pra ver menos, mas dá' é conservadora o bastante para isso, mas não deve virar número nenhum."
+    },
+    {
+      "proposta": "CI-1",
+      "notas": {
+        "gancho": 16,
+        "retencao": 15,
+        "compartilhamento": 12,
+        "originalidade": 12,
+        "interesse": 8,
+        "reassistir": 6,
+        "comentarios": 7
+      },
+      "voto": "aprovo",
+      "justificativa": "Rejeitei na rodada 1 porque a promessa ('pode chover na sua cidade') não era paga pelo único dado disponível, que era de umidade. Eu disse que aprovaria se a promessa passasse a ser paga por um número com fonte e se a legenda de 26–34 s ficasse com um só dado. As duas coisas aconteceram. O gancho 'A floresta joga mais água pro céu que o Amazonas pro mar' é pago aos 22–30 s com ~20 bilhões contra ~17 bilhões de t por dia, rotulados na tela como estimativa de Antonio Nobre e conferidos em mais de uma fonte (Agência FAPESP, ((o))eco). O fecho diz só 'parte disso volta como chuva', que é o que a síntese da CPI sustenta. A duração caiu de 44 para 40 s, com dois mundos no eixo vertical nativo do motor 8, e isso combina com uma promessa única e uma corrida de barras. O motivo para compartilhar ficou concreto: 'Manda pra quem acha que o maior rio do Brasil corre no chão.' Minhas notas ficam abaixo de 80 por dois defeitos de comentário e replay. O palpite 'Quem ganha?' aos 22 s pergunta algo que o gancho já respondeu no segundo 0, então o gatilho de comentário perdeu a lacuna. E o loop raiz → raiz fecha a imagem, mas não muda o sentido do início. O autor também foi honesto ao marcar que os 20 bilhões de t são a transpiração total, e não o fluxo do rio voador. O roteiro respeita essa diferença.",
+      "objecao": "Não impede o voto, mas peço o ajuste: o palpite 'Quem ganha?' contradiz o gancho, que já entrega o vencedor. Ou o gancho vira pergunta (por exemplo, 'Qual rio carrega mais água: o do chão ou o do céu?'), ou a legenda de palpite sai e a corrida de barras fica só como prova. O reaproveitamento das camadas de céu do Portal #2 ainda precisa ser confirmado pela produção."
+    }
+  ]
+}

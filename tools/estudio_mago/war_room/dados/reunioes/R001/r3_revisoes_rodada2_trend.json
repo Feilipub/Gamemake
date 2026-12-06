@@ -1,0 +1,112 @@
+{
+  "agente": "trend",
+  "revisoes": [
+    {
+      "proposta": "TH-1",
+      "mudancas": [
+        "A fala da direção do céu saiu do roteiro, e com ela a dependência do Stellarium. Busquei de novo hoje (2026-12-02) e não achei nenhuma fonte que diga 'olhe para o norte' para quem está no hemisfério sul. Os resumos chegam a se contradizer (um diz que Gêmeos nasce a leste e se põe a oeste). No lugar entra uma orientação que não depende de direção: 'depois da meia-noite, longe da luz da cidade, olhando pro céu todo'.",
+        "A batida do mapa (10–18 s) deixou de ser um diagrama parado. A câmera acompanha a Terra entrando no rastro de migalhas, e os grãos que tocam a borda da atmosfera acendem como os mesmos mini-meteoros do espirro. Na Terra, um Mago minúsculo abre um guarda-chuva ('chuva' de meteoros). O sprite é barato, e a piada é visual e sem fala.",
+        "Para dar motivo de reassistir, entrou um detalhe plantado. No quadro 0, um risco de luz cruza a janela neon atrás do sofá sem explicação. Aos 3–10 s, o espirro revela que cada grão vira um risco desses. No loop, o corte volta ao quadro 0 e o mesmo risco passa de novo, agora reconhecível como 'um grão dele'.",
+        "Calendário: confirmo que a TH-1 sai primeiro (até 10/12) e que a CI-2 fica afastada dela, como pediram CD, AL e eu mesmo no voto."
+      ],
+      "resposta_objecoes": [
+        {
+          "objecao": "PR, AL, CD e CI: a direção 'lado norte do céu' é hipótese e precisa passar pelo Stellarium, ou cair para 'procure Gêmeos num app'.",
+          "resposta": "ACEITO, e resolvo a objeção em vez de deixá-la como condição. A nova busca não trouxe fonte explícita, e os resumos se contradizem, então manter qualquer direção seria afirmar sem fonte. Também não uso 'procure Gêmeos num app', porque isso manda o espectador para fora do vídeo e não ajuda quem não conhece constelações. A fala nova não indica direção nenhuma ('olha pro céu todo'), coerente com o fato de que os riscos aparecem em várias partes do céu, não só no radiante. Com isso, nenhuma frase do bloco de data depende de conferência pendente."
+        },
+        {
+          "objecao": "PR: o mapa de 10–18 s é a batida mais didática e, sem movimento ou partícula nova, vira o próximo ponto de abandono.",
+          "resposta": "ACEITO. O mapa virou uma cena com câmera que acompanha a Terra e com a mesma partícula do espirro acendendo na atmosfera, então a explicação reaproveita uma imagem que o espectador já entendeu aos 3–10 s. O Mago de guarda-chuva dá uma segunda recompensa no meio sem acrescentar fala. Que isso reduza o abandono é hipótese: não há curva de retenção do canal."
+        },
+        {
+          "objecao": "AL: reassistir é baixo, porque o 'pedido negado' é piada e não revelação que mude o sentido do início.",
+          "resposta": "ACEITO EM PARTE. O risco de luz plantado no quadro 0 dá uma reinterpretação real: na primeira vez é cenário, na segunda é 'um grão do Phaethon'. Rebato a ideia de que a piada do loop não vale nada. O corte seco de 'Pedido negado' para a borda escorrendo continua sendo o fecho que três avaliadores citaram como o melhor da leva. O detalhe novo soma a ele, não o substitui. Não subo a ambição: é um motivo pequeno, não uma virada como a do filhote da PR-2."
+        },
+        {
+          "objecao": "AL e CI: publicar até 10/12; depois de 12/12, sair sem o bloco de data.",
+          "resposta": "ACEITO SEM RESSALVA. Isso já estava na versão revisada e continua. Faltam 8 dias. O convidado é uma rocha sem membros no motor 3/7, e as duas adições desta rodada (risco na janela, Terra com guarda-chuva) são partículas e um sprite pequeno, sem cenário novo."
+        },
+        {
+          "objecao": "CD: originalidade limitada porque o visual de rocha quente encosta na CI-2.",
+          "resposta": "ACEITO O LIMITE DE NOTA E MANTENHO A DIFERENÇA DE TEMA. O Bendegó caiu e sobreviveu a um incêndio; o Phaethon nunca caiu e é a fonte das estrelas cadentes. O espirro de poeira, o rastro atravessado pela Terra e o risco na janela são imagens que a CI-2 não tem. A separação no calendário cuida do resto."
+        },
+        {
+          "objecao": "CI: o tema é saturado como notícia, porque todo dezembro os veículos publicam o guia das Geminídeas.",
+          "resposta": "REBATO COMO DEFEITO E MANTENHO COMO CONTEXTO. Do meu ponto de vista de timing, o fato de o guia sair todo ano é o que prova a demanda sazonal (padrão observável nas buscas de hoje: Star Walk, Metrópoles, Canaltech, Olhar Digital, Diario de Pernambuco). Os guias em texto disputam 'quando e onde ver'. O vídeo disputa 'quem é o culpado', um ângulo que nenhum desses títulos usa. A curva do ano continua sendo hipótese, sem dado de busca."
+        }
+      ],
+      "nova_versao": {
+        "roteiro_resumido": [
+          "0–3 s: estúdio neon. Phaethon, rocha pixel art de ~5 km com a borda incandescente, já está no sofá, e a borda escorre em pixels. Legenda: '750 °C (estimativa)'. No segundo 1, um risco de luz cruza a janela neon atrás do sofá, sem comentário (detalhe plantado). O Mago abana o convidado com o chapéu.",
+          "3–10 s: Phaethon: 'Quase toda chuva de meteoros vem de cometa. A minha vem de uma pedra.' Ele espirra uma nuvem de poeira, e cada grão que bate na luminária vira um mini-meteoro riscando o fundo neon, igual ao risco da janela.",
+          "10–18 s: câmera acompanha a Terra em pixel entrando no rastro de migalhas da órbita do Phaethon. Os grãos que tocam a borda da atmosfera acendem como os mini-meteoros do espirro. Na Terra, um Mago minúsculo abre um guarda-chuva. Phaethon: 'Toda metade de dezembro vocês atravessam a minha sujeira. Cada estrela cadente é um grão meu queimando no ar.'",
+          "18–24 s: o motivo do fogo. 'Eu passo tão perto do Sol que chego a uns 750 graus.' Pausa seca. O Mago encosta o dedo e o dedo solta fumacinha.",
+          "24–30 s: bloco de data, removível. Legenda: 'Noite de 13 para 14/12'. Phaethon: 'Daqui do Brasil dá pra ver menos que lá em cima, mas dá. Depois da meia-noite, longe da luz da cidade, olhando pro céu todo.'",
+          "30–34 s: o loop. Phaethon: 'Faz um pedido.' Mago: 'Quero que você pare de pegar fogo.' Phaethon: 'Pedido negado.' Corte seco de volta ao quadro 0: a borda escorrendo e o mesmo risco cruzando a janela."
+        ],
+        "audio": "Trilha original synth calma de 'céu noturno', no padrão do podcast. A voz do Phaethon é uma Chatterbox grave e chiada, com estalo de brasa. O risco da janela no quadro 0 tem um 'whoosh' baixinho, o mesmo som usado nos mini-meteoros do espirro, para o ouvido reconhecer no replay. O espirro tem um 'atchim' sintético e uma cascata de 'whoosh' curtos. Um 'plóc' de guarda-chuva abrindo na cena da Terra. Pausa seca de 0,4 s antes do '750 graus'. 'Ding' de desejo no pedido e corte seco no loop.",
+        "por_que_viraliza": "O núcleo é perene e contraintuitivo: cada estrela cadente de dezembro é um grão de uma pedra que passa a ~750 °C, e não de um cometa. O bloco de data dá o empurrão de timing: publicado até 10/12, antes do pico de 13–14/12, o vídeo chega na subida da curiosidade sazonal. O risco de luz plantado no quadro 0 dá motivo para rever. A frase 'do Brasil dá pra ver menos, mas dá' evita a frustração do dia seguinte e convida a comentar ('vi 3!', 'aqui nublou'). A pergunta fixada é 'Quantas você contou?'. Não há métricas reais do canal; tudo isso é hipótese estratégica.",
+        "descricao": "Entrevista Impossível com o asteroide 3200 Phaethon, a origem da chuva de meteoros Geminídeas. Em 2026, o pico é na noite de 13 para 14 de dezembro. Do Brasil se vê menos que do hemisfério norte; a melhor janela é depois da meia-noite, longe da luz da cidade. Os 750 °C são uma estimativa científica para quando ele passa mais perto do Sol. Reparou no risco de luz na janela do começo? Conta aqui quantas você viu! Fontes: EarthSky, Star Walk, Wikipedia/3200 Phaethon. #MagoPixel #estrelacadente #astronomia",
+        "evidencias": [
+          {
+            "tipo": "fato",
+            "texto": "Pico das Geminídeas de 2026 na noite de 13 para 14/12, visível a olho nu do Brasil. A origem é o asteroide 3200 Phaethon.",
+            "fonte": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/ ; https://starwalk.space/pt/news/december-meteor-showers ; https://starwalk.space/pt/news/geminid-meteor-shower (consultados em 2026-12-02)"
+          },
+          {
+            "tipo": "fato",
+            "texto": "No hemisfério sul o radiante fica mais baixo e se veem menos meteoros. A melhor janela é depois da meia-noite, com atividade mais forte por volta das 2h (hora local).",
+            "fonte": "https://starwalk.space/pt/news/geminid-meteor-shower ; https://www.metropoles.com/ciencia/como-ver-geminideas-chuva-de-meteoros (resumo de busca de 2026-12-02; páginas não abertas por inteiro)"
+          },
+          {
+            "tipo": "fato",
+            "texto": "Busca de 2026-12-02 por uma orientação de direção ('norte') para o hemisfério sul: nenhuma fonte explícita encontrada, e os resumos se contradizem. Os sites canaltech.com.br e nationalgeographicbrasil.com não abriram (domínios fora da rede desta sessão). Por isso a fala de direção foi removida.",
+            "fonte": "busca web de 2026-12-02 (Star Walk, Canaltech, Climatempo, Folha PE nos resultados)"
+          },
+          {
+            "tipo": "fato",
+            "texto": "O periélio do Phaethon é de ~0,14 UA e a temperatura da superfície estimada é de ~1.000–1.025 K (~750 °C). O diâmetro é de ~5–6 km.",
+            "fonte": "https://en.wikipedia.org/wiki/3200_Phaethon ; https://arxiv.org/pdf/2208.12089"
+          },
+          {
+            "tipo": "hipotese",
+            "texto": "O risco de luz plantado no quadro 0 e a cena da Terra com guarda-chuva devem melhorar reassistir e o meio do vídeo. Não há curva de retenção do canal para confirmar.",
+            "fonte": ""
+          },
+          {
+            "tipo": "hipotese",
+            "texto": "Estado da tendência: SUBINDO até 13/12 e despencando depois de 15/12, pela lógica do calendário. A publicação anual do guia por vários veículos brasileiros confirma o padrão sazonal, mas não mede a curva. Não tenho Google Trends deste ano.",
+            "fonte": ""
+          }
+        ]
+      },
+      "retirada": false
+    },
+    {
+      "proposta": "TH-2",
+      "mudancas": [
+        "Retirada pelo autor. Concluí que a ideia não se sustenta nesta leva: as objeções que impedem a aprovação atingem o núcleo e não se resolvem sem inventar dados."
+      ],
+      "resposta_objecoes": [
+        {
+          "objecao": "PR, AL e CD: a recompensa central é um '? km' e um 'ninguém sabe', que não paga a promessa do gancho nem a chegada que define a série Portal.",
+          "resposta": "ACEITO, e é o motivo principal da retirada. Na revisão anterior defendi que a dúvida gera comentário, mas os três têm razão sobre o lugar dela: um Portal promete chegar a algum lugar, e aqui o destino é um contorno tracejado. As saídas sugeridas não fecham. A faixa de gelo com o contador parado num número exigiria uma profundidade que o estudo não dá, e eu teria que inventá-la. A comparação com um vulcão da Terra exigiria um fluxo de HCl conferido que eu não tenho. Trocar o '?' por um número sem fonte quebraria a regra de fatos do canal."
+        },
+        {
+          "objecao": "PR, AL, CD e CI: o '<3 kg/s' vem de resumo de busca e não foi conferido no artigo.",
+          "resposta": "ACEITO. Continua não conferido: a fonte primária e o release seguem fora do alcance da rede desta sessão. Era um dos dois números que sustentavam o meio do vídeo."
+        },
+        {
+          "objecao": "AL e CI: a notícia já passou do pico (estudo de 4/11/2026) e o canal chega na cauda.",
+          "resposta": "ACEITO. Esse é o meu critério, e aplicá-lo só às ideias dos outros seria incoerente. Com a produção, o vídeo sairia com 5–6 semanas de atraso em relação ao estudo. O enquadramento 'o planeta que deveria estar morto' é semi-perene, mas não basta para compensar um payoff inconclusivo e um custo de paleta e três paradas novas."
+        },
+        {
+          "objecao": "AL: falta uma frase pronta para compartilhar; ppb contra ppm é abstrato.",
+          "resposta": "ACEITO. O chapéu inflando e o farejar são boas imagens, mas nenhuma vira frase de 'olha isso'. Registro as duas como recursos reaproveitáveis: se um estudo de acompanhamento trouxer profundidade ou fluxo conferidos, a ideia pode voltar como perene numa reunião futura."
+        }
+      ],
+      "nova_versao": {},
+      "retirada": true
+    }
+  ]
+}

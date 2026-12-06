@@ -1,0 +1,87 @@
+{
+  "agente": "retencao",
+  "revisoes": [
+    {
+      "proposta": "PR-1",
+      "mudancas": "Retiro a PR-1. Os quatro avaliadores (AL, CI, CD, TH) apontaram, com razão, que ela duplica a CD-1 quase batida a batida, e a CD-1 tem o gancho mais concreto ('Isso aqui é o seu dedo', 17 bilhões) e o final mais forte (a digital era o dedo de quem assiste). Meu gancho por segundo também tem um erro de conta que eu não tinha visto. Em vez de competir, ofereço à CD-1 duas peças que os avaliadores elogiaram: (1) a quebra de padrão aos ~20 s com o silêncio e o sussurro 'Daqui pra frente nenhum microscópio de luz enxerga', no limite do microscópio óptico, que fica entre a bactéria e o vírus; (2) a régua com contador por ordem de grandeza ('cada pulso, dez vezes menor'), funcionando como barra de progresso. A fusão fica a critério do autor da CD-1.",
+      "resposta_objecoes": [
+        "ACEITO (AL, CI, CD, TH): 'dez vezes menor por segundo' não fecha com 55 s. De ~1,7 m a ~0,1 nm são cerca de 10 ordens de grandeza, então o átomo chegaria por volta do segundo 10. Um gancho que pede 'conta comigo' e depois quebra a própria regra é pior do que não ter regra, porque o público que mais se engajou é justamente quem nota. A correção é 'cada pulso, dez vezes menor', e ela vai como sugestão para a CD-1.",
+        "ACEITO (AL, CI, CD, TH): é uma duplicata da CD-1. Comparei as duas batida a batida. A única coisa exclusiva da PR-1 é a contagem participativa, e ela pode ser enxertada na CD-1. Manter duas versões só dividiria os votos da sala e o canal não produziria as duas.",
+        "ACEITO (CD): o Mago numa mão, fora da Bolha do Portal, abandona a assinatura visual dos Portais #1 a #3. Num formato de série, o reconhecimento no primeiro quadro é parte do gancho.",
+        "ACEITO (AL, CI, CD): 'Em que segundo você ficou com medo?' pede uma emoção que o roteiro não provoca. O vídeo é de maravilhamento, não de medo. Pela minha própria régua, uma pergunta de comentário precisa ter gatilho dentro do vídeo. A alternativa do AL ('Se você é quase só vazio, por que não atravessa a parede?') é melhor porque gera correções, e fica como sugestão para a CD-1.",
+        "ACEITO EM PARTE (CI, TH): estádio e ervilha é a analogia mais repetida do tema. Concordo que, como clímax, ela soa como 'já vi isso'. Discordo de que o tema 'zoom' esteja morto: o diferencial da CD-1 (o dedo de quem assiste) já resolve o problema da encenação. A sugestão do CI de trocar por uma comparação brasileira (Maracanã, dita como aproximação) é boa para a CD-1.",
+        "NÃO SE APLICA (TH): a numeração 'Portal do Mago #4' será decidida na produção, como o orquestrador definiu."
+      ],
+      "nova_versao": {},
+      "retirada": true
+    },
+    {
+      "proposta": "PR-2",
+      "mudancas": "1) Gancho: troco o vago 'do tamanho de uma bola' por uma comparação conferível, 'maior que uma bola de futebol', com a bola em pixel art ao lado do olho e o '27 cm' na tela desde o quadro 0. 2) Pistas reordenadas da mais obscura para a mais virada, como pediu o CI. 3) A pista 3 passa a ser uma anti-pista: 'E não, eu NÃO sou a lula-gigante.' Quem já chutou no gancho descobre que talvez esteja errado e continua assistindo. 4) Tiro o tom de 'novidade' da data e qualifico 'no fundo do mar' (TH, CI). 5) Removo a pausa de 4 s com 'Comenta AGORA' e ponho uma legenda fixa de palpite desde a pista 1, mantendo só 1 s de silêncio antes da luz acender (AL). 6) Na revelação entra a piada visual de escala do CD: a lula adulta imaginada encolhe até o filhote de 30 cm. 7) O loop não promete mais uma série que ainda não existe (CD). 8) A diferença colossal x gigante entra em uma linha, com fonte, como motivo explícito de compartilhamento (AL).",
+      "resposta_objecoes": [
+        "ACEITO (AL, CD): 'bola' é vago, e o olho (~27 cm) é maior que uma bola de futebol (~22 cm). O gancho passa a ser 'Meu olho é maior que uma bola de futebol. Adivinha quem sou.' (12 palavras), com '27 cm' e a bola em pixel art na tela. REBATO EM PARTE a ideia de dizer só o número em voz: um número em centímetros exige uma conversão mental, enquanto a bola de futebol é uma imagem pronta. No primeiro segundo, a comparação visual ganha. Por isso o número vai na tela e a comparação vai na voz.",
+        "ACEITO (AL): a pausa de 4 s com 'Comenta AGORA' antes da revelação é um convite para sair do vídeo justamente no ponto de maior tensão. Esse é um ponto de abandono que eu mesmo criei. Agora o pedido de palpite é uma legenda fixa desde a pista 1, e antes da revelação fica só 1 s de silêncio, que é suspense e não uma ordem.",
+        "ACEITO EM PARTE (CI): quem leu as notícias de 2025 pode acertar pelo olho. REBATO a ideia de esconder o olho até a pista 3: o olho aceso no escuro é o gancho visual inteiro (o CD o chamou de melhor quadro 0 da rodada), e tirá-lo do segundo 0 enfraquece o ponto em que o vídeo é decidido. A solução é outra: a pista 3 vira a anti-pista 'NÃO sou a lula-gigante'. Ela reabre a lacuna para quem chutou cedo, e a maioria do público em pt-BR tende a chutar 'lula-gigante' (hipótese, sem dado). A pergunta deixa de ser 'que bicho é?' e passa a ser 'qual das duas?'.",
+        "ACEITO (CI): 'ninguém me filmou vivo' sem qualificação é contestável, porque houve exemplares vivos trazidos por barcos de pesca. A fala passa a ser 'no fundo do mar, só me filmaram vivo UMA vez'.",
+        "ACEITO (TH): em dezembro de 2026, março de 2025 não é notícia quente. Retiro o argumento de 'novidade' e trato o fato como perene: '100 anos sabendo que eu existo, e só UMA filmagem no fundo do mar'. A data completa fica só na descrição, como crédito da fonte.",
+        "REBATO (CI, TH): a ideia de que o cefalópode dilui a variedade por causa do polvo. O episódio do polvo foi sobre três corações e sangue azul, e aqui o tema é tamanho do olho, mistério de 100 anos e virada filhote. A pergunta e a virada não se repetem. O que diferencia este episódio é o formato às cegas, não o bicho. Para não enfileirar bichos do mar, sugiro que a produção não publique este episódio colado a outro animal marinho. Isso é calendário, não defeito da ideia.",
+        "ACEITO (CD): hoje o estúdio do motor 7 não tem a máscara de luz para o apagão. É um asset novo: uma camada escura sobre o cenário, com recorte radial no olho, e uma rampa de luz na revelação. É uma composição 2D simples e viável em CPU, mas entra como item a construir, não como algo 'já existente'. Corrijo isso no formato.",
+        "ACEITO (CD): o loop 'Próximo convidado... você adivinha?' promete uma série que ainda não existe. Ele sai. O loop agora volta ao quadro 0 com uma provocação que se fecha dentro do próprio vídeo.",
+        "ACEITO (AL, TH): faltava um motivo explícito de compartilhamento e uma explicação de uma linha para a confusão não soar como pegadinha. Entra na tela: 'COLOSSAL: a mais pesada (~495 kg). GIGANTE: a mais comprida.' Fato com fonte do Te Papa. Isso também vira a frase para mandar a alguém."
+      ],
+      "nova_versao": {
+        "formato": "Podcast do Mago / Entrevistas Impossíveis, variação 'convidado às cegas': estúdio apagado, só o olho aceso, 3 pistas (a terceira é uma anti-pista) e revelação. Reaproveita retrato, rig, figurinhas e troca de trilha do motor 3/7. Item NOVO a construir: máscara de luz do estúdio (camada escura com recorte radial no olho e rampa de luz na revelação) e o retrato do convidado em versão silhueta.",
+        "gancho_2s": "Meu olho é maior que uma bola de futebol. Adivinha quem sou.",
+        "roteiro_resumido": [
+          "0–2 s: estúdio do podcast apagado; só um olho enorme em pixel art acende na cadeira do convidado. Uma bola de futebol em pixel art aparece ao lado, menor que o olho, com a etiqueta '27 cm' no olho. Voz grave: 'Meu olho é maior que uma bola de futebol. Adivinha quem sou.' Legenda fixa no rodapé: 'Seu palpite → comentários'. MOTIVO: imagem impossível + comparação com um objeto que todo mundo conhece + desafio direto. A lacuna é pequena e a pessoa já tem um palpite (Loewenstein, 1994).",
+          "2–5 s: o Mago, no escuro: 'Alguém acende a luz?' Convidado: 'Ainda não.' MOTIVO: humor rápido que confirma a regra do jogo (só vai ter luz no fim) e transforma a revelação numa promessa explícita.",
+          "5–13 s: PISTA 1/3 (a mais obscura): 'Me descobriram em 1925... em pedaços, dentro do estômago de uma baleia cachalote.' Mago: 'Então você é... comida de baleia?' MOTIVO: um fato estranho que quase ninguém associa ao olho; o humor fica no trecho em que, por hipótese, o abandono após a primeira recompensa é maior.",
+          "13–21 s: PISTA 2/3: 'Faz 100 anos que sabem que eu existo. No fundo do mar, só me filmaram vivo UMA vez.' MOTIVO: suspense de mistério longo (raridade) sem depender de 'notícia nova'; a pessoa começa a imaginar um monstro, o que prepara a virada.",
+          "21–28 s: PISTA 3/3 (anti-pista): 'E antes que você comente... eu NÃO sou a lula-gigante.' O contador de pistas pisca. MOTIVO: reabre a lacuna para quem chutou cedo (o palpite mais provável vira errado) e cria a pergunta 'então qual é?'. É o principal ponto de retenção do meio.",
+          "28–29 s: 1 s de silêncio total, o olho pisca. MOTIVO: suspense curto, sem pedir para a pessoa sair do vídeo.",
+          "29–37 s: interruptor de luz: lula-COLOSSAL em pixel art, enorme. Convidado: 'E naquela única filmagem... eu era assim.' A lula adulta encolhe em pixel até um filhote de ~30 cm na cadeira. Mago: 'Você é um BEBÊ?!' MOTIVO: a expectativa de monstro, montada pelas pistas 1 e 2, quebra com uma piada visual de escala, que vira o quadro de capa e um motivo para rever as pistas.",
+          "37–41 s: na tela, uma linha: 'COLOSSAL: a mais pesada (~495 kg). GIGANTE: a mais comprida.' Mago: 'Manda pra quem chutou lula-gigante.' MOTIVO: desfaz a sensação de pegadinha em uma frase e dá um motivo explícito de compartilhamento.",
+          "41–43 s: loop: a luz apaga, só o olho volta a brilhar ao lado da bola, idêntico ao quadro 0. Convidado: 'Agora você nunca mais esquece meu olho...' e o corte cai direto no 'Meu olho é maior que...' do início. MOTIVO: loop sem costura que se fecha no próprio vídeo, sem prometer uma série que ainda não existe."
+        ],
+        "duracao_s": 43,
+        "audio": "Trilha original grave e lenta, com um pulso de 'sonar' a cada pista e um pulso dissonante na anti-pista 3. Efeito de interruptor de luz sintetizado na revelação. Efeito cômico de 'encolher' (whoosh com o tom subindo) quando a adulta vira filhote. Silêncio total de 1 s antes da revelação, sem pausa longa de pedido de comentário. Voz Chatterbox grave e com eco para o convidado, voz habitual do Mago. Nenhuma música nem efeito de terceiros.",
+        "por_que_viraliza": "HIPÓTESE: o formato 'adivinhe quem é' transforma quem assiste em participante, e a legenda fixa coleta o palpite sem tirar a pessoa do vídeo. A anti-pista 'NÃO sou a lula-gigante' é a principal aposta de retenção: ela invalida o palpite mais provável no meio do vídeo e reabre a lacuna, que só se fecha na revelação. O contraste entre o olho maior que uma bola de futebol e o filhote de 30 cm é a virada concreta. A linha 'colossal = mais pesada, gigante = mais comprida' é uma frase pronta para mandar e para corrigir nos comentários. Não depende de o fato ser recente; vale como fato perene. Não há métricas reais do canal para confirmar nada disso.",
+        "titulo_publicacao": "Meu olho é maior que uma bola de futebol. Adivinha quem sou 👁️ #Shorts",
+        "descricao": "Entrevista Impossível às cegas: 3 pistas, 1 convidado misterioso. Comente seu palpite antes da luz acender! Fatos: olho de cerca de 27 cm, o maior já medido num animal (Te Papa); espécie descrita em 1925 a partir de restos no estômago de um cachalote; a primeira filmagem confirmada no habitat natural foi feita em março de 2025 e mostrou um juvenil de cerca de 30 cm (Schmidt Ocean Institute / NPR / National Geographic). A lula-colossal é a mais pesada (exemplar do Te Papa com cerca de 495 kg) e a lula-gigante tende a ser mais comprida.",
+        "evidencias": [
+          {
+            "tipo": "fato",
+            "texto": "A primeira filmagem confirmada de uma lula-colossal viva no habitat natural foi feita em março de 2025 pelo ROV SuBastian e mostrou um juvenil de cerca de 30 cm. A espécie foi descrita em 1925 a partir de restos no estômago de um cachalote.",
+            "fonte": "https://www.npr.org/2025/04/15/nx-s1-5364855/colossal-squid-filmed-camera ; https://www.nationalgeographic.com/animals/article/colossal-squid-sighting-deep-sea"
+          },
+          {
+            "tipo": "fato",
+            "texto": "A lula-colossal tem os maiores olhos já medidos num animal, cerca de 27 cm segundo o Te Papa. Uma bola de futebol oficial tem cerca de 22 cm de diâmetro, então 'maior que uma bola de futebol' é uma comparação conservadora.",
+            "fonte": "https://www.nbcnewyork.com/news/national-international/colossal-squid-alive-filmed-first-time/6226169/"
+          },
+          {
+            "tipo": "fato",
+            "texto": "A lula-colossal é mais pesada que a lula-gigante: o exemplar do Te Papa tem cerca de 495 kg, contra até cerca de 275 kg da gigante. Segundo o Te Papa, a lula-colossal é um pouco mais curta que a gigante. O comprimento máximo é estimativa para as duas espécies.",
+            "fonte": "https://www.tepapa.govt.nz/difference-between-colossal-squid-and-giant-squid ; https://squid.tepapa.govt.nz/the-squid-files/article/how-big-is-the-colossal-squid"
+          },
+          {
+            "tipo": "fato",
+            "texto": "Pela teoria da lacuna de informação, a curiosidade precisa de algum conhecimento prévio e é maior quando a lacuna é pequena e bem definida. A anti-pista reabre uma lacuna pequena ('qual das duas lulas?') no meio do vídeo.",
+            "fonte": "https://www.pbs.org/wgbh/nova/article/how-to-stimulate-curiosity/ ; https://escholarship.org/content/qt9t43x6z1/qt9t43x6z1.pdf"
+          },
+          {
+            "tipo": "hipotese",
+            "texto": "A maior parte do público em pt-BR tende a chutar 'lula-gigante' ou 'polvo' no gancho, e é isso que faz a anti-pista funcionar. Não há dado que confirme; para testar, conte os palpites nos comentários quando houver dados.",
+            "fonte": ""
+          },
+          {
+            "tipo": "hipotese",
+            "texto": "Uma legenda fixa de palpite tira menos gente do vídeo do que uma pausa com 'Comenta AGORA' antes da revelação. Não há métricas reais do canal; para testar, compare a curva de retenção por volta dos 28 s com a de uma Entrevista Impossível comum.",
+            "fonte": ""
+          }
+        ]
+      },
+      "retirada": false
+    }
+  ]
+}

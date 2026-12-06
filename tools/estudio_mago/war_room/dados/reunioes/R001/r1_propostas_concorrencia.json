@@ -1,0 +1,114 @@
+{
+ "agente": "concorrencia",
+ "nota_de_pesquisa": "Pesquisa web feita em 2026-12-02. YouTube (www.youtube.com) e vários sites (overseeros.com, substack, revistapesquisa.fapesp.br) estavam bloqueados neste ambiente: não vi vídeos, títulos nem visualizações de concorrentes diretamente. Padrões de concorrentes abaixo vêm de matérias e agregadores citados; o que não tem fonte é hipótese. Não há métricas reais do canal no contexto.",
+ "propostas": [
+  {
+   "id": "CI-1",
+   "titulo": "Portal do Mago #4: virei uma gota e voei da Amazônia até a sua torneira",
+   "formato": "portal do mago (viagem narrada em tela cheia, série) — variação: o Mago encolhe e vira uma gota d'água com chapéu",
+   "gancho_2s": "A água da sua torneira pode ter vindo de uma árvore.",
+   "roteiro_resumido": [
+    "0–2 s: close de uma torneira pixel art pingando; a gota cai, para no ar e vira o Mago-gota. Texto: 'A água da sua torneira pode ter vindo de uma árvore.'",
+    "2–10 s: rebobina — a gota sai do Oceano Atlântico como vapor e é empurrada pelos ventos alísios até a costa amazônica (seta de vento + contador de km no canto).",
+    "10–22 s: chove na floresta; a gota entra pela raiz de uma árvore gigante e sobe pelo tronco como num elevador. Legenda: 'Uma árvore grande pode bombear cerca de mil litros por dia para o ar (estimativa de Antonio Nobre).'",
+    "22–32 s: a gota sai pela folha (transpiração) e entra num 'rio voador' de vapor sobre a floresta — câmera abre e mostra um rio invisível no céu, em neon rosa.",
+    "32–42 s: o rio voador bate na parede dos Andes e faz a curva para o sul; mapa pixel do Brasil com a trilha indo para o Centro-Oeste e o Sudeste.",
+    "42–52 s: a gota cai como chuva numa represa, passa pela estação de tratamento e chega ao cano da casa.",
+    "52–58 s: a gota sai da mesma torneira do início; o Mago pergunta 'e se a floresta parar de suar?' e a imagem volta ao primeiro pingo (loop)."
+   ],
+   "duracao_s": 58,
+   "audio": "Trilha original de synth que sobe de tom a cada etapa (oceano grave, floresta com percussão de gotas, céu com pad aéreo). Efeitos: 'ploc' de pingo no frame 1 e no último frame (mesmo som, para costurar o loop), 'whoosh' de vento, 'gluglu' no tronco. Pausa de 0,5 s de silêncio antes da revelação do rio voador no céu. Voz Chatterbox do Mago.",
+   "por_que_viraliza": "Pelo que a pesquisa encontrou, o formato 'viagem por escala' tem demanda comprovada fora do YouTube (The Deep Sea, de Neal Agarwal, passou de 3 milhões de visualizações segundo a Universidade de Windsor), e o canal já usa esse motor no Portal. A diferença em relação aos concorrentes é que o destino final é a casa do espectador: o vídeo liga um fenômeno amazônico à torneira dele, o que é um tema muito brasileiro e, até onde consegui buscar, sem versão animada curta em pt-BR (hipótese — não consegui ver o YouTube). O final volta ao primeiro pingo (loop) e a pergunta 'e se a floresta parar de suar?' convida a comentar.",
+   "titulo_publicacao": "A água da sua torneira veio da Amazônia? 💧🌳 #portaldomago",
+   "descricao": "O Mago virou uma gota e fez a viagem do oceano até a floresta, subiu por uma árvore, voou num 'rio voador' e chegou na sua casa. Estimativas: uma árvore grande pode transpirar cerca de mil litros por dia (relatório 'O Futuro Climático da Amazônia', Antonio Nobre). A quantidade exata que chega a cada cidade varia — o caminho mostrado é simplificado.",
+   "evidencias": [
+    {
+     "tipo": "fato",
+     "texto": "Rios voadores: umidade da Amazônia é transportada pelos ventos e contribui para chuvas no restante do Brasil, incluindo Centro-Oeste e Sudeste.",
+     "fonte": "https://www.nationalgeographicbrasil.com/ciencia/2021/03/posso-explicar-rios-voadores-da-amazonia-brasil-deserto"
+    },
+    {
+     "tipo": "fato",
+     "texto": "Estimativa de Antonio Nobre ('O Futuro Climático da Amazônia'): uma árvore grande bombeia cerca de mil litros de água por dia para a atmosfera. É estimativa e varia com a copa e a estação — deve ser dita como estimativa.",
+     "fonte": "https://www.nationalgeographicbrasil.com/meio-ambiente/2024/08/o-que-sao-rios-voadores-e-qual-e-a-sua-importancia"
+    },
+    {
+     "tipo": "fato",
+     "texto": "O número de '20 bilhões de toneladas de vapor por dia' aparece em artigo de opinião e não encontrei atribuição direta a uma fonte primária: NÃO usar no vídeo.",
+     "fonte": "https://www.oliberal.com/amazoniaviva/rios-voadores-da-amazonia-1.1016456"
+    },
+    {
+     "tipo": "fato",
+     "texto": "The Deep Sea (Neal Agarwal), página em rolagem do raso ao fundo do mar, passou de 3 milhões de visualizações em pouco tempo — indício de demanda por viagens por escala.",
+     "fonte": "https://ca.news.yahoo.com/life-under-sea-uwindsor-researcher-090000489.html"
+    },
+    {
+     "tipo": "fato",
+     "texto": "Ser 'jornada que termina na vida do espectador' recontextualiza o início, o que guias de loop descrevem como 'narrative loop'.",
+     "fonte": "https://faceless.so/blog/looping-short-videos-tutorial-story-seamless-loops"
+    },
+    {
+     "tipo": "hipotese",
+     "texto": "Há pouca oferta de Shorts animados em pt-BR sobre rios voadores. Não consegui verificar no YouTube, que está bloqueado neste ambiente.",
+     "fonte": ""
+    }
+   ]
+  },
+  {
+   "id": "CI-2",
+   "titulo": "Entrevista Impossível: o meteorito Bendegó, a pedra de 5 toneladas que caiu do espaço e sobreviveu ao incêndio do Museu Nacional",
+   "formato": "podcast do mago / entrevista impossível (convidado-personagem, ~40 s, loop)",
+   "gancho_2s": "Eu caí do espaço, e o fogo não me derreteu.",
+   "roteiro_resumido": [
+    "0–2 s: estúdio do podcast pegando fogo em pixel art (chamas estilizadas, sem imagem real do incêndio); no meio, uma pedra metálica de óculos escuros diz: 'Eu caí do espaço, e o fogo não me derreteu.'",
+    "2–8 s: o Mago, tossindo fumaça neon, apresenta: 'Bendegó, o maior meteorito já achado no Brasil — mais de 5 toneladas de ferro e níquel.'",
+    "8–16 s: Bendegó conta que foi achado em 1784 no sertão da Bahia e que, na primeira tentativa de levá-lo, a carroça desembestou e ele foi parar num riacho (animação de física: carroça descendo, pedra caindo na água, 'splash').",
+    "16–24 s: 'Fiquei lá mais de cem anos até Dom Pedro II mandar me buscar' — viagem cômica de carroça, trem e navio até o Rio de Janeiro (câmera acompanhando no mapa).",
+    "24–34 s: 2 de setembro de 2018: o Museu Nacional pega fogo. O Mago pergunta 'como você aguentou?' Bendegó: 'Eu atravessei a atmosfera. Pra derreter ferro precisa de uns 1.500 °C.' Legenda honesta: 'especialistas dizem que pode ter sofrido pequenas alterações'.",
+    "34–40 s: Bendegó, ainda em pé na base: 'E ainda tô aqui na entrada.' O Mago: 'Mas… de onde você veio antes de cair?' Bendegó abre a boca, corte seco para o primeiro frame (loop)."
+   ],
+   "duracao_s": 40,
+   "audio": "Trilha original de podcast lo-fi com baixo metálico; vinheta do Podcast do Mago. Efeitos: 'clang' metálico toda vez que Bendegó fala (assinatura sonora do personagem), crepitar de fogo no gancho, 'splash' no riacho, apito de trem. Pausa de 1 s de silêncio total logo após 'o Museu Nacional pega fogo', antes da resposta. Voz Chatterbox grave e lenta para Bendegó, contrastando com o Mago agitado.",
+   "por_que_viraliza": "O catálogo do canal só tem um convidado-objeto (o iceberg do Titanic) e nenhum convidado brasileiro; Bendegó é um sobrevivente real com três reviravoltas (caiu do espaço, caiu num riacho, sobreviveu ao incêndio). Isso segue o padrão atribuído ao Zack D. Films por análises públicas — cada momento levanta uma pergunta, revela algo ou avança a história — mas com personagem fixo e humor, que o 3D anônimo não tem. O incêndio de 2018 é uma memória coletiva no Brasil, o que tende a gerar comentários ('eu vi ele lá!', 'eu toquei nele') e compartilhamento entre brasileiros (hipótese). A pergunta final sem resposta empurra para o reinício e abre gancho para série 'sobreviventes do Museu Nacional'.",
+   "titulo_publicacao": "Essa pedra caiu do espaço e o fogo não derreteu 🔥☄️ #entrevistaimpossivel",
+   "descricao": "Entrevistamos o meteorito Bendegó: achado em 1784 no sertão da Bahia, levado ao Rio por ordem de Dom Pedro II e encontrado na entrada do Museu Nacional depois do incêndio de 2 de setembro de 2018. Massa: as fontes variam entre cerca de 5.260 e 5.360 kg. Você já viu o Bendegó de perto?",
+   "evidencias": [
+    {
+     "tipo": "fato",
+     "texto": "Bendegó: encontrado em 1784 no sertão da Bahia; massa de ferro e níquel informada como 5.360 kg (outra fonte dá 5.260 kg — o roteiro diz 'mais de 5 toneladas').",
+     "fonte": "https://en.wikipedia.org/wiki/Bendeg%C3%B3_meteorite"
+    },
+    {
+     "tipo": "fato",
+     "texto": "O meteorito estava na entrada do Museu Nacional e foi encontrado entre os escombros, ainda na base, após o incêndio de 2 de setembro de 2018.",
+     "fonte": "https://revistapesquisa.fapesp.br/2018/10/22/memorias-que-o-fogo-nao-apagou/"
+    },
+    {
+     "tipo": "fato",
+     "texto": "Paleontólogo citado diz que ele quase não mudou porque já enfrentou temperaturas maiores ao entrar na atmosfera; outra matéria ressalva que pode ter sofrido alterações físico-químicas.",
+     "fonte": "https://www.folhavitoria.com.br/geral/museu-nacional-abre-as-portas-pela-primeira-vez-apos-incendio/"
+    },
+    {
+     "tipo": "fato",
+     "texto": "Transporte ao Rio por ordem de Dom Pedro II.",
+     "fonte": "https://diariodorio.com/variedades/2026/11/05/pedra-de-mais-de-cinco-toneladas-atravessou-o-brasil-por-ordem-de-dom-pedro-ii-sobreviveu-a-incendio-devastador-no-rio-e-permanece-preservada.html"
+    },
+    {
+     "tipo": "fato",
+     "texto": "Análises públicas do Zack D. Films (canal 100% Shorts) descrevem vídeos de 20–45 s com fatos 'você sabia', em que cada momento levanta uma pergunta, revela algo ou avança a história. Números de inscritos variam entre rastreadores e não são usados aqui.",
+     "fonte": "https://outlierkit.com/channel/zackdfilms"
+    },
+    {
+     "tipo": "fato",
+     "texto": "Inquérito da Adobe Express com 507 criadores (2026): para crescimento de inscritos, 34% preferem menos de 30 s e 34% preferem 30–60 s — é opinião de criadores, não dado de retenção. 40 s fica dentro da faixa.",
+     "fonte": "https://www.adobe.com/br/express/learn/blog/youtube-shorts-length-study"
+    },
+    {
+     "tipo": "hipotese",
+     "texto": "Detalhes do riacho (a carroça desgovernada) devem ser conferidos na fonte da Wikipédia/UFMG antes do roteiro final. O incêndio é tema sensível: tratar com respeito, sem piada sobre a perda do acervo.",
+     "fonte": "https://repositorio.ufmg.br/bitstream/1843/37188/2/A%20pedra%20que%20veio%20l%c3%a1%20do%20infinito%20%281%29.pdf"
+    }
+   ]
+  }
+ ]
+}

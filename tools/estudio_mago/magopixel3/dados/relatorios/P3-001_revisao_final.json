@@ -1,0 +1,27 @@
+{
+ "agente": "analista",
+ "video": "P3-001",
+ "veredito": "aprovado",
+ "rodada": 3,
+ "motivo": "Os dois defeitos de edição da rodada 2 foram corrigidos e conferidos nos quadros do render r3. (1) Sobreposição: aos 31 s aparece só 'O FÓSSIL ESCAPOU', legível, sob a legenda 'NUM ANEXO POUPADO'. Aos 32 s e aos 33 s aparece só 'CHUTA AÍ!' no plano do Mago, sem sobra do card anterior. O 'O FOCHUTA AÍPOU' sumiu, e a virada do incêndio agora se acompanha sem som. (2) Aos 26 s o card diz 'LEMBRA DE 2018?' e se entende sozinho, antes de a legenda trazer o ano (29 s). O QA técnico está todo APROVADO: 1080x1920, 45,2 s, -14,1 LUFS, pico -1,4 dBTP, nenhum trecho parado de 3 s ou mais, 92,9% da fala reconhecida. Não sobra defeito de edição que justifique reprovar. A aprovação vale para a execução e vai à decisão humana com as duas ressalvas abaixo, que não se resolvem no storyboard.",
+ "voltar_para": null,
+ "ressalvas_para_aprovacao_humana": [
+  "CONTEÚDO (continua valendo): a nota da rubrica fica em 79, abaixo do mínimo de 80 do protocolo. O teto vem do roteiro, não da edição. A ciência é contestada (o próprio vídeo diz 'CIENTISTAS CONTESTAM') e a explicação química da fala 3 é o ponto mais provável de abandono. Corrigir isso exigiria voltar ao roteiro, e o limite de revisões já foi atingido. Quem decide se publica abaixo de 80 é o humano.",
+  "CONTADOR NÃO ATESTADO EM QUADRO: o pedido 3 da rodada 2 não foi cumprido por imagem. Aos 20 s o contador mostra '112 MI ANOS', valor de contagem em andamento. Aos 21,5 s ele já saiu da tela. Nenhum quadro extraído mostra o valor final '115 MI ANOS'. Aceito a explicação do orquestrador (o contador chega ao valor final em 62% da duração e fica parado depois), que é coerente com o '112' aos 20 s. Mas é afirmação sobre o código, não algo que eu vi. Se o humano quiser certeza, basta um quadro entre ~20,5 e 21,3 s mostrando '115 MI ANOS'."
+ ],
+ "observacoes_nao_bloqueantes": [
+  "44,5 s: a alça da caneca azul ainda encosta na borda esquerda do card 'VOTA NOS COMENTÁRIOS'. O texto está inteiro e legível. É só cosmético.",
+  "31 s: o filtro avermelhado do incêndio dá clima e não atrapalha a leitura do card de borda azul.",
+  "35 s / 41 s: 'NASCIDO DO FOGO' e 'NADA DE CLONE' seguem legíveis, na base, sem cobrir rostos."
+ ],
+ "notas_rubrica": {
+  "viralizacao": 19,
+  "gancho": 16,
+  "retencao": 16,
+  "originalidade": 12,
+  "execucao": 8,
+  "compartilhamento": 8
+ },
+ "justificativa_notas": "Viralização 19, gancho 16, retenção 16, originalidade 12 e compartilhamento 8 ficam iguais à rodada 2, porque roteiro, áudio e hook (0,5 s, Mago apontando com 'SANGUE DE DINO? / NO CEARÁ!') não mudaram. A execução sobe de 7 para 8, como prometido na rodada 2 caso a sobreposição fosse corrigida. Os quadros de 31, 32 e 33 s mostram um card por vez, e 'LEMBRA DE 2018?' tem referência própria. Não chega a 9 porque o valor final do contador não aparece em nenhum quadro e a caneca ainda encosta no card final. Total: 79.",
+ "previsao": "Hipótese, sem métricas reais importadas. Com a virada dos 31 a 33 s legível sem som, quem assiste mudo deve acompanhar a história até o incêndio e o payoff 'NASCIDO DO FOGO'. O maior risco de abandono continua na explicação química da fala 3, entre ~8 e 16 s. A pergunta final 'não é?' com 'VOTA NOS COMENTÁRIOS' deve gerar comentários de opinião ('é sangue' ou 'não é'). Sem dados do canal, não há como estimar views nem retenção."
+}

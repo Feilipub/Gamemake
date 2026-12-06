@@ -1,0 +1,81 @@
+{
+ "versao": "3.0",
+ "pasta_reels": "/tmp/claude-0/-home-user-Gamemake/c7fa80bb-2f1a-52d8-8917-ca913c38c19e/scratchpad/reels",
+ "pasta_midia": "/tmp/claude-0/-home-user-Gamemake/c7fa80bb-2f1a-52d8-8917-ca913c38c19e/scratchpad/reels/MAGOPIXEL_3",
+ "python_dublagem": "/tmp/claude-0/-home-user-Gamemake/c7fa80bb-2f1a-52d8-8917-ca913c38c19e/scratchpad/cbenv/bin/python",
+ "hf_home": "/tmp/claude-0/-home-user-Gamemake/c7fa80bb-2f1a-52d8-8917-ca913c38c19e/scratchpad/ai/hf",
+ "producao": {
+  "videos_por_ciclo": 3,
+  "ideias_por_pesquisa": 6,
+  "renders_simultaneos": 1,
+  "tentativas_por_etapa": 2,
+  "tempo_maximo_etapa_s": {
+   "dublagem": 3600,
+   "render": 3600,
+   "qa": 1800
+  },
+  "espaco_minimo_livre_mb": 500
+ },
+ "consenso": {
+  "rubrica": {
+   "viralizacao": 25,
+   "gancho": 20,
+   "retencao": 20,
+   "originalidade": 15,
+   "execucao": 10,
+   "compartilhamento": 10
+  },
+  "nota_minima": 80,
+  "aprovacao_minima": 0.75,
+  "veto_abaixo_de": 60,
+  "desvio_maximo": 12,
+  "rodadas_maximas_de_revisao": 2,
+  "analista_tem_veto": true
+ },
+ "shorts": {
+  "largura": 1080,
+  "altura": 1920,
+  "duracao_maxima_s": 180,
+  "duracao_alerta_content_id_s": 60,
+  "loudness_alvo_lufs": -14,
+  "pico_maximo_dbtp": -1.0,
+  "fala_minima_reconhecida": 0.9,
+  "fonte_duracao": "Ajuda do YouTube 15424877 (Shorts até 3 min desde 15/10/2024), conferida via trechos de busca pela equipe da R001; acesso direto a support.google.com bloqueado neste ambiente"
+ },
+ "pesquisa": {
+  "frequencia": "a cada ciclo de produção (sob demanda)",
+  "fontes": "busca na web feita pelo agente Viral Strategist"
+ },
+ "integracoes": {
+  "anthropic_api": {
+   "ativo": false,
+   "variavel": "ANTHROPIC_API_KEY",
+   "uso": "rodar os agentes sem uma sessão do Claude Code aberta"
+  },
+  "youtube_data_api": {
+   "ativo": false,
+   "arquivo_credenciais": "dados/integracoes/youtube_client_secret.json",
+   "uso": "publicação opcional (desligada por padrão)"
+  },
+  "youtube_analytics_api": {
+   "ativo": false,
+   "arquivo_token": "dados/integracoes/youtube_token.json",
+   "uso": "métricas automáticas; sem isso, importar CSV manualmente"
+  },
+  "orcamento_api_mensal_usd": 0
+ },
+ "automacao": {
+  "publicacao_automatica": false,
+  "aprovacao_humana_antes_de_publicar": true
+ },
+ "longo": {
+  "largura": 1920,
+  "altura": 1080,
+  "duracao_maxima_s": null,
+  "duracao_alerta_content_id_s": null,
+  "loudness_alvo_lufs": -14,
+  "pico_maximo_dbtp": -1.0,
+  "fala_minima_reconhecida": 0.9,
+  "fonte_duracao": "vídeo longo do canal (16:9): sem o teto de 3 min dos Shorts; nenhum limite de duração aplicado aqui"
+ }
+}

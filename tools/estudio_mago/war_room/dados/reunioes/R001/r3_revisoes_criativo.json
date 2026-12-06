@@ -1,0 +1,246 @@
+{
+  "agente": "criativo",
+  "revisoes": [
+    {
+      "proposta": "CD-1",
+      "mudancas": [
+        "Fusão declarada com a PR-1, com a CD-1 como base. Da PR-1 vem a pausa 'daqui pra baixo, nenhum microscópio de luz enxerga', agora no ponto em que ela é fisicamente correta: entre a bactéria (~1 µm) e o vírus (~0,1 µm), abaixo do limite de ~0,2 µm. A regra '10x por segundo' fica de fora porque não fecha com a duração. Proponho que a PR-1 saia como episódio separado.",
+        "O gancho deixou de estragar a revelação. Agora é 'Isso não é um deserto. É um dedo.' (sugestão de PR e CI). O vídeo inteiro passa a ter uma lacuna aberta, 'de quem é esse dedo?', que só se fecha no final com a moldura de celular e a legenda 'O SEU'.",
+        "O roteiro de escalas foi refeito para fugir do Powers of Ten e ficar coerente com o dedo, seguindo a sugestão do TH de pôr no caminho uma bactéria que vive na pele de quem assiste. Saíram o fio de cabelo (a ponta do dedo não tem pelo, então a cena era um erro), a hemácia (está dentro do capilar, fora da superfície) e a E. coli. Entraram o poro de suor tremendo com o pulso, a escama de pele morta se soltando, a Staphylococcus epidermidis (bactéria normal da pele) em cachos e um bacteriófago pousando nela como um módulo lunar. Todas as paradas agora são 'o dedo'.",
+        "O estádio com a ervilha virou um estádio com uma FORMIGA no círculo central. O núcleo fica na mesma ordem de grandeza, e a formiga é a convidada já produzida do catálogo, numa ponta (reaproveita o rig). A analogia continua sendo apresentada como aproximação.",
+        "Duração de 60 s para 56 s, com margem abaixo de 1 min (objeção do AL). As paradas ficaram mais curtas (5 a 6 s) e aceleram até o átomo.",
+        "Gatilho de comentário de AL: a legenda final pergunta 'Se você é quase só vazio, por que não atravessa a parede?'. A pergunta tem resposta científica e convida à correção.",
+        "Custo menor: a viagem é toda em pixel art e sai a dependência de micrografias com licença ainda não conferida (sugestão do TH). Com isso também some o choque de linguagem entre foto real e pixel art dentro do Portal."
+      ],
+      "resposta_objecoes": [
+        {
+          "objecao": "Duplicata da PR-1 (PR, CI, TH e AL).",
+          "resposta": "Aceito. Fundi as duas e mantive a CD-1 como base, que é a opção indicada por TH, CI e AL. Da PR-1 entrou a pausa do microscópio de luz, com crédito, e em posição cientificamente correta. A regra '10x por segundo' não entrou porque três avaliadores mostraram que ela fecha em ~10 s. A reunião deve contar isto como UM episódio."
+        },
+        {
+          "objecao": "O gancho 'isso aqui é o seu dedo' gasta a revelação final no segundo 1 (PR e CI).",
+          "resposta": "Aceito, e foi a objeção mais útil. O gancho virou 'Isso não é um deserto. É um dedo.', que tem uma virada própria (duna → dedo), e o 'de quem?' fica pendurado. No meio, o Mago reforça a dúvida ('o coração do dono desse dedo'), e no fim a moldura de celular responde 'O SEU'. A revelação foi dividida em duas metades, em vez de ser dada duas vezes."
+        },
+        {
+          "objecao": "'17 bilhões de vezes' é grande demais para o cérebro sentir (PR).",
+          "resposta": "Aceito em parte. O número saiu do gancho e vai para a segunda fala e para o contador gigante. Ele não some: o número entra no título, que precisa de um elemento concreto e conferível, e o contador desabando é a assinatura visual do Portal. A sensação de escala vem das paradas, e o número dá a credencial."
+        },
+        {
+          "objecao": "Paradas de 8 a 10 s ficam lentas para um contador que promete velocidade (PR).",
+          "resposta": "Aceito. As paradas agora têm 5 a 6 s, e a do DNA tem 4 s. O único momento lento é o silêncio de propósito antes do átomo, que é o clímax e precisa de ar."
+        },
+        {
+          "objecao": "Tema saturado (Cosmic Zoom, Powers of Ten, Epic Spaceman) e paradas canônicas (CI, TH).",
+          "resposta": "Aceito em parte. Rebato a ideia de que o gênero desqualifica a peça: a série Portal existe justamente para refazer viagens clássicas com o Mago, e os #1 a #3 (fossa, espaço, núcleo da Terra) também são temas clássicos. Mas troquei as paradas canônicas: poro, pele morta, bactéria da pele, fago pousando e a formiga do catálogo no estádio. Com o dedo de quem assiste e a trilha que se esvazia, nada disso é o roteiro padrão do gênero. Aceito que a originalidade tenha teto e não peço nota máxima nesse critério."
+        },
+        {
+          "objecao": "Custo de produção alto para um tema não atual (CI, TH).",
+          "resposta": "Aceito em parte. Cortei o item mais incerto (licenciar micrografias) e fico só com pixel art. O mundo 'micro' (paleta e camadas em jornada.py) continua sendo construção nova, e eu defendo esse custo porque vira um ativo reutilizável para Portais futuros de escala (por dentro de uma formiga, de uma gota). A trilha que perde camadas pode reaproveitar um estilo existente de trilha.py desligando faixas, se o código permitir. Isso é hipótese a confirmar na produção, e o estilo novo 'quantum' só entra se essa opção não existir."
+        },
+        {
+          "objecao": "Misturar foto de microscópio com pixel art quebra a linguagem do Portal (TH).",
+          "resposta": "Aceito. A viagem agora é toda em pixel art, como nos #1 a #3."
+        },
+        {
+          "objecao": "60 s colado no limite de 1 minuto, com risco em caso de reivindicação do Content ID (AL).",
+          "resposta": "Aceito. A peça tem 56 s, e o render precisa ser conferido abaixo de 58 s. A trilha e os efeitos são todos originais."
+        },
+        {
+          "objecao": "Falta gatilho de comentário; 'você é quase só vazio' rende 'já sabia' (PR, CI, TH, AL).",
+          "resposta": "Aceito. Entra na legenda final a pergunta da parede (sugestão do AL). Ela transforma o 'já sabia' em discussão, porque a resposta (repulsão entre elétrons e princípio de exclusão de Pauli) não é óbvia e quem sabe corrige quem erra. Descartei 'em que segundo você ficou com medo', da PR-1, porque o vídeo não tem medo."
+        },
+        {
+          "objecao": "Conflito de numeração 'Portal #4'.",
+          "resposta": "Questão procedural, fica para a produção. Tirei o '#4' do título."
+        }
+      ],
+      "nova_versao": {
+        "titulo": "Portal do Mago: encolhi 17 bilhões de vezes dentro de um dedo",
+        "formato": "Portal do Mago (motor 8), mundo novo 'micro', em fusão com a PR-1 (crédito: pausa do microscópio de luz). O contador gigante mostra o TAMANHO do Mago. Precisa ser construído: (1) paleta e camadas do mundo micro em jornada.py (sulcos da digital, poro, escama de pele, colônia bacteriana, vazio atômico), em pixel art e sem fotos; (2) trilha em camadas, de preferência um estilo existente de trilha.py com as faixas desligadas uma a uma; um estilo novo 'quantum' só se o código não permitir isso; (3) ambiência em sons2.py: pulso grave que faz o chão tremer, gota de suor, rangido de pele, cliques da bolha batendo nos cocos, baque do fago pousando, silêncio; (4) moldura de celular em pixel art para a revelação final. A formiga do catálogo entra numa ponta com o rig já existente. O resto (bolha, Mago, legendas, dub2.py, capa.py, mixagem) é reaproveitado.",
+        "gancho_2s": "Isso não é um deserto. É um dedo.",
+        "roteiro_resumido": [
+          "QUADRO 0 (imagem): a Bolha do Portal, do tamanho de um grão de sal, pousada entre dunas rosadas iluminadas de neon roxo; são os sulcos de uma digital, mas ainda não dá para saber. Contador no topo: '1,7 m'. Legenda: 'ISSO NÃO É UM DESERTO'. Nenhuma moldura de celular visível. SOM: motivo do Mago (harpa + sino) e um 'tum' grave que faz as dunas vibrarem.",
+          "0–2 s: Mago, de dentro da bolha: 'Isso não é um deserto. É um dedo.' A câmera sobe 1 segundo e mostra que as dunas fazem curvas de digital. SOM: obturador + pulso grave.",
+          "2–7 s: a runa acende e o contador desaba em cascata, de 1,7 m para 0,1 mm. Fala: 'Vou encolher 17 bilhões de vezes. Segura.' O chão treme no ritmo de um coração. Fala: 'Esse tremor? É o coração do dono desse dedo.' (a lacuna 'de quem é o dedo?' fica aberta). SOM: whoosh descendente com o tom subindo e o batimento como terremoto.",
+          "7–13 s, ~0,1 mm: um poro de suor vira uma cratera, e uma gota sobe dela como uma bolha de lava transparente. Fala: 'Um poro. Esse dedo tá suando agora.' A física de mola da bolha balança no pulso. SOM: 'blob' líquido grave.",
+          "13–19 s, ~0,03 mm: uma escama de pele morta se descola do chão como uma placa tectônica e a bolha desliza pela beirada. Fala: 'Pele morta. Ele tá trocando essa camada o tempo todo.' SOM: rangido seco de papel.",
+          "19–25 s, ~0,001 mm: cachos de esferas lilás, como uvas do tamanho de pedregulhos. A bolha bate numa delas. Fala: 'Bactérias. Moram na pele. Em todo dedo… inclusive nesse.' SOM: cliques de vidro contra borracha, pad perde a bateria.",
+          "25–28 s, PAUSA (crédito PR-1): o contador trava, o som cai, o Mago sussurra: 'Daqui pra baixo, nenhum microscópio de luz enxerga.' SOM: 1 s de quase silêncio e um tique.",
+          "28–33 s, ~100 nm: um vírus com cabeça geométrica e pernas, igual a um módulo lunar, pousa em cima da bactéria ao lado da bolha. Fala: 'Um vírus que só caça bactéria.' SOM: baque metálico com Doppler, e o baixo sai.",
+          "33–37 s, ~2 nm: a escada torcida do DNA passa como uma montanha-russa. Fala: 'DNA. Dois nanômetros.' SOM: tique de contador a cada ordem de grandeza.",
+          "37–47 s, 0,1 nm, CLÍMAX: tudo some. Tela quase preta, a bolha e um pontinho de luz no centro; contador '0,000 000 000 1 m'. 1 s de silêncio total. Sussurro: 'Isso é um átomo. Se ele fosse um estádio, o núcleo seria uma formiga no meio do campo.' Num cartão rápido, a Formiga do catálogo aparece minúscula no círculo central de um estádio genérico em pixel art e acena. SOM: só um sino FM e eco.",
+          "47–53 s: o Mago olha a própria mão ficar translúcida. Fala: 'Esse dedo é quase só vazio. E sabe de quem ele é?' Corte seco: o contador dispara de 0,1 nm para 1,7 m em meio segundo, a câmera abre e mostra uma moldura de celular em pixel art com este vídeo rodando e um dedo tocando a tela. Legenda gigante: 'O SEU.' SOM: implosão invertida e motivo do Mago.",
+          "53–56 s: legenda de comentário: 'SE VOCÊ É QUASE SÓ VAZIO, POR QUE NÃO ATRAVESSA A PAREDE?' (crédito AL). A câmera mergulha de volta na digital e o último quadro é idêntico ao quadro 0 (loop)."
+        ],
+        "duracao_s": 56,
+        "audio": "Trilha original em camadas (estilo existente de trilha.py com faixas desligadas; um estilo novo 'quantum' só se isso não for possível), que vai PERDENDO camadas conforme o Mago encolhe: a bateria sai nas bactérias, o baixo sai no vírus e no átomo sobra um sino FM. O som se esvaziar é a mensagem. Assinatura: whoosh com o tom subindo a cada ordem de grandeza. Efeitos sintetizados em sons2.py: pulso grave que treme o chão (2–13 s), 'blob' da gota de suor, rangido da pele, cliques da bolha nos cocos, baque do fago com Doppler, tique de contador. Pausas: ~1 s na frase do microscópio e 1 s de silêncio total antes do átomo. Corte seco no retorno a 1,7 m. Voz do Mago com dub2.py, sussurrada a partir da pausa. Mixagem padrão do motor 8 (trilha -15 dB da fala, ambiência -24 dB, -14 LUFS). Nenhum áudio de terceiros. Render final conferido abaixo de 58 s.",
+        "por_que_viraliza": "Hipótese de direção criativa, sem métrica real que a apoie. O gancho tem virada própria (deserto → dedo) e deixa aberta uma pergunta simples, 'de quem é esse dedo?', que só se fecha no segundo 47. Todas as paradas são o mesmo dedo (poro, pele morta, bactéria da pele, vírus de bactéria), então a viagem soa pessoal e não como o zoom clássico de cabelo, hemácia e ervilha. A imagem final, a moldura de celular com o dedo de quem assiste e 'O SEU', é o momento para mandar a alguém. A pergunta da parede leva os comentários para correções. A trilha que se esvazia até sobrar um sino é o recurso de som que os avaliadores apontaram como o mais forte da reunião.",
+        "titulo_publicacao": "Encolhi 17 bilhões de vezes dentro de um dedo (é o seu) 🔬 Portal do Mago",
+        "descricao": "O Mago entrou na Bolha do Portal e encolheu do tamanho de uma pessoa (1,7 m) até o tamanho de um átomo (0,1 nanômetro) sem sair de um dedo: um poro de suor, pele morta se soltando, as bactérias que vivem normalmente na pele, um vírus que ataca bactérias, o DNA e, por fim, um átomo. Tamanhos aproximados (valores de referência); a comparação do estádio com a formiga é uma aproximação de escala. Tudo em pixel art, com trilha e efeitos originais. Se você é quase só vazio, por que não atravessa a parede? Comenta. #PortalDoMago #ciencia #curiosidades",
+        "evidencias": [
+          {
+            "tipo": "fato",
+            "texto": "1,7 m ÷ 0,1 nm = 1,7 × 10^10, ou seja, cerca de 17 bilhões de vezes; o diâmetro de um átomo é da ordem de 0,1 nm.",
+            "fonte": "https://en.wikipedia.org/wiki/Atomic_radius"
+          },
+          {
+            "tipo": "fato",
+            "texto": "A pele da ponta dos dedos é glabra (sem pelos), por isso o fio de cabelo da versão original foi retirado. A pele glabra tem alta densidade de glândulas sudoríparas écrinas.",
+            "fonte": "https://en.wikipedia.org/wiki/Glabrousness ; https://en.wikipedia.org/wiki/Eccrine_sweat_gland"
+          },
+          {
+            "tipo": "fato",
+            "texto": "Staphylococcus epidermidis faz parte da flora normal da pele humana e forma cocos de cerca de 0,5 a 1,5 µm, agrupados em cachos.",
+            "fonte": "https://en.wikipedia.org/wiki/Staphylococcus_epidermidis"
+          },
+          {
+            "tipo": "fato",
+            "texto": "O limite de resolução do microscópio óptico é de cerca de 0,2 µm (200 nm). Por isso a pausa 'nenhum microscópio de luz enxerga' fica entre a bactéria (~1 µm) e o vírus (~100 nm).",
+            "fonte": "https://en.wikipedia.org/wiki/Optical_microscope"
+          },
+          {
+            "tipo": "fato",
+            "texto": "Bacteriófagos são vírus que infectam bactérias. Muitos têm cabeça icosaédrica, cauda e fibras que lembram pernas, com tamanho na faixa de dezenas a ~200 nm.",
+            "fonte": "https://en.wikipedia.org/wiki/Bacteriophage"
+          },
+          {
+            "tipo": "fato",
+            "texto": "A dupla hélice do DNA tem cerca de 2 nm de diâmetro.",
+            "fonte": "https://en.wikipedia.org/wiki/Nucleic_acid_double_helix"
+          },
+          {
+            "tipo": "fato",
+            "texto": "O núcleo é de 10 mil a 100 mil vezes menor que o átomo. Num estádio de ~200 m, isso dá um núcleo de ~2 a 20 mm, a faixa de tamanho de uma formiga (conta da equipe, dita como aproximação).",
+            "fonte": "https://en.wikipedia.org/wiki/Atomic_nucleus"
+          },
+          {
+            "tipo": "fato",
+            "texto": "A matéria não se atravessa por causa da repulsão eletromagnética entre as nuvens de elétrons e do princípio de exclusão de Pauli, que garante a estabilidade da matéria. É a resposta científica da pergunta de comentário.",
+            "fonte": "https://en.wikipedia.org/wiki/Pauli_exclusion_principle"
+          },
+          {
+            "tipo": "hipotese",
+            "texto": "A escama de pele morta (corneócito) tem algumas dezenas de micrômetros, e o poro de suor fica na faixa de décimos de milímetro. Os dois valores precisam ser conferidos em fonte antes do roteiro final, e o contador deve mostrar '~'.",
+            "fonte": ""
+          },
+          {
+            "tipo": "hipotese",
+            "texto": "'Quase só vazio' é uma simplificação clássica (os elétrons ocupam o espaço como nuvens de probabilidade); a fala usa 'quase' e nenhum percentual.",
+            "fonte": ""
+          },
+          {
+            "tipo": "hipotese",
+            "texto": "Que trilha.py consiga desligar faixas de um estilo existente ao longo do tempo é uma suposição; se não conseguir, é preciso criar o estilo novo, como na versão original.",
+            "fonte": ""
+          },
+          {
+            "tipo": "fato",
+            "texto": "Shorts com mais de 1 minuto e reivindicação ativa do Content ID são bloqueados; com 56 s a peça fica fora dessa regra (fonte citada pelo AL na avaliação).",
+            "fonte": "https://support.google.com/youtube/answer/13053317"
+          }
+        ]
+      },
+      "retirada": false
+    },
+    {
+      "proposta": "CD-2",
+      "mudancas": [
+        "Fusão declarada com a AL-1, com a CD-2 como base, como indicado por PR, CI e TH. Da AL-1 vêm a pergunta de dois lados 'De quem é a culpa: da Terra ou da Lua?' e o alvo de duração enxuta: de 42 s para 36 s.",
+        "Trilha Mixkit trocada por uma balada original de trilha.py, objeção unânime de PR, CI, TH e AL. A troca devolve a identidade de 'trilhas originais' e tira o risco de reivindicação.",
+        "A batida dos 372 dias, que pedia conta mental, virou uma imagem sem conta (sugestão da PR de mostrar o relógio). O T-rex, convidado já produzido do catálogo, atravessa o fundo segurando um relógio que marca 23:30, com a legenda '~70 milhões de anos atrás: dia de ~23h30'. São 3 s sem fala, e o rig é reaproveitado.",
+        "A causa (as marés) foi fundida na mesma batida da pergunta 'de quem é a culpa?'. O mecanismo é explicado uma vez, numa frase, e prepara a pergunta final.",
+        "O título mudou para não coincidir com o da AL-1."
+      ],
+      "resposta_objecoes": [
+        {
+          "objecao": "Duplicata da AL-1 (PR, CI, TH, AL).",
+          "resposta": "Aceito. É UM episódio. A base é a CD-2, que tem a caixa de mudança, o mini-eclipse e o gancho em primeira pessoa. Da AL-1 vieram, com crédito, a pergunta de dois lados e a meta de duração. Recomendo que a AL-1 não ocupe vaga separada."
+        },
+        {
+          "objecao": "Trilha Mixkit do music_lib contraria 'trilhas originais' e pode receber reivindicação indevida (PR, CI, TH, AL).",
+          "resposta": "Aceito sem ressalva: foi um erro meu de produção. A balada agora é original, de trilha.py, entregue ao motor 7 como arquivo de trilha no lugar de MUSIC/MUSIC2. Que o motor 7 aceite essa troca sem mudar o código é hipótese a conferir."
+        },
+        {
+          "objecao": "A batida 22–31 s (372 dias, dia mais curto) exige conta mental e desvia da promessa (PR, AL).",
+          "resposta": "Aceito em parte. O dado não foi cortado, como o AL sugeriu, porque a frase 'fui eu que freei vocês' é a prova de que a Lua 'mexe' com a Terra, e isso sustenta a pergunta da culpa. Mas virou imagem: o T-rex com o relógio em 23:30 passa em 3 s, sem fala e sem conta. A batida tinha 9 s e agora divide 6 s com a causa."
+        },
+        {
+          "objecao": "Falta gatilho de comentário explícito (PR, TH, AL).",
+          "resposta": "Aceito. A pergunta 'De quem é a culpa: da Terra ou da Lua?' entra como legenda grande depois do eclipse. Rebato só a ideia de trocar o final emotivo pela pergunta: '…ela vai voltar, né?', do Mago sozinho na penumbra, é a imagem de que as pessoas vão se lembrar e continua. A pergunta vem logo depois, em 3 s, antes do loop."
+        },
+        {
+          "objecao": "Cinco informações em 42 s atropelam a piada do término (CI).",
+          "resposta": "Aceito. Ficaram três falas de dado (3,8 cm e a unha, os espelhos e o laser, as marés) e uma imagem muda (o relógio do T-rex). A cena do término tem mais tempo proporcional nos 36 s."
+        },
+        {
+          "objecao": "O fato '3,8 cm por ano' é muito batido em pt-BR (CI, TH).",
+          "resposta": "Rebato como motivo para rebaixar a ideia, mas aceito o diagnóstico. As matérias citadas pelo CI dão o NÚMERO; nenhuma delas tem a Lua com uma caixa de mudança 'COISAS DA LUA' nem um eclipse feito com a luminária do estúdio. Um fato conhecido até ajuda a comédia, porque a pessoa reconhece o número e ri do enquadramento. O diferencial é a cena, e foi a cena que eu reforcei."
+        },
+        {
+          "objecao": "A piada 'Lua se afastando como um ex' talvez já circule em memes (TH).",
+          "resposta": "Rebato: o próprio avaliador marca isso como hipótese sem dado. Mesmo que o trocadilho circule, a peça não depende dele. Ela depende da caixa de mudança, do retrorrefletor como 'prova' da separação e do eclipse que apaga o estúdio, e nenhum desses é um trocadilho em texto."
+        }
+      ],
+      "nova_versao": {
+        "titulo": "Entrevista Impossível: a Lua fez as malas (3,8 cm por ano)",
+        "formato": "Podcast do Mago / Entrevistas Impossíveis (motor 7, roteiro corte3_*), em fusão com a AL-1 (crédito: pergunta de dois lados e duração enxuta). A convidada nova é a Lua em pixel art, numa 'DR' com caixa de mudança. Precisa: retrato da Lua via repaint.py + json do rig, voz sintética nova em tts/refs/, foto NASA do retrorrefletor (domínio público), balada original em trilha.py entregue ao motor 7 no lugar da trilha do music_lib. Ponta do T-rex do catálogo com o rig existente e um relógio em pixel art novo.",
+        "roteiro_resumido": [
+          "QUADRO 0 (imagem): estúdio neon roxo e rosa do podcast. Na cadeira do convidado, a Lua em pixel art, cinza-perolada, com crateras e olheiras, abraçada a uma caixa de papelão escrita 'COISAS DA LUA'. Legenda: 'ELA TÁ INDO EMBORA: 3,8 CM POR ANO'. SOM: motivo do Mago cortado por um suspiro longo da Lua.",
+          "0–4 s: 0,6 s de silêncio; a Lua, olhando para a câmera: 'Terra, a gente precisa conversar. Eu tô indo embora.' Mago em close 5x: 'Como assim?!' Figurinha '?!'. SOM: obturador + impacto em 3 camadas.",
+          "4–10 s: Lua: '3,8 centímetros por ano. Mais ou menos o que a sua unha cresce.' Contraplano: o Mago encara a própria unha, horrorizado. SOM: a música para antes do número e entra um pop afinado no '3,8'.",
+          "10–17 s: Mago: 'E como vocês sabem?' Lua: 'Os astronautas deixaram espelhos aqui em 1969. Vocês atiram laser em mim até hoje.' Entra a foto NASA do retrorrefletor da Apollo 11, com brilho e partículas. SOM: bipe de laser com eco de ida e volta e swell; a trilha troca para a balada na pausa.",
+          "17–23 s: Mago: 'Mas de quem é a culpa?' Lua: 'Das marés de vocês. Elas me empurram e, de troco, o seu dia fica mais longo.' Enquanto ela fala, o T-rex do catálogo atravessa o fundo do estúdio segurando um relógio que marca 23:30. Legenda: '~70 MILHÕES DE ANOS ATRÁS: DIA DE ~23H30'. Sem fala do T-rex. SOM: tique de relógio que desacelera.",
+          "23–33 s, FINAL MEMORÁVEL: a Lua se levanta com a caixa, vai saindo e se vira: 'Aproveita. Hoje eu ainda cubro o Sol certinho. Um dia, longe demais, não vou cobrir mais.' Ela passa na frente da luminária redonda do estúdio, o cenário escurece num mini-eclipse em pixel art com o anel de luz em volta dela, e o Mago, sozinho na penumbra: '…ela vai voltar, né?' SOM: 1 s de quase silêncio, só o zumbido do neon caindo; motivo do Mago em lá menor.",
+          "33–36 s: legenda grande no escuro: 'DE QUEM É A CULPA: DA TERRA OU DA LUA?' (crédito AL-1). A luz volta e o corte leva ao quadro 0: 'Terra, a gente precisa conversar.' (loop)."
+        ],
+        "duracao_s": 36,
+        "audio": "Trilha ORIGINAL em trilha.py, em dois trechos: um começo leve e uma balada triste, com a troca escondida na pausa antes da foto do retrorrefletor. Nada do music_lib e nada de terceiros. Efeitos da identidade sonora (sons.py): obturador + impacto no anúncio, pop afinado no '3,8', swell até a foto, bipe de laser sintetizado com eco de ida e volta, tique de relógio desacelerando na passagem do T-rex. Pausas: 0,6 s antes de 'Eu tô indo embora' e 1 s de quase silêncio no eclipse, só com o neon caindo. Final: motivo do Mago (harpa A-C#-E-A) transposto para lá menor, e a balada termina no acorde inicial para o loop ficar sem emenda. Mixagem padrão do motor 7: Mago à esquerda, Lua à direita, -14 LUFS.",
+        "titulo_publicacao": "A Lua fez as malas: ela tá indo embora 3,8 cm por ano 🌙💔",
+        "descricao": "Entrevista Impossível com a Lua: ela se afasta da Terra cerca de 3,8 cm por ano, medido por laser nos espelhos que a Apollo 11 deixou lá em 1969. A causa são as marés, que também deixam o dia da Terra mais longo: há uns 70 milhões de anos o dia tinha cerca de 23h30. O fim dos eclipses totais é uma projeção de longuíssimo prazo. E aí: de quem é a culpa, da Terra ou da Lua? Foto: NASA (domínio público). Vozes sintéticas, trilha e efeitos originais. #EntrevistasImpossiveis #Lua #curiosidades",
+        "evidencias": [
+          {
+            "tipo": "fato",
+            "texto": "A Lua se afasta da Terra cerca de 3,8 cm por ano (a JPL cita ~3,7 cm), medido pelo Lunar Laser Ranging com retrorrefletores deixados pelas missões Apollo a partir da Apollo 11 (1969).",
+            "fonte": "https://science.nasa.gov/moon/ ; https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html"
+          },
+          {
+            "tipo": "fato",
+            "texto": "Uma concha fóssil de rudista de ~70 milhões de anos indica um ano de ~372 dias e um dia de ~23,5 horas (de Winter et al., 2020). O valor vai na legenda do relógio como aproximação.",
+            "fonte": "https://doi.org/10.1029/2019PA003723"
+          },
+          {
+            "tipo": "fato",
+            "texto": "O atrito de maré transfere momento angular da rotação da Terra para a órbita da Lua: a Lua se afasta e o dia da Terra se alonga.",
+            "fonte": "https://en.wikipedia.org/wiki/Tidal_acceleration"
+          },
+          {
+            "tipo": "hipotese",
+            "texto": "O T-rex viveu no fim do Cretáceo (~68 a 66 milhões de anos), perto dos ~70 milhões de anos da concha. A ponta dele é uma licença cômica de 'época dos dinossauros', e a legenda traz a data da medição, não a do T-rex.",
+            "fonte": ""
+          },
+          {
+            "tipo": "hipotese",
+            "texto": "A comparação com a unha (aprox. 3 a 4 cm por ano nas mãos) é usual em divulgação, mas precisa de fonte conferida antes de gravar; a fala usa 'mais ou menos'.",
+            "fonte": ""
+          },
+          {
+            "tipo": "hipotese",
+            "texto": "O fim dos eclipses totais é uma projeção de longo prazo sem número conferido nesta fase; o roteiro diz só 'um dia'.",
+            "fonte": ""
+          },
+          {
+            "tipo": "hipotese",
+            "texto": "O motor 7 deve aceitar uma trilha gerada por trilha.py no lugar de MUSIC/MUSIC2 sem mudança estrutural; conferir na produção.",
+            "fonte": ""
+          },
+          {
+            "tipo": "fato",
+            "texto": "O motor 7 já faz close 5x, contraplano de reação, figurinhas, foto real com brilho e partículas, troca de trilha na pausa e loop; o T-rex já tem retrato e rig de episódio anterior do catálogo.",
+            "fonte": "tools/estudio_mago/README.md"
+          }
+        ]
+      },
+      "retirada": false
+    }
+  ]
+}

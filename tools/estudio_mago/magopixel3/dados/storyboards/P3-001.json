@@ -1,0 +1,84 @@
+{
+ "camera": {"CAM_DY": 10},
+ "eventos": [
+  {"fala": 0, "efeito": "zoom", "ancora": "inicio", "offset": 0.0, "dur": 0.6, "params": {"forca": 0.14}, "motivo": "Impacto no quadro 0 junto com o gancho_tela automático, sem card por cima dele."},
+  {"fala": 0, "efeito": "tremor", "ancora": "inicio", "offset": 1.4, "dur": 0.4, "params": {"forca": 8}, "motivo": "Sacode leve em 'No Brasil!', a palavra que prende. Fica forte só um efeito por vez."},
+
+  {"fala": 1, "efeito": "zoom", "ancora": "inicio", "offset": 0.0, "dur": 0.5, "params": {"forca": 0.08}, "motivo": "Zoom cômico no 'Não é meu!' do REX, ofendido."},
+  {"fala": 1, "efeito": "card", "ancora": "inicio", "offset": 2.6, "dur": 2.4, "params": {"texto": "ARATASAURUS", "posicao": "base", "cor": [255, 215, 30], "tamanho": 84}, "motivo": "O nome é difícil de ouvir: escrito grande, ele vira memorável. Só o nome (o compilador não quebra linha); o Ceará já está no gancho_tela fixo. Base, sobre o peito do REX, longe da crista."},
+
+  {"fala": 2, "efeito": "zoom", "ancora": "inicio", "offset": 0.0, "dur": 0.5, "params": {"forca": 0.1}, "motivo": "Ênfase na pergunta 'Sangue líquido?', que é a dúvida do espectador."},
+
+  {"fala": 3, "efeito": "card", "ancora": "inicio", "offset": 0.3, "dur": 2.6, "params": {"texto": "NÃO É LÍQUIDO", "posicao": "base", "cor": [120, 230, 255], "tamanho": 84}, "motivo": "Responde por escrito o 'Sangue líquido?' do Mago e corrige a promessa. Antes era 'SINAIS QUÍMICOS', que repetia a legenda 'Sinais químicos de HEME' no mesmo instante."},
+  {"fala": 3, "efeito": "brilho", "ancora": "inicio", "offset": 3.6, "dur": 1.8, "params": {"raio": 170, "cor": [230, 60, 60], "dy": 0}, "motivo": "Pulso vermelho no REX em 'bolinhas tipo hemácia': a cor do sangue sem mostrar sangue."},
+  {"fala": 3, "efeito": "card", "ancora": "inicio", "offset": 4.0, "dur": 2.2, "params": {"texto": "VIROU PEDRA", "posicao": "base", "cor": [255, 215, 30], "tamanho": 84}, "motivo": "Fecha a explicação em linguagem de quem vê sem som e quebra os 6 s da fala mais longa. Antes era 'VIRARAM MINERAL', quase igual a 'mineralizadas' da legenda. Casa com o som de pedra."},
+
+  {"fala": 4, "efeito": "zoom", "ancora": "inicio", "offset": 0.0, "dur": 0.5, "params": {"forca": 0.08}, "motivo": "Batida curta na pergunta 'Osso de quantos anos?', que prepara o contador."},
+
+  {"fala": 5, "efeito": "contador", "ancora": "inicio", "offset": 0.1, "dur": 2.6, "params": {"de": 0, "ate": 115, "casas": 0, "sufixo": " MI ANOS", "cor": [255, 255, 255], "tamanho": 120, "y": 560}, "motivo": "A idade sobe na tela enquanto é falada. 115 + ' MI ANOS' evita '115.000.000' poluído."},
+  {"fala": 5, "efeito": "card", "ancora": "inicio", "offset": 3.0, "dur": 2.3, "params": {"texto": "PODE NÃO SER SANGUE", "posicao": "base", "cor": [255, 120, 40], "tamanho": 84}, "motivo": "A contestação fica visível antes do clímax, para o vídeo não vender certeza. Diz o que a contestação significa em vez de repetir 'outros cientistas contestam' da legenda. Entra só depois que o contador sai, junto do clang."},
+
+  {"fala": 6, "efeito": "escurecer", "ancora": "inicio", "offset": 0.0, "dur": 3.0, "params": {"intensidade": 0.5}, "motivo": "O tom vira mistério (emocao mystic) na virada para o clímax."},
+  {"fala": 6, "efeito": "card", "ancora": "inicio", "offset": 1.5, "dur": 1.8, "params": {"texto": "LEMBRA DE 2018?", "posicao": "base", "cor": [255, 215, 30], "tamanho": 84}, "motivo": "Prepara quem lembra do incêndio sem entregar a revelação. Ajuste do QA (revisão final rodada 2): era 'LEMBRA DESSE ANO?'; agora nomeia o ano como pergunta ao espectador, sem ser só o '2018?' idêntico à legenda."},
+
+  {"fala": 7, "efeito": "holofote", "ancora": "inicio", "offset": 0.0, "dur": 1.7, "params": {"intensidade": 0.85, "raio": 260}, "motivo": "Luz só no REX em 'Tava no Museu Nacional': suspense antes da palavra fogo."},
+  {"fala": 7, "efeito": "card", "ancora": "inicio", "offset": 0.3, "dur": 1.8, "params": {"texto": "RIO DE JANEIRO", "posicao": "base", "cor": [255, 255, 255], "tamanho": 84}, "motivo": "Situa o Museu Nacional para quem assiste sem som. Antes era 'MUSEU NACIONAL', que repetia o começo da legenda no mesmo instante."},
+  {"fala": 7, "efeito": "tinta", "ancora": "inicio", "offset": 1.9, "dur": 2.6, "params": {"cor": [255, 110, 30], "intensidade": 0.35}, "motivo": "'Pegou fogo': o estúdio ganha luz laranja de incêndio. É o único efeito forte nesse trecho; o tremor ficou de fora para não empilhar."},
+  {"fala": 7, "efeito": "neve", "ancora": "inicio", "offset": 2.0, "dur": 2.8, "params": {"cor": [120, 120, 120], "quantidade": 45}, "motivo": "Neve cinza caindo como cinzas: é atmosfera, não impacto, e acompanha a tinta."},
+  {"fala": 7, "efeito": "card", "ancora": "inicio", "offset": 3.0, "dur": 1.6, "params": {"texto": "O FÓSSIL ESCAPOU", "posicao": "base", "cor": [120, 230, 255], "tamanho": 84}, "motivo": "Alívio em 'num anexo que o fogo poupou': o fóssil sobreviveu. Ajuste do QA (rodada 2): offset 3,0 e dur 1,6 fazem o card sair em 4,6 s, dentro da fala 7 (estimada em 4,83 s) e cerca de 0,5 s antes de 'CHUTA AÍ!' da fala 8, sem dois cards na base ao mesmo tempo."},
+
+  {"fala": 8, "efeito": "zoom", "ancora": "inicio", "offset": 0.0, "dur": 0.5, "params": {"forca": 0.1}, "motivo": "Ênfase na pergunta do nome, que arma a segunda revelação."},
+  {"fala": 8, "efeito": "card", "ancora": "inicio", "offset": 0.3, "dur": 1.8, "params": {"texto": "CHUTA AÍ!", "posicao": "base", "cor": [255, 215, 30], "tamanho": 84}, "motivo": "Convida o espectador a adivinhar o nome antes da resposta. Antes era 'ARATA QUER DIZER...?', que repetia a fala (sem legenda própria, a legenda mostra o texto falado)."},
+
+  {"fala": 9, "efeito": "card", "ancora": "inicio", "offset": 0.5, "dur": 2.2, "params": {"texto": "NASCIDO DO FOGO", "posicao": "base", "cor": [255, 120, 40], "tamanho": 96}, "motivo": "O payoff do clímax escrito: o nome ecoa o incêndio. Tamanho 96 e base pedidos pelo QA."},
+  {"fala": 9, "efeito": "particulas", "ancora": "inicio", "offset": 0.6, "dur": 1.4, "params": {"semente": 7, "cores": [[255, 110, 30], [255, 200, 40], [200, 40, 20], [255, 255, 200]], "quantidade": 36}, "motivo": "Estouro de brasas saindo do REX em 'nascido do fogo'. As partículas foram guardadas para este momento."},
+  {"fala": 9, "efeito": "zoom", "ancora": "inicio", "offset": 2.9, "dur": 0.6, "params": {"forca": 0.1}, "motivo": "Zoom cômico em 'Meu primo é mais dramático que eu', no tempo da risada."},
+
+  {"fala": 10, "efeito": "brilho", "ancora": "inicio", "offset": 0.0, "dur": 0.9, "params": {"raio": 160, "cor": [200, 140, 255], "dy": 0}, "motivo": "Brilho mágico roxo acompanha o gesto 'cast' do Mago em 'Dá pra clonar?'."},
+  {"fala": 10, "efeito": "card", "ancora": "inicio", "offset": 0.1, "dur": 1.6, "params": {"texto": "DINO DE ESTIMAÇÃO?", "posicao": "base", "cor": [200, 140, 255], "tamanho": 84}, "motivo": "Escreve a fantasia do Mago em vez de repetir 'Dá pra clonar?' da legenda, e arma o 'dino de bolso' da resposta. 1,6 s (era 0,9): a fala é curta e o card 'NADA DE CLONE' entra no mesmo lugar logo depois."},
+
+  {"fala": 11, "efeito": "tremor", "ancora": "inicio", "offset": 0.0, "dur": 0.5, "params": {"forca": 14}, "motivo": "O 'Não!' com tapa (gesto slap) do REX corta a fantasia do clone."},
+  {"fala": 11, "efeito": "card", "ancora": "inicio", "offset": 0.5, "dur": 2.2, "params": {"texto": "NADA DE CLONE", "posicao": "base", "cor": [120, 230, 255], "tamanho": 84}, "motivo": "Responde ao pedido de clone com a conclusão honesta. Troca pedida pelo QA, porque 'SÓ RASTRO DE MOLÉCULA' repetia a legenda."},
+  {"fala": 11, "efeito": "zoom", "ancora": "inicio", "offset": 3.0, "dur": 0.6, "params": {"forca": 0.08}, "motivo": "Ênfase na pergunta final, que convida a comentar."},
+  {"fala": 11, "efeito": "card", "ancora": "inicio", "offset": 3.0, "dur": 1.8, "params": {"texto": "VOTA NOS COMENTÁRIOS", "posicao": "base", "cor": [255, 215, 30], "tamanho": 84}, "motivo": "Transforma a pergunta em ação e fica na tela até o fim. Antes era 'SANGUE OU NÃO?', que repetia a legenda 'é sangue ou não é?' e cobria a crista do REX no topo."}
+ ],
+ "sons": [
+  {"fala": 0, "som": "coracao", "ancora": "inicio", "offset": 0.4, "vol": 0.05, "params": {"batidas": 2}, "motivo": "Leitmotiv do 'sangue': 2 batimentos graves começam na palavra 'sangue' e param antes de 'No Brasil!', deixando o espaço livre para o impacto."},
+  {"fala": 0, "som": "impacto", "ancora": "inicio", "offset": 1.4, "vol": 0.09, "params": {"peso": 0.8}, "motivo": "Batida seca em 'No Brasil!', junto com o tremor do AD: é a palavra que prende, e o ouvido recebe o mesmo soco que o olho."},
+
+  {"fala": 1, "som": "pop", "ancora": "inicio", "offset": 0.0, "vol": 0.04, "params": {"nota": 5}, "motivo": "Respiro cômico no 'Não é meu!' ofendido do REX, com o zoom: tira o peso da trilha magma logo depois do gancho."},
+  {"fala": 1, "som": "whoosh", "ancora": "inicio", "offset": 2.6, "vol": 0.05, "params": {"dur": 0.35, "direcao": 1}, "motivo": "Entrada do card 'ARATASAURUS, DO CEARÁ': o whoosh baixo marca o nome difícil sem cobrir a pronúncia."},
+
+  {"fala": 2, "som": "coracao", "ancora": "inicio", "offset": 0.1, "vol": 0.04, "params": {"batidas": 2}, "motivo": "O batimento volta em 'Sangue líquido?': o leitmotiv amarra a pergunta do Mago ao gancho, mais baixo que no início para ficar sob a voz curta."},
+
+  {"fala": 3, "som": "bipe", "ancora": "inicio", "offset": 0.3, "vol": 0.03, "params": {"freq": 1800}, "motivo": "Bipe de laboratório discreto no card 'SINAIS QUÍMICOS': soa como instrumento de medição, reforçando que é sinal químico, não sangue."},
+  {"fala": 3, "som": "pedra", "ancora": "inicio", "offset": 4.0, "vol": 0.05, "params": {}, "motivo": "Batida de rocha no card 'VIRARAM MINERAL': o som diz 'virou pedra' e quebra o trecho mais longo da explicação."},
+
+  {"fala": 4, "som": "tique", "ancora": "inicio", "offset": 0.0, "vol": 0.04, "params": {"pan": 0.0}, "motivo": "Tique de relógio no zoom de 'Osso de quantos anos?': a pergunta é sobre tempo e prepara o contador."},
+
+  {"fala": 5, "som": "swell", "ancora": "inicio", "offset": 0.1, "vol": 0.04, "params": {"dur": 2.4}, "motivo": "Crescendo baixo enquanto o contador sobe até 115 MI ANOS: o som acompanha a escala do número sem disputar com 'Cento e quinze milhões'."},
+  {"fala": 5, "som": "clang", "ancora": "inicio", "offset": 3.0, "vol": 0.05, "params": {"altura": 0.7}, "motivo": "Clang grave e curto no card 'CIENTISTAS CONTESTAM': uma objeção audível, para a dúvida científica não passar despercebida."},
+
+  {"fala": 6, "som": "rangido", "ancora": "inicio", "offset": 0.2, "vol": 0.04, "params": {"intensidade": 0.5}, "motivo": "Rangido de estrutura antiga sob o escurecer 'mystic': prenuncia o prédio do museu sem dizer nada ainda."},
+  {"fala": 6, "som": "tique", "ancora": "inicio", "offset": 1.5, "vol": 0.04, "params": {"pan": 0.0}, "motivo": "Tique no card '2018?': marca o ano como data no relógio, antes do silêncio da revelação."},
+
+  {"fala": 7, "som": "interruptor", "ancora": "inicio", "offset": 0.0, "vol": 0.04, "params": {}, "motivo": "Clique de luz quando o holofote acende no REX, logo depois do silêncio: o único som do trecho até 'pegou fogo'."},
+  {"fala": 7, "som": "impacto", "ancora": "inicio", "offset": 1.9, "vol": 0.09, "params": {"peso": 0.7}, "motivo": "Batida seca e grave em 'pegou fogo', junto com a tinta laranja (o AD deixou o impacto para o som, sem tremor). Sem brilho nem whoosh por cima: o incêndio de 2018 é memória sensível e não pode soar como diversão."},
+
+  {"fala": 8, "som": "whoosh", "ancora": "inicio", "offset": 0.0, "vol": 0.05, "params": {"dur": 0.4, "direcao": -1}, "motivo": "Whoosh no zoom + card 'ARATA QUER DIZER...?': reacelera o ritmo depois do momento pesado e arma a segunda revelação."},
+
+  {"fala": 9, "som": "swell", "ancora": "inicio", "offset": 0.0, "vol": 0.04, "params": {"dur": 0.6}, "motivo": "Sobe da pausa até 'nascido do fogo': o crescendo curto desemboca exatamente no card e nas brasas."},
+  {"fala": 9, "som": "brilho", "ancora": "inicio", "offset": 0.6, "vol": 0.05, "params": {"notas": 6}, "motivo": "Faíscas sonoras sincronizadas com o estouro de partículas de brasa: aqui o fogo é o nome, não a tragédia, e pode brilhar."},
+  {"fala": 9, "som": "pop", "ancora": "inicio", "offset": 2.9, "vol": 0.04, "params": {"nota": 6}, "motivo": "Pop cômico no zoom de 'Meu primo é mais dramático que eu', no tempo da risada: devolve o humor depois do clímax."},
+
+  {"fala": 10, "som": "brilho", "ancora": "inicio", "offset": 0.0, "vol": 0.04, "params": {"notas": 4}, "motivo": "Brilho mágico curto no gesto 'cast' e no brilho roxo de 'Dá pra clonar?': a fantasia do Mago soa como feitiço."},
+
+  {"fala": 11, "som": "bipe", "ancora": "inicio", "offset": 0.0, "vol": 0.04, "params": {"freq": 320}, "motivo": "Bipe grave de 'erro' no 'Não!' com tapa e tremor: corta o feitiço do clone com humor, sem empilhar outro impacto."},
+  {"fala": 11, "som": "whoosh", "ancora": "inicio", "offset": 3.0, "vol": 0.05, "params": {"dur": 0.35, "direcao": 1}, "motivo": "Whoosh no zoom e no card 'SANGUE OU NÃO?': puxa o ouvido para a pergunta que pede comentário."},
+  {"fala": 11, "som": "coracao", "ancora": "inicio", "offset": 3.4, "vol": 0.04, "params": {"batidas": 2}, "motivo": "O leitmotiv do sangue fecha o vídeo sob 'é sangue ou não é?', ecoando o gancho e deixando a dúvida pulsando para o comentário."}
+ ],
+ "silencios": [
+  {"fala": 7, "antes": 0.6, "motivo": "A trilha some na pausa de 0,55 s entre '...em dois mil e dezoito?' e 'Tava no Museu Nacional': o vazio prepara a revelação do incêndio, e o holofote entra no silêncio."},
+  {"fala": 9, "antes": 0.5, "motivo": "Respiro antes de 'Arata é nascido do fogo': segundo e último corte da trilha, para a resposta do nome cair limpa, com o swell e as brasas."}
+ ]
+}

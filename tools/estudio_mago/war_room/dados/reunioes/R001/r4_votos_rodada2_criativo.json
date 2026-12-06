@@ -1,0 +1,35 @@
+{
+  "agente": "criativo",
+  "votos": [
+    {
+      "proposta": "TH-1",
+      "notas": {
+        "gancho": 17,
+        "retencao": 16,
+        "compartilhamento": 12,
+        "originalidade": 11,
+        "interesse": 9,
+        "reassistir": 8,
+        "comentarios": 9
+      },
+      "voto": "aprovo",
+      "justificativa": "Nesta rodada caiu a minha condição de produção: a fala da direção 'lado norte' saiu do roteiro, e com ela a dependência do Stellarium. Entrou 'depois da meia-noite, longe da luz da cidade, olhando pro céu todo', que não afirma nada sem fonte. O mapa de 10–18 s deixou de ser diagrama: a câmera acompanha a Terra entrando no rastro e os grãos acendem como os mini-meteoros do espirro. Assim a explicação reaproveita uma imagem que o espectador já entendeu, e o Mago minúsculo abrindo um guarda-chuva é piada visual sem fala, no tom do canal. O risco de luz que cruza a janela neon no quadro 0, com o mesmo 'whoosh' do espirro, é um detalhe plantado barato e dá um motivo real para rever: na segunda vez ele é 'um grão do Phaethon'. Por isso subo retenção e reassistir em 1 ponto cada. Como produção, tudo o que entrou é partícula e um sprite pequeno sobre o motor 3/7, então o prazo de 10/12 continua realista. A originalidade fica em 11 porque a silhueta de rocha incandescente ainda encosta na CI-2. A separação no calendário, que o autor confirmou, resolve isso na publicação, não no conceito.",
+      "objecao": ""
+    },
+    {
+      "proposta": "CI-1",
+      "notas": {
+        "gancho": 16,
+        "retencao": 16,
+        "compartilhamento": 12,
+        "originalidade": 12,
+        "interesse": 8,
+        "reassistir": 7,
+        "comentarios": 8
+      },
+      "voto": "aprovo",
+      "justificativa": "A revisão fez exatamente o que eu pedi na rodada 1. O vídeo ficou com dois mundos (tronco por dentro e céu sobre a floresta), e o percurso horizontal 'km desde o oceano' virou o eixo vertical de altitude, que é o nativo do motor 8, com as camadas de céu do Portal #2. A torneira, a cidade e o mapa saíram, e os Andes e o Amazonas viraram camadas de fundo do mesmo cenário. Isso tira o custo desproporcional que motivou meu 'rejeito'. A legenda densa de Ribeirão Preto aos 26–34 s virou a imagem que este vídeo tinha de ter desde o início: a fita neon rosa do rio voador em cima e o rio Amazonas embaixo, no mesmo quadro, com as barras de ~20 contra ~17 bilhões de t por dia. O gancho 'A floresta joga mais água pro céu que o Amazonas pro mar' agora é pago por números com fonte e ditos como estimativa, sem o descompasso entre promessa de chuva e dado de umidade. Ainda assim, as notas ficam abaixo das do TH-1, por três motivos. O quadro 0 é uma raiz com uma gota, e a imagem forte só chega aos 14 s. A subida com contador de altitude repete o movimento do Portal #2, o que limita a originalidade. E a gota Pingo com poses e o interior do tronco continuam sendo assets novos, mais caros que um convidado do podcast.",
+      "objecao": "Não impede o voto, mas é condição de produção. O quadro 0 deveria antecipar o contraste: por exemplo, um reflexo rosa do rio voador na gota da raiz, para não abrir com a imagem mais fraca do vídeo. O fmt_value do motor 8 hoje só formata m e km inteiros, então '~40 m' e '~1.500 m' precisam ser conferidos no contador antes do render. A fonte dos ~1.000 L/dia (nationalgeographicbrasil.com) estava fora da rede em outra consulta desta reunião e precisa ser confirmada ou trocada pela FAPESP."
+    }
+  ]
+}

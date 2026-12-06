@@ -1,0 +1,104 @@
+{
+ "agente": "audio",
+ "rodada": 1,
+ "avaliacoes": [
+  {
+   "ideia": "I1",
+   "notas": {"viralizacao": 21, "gancho": 17, "retencao": 17, "originalidade": 13, "execucao": 9, "compartilhamento": 9},
+   "voto": "aprovo",
+   "justificativa": "Tem dois momentos sonoros fortes e distintos: 'sangue' pede s_coracao (batimento grave, 3 batidas, vol 0,05) logo no gancho, e o incêndio do Museu Nacional pede silêncio de 0,6 s seguido de s_impacto + s_rangido. A trilha magma combina com fogo e peso do REX (voz grave). O arco 'lagarto nascido do fogo' dá uma virada de dinâmica (do pesado para o respiro) que segura a atenção no meio do vídeo.",
+   "pontos_fracos": [
+    "O incêndio é memória sensível para o público: o impacto não pode soar como 'diversão'; precisa ser seco, sem brilho por cima.",
+    "Trilha magma corre o risco de deixar o vídeo todo pesado e cansar; o humor do REX com ciúme precisa de um respiro sonoro (pop)."
+   ],
+   "sugestoes": [
+    "Gancho: s_coracao (batidas 3, vol 0,05) começando junto com 'sangue', parando seco antes de 'aqui no Brasil' + s_impacto peso 0,8 vol 0,10.",
+    "Silêncio de 0,6 s antes de 'o prédio pegou fogo'; depois s_rangido intensidade 0,7 vol 0,05 (estrutura cedendo), sem whoosh.",
+    "Piada do 'clonar?': s_bipe vol 0,04 como 'erro' na resposta 'Não!', para quebrar o tom pesado.",
+    "Trilha: magma."
+   ]
+  },
+  {
+   "ideia": "I2",
+   "notas": {"viralizacao": 17, "gancho": 16, "retencao": 14, "originalidade": 11, "execucao": 9, "compartilhamento": 8},
+   "voto": "rejeito",
+   "justificativa": "Do lado sonoro, falta um evento de impacto ou suspense: a virada de cor só rende um s_brilho/s_pop e a pose numa perna é estática, sem som natural que a represente. Nenhuma das três trilhas casa bem (abismo e magma são escuras demais, orbita é 'espaço'), então a dinâmica fica plana do começo ao fim. É fácil de produzir, mas o som não teria como ajudar a segurar a retenção entre o gancho e a pergunta final.",
+   "pontos_fracos": [
+    "Sem momento de suspense que justifique um silêncio antes da revelação.",
+    "Trilha da casa mal ajustada ao tom leve e colorido do flamingo.",
+    "O detalhe do 'flamingo morto equilibrado' pede um som cômico, e um som cômico pode puxar o tom para o mórbido."
+   ],
+   "sugestoes": [
+    "Se seguir: s_pop em escada (notas 4, 5, 6, vol 0,04) acompanhando o cinza virando rosa, num efeito de 'tinta'.",
+    "Construir suspense com s_tique (vol 0,03) na pergunta 'quanto tempo ele aguenta numa perna?' e silêncio de 0,5 s antes da resposta.",
+    "Trilha: orbita, com volume baixo, por ser a única brilhante."
+   ]
+  },
+  {
+   "ideia": "I3",
+   "notas": {"viralizacao": 20, "gancho": 18, "retencao": 17, "originalidade": 13, "execucao": 9, "compartilhamento": 8},
+   "voto": "aprovo",
+   "justificativa": "É a ideia com mais material sonoro da casa: s_rangido é literalmente o gelo estalando, s_splash é o bloco se partindo, e o tom de obituário pede s_coro baixo e um silêncio real antes de 'ele morreu'. A trilha abismo (escura, lenta) é feita para isso. O arco emocional (morte, depois a explosão de vida microscópica) dá uma subida de dinâmica com s_brilho no final, o que é raro e memorável.",
+   "pontos_fracos": [
+    "O tom sad/mystic com trilha lenta pode derrubar a retenção no meio se não houver pulso; é preciso um evento sonoro a cada poucos segundos.",
+    "s_coro longo (4 s) compete com a voz média do BERG se ficar acima de 0,04."
+   ],
+   "sugestoes": [
+    "Gancho: silêncio de 0,7 s antes de 'Ele morreu este ano' e s_impacto peso 0,6 vol 0,08 na palavra 'morreu'.",
+    "Viagem de 40 anos: s_rangido (intensidade 0,6, vol 0,05) em cada etapa (soltou, ficou preso, derivou); fazer o desmanche com s_splash vol 0,07.",
+    "Vida microscópica: s_brilho (notas 8, vol 0,05) para virar o tom de luto em maravilha.",
+    "Pergunta final: s_coro dur 2,5 vol 0,03, só no fecho.",
+    "Trilha: abismo."
+   ]
+  },
+  {
+   "ideia": "I4",
+   "notas": {"viralizacao": 19, "gancho": 17, "retencao": 16, "originalidade": 12, "execucao": 9, "compartilhamento": 9},
+   "voto": "aprovo",
+   "justificativa": "A metáfora de hospital dá um momento sonoro claro e só nosso: s_bipe soa como monitor cardíaco e s_coracao como paciente, o que transforma o 'formigueiro-enfermaria' em cena de plantão. Os números 90% vs 22% em 36 horas casam com s_tique contando as horas e com um silêncio de 0,5 s antes do 22%. A dinâmica é tensão (infecção) e depois alívio (cura), um arco que o som sabe conduzir.",
+   "pontos_fracos": [
+    "Nenhuma trilha fala de 'micro/insetos'; abismo resolve a tensão, mas pesa o tom de humor da FÁTIMA.",
+    "Excesso de bipes pode virar ruído e irritar; limitar a 2 ou 3 ocorrências."
+   ],
+   "sugestoes": [
+    "Gancho: s_bipe freq 2400 vol 0,04 duas vezes, como monitor, sob 'tem enfermeira'.",
+    "Bloco da infecção: s_coracao batidas 4 vol 0,05 acelerando a tensão; s_tique vol 0,03 no contador das 36 horas.",
+    "Silêncio de 0,5 s antes de 'só 22%' e s_brilho vol 0,05 na cura.",
+    "Trilha: abismo baixo na tensão; se o SM quiser mais leveza, orbita."
+   ]
+  },
+  {
+   "ideia": "I5",
+   "notas": {"viralizacao": 19, "gancho": 18, "retencao": 15, "originalidade": 11, "execucao": 9, "compartilhamento": 9},
+   "voto": "aprovo",
+   "justificativa": "O 'atrasou' é piada de timing e o som segura isso: s_tique como relógio impaciente durante a promessa de 2028, corte seco e s_clang na palavra 'Atrasou'. O camundongo peludo pede s_pop agudo (contraste cômico com a voz grave do MANECO), e os 22 meses de gestação pedem s_coracao. O vídeo tem três momentos sonoros bem marcados num roteiro curto.",
+   "pontos_fracos": [
+    "Tema de laboratório/genes tende a virar explicação falada sem eventos; o meio (60 para 150 genes) é o ponto fraco de retenção.",
+    "magma combina com o peso do mamute, mas não com o humor; o vídeo pode ficar sério demais."
+   ],
+   "sugestoes": [
+    "Gancho: s_tique vol 0,04 em 3 pulsos sob 'Prometeram me trazer em 2028', parada seca, s_clang altura 0,8 vol 0,08 em 'Atrasou'.",
+    "60 para 150 genes: s_bipe curto vol 0,04 acompanhando o contador visual, para dar ritmo à parte técnica.",
+    "Camundongo peludo: s_pop nota 7 vol 0,05; 22 meses: s_coracao batidas 3 vol 0,05.",
+    "Trilha: magma com volume baixo, ou orbita se o SM puxar mais para humor."
+   ]
+  },
+  {
+   "ideia": "I6",
+   "notas": {"viralizacao": 20, "gancho": 17, "retencao": 15, "originalidade": 13, "execucao": 6, "compartilhamento": 9},
+   "voto": "aprovo",
+   "justificativa": "O tema é o mais sonoro de todos, mas é também o que mais expõe a limitação da casa: o espectador vai querer ouvir a canção da jubarte e não podemos usar gravação real. Com os sons sintetizados dá para fazer: s_coro com raiz diferente para o 'hit antigo' e o 'hit novo' (ex. raiz 64 vs 69), s_sonar marcando cada população que adota a canção rumo a leste. Aprovo no limite e condiciono a isso; sem o contraste audível, a promessa não se cumpre.",
+   "pontos_fracos": [
+    "Promessa sonora (música viral) sem poder tocar a música real: risco de frustração.",
+    "Canção sintetizada + trilha abismo + voz podem embolar; o coro precisa de espaço próprio (trilha abaixada).",
+    "Se o coro soar artificial demais, compromete a credibilidade do fato."
+   ],
+   "sugestoes": [
+    "Apresentar a 'canção antiga' com s_coro raiz 64 dur 2,0 vol 0,04 e a 'nova' com raiz 69, sempre dentro de um silêncio de trilha de 0,6–0,8 s.",
+    "Propagação para leste: s_sonar vol 0,05 em cada salto de população (3 no máximo), em sincronia com o mapa/partículas do AD.",
+    "MARINA deve dizer que o som é uma imitação dela ('vou cantarolar, não sou gravação'), para não parecer canto real.",
+    "Trilha: abismo."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "feito_por": "orquestrador",
+ "quando": "2026-12-02T17:00:13",
+ "pendencias_da_revisao_final_r2": [
+  "160 s floresta densa vs \"muito campo\"",
+  "anel PM atrás da legenda (198/230/270 s)",
+  "card cobrindo a placa (90 s)",
+  "gancho de 1 s sem gelo"
+ ],
+ "resultado": "as 4 corrigidas no motor e CONFERIDAS em quadros do render final (relatorios/DOC-001_folha_r4.jpg); nenhuma fala mudou; QA técnico aprovado (98,1% da fala)",
+ "quadros": "dados/relatorios/DOC-001_folha_r4.jpg"
+}

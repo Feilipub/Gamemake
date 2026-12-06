@@ -1,0 +1,151 @@
+{
+ "ideias": [
+  {
+   "id": "I1",
+   "titulo": "Acharam sinais de sangue de dinossauro… no Brasil",
+   "tema": "Hemácias mineralizadas com heme no Aratasaurus (Ceará), o dinossauro que escapou do incêndio do Museu Nacional",
+   "convidado": "rex",
+   "gancho_2s": "Acharam sinal de sangue de dinossauro. E foi aqui no Brasil.",
+   "promessa": "Entender o que foi achado de verdade num osso de 115 milhões de anos, e por que o nome do bicho é uma homenagem a um incêndio.",
+   "reviravolta": "O dono do osso, o Aratasaurus, estava guardado no Museu Nacional quando o prédio pegou fogo em 2018 e escapou; o nome significa 'lagarto nascido do fogo'. E REX, com ciúme, lembra que o primeiro tecido mole de dinossauro achado foi num T. rex em 2005.",
+   "final": "Mago: 'Então dá pra clonar?' REX: 'Não! Achamos a assinatura de uma molécula, não um dinossauro de bolso.' Pergunta: 'Você visitaria um museu só pra ver esse osso?'",
+   "por_que_compartilha": "Orgulho nacional (fóssil do Ceará na PNAS) + a história do incêndio do Museu Nacional, que todo brasileiro lembra; alguém manda pro amigo que gosta de dinossauro ou de 'Jurassic Park'.",
+   "achado_base": "Sinais químicos de hemácias em osso de dinossauro brasileiro (Aratasaurus museunacionali, 115 milhões de anos)",
+   "classe": "confirmada",
+   "fontes": [
+    "https://www.livescience.com/animals/dinosaurs/traces-of-ancient-blood-found-in-115-million-year-old-dinosaur-fossil-new-study-claims",
+    "https://cyprus-mail.com/2026/11/08/evidence-of-red-blood-cells-seen-in-dinosaur-fossil-from-brazil",
+    "https://www.sciencenews.org/article/evidence-dinosaur-blood-fossilize",
+    "https://en.wikipedia.org/wiki/Aratasaurus",
+    "https://phys.org/news/2005-03-scientists-t-rex-dinosaur-soft-tissue.html"
+   ],
+   "riscos": [
+    "Achado contestado por outros paleontólogos: o roteiro deve dizer 'sinais químicos' e citar a dúvida, nunca 'sangue intacto'.",
+    "REX é um T. rex, não o Aratasaurus: ele fala como 'primo terópode', sem fingir ser o fóssil.",
+    "Convidado já usado no catálogo (tema diferente).",
+    "Notícia de novembro pode estar esfriando; publicar cedo no ciclo.",
+    "Mencionar 'Jurassic Park' só como referência verbal, sem imagem ou música do filme."
+   ]
+  },
+  {
+   "id": "I2",
+   "titulo": "Eu nasci cinza (o segredo do flamingo)",
+   "tema": "Flamingo nasce cinza e fica rosa pelo que come; e fica numa perna quase sem gastar músculo",
+   "convidado": "flamingo",
+   "gancho_2s": "Eu nasci cinza. Esse rosa aqui? Eu comi.",
+   "promessa": "Descobrir de onde vem a cor do flamingo e por que ele dorme numa perna só.",
+   "reviravolta": "Se o flamingo parar de comer algas e camarõezinhos com carotenoides, as penas novas nascem mais pálidas; e um estudo mostrou que a pose numa perna é tão passiva que até um flamingo morto fica equilibrado.",
+   "final": "FLÁVIO: 'Se você fosse da cor do que come, qual seria?' (convite a comentar).",
+   "por_que_compartilha": "A pergunta final é fácil de responder nos comentários e de marcar amigo ('você seria laranja de tanto miojo'); convidado inédito no canal.",
+   "achado_base": "Flamingo nasce cinza; o rosa vem da comida",
+   "classe": "hipotese",
+   "fontes": [
+    "https://www.britannica.com/story/why-are-flamingos-pink",
+    "https://www.livescience.com/32968-why-are-flamingos-pink.html",
+    "https://www.discoverwildlife.com/animal-facts/birds/why-are-flamingos-pink",
+    "https://www.news.gatech.edu/2017/05/24/tech-study-stands-flamingos-unique-pose"
+   ],
+   "riscos": [
+    "Sem timing de dezembro: tema perene, desempenho é hipótese.",
+    "'Flamingo rosa por causa do camarão' já é conhecido por parte do público; a reviravolta da perna precisa entrar antes de 80%.",
+    "Detalhe do 'flamingo morto' deve ser leve, sem tom mórbido.",
+    "Prazo de 2-3 anos para ficar rosa varia entre fontes; usar 'alguns anos'."
+   ]
+  },
+  {
+   "id": "I3",
+   "titulo": "O maior iceberg do mundo morreu este ano",
+   "tema": "A23a: soltou-se em 1986, ficou preso mais de 30 anos, derivou e se desfez em 2026, alimentando vida microscópica",
+   "convidado": "iceberg",
+   "gancho_2s": "Meu primo era o maior iceberg do mundo. Ele morreu este ano.",
+   "promessa": "Saber como um bloco de gelo de quarenta anos viajou pelo oceano e o que sobrou dele.",
+   "reviravolta": "Ele não sumiu 'à toa': nos últimos meses ficou cheio de lagos azuis de degelo e, ao derreter, deu de comer a uma explosão de vida microscópica no mar.",
+   "final": "BERG, no início do verão antártico (solstício de 21 de dezembro): 'Agora eu sou o mais velho da família… quanto tempo você acha que eu duro?'",
+   "por_que_compartilha": "Tom de 'obituário' de um gigante + retrospectiva de 2026; emoção (sad/mystic) incomum num canal de curiosidades.",
+   "achado_base": "Fim do iceberg A23a (o 'maior do mundo') em 2026",
+   "classe": "hipotese",
+   "fontes": [
+    "https://www.nationalgeographic.com/environment/article/the-extraordinary-life-and-quiet-death-of-the-worlds-largest-iceberg",
+    "https://science.nasa.gov/earth/earth-observatory/megaberg-ends-its-long-odyssey-at-sea/",
+    "https://usicecenter.gov/PressRelease/IcebergA23J",
+    "https://eo.belspo.be/fr/news/ailing-megaberg-sparks-surge-microscopic-life",
+    "https://en.wikipedia.org/wiki/A23a"
+   ],
+   "riscos": [
+    "Notícia é de abril de 2026, não está em alta agora: o 'por que agora' depende de retrospectiva do ano e do verão antártico.",
+    "Áreas do iceberg divergem entre fontes: usar só números de uma fonte (ex.: NASA) ou comparações qualitativas.",
+    "Convidado BERG já fez o vídeo do Titanic; o roteiro deve apresentá-lo falando do 'primo'.",
+    "Detalhe da vida microscópica vem de fonte em francês (BELSPO, mar 2026); conferir antes do roteiro."
+   ]
+  },
+  {
+   "id": "I4",
+   "titulo": "Formigas que fazem curativo nas colegas",
+   "tema": "Formigas Matabele reconhecem ferida infectada e aplicam secreção antimicrobiana",
+   "convidado": "formiga",
+   "gancho_2s": "Aqui no formigueiro tem enfermeira. E ela sabe quando a ferida infeccionou.",
+   "promessa": "Ver uma 'medicina' feita por insetos, com números de um estudo real.",
+   "reviravolta": "Elas sentem o cheiro da infecção na casca da ferida e passam um 'remédio' feito pelo próprio corpo: das formigas infectadas deixadas sozinhas, 90% morreram em 36 horas; com as colegas, só 22%.",
+   "final": "FÁTIMA: 'E vocês humanos ainda brigam pra tomar remédio…' Pergunta: 'Quem é a enfermeira do seu grupo de amigos?'",
+   "por_que_compartilha": "Comparação direta com gente (enfermeira, antibiótico) e pergunta de marcar amigo.",
+   "achado_base": "Formigas Matabele tratam feridas infectadas das colegas",
+   "classe": "experimental",
+   "fontes": [
+    "https://www.nature.com/articles/s41467-023-43885-w",
+    "https://www.smithsonianmag.com/smart-news/these-ants-can-diagnose-and-treat-their-comrades-infected-wounds-180983526/"
+   ],
+   "riscos": [
+    "Sem timing; aposta experimental em tema perene.",
+    "Convidada FÁTIMA já fez o vídeo de força; deixar claro que é outra espécie (Matabele, África) ou que ela 'conta da prima'.",
+    "Não sugerir que a secreção é tratamento para humanos."
+   ]
+  },
+  {
+   "id": "I5",
+   "titulo": "Iam me ressuscitar em 2028. Atrasou.",
+   "tema": "De-extinção do mamute-lanoso: prazo empurrado para os anos 2030 porque os genes a editar subiram de ~60 para ~150",
+   "convidado": "mamute",
+   "gancho_2s": "Prometeram me trazer de volta em 2028. Adivinha? Atrasou.",
+   "promessa": "Entender em que pé está de verdade a volta do mamute, sem hype.",
+   "reviravolta": "O que já nasceu foi um camundongo peludo, não um mamute; e mesmo com tudo pronto, o filhote levaria uns 22 meses na barriga de uma elefanta-asiática.",
+   "final": "MANECO: 'Se eu voltar, onde eu moro? No seu quintal?' Pergunta: 'Você traria o mamute de volta: sim ou não?'",
+   "por_que_compartilha": "Debate sim/não gera comentários; humor do personagem 'reclamando do atraso'.",
+   "achado_base": "Ressurreição do mamute-lanoso atrasou",
+   "classe": "hipotese",
+   "fontes": [
+    "https://www.dexerto.com/entertainment/scientists-are-using-ai-to-bring-back-the-woolly-mammoth-but-itll-take-longer-than-planned-3412814/",
+    "https://bioethics.com/?p=103879",
+    "https://www.bloomberg.com/news/articles/2025-03-04/startup-trying-to-un-extinct-prehistoric-mammoth-creates-woolly-mouse"
+   ],
+   "riscos": [
+    "Prazos são declarações de uma empresa, não fatos científicos: o roteiro diz 'a empresa diz'.",
+    "Não usar marca nem imagem da empresa.",
+    "Notícia de agosto 2026, timing fraco em dezembro.",
+    "Convidado MANECO já usado (Wrangel)."
+   ]
+  },
+  {
+   "id": "I6",
+   "titulo": "As baleias têm música viral",
+   "tema": "Canções de baleia-jubarte se espalham de uma população para outra, da Austrália até a Polinésia Francesa",
+   "convidado": "baleia",
+   "gancho_2s": "Lá no oceano também tem música que viraliza. E fui eu que lancei.",
+   "promessa": "Descobrir que baleias trocam de 'hit' e que a moda atravessa o Pacífico.",
+   "reviravolta": "Quando uma canção nova chega, as populações abandonam a antiga inteira e adotam a nova; a onda segue sempre para leste, de grupo em grupo.",
+   "final": "MARINA: 'Qual música você não aguenta mais ouvir?' (convite a comentar).",
+   "por_que_compartilha": "Metáfora de 'viral' e 'música chiclete' é imediata para quem consome Shorts/TikTok; pergunta fácil.",
+   "achado_base": "Canções de baleia-jubarte se espalham entre populações como 'hits'",
+   "classe": "hipotese",
+   "fontes": [
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9428538/",
+    "https://doaj.org/article/e5a10e58b1ae4c62804a20d786c1dfa6"
+   ],
+   "riscos": [
+    "MARINA fez o vídeo da baleia-azul; aqui precisa ser jubarte (o roteiro explica a 'prima').",
+    "Sem timing de dezembro; estudo de 2022.",
+    "Não usar gravação real de canto de baleia de terceiros: só sons da casa (sonar, swell).",
+    "Detalhe 'abandonam a canção antiga inteira' precisa ser conferido no paper antes do roteiro."
+   ]
+  }
+ ]
+}
