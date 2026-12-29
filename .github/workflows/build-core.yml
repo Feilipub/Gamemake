@@ -1,0 +1,48 @@
+name: build-core
+on:
+  push:
+    paths: ['tools/emerald-core/**', '.github/workflows/build-core.yml']
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Emscripten
+        uses: mymindstorm/setup-emsdk@v14
+        with:
+          version: 3.1.64
+      - name: Clone mGBA (MPL-2.0)
+        run: git clone --depth 1 https://github.com/mgba-emu/mgba.git mgba-src
+      - name: Configure + build libmgba (wasm)
+        run: |
+          cd mgba-src
+          emcmake cmake -S . -B build-wasm \
+            -DCMAKE_BUILD_TYPE=Release -DBUILD_STATIC=ON -DBUILD_SHARED=OFF \
+            -DBUILD_GL=OFF -DBUILD_GLES2=OFF -DBUILD_GLES3=OFF \
+            -DUSE_PTHREADS=OFF -DENABLE_SCRIPTING=OFF -DENABLE_GDB_STUB=OFF \
+            -DENABLE_DEBUGGERS=OFF -DUSE_FFMPEG=OFF -DUSE_ZLIB=OFF -DUSE_PNG=OFF \
+            -DUSE_LZMA=OFF -DUSE_SQLITE3=OFF -DUSE_ELF=OFF -DUSE_EPOXY=OFF \
+            -DUSE_LIBZIP=OFF -DUSE_MINIZIP=OFF -DCMAKE_C_FLAGS="-D_GNU_SOURCE"
+          emmake make -C build-wasm -j"$(nproc)" mgba
+      - name: Link emerald-core.wasm
+        run: |
+          DEFINES="-DBUILD_STATIC -DENABLE_DIRECTORIES -DENABLE_VFS -DENABLE_VFS_FD -DHAVE_LOCALTIME_R -DHAVE_STRDUP -DHAVE_STRLCPY -DHAVE_STRTOF_L -DHAVE_XLOCALE -DM_CORE_GB -DM_CORE_GBA -D_GNU_SOURCE -DNDEBUG"
+          emcc -O3 $DEFINES \
+            -Imgba-src/include -Imgba-src/build-wasm/include -Imgba-src/build-wasm \
+            -sENVIRONMENT=web \
+            -sEXPORTED_FUNCTIONS=_ec_init,_ec_load_rom,_ec_run_frame,_ec_video_ptr,_ec_width,_ec_height,_ec_set_keys,_ec_read8,_ec_read16,_ec_read32,_malloc,_free \
+            -sEXPORTED_RUNTIME_METHODS=ccall,cwrap,HEAPU8,HEAPU32 \
+            -sALLOW_MEMORY_GROWTH=1 -sMODULARIZE=1 -sEXPORT_NAME=EmeraldCore \
+            -sNO_EXIT_RUNTIME=1 -sASSERTIONS=0 -sERROR_ON_UNDEFINED_SYMBOLS=1 \
+            tools/emerald-core/emerald_core.c mgba-src/build-wasm/libmgba.a \
+            -o emerald-core.js
+          ls -lh emerald-core.js emerald-core.wasm
+      - name: Upload core artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: emerald-core
+          path: |
+            emerald-core.js
+            emerald-core.wasm
