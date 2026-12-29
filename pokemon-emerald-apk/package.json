@@ -1,0 +1,15 @@
+{
+  "name": "emerald-link-apk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Emerald Link — netplay Pokémon Emerald empacotado como APK Android",
+  "scripts": {
+    "sync": "cap sync android",
+    "build:apk": "cap sync android && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.4",
+    "@capacitor/cli": "^6.2.4",
+    "@capacitor/core": "^6.2.4"
+  }
+}
