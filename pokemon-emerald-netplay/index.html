@@ -200,7 +200,10 @@ function startEmulator(){
 /* ===================== SIGNALING (PeerJS public cloud, auto-connect) ===================== */
 function peerErr(e){
   const t=e && e.type;
-  if(t==='peer-unavailable'){ setStatus('host not ready yet','wait'); toast('Host not online yet — ask them to open first'); }
+  if(t==='peer-unavailable'){
+    if(S.role==='guest' && (S.gtry||0)<10){ S.gtry=(S.gtry||0)+1; setStatus('waiting for host… (retry '+S.gtry+')','wait'); setTimeout(guestConnect,3000); }
+    else { setStatus('host not ready yet','wait'); toast('Host not online yet — ask them to open the link first'); }
+  }
   else if(t==='unavailable-id'){ toast('ID taken, retrying…'); setTimeout(startHost,300); }
   else if(t==='network'||t==='server-error'||t==='socket-error'){ setStatus('signaling offline',''); toast('Signaling server unreachable'); }
   else { setStatus('peer error',''); }
@@ -213,7 +216,9 @@ function startHost(){
     S.roomId=id; S.joinUrl=baseUrl()+'#join='+id;
     $('linkText').textContent=S.joinUrl;
     $('hostLinkBox').classList.remove('hide');
-    setStatus('waiting for friend…','wait');
+    setStatus('waiting for friend — tap 🔗','wait');
+    closeSetup();                                   // get the panel out of the way; ⚙️ reopens it
+    toast('Link ready — tap 🔗 (top bar) to send it');
   });
   S.peer.on('connection', c=>{ S.conn=c; wireConn(c); });
   S.peer.on('call', call=>{
@@ -224,16 +229,17 @@ function startHost(){
   S.peer.on('error', peerErr);
 }
 function startGuest(hostId){
-  S.role='guest';
+  S.role='guest'; S.pendingHostId=hostId; S.gtry=0;
   S.peer=new Peer(randId());
-  S.peer.on('open', ()=>{
-    S.conn=S.peer.connect(hostId,{reliable:true}); wireConn(S.conn);
-    const out=S.localStream || new MediaStream();      // empty stream = receive-only
-    S.mediaCall=S.peer.call(hostId, out);
-    if(S.mediaCall) S.mediaCall.on('stream', rs=>showRemote(rs));
-    setStatus('connecting…','wait');
-  });
+  S.peer.on('open', ()=>{ setStatus('connecting…','wait'); guestConnect(); });
   S.peer.on('error', peerErr);
+}
+function guestConnect(){
+  if(!S.peer || !S.pendingHostId) return;
+  S.conn=S.peer.connect(S.pendingHostId,{reliable:true}); wireConn(S.conn);
+  const out=S.localStream || new MediaStream();        // empty stream = receive-only
+  S.mediaCall=S.peer.call(S.pendingHostId, out);
+  if(S.mediaCall) S.mediaCall.on('stream', rs=>showRemote(rs));
 }
 function showRemote(stream){
   const rv=$('remoteVid');
@@ -303,6 +309,7 @@ $('btnJoin').addEventListener('click',async()=>{
   if(typeof Peer==='undefined') return toast('Signaling library failed to load');
   $('btnJoin').disabled=true; $('btnJoin').textContent='Joining…';
   await initMedia(); startEmulator(); startGuest(S.pendingHostId);
+  closeSetup(); toast('Connecting… tap ⚙️ to reopen this panel');   // reveal the game immediately
 });
 $('btnShareLink').addEventListener('click',()=>shareOrCopy(S.joinUrl,'Join my Emerald game'));
 $('btnCopyLink').addEventListener('click',()=>copy(S.joinUrl));
