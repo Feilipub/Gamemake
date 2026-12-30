@@ -65,6 +65,22 @@ int ec_load_rom(void* data, int size) {
     return 1;
 }
 
+/* Load a .sav (SRAM/flash backing) so a real saved game can be continued.
+   Call AFTER ec_load_rom; this maps the save and resets so the title's
+   "Continue" sees it. The core keeps writing into this buffer during play. */
+static void* saveData = NULL;
+EMSCRIPTEN_KEEPALIVE
+int ec_load_save(void* data, int size) {
+    if (!core) return 0;
+    saveData = malloc(size);
+    memcpy(saveData, data, size);
+    struct VFile* vf = VFileFromMemory(saveData, size);
+    if (!vf) return 0;
+    if (!core->loadSave(core, vf)) return 0;
+    core->reset(core);
+    return 1;
+}
+
 EMSCRIPTEN_KEEPALIVE void ec_run_frame(void) { if (core) core->runFrame(core); }
 EMSCRIPTEN_KEEPALIVE void* ec_video_ptr(void) { return videoBuf; }
 EMSCRIPTEN_KEEPALIVE int ec_width(void)  { return EC_W; }
