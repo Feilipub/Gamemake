@@ -6,6 +6,8 @@
 #include <mgba/gba/core.h>
 #include <mgba/core/interface.h>
 #include <mgba/core/log.h>
+#include <mgba/internal/gba/gba.h>
+#include <mgba/internal/gba/savedata.h>
 #include <mgba-util/vfs.h>
 #include <emscripten.h>
 #include <stdarg.h>
@@ -83,11 +85,17 @@ int ec_load_save(void* data, int size) {
     return 1;
 }
 
-/* Expose the save backing buffer so JS can dump a .sav after an in-game save.
-   Only valid when a save buffer was provided via ec_load_save (the game writes
-   its flash/SRAM into it). */
-EMSCRIPTEN_KEEPALIVE void* ec_save_ptr(void)  { return saveData; }
-EMSCRIPTEN_KEEPALIVE int   ec_save_size(void) { return saveSize; }
+/* Expose the GBA's LIVE savedata buffer (the one the game writes to during an
+   in-game SAVE), not our load-time VFile copy — mGBA keeps flash in its own
+   internal buffer, so reading that is what reflects a fresh save. */
+EMSCRIPTEN_KEEPALIVE void* ec_save_ptr(void) {
+    if (!core || !core->board) return NULL;
+    return ((struct GBA*) core->board)->memory.savedata.data;
+}
+EMSCRIPTEN_KEEPALIVE int ec_save_size(void) {
+    if (!core || !core->board) return 0;
+    return (int) GBASavedataSize(&((struct GBA*) core->board)->memory.savedata);
+}
 
 EMSCRIPTEN_KEEPALIVE void ec_run_frame(void) { if (core) core->runFrame(core); }
 EMSCRIPTEN_KEEPALIVE void* ec_video_ptr(void) { return videoBuf; }
