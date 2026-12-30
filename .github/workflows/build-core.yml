@@ -1,0 +1,65 @@
+name: build-core
+on:
+  push:
+    paths: ['tools/emerald-core/**', '.github/workflows/build-core.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Emscripten
+        uses: mymindstorm/setup-emsdk@v14
+        with:
+          version: 3.1.64
+      - name: Clone mGBA (MPL-2.0)
+        run: git clone --depth 1 https://github.com/mgba-emu/mgba.git mgba-src
+      - name: Configure + build libmgba (wasm)
+        run: |
+          cd mgba-src
+          emcmake cmake -S . -B build-wasm \
+            -DCMAKE_BUILD_TYPE=Release -DBUILD_STATIC=ON -DBUILD_SHARED=OFF \
+            -DBUILD_GL=OFF -DBUILD_GLES2=OFF -DBUILD_GLES3=OFF \
+            -DUSE_PTHREADS=OFF -DENABLE_SCRIPTING=OFF -DENABLE_GDB_STUB=OFF \
+            -DENABLE_DEBUGGERS=OFF -DUSE_FFMPEG=OFF -DUSE_ZLIB=OFF -DUSE_PNG=OFF \
+            -DUSE_LZMA=OFF -DUSE_SQLITE3=OFF -DUSE_ELF=OFF -DUSE_EPOXY=OFF \
+            -DUSE_LIBZIP=OFF -DUSE_MINIZIP=OFF -DCMAKE_C_FLAGS="-D_GNU_SOURCE -DDISABLE_THREADING"
+          emmake make -C build-wasm -j"$(nproc)" mgba
+      - name: Link emerald-core.wasm
+        run: |
+          # Compile our bridge with the EXACT same -D defines libmgba was built
+          # with, or struct layouts (e.g. mCore) diverge and vtable calls trap
+          # on the first runFrame. Pull them straight from the cmake flags file.
+          MGBA_DEFS=$(grep -h '^C_DEFINES' mgba-src/build-wasm/CMakeFiles/mgba.dir/flags.make | head -1 | sed 's/^C_DEFINES *= *//')
+          echo "Using mGBA defines: $MGBA_DEFS"
+          emcc -O3 -D_GNU_SOURCE -DNDEBUG -DDISABLE_THREADING --profiling-funcs $MGBA_DEFS \
+            -Imgba-src/include -Imgba-src/build-wasm/include -Imgba-src/build-wasm \
+            -sENVIRONMENT=web,node \
+            -sEXPORTED_FUNCTIONS=_ec_init,_ec_load_rom,_ec_load_save,_ec_save_ptr,_ec_save_size,_ec_run_frame,_ec_video_ptr,_ec_width,_ec_height,_ec_set_keys,_ec_read8,_ec_read16,_ec_read32,_malloc,_free \
+            -sEXPORTED_RUNTIME_METHODS=ccall,cwrap,HEAPU8,HEAPU32 \
+            -sALLOW_MEMORY_GROWTH=0 -sINITIAL_MEMORY=268435456 -sSTACK_SIZE=1048576 \
+            -sMODULARIZE=1 -sEXPORT_NAME=EmeraldCore \
+            -sNO_EXIT_RUNTIME=1 -sASSERTIONS=1 -sERROR_ON_UNDEFINED_SYMBOLS=1 \
+            tools/emerald-core/emerald_core.c mgba-src/build-wasm/libmgba.a \
+            -o emerald-core.js
+          ls -lh emerald-core.js emerald-core.wasm
+      - name: Upload core artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: emerald-core
+          path: |
+            emerald-core.js
+            emerald-core.wasm
+      - name: Commit built core into repo
+        run: |
+          mkdir -p pokemon-emerald-netplay/core
+          cp emerald-core.js emerald-core.wasm pokemon-emerald-netplay/core/
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f pokemon-emerald-netplay/core/emerald-core.js pokemon-emerald-netplay/core/emerald-core.wasm
+          git commit -m "chore(core): publish built emerald-core wasm [skip ci]" || echo "no change"
+          git push origin HEAD:claude/project-thread-fk2egu

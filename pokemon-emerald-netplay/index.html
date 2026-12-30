@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Emerald Link — P2P netplay</title>
+<script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<style>
+  :root{
+    --bg:#0b0f14; --panel:#131a24; --panel2:#1b2431; --line:#263141;
+    --txt:#e6edf3; --dim:#8aa0b4; --acc:#2ea043; --acc2:#1f6feb; --warn:#d29922; --bad:#f85149;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;height:100%;background:var(--bg);color:var(--txt);
+    font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow:hidden;}
+  body{display:flex;flex-direction:column;}
+
+  #bar{display:flex;align-items:center;gap:6px;padding:6px 8px;background:var(--panel);
+    border-bottom:1px solid var(--line);flex:0 0 auto;z-index:50;}
+  #bar .sp{flex:1}
+  #bar #dot{width:10px;height:10px;border-radius:50%;background:var(--bad);flex:0 0 auto;transition:background .2s}
+  #bar #dot.on{background:var(--acc)} #bar #dot.wait{background:var(--warn)}
+  #status{font-size:12px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:42vw}
+  button{font:inherit;color:var(--txt);background:var(--panel2);border:1px solid var(--line);
+    border-radius:8px;padding:9px 12px;cursor:pointer;line-height:1;touch-action:manipulation}
+  button:active{transform:translateY(1px)}
+  button.primary{background:var(--acc);border-color:var(--acc);font-weight:600}
+  button.blue{background:var(--acc2);border-color:var(--acc2);font-weight:600}
+  button.icon{padding:9px 10px;min-width:40px}
+  button:disabled{opacity:.45;cursor:not-allowed}
+
+  #stage{position:relative;flex:1;min-height:0;background:#000;overflow:hidden}
+  #game{position:absolute;inset:0}
+  #game canvas{width:100%!important;height:100%!important;object-fit:contain;image-rendering:pixelated}
+
+  #remoteWrap{position:absolute;top:8px;right:8px;width:160px;max-width:40vw;aspect-ratio:4/3;
+    background:#000;border:2px solid var(--line);border-radius:10px;overflow:hidden;z-index:40;
+    display:none;box-shadow:0 4px 18px rgba(0,0,0,.5)}
+  #remoteWrap.show{display:block}
+  #remoteVid{width:100%;height:100%;object-fit:cover;background:#000}
+  #localWrap{position:absolute;bottom:8px;right:8px;width:88px;aspect-ratio:4/3;background:#000;
+    border:1px solid var(--line);border-radius:8px;overflow:hidden;z-index:41;display:none}
+  #localWrap.show{display:block}
+  #localVid{width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}
+  .camlabel{position:absolute;left:4px;bottom:3px;font-size:10px;color:#fff;text-shadow:0 1px 2px #000;pointer-events:none}
+
+  #chat{position:absolute;left:8px;bottom:8px;width:min(70vw,320px);z-index:42;display:none}
+  #chat.show{display:block}
+  #chatLog{max-height:30vh;overflow-y:auto;background:rgba(10,15,22,.82);border:1px solid var(--line);
+    border-radius:10px 10px 0 0;padding:8px;font-size:13px;display:flex;flex-direction:column;gap:4px}
+  #chatLog .me{align-self:flex-end;background:var(--acc2);padding:4px 8px;border-radius:10px;max-width:85%}
+  #chatLog .them{align-self:flex-start;background:var(--panel2);padding:4px 8px;border-radius:10px;max-width:85%}
+  #chatRow{display:flex;gap:4px;background:rgba(10,15,22,.92);border:1px solid var(--line);border-top:none;
+    border-radius:0 0 10px 10px;padding:4px}
+  #chatIn{flex:1;background:transparent;border:none;color:var(--txt);font:inherit;padding:6px;outline:none}
+
+  .modal{position:fixed;inset:0;background:rgba(5,8,12,.86);z-index:100;display:flex;
+    align-items:center;justify-content:center;padding:14px;overflow-y:auto}
+  .modal[hidden]{display:none}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;width:100%;max-width:460px;
+    padding:18px;max-height:92vh;overflow-y:auto}
+  .card h1{font-size:19px;margin:0 0 2px}
+  .card h2{font-size:15px;margin:16px 0 6px}
+  .card p,.card li{font-size:13px;color:var(--dim);line-height:1.45}
+  .brand{color:var(--acc);font-weight:700}
+  .field{margin:12px 0}
+  .field label{display:block;font-size:12px;color:var(--dim);margin-bottom:5px}
+  .filebtn{display:block;width:100%;text-align:center;padding:14px;border:1px dashed var(--line);
+    border-radius:10px;background:var(--panel2);color:var(--txt)}
+  .filebtn.ok{border-style:solid;border-color:var(--acc);color:var(--acc)}
+  .row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1}
+  .toggle{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--txt);background:var(--panel2);
+    border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer}
+  .toggle input{width:18px;height:18px;accent-color:var(--acc)}
+  .muted{font-size:12px;color:var(--dim)}
+  .linkbox{background:var(--panel2);border:1px solid var(--acc);border-radius:10px;padding:10px;
+    font:12px/1.4 ui-monospace,Menlo,monospace;word-break:break-all;color:var(--acc)}
+  .step{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px;margin:8px 0}
+  .step b{color:var(--txt)}
+  .warnbox{border:1px solid var(--warn);background:#2a2411;color:#f0d79a;border-radius:10px;padding:10px;font-size:12.5px;line-height:1.45}
+  .hide{display:none!important}
+  a{color:var(--acc2)}.mono{font:12px/1.4 ui-monospace,Menlo,monospace;word-break:break-all}
+</style>
+</head>
+<body>
+
+<div id="bar">
+  <span id="dot"></span><span id="status">offline</span><span class="sp"></span>
+  <button id="btnChat" class="icon" title="Chat">💬</button>
+  <button id="btnMic"  class="icon hide" title="Mic">🎙️</button>
+  <button id="btnCam"  class="icon hide" title="Camera">📷</button>
+  <button id="btnShare" class="icon" title="Share link">🔗</button>
+  <button id="btnFull" class="icon" title="Fullscreen">⛶</button>
+  <button id="btnMenu" class="icon" title="Setup">⚙️</button>
+</div>
+
+<div id="stage">
+  <div id="game"></div>
+  <div id="remoteWrap"><video id="remoteVid" autoplay playsinline></video><span class="camlabel">friend</span></div>
+  <div id="localWrap"><video id="localVid" autoplay playsinline muted></video><span class="camlabel">you</span></div>
+  <div id="chat">
+    <div id="chatLog"></div>
+    <div id="chatRow"><input id="chatIn" placeholder="message…" autocomplete="off" maxlength="300"><button id="chatSend" class="blue">Send</button></div>
+  </div>
+</div>
+
+<div class="modal" id="setup">
+  <div class="card">
+    <h1><span class="brand">Emerald Link</span> — P2P netplay</h1>
+    <p>Two players, two phones, one link. Load your own ROM, share the link, meet face to face. No server, no account, no copy-paste.</p>
+
+    <div class="field">
+      <label>1 · Your Pokémon Emerald ROM (.gba) — stays in your browser, never uploaded</label>
+      <label class="filebtn" id="romLabel"><input type="file" id="romFile" accept=".gba,.zip,.gbc,.gb" hidden>📁 Choose ROM file</label>
+    </div>
+    <div class="field">
+      <label>2 · Camera &amp; mic (optional — face-to-face video chat)</label>
+      <label class="toggle"><input type="checkbox" id="camOpt" checked> Enable camera + microphone</label>
+    </div>
+
+    <div id="roleHost">
+      <div class="field">
+        <label>3 · Start the room</label>
+        <button id="btnHost" class="primary" style="width:100%" disabled>▶ Create game &amp; get link</button>
+      </div>
+      <div id="hostLinkBox" class="hide">
+        <div class="step">
+          <b>Send this link to your friend</b> (WhatsApp). When they open it, you connect automatically.
+          <div class="linkbox" id="linkText" style="margin:8px 0">…</div>
+          <div class="row">
+            <button id="btnShareLink" class="blue">🔗 Share link</button>
+            <button id="btnCopyLink">Copy</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="roleGuest" class="hide">
+      <div class="warnbox" style="margin:12px 0">You opened an <b>invite link</b>. Load your ROM above, then join — it connects automatically.</div>
+      <button id="btnJoin" class="primary" style="width:100%" disabled>▶ Join game</button>
+    </div>
+
+    <h2>Known limits</h2>
+    <p id="limitNote">The in-game Link Cable (Pokémon Center trade/battle) is <b>not</b> wired to the stock emulator core — it needs a custom build. Everything else — emulator, saves, touch controls, video chat, data link — is live.</p>
+    <p class="muted" style="margin-top:14px">Emulator: <span class="mono">cdn.emulatorjs.org</span> (mGBA). Signaling: PeerJS public cloud. No key, no backend.</p>
+  </div>
+</div>
+
+<script>
+'use strict';
+
+const S = {
+  romFile:null, romUrl:null, started:false,
+  peer:null, conn:null, mediaCall:null, role:null,
+  localStream:null, camOn:true, micEnabled:true, camEnabled:true,
+  roomId:null, joinUrl:null, pendingHostId:null
+};
+
+const $ = id => document.getElementById(id);
+const dot=$('dot'), statusEl=$('status');
+function setStatus(t,s){ statusEl.textContent=t; dot.className=s||''; }
+function baseUrl(){ return location.origin + location.pathname; }
+function randId(){ const a='abcdefghijkmnpqrstuvwxyz23456789'; let s='em-'; for(let i=0;i<9;i++) s+=a[Math.floor(Math.random()*a.length)]; return s; }
+
+let toastT;
+function toast(msg){
+  let el=$('_toast');
+  if(!el){ el=document.createElement('div'); el.id='_toast';
+    el.style.cssText='position:fixed;left:50%;bottom:16px;transform:translateX(-50%);background:#1b2431;border:1px solid #263141;color:#e6edf3;padding:10px 14px;border-radius:10px;z-index:200;font-size:13px'; document.body.appendChild(el); }
+  el.textContent=msg; el.style.opacity='1'; el.style.transition=''; clearTimeout(toastT);
+  toastT=setTimeout(()=>{ el.style.transition='opacity .4s'; el.style.opacity='0'; },1700);
+}
+async function shareOrCopy(text,title){
+  if(navigator.share){ try{ await navigator.share({title:title||'Emerald Link',text}); return; }catch(e){} }
+  copy(text);
+}
+async function copy(text){ try{ await navigator.clipboard.writeText(text); toast('Copied'); }catch(e){ prompt('Copy this link:',text); } }
+
+/* ===================== EMULATOR (EmulatorJS / mGBA from CDN) ===================== */
+function startEmulator(){
+  if(S.started || !S.romUrl) return;
+  S.started=true;
+  window.EJS_player='#game';
+  window.EJS_core='gba';
+  window.EJS_gameUrl=S.romUrl;                 // object URL, RAM only — never uploaded
+  window.EJS_pathtodata='https://cdn.emulatorjs.org/stable/data/';
+  window.EJS_startOnLoaded=true;
+  window.EJS_gameName='Pokemon Emerald';
+  window.EJS_color='#2ea043';
+  window.EJS_Buttons={ cheat:false, netplay:false };
+  window.EJS_ready=function(){ try{ window.GBA=window.EJS_emulator; }catch(e){} };
+  const sc=document.createElement('script');
+  sc.src='https://cdn.emulatorjs.org/stable/data/loader.js';
+  sc.onerror=()=>toast('Emulator CDN failed — check connection');
+  document.body.appendChild(sc);
+}
+
+/* ===================== SIGNALING (PeerJS public cloud, auto-connect) ===================== */
+function peerErr(e){
+  const t=e && e.type;
+  if(t==='peer-unavailable'){
+    if(S.role==='guest' && (S.gtry||0)<10){ S.gtry=(S.gtry||0)+1; setStatus('waiting for host… (retry '+S.gtry+')','wait'); setTimeout(guestConnect,3000); }
+    else { setStatus('host not ready yet','wait'); toast('Host not online yet — ask them to open the link first'); }
+  }
+  else if(t==='unavailable-id'){ toast('ID taken, retrying…'); setTimeout(startHost,300); }
+  else if(t==='network'||t==='server-error'||t==='socket-error'){ setStatus('signaling offline',''); toast('Signaling server unreachable'); }
+  else { setStatus('peer error',''); }
+}
+function startHost(){
+  S.role='host';
+  if(S.peer){ try{S.peer.destroy();}catch(e){} }
+  S.peer=new Peer(randId());
+  S.peer.on('open', id=>{
+    S.roomId=id; S.joinUrl=baseUrl()+'#join='+id;
+    $('linkText').textContent=S.joinUrl;
+    $('hostLinkBox').classList.remove('hide');
+    setStatus('waiting for friend — tap 🔗','wait');
+    closeSetup();                                   // get the panel out of the way; ⚙️ reopens it
+    toast('Link ready — tap 🔗 (top bar) to send it');
+  });
+  S.peer.on('connection', c=>{ S.conn=c; wireConn(c); });
+  S.peer.on('call', call=>{
+    S.mediaCall=call;
+    call.answer(S.localStream || new MediaStream());   // receive-only if we have no cam
+    call.on('stream', rs=>showRemote(rs));
+  });
+  S.peer.on('error', peerErr);
+}
+function startGuest(hostId){
+  S.role='guest'; S.pendingHostId=hostId; S.gtry=0;
+  S.peer=new Peer(randId());
+  S.peer.on('open', ()=>{ setStatus('connecting…','wait'); guestConnect(); });
+  S.peer.on('error', peerErr);
+}
+function guestConnect(){
+  if(!S.peer || !S.pendingHostId) return;
+  S.conn=S.peer.connect(S.pendingHostId,{reliable:true}); wireConn(S.conn);
+  const out=S.localStream || new MediaStream();        // empty stream = receive-only
+  S.mediaCall=S.peer.call(S.pendingHostId, out);
+  if(S.mediaCall) S.mediaCall.on('stream', rs=>showRemote(rs));
+}
+function showRemote(stream){
+  const rv=$('remoteVid');
+  if(rv.srcObject!==stream){ rv.srcObject=stream; if(stream.getTracks().length) $('remoteWrap').classList.add('show'); }
+}
+
+/* ===================== DATA CHANNEL (chat + link-cable transport) ===================== */
+function wireConn(c){
+  c.on('open', ()=>{ setStatus('P2P connected',' on'); $('chat').classList.add('show'); closeSetup(); toast('Connected!'); });
+  c.on('close', ()=>setStatus('link closed',''));
+  c.on('data', d=>{
+    if(d && d.t==='chat') addChat(d.m,false);
+    else if(d && d.t==='link') onLinkBytes(d.b);
+  });
+}
+function sendChat(text){
+  text=(text||'').trim(); if(!text) return;
+  if(S.conn && S.conn.open){ S.conn.send({t:'chat',m:text}); addChat(text,true); }
+  else toast('Not connected yet');
+}
+function addChat(text,mine){
+  const log=$('chatLog'), d=document.createElement('div');
+  d.className=mine?'me':'them'; d.textContent=text; log.appendChild(d); log.scrollTop=log.scrollHeight;
+}
+
+/* ===================== MEDIA (webcam / mic) ===================== */
+async function initMedia(){
+  if(!S.camOn) return;
+  try{
+    S.localStream=await navigator.mediaDevices.getUserMedia({ video:{width:{ideal:320},height:{ideal:240},facingMode:'user'}, audio:true });
+    $('localVid').srcObject=S.localStream; $('localWrap').classList.add('show');
+    $('btnMic').classList.remove('hide'); $('btnCam').classList.remove('hide');
+  }catch(e){ S.camOn=false; toast('Camera/mic unavailable — continuing without'); }
+}
+function toggleMic(){ if(!S.localStream) return; S.micEnabled=!S.micEnabled; S.localStream.getAudioTracks().forEach(t=>t.enabled=S.micEnabled); $('btnMic').textContent=S.micEnabled?'🎙️':'🔇'; }
+function toggleCam(){ if(!S.localStream) return; S.camEnabled=!S.camEnabled; S.localStream.getVideoTracks().forEach(t=>t.enabled=S.camEnabled); $('btnCam').textContent=S.camEnabled?'📷':'🚫'; $('localWrap').classList.toggle('show',S.camEnabled); }
+
+/* ===================== LINK-CABLE BRIDGE (documented blocker, seam ready) =====================
+   Emerald's Pokémon Center uses GBA SIO Multi-Play (16-bit x 4 slots):
+     0x4000120 SIOMULTI0-3 · 0x4000128 SIOCNT · 0x400012A SIOMLT_SEND
+   The stock EmulatorJS/mGBA WASM does not expose these to JS. A patched core
+   calls onLinkBytes() on a serial write and sendLinkBytes() to feed the peer's
+   half back in. Transport below is live; no stock core consumes it yet. */
+function sendLinkBytes(bytes){ if(S.conn && S.conn.open) S.conn.send({t:'link', b:bytes}); }
+function onLinkBytes(bytes){ if(window.GBA && typeof window.GBA.pushLinkData==='function') window.GBA.pushLinkData(bytes); }
+window.EmeraldLink={ sendLinkBytes, onLinkBytes, get connection(){ return S.conn; } };
+
+/* ===================== UI ===================== */
+function openSetup(){ $('setup').hidden=false; } function closeSetup(){ $('setup').hidden=true; }
+
+$('romFile').addEventListener('change',e=>{
+  const f=e.target.files[0]; if(!f) return;
+  S.romFile=f; if(S.romUrl) URL.revokeObjectURL(S.romUrl); S.romUrl=URL.createObjectURL(f);
+  $('romLabel').classList.add('ok'); $('romLabel').lastChild.nodeValue='✅ '+f.name;
+  $('btnHost').disabled=false; $('btnJoin').disabled=false;
+});
+$('camOpt').addEventListener('change',e=>{ S.camOn=e.target.checked; }); S.camOn=$('camOpt').checked;
+
+$('btnHost').addEventListener('click',async()=>{
+  if(!S.romUrl) return toast('Load your ROM first');
+  if(typeof Peer==='undefined') return toast('Signaling library failed to load');
+  $('btnHost').disabled=true; $('btnHost').textContent='Creating…';
+  await initMedia(); startEmulator(); startHost(); $('btnHost').textContent='▶ Link created';
+});
+$('btnJoin').addEventListener('click',async()=>{
+  if(!S.romUrl) return toast('Load your ROM first');
+  if(typeof Peer==='undefined') return toast('Signaling library failed to load');
+  $('btnJoin').disabled=true; $('btnJoin').textContent='Joining…';
+  await initMedia(); startEmulator(); startGuest(S.pendingHostId);
+  closeSetup(); toast('Connecting… tap ⚙️ to reopen this panel');   // reveal the game immediately
+});
+$('btnShareLink').addEventListener('click',()=>shareOrCopy(S.joinUrl,'Join my Emerald game'));
+$('btnCopyLink').addEventListener('click',()=>copy(S.joinUrl));
+
+$('btnMenu').addEventListener('click',openSetup);
+$('btnChat').addEventListener('click',()=>$('chat').classList.toggle('show'));
+$('btnMic').addEventListener('click',toggleMic);
+$('btnCam').addEventListener('click',toggleCam);
+$('btnShare').addEventListener('click',()=>{ if(S.joinUrl) shareOrCopy(S.joinUrl,'Join my Emerald game'); else toast('Create a game first to get a link'); });
+$('btnFull').addEventListener('click',()=>{ const el=document.documentElement;
+  if(!document.fullscreenElement){ (el.requestFullscreen||el.webkitRequestFullscreen||(()=>{})).call(el); }
+  else{ (document.exitFullscreen||document.webkitExitFullscreen||(()=>{})).call(document); } });
+$('chatSend').addEventListener('click',()=>{ sendChat($('chatIn').value); $('chatIn').value=''; });
+$('chatIn').addEventListener('keydown',e=>{ if(e.key==='Enter'){ sendChat($('chatIn').value); $('chatIn').value=''; } });
+
+/* boot: detect role from URL hash */
+(function boot(){
+  const m=(location.hash||'').match(/join=([^&]+)/);
+  if(m){ S.pendingHostId=m[1]; $('roleHost').classList.add('hide'); $('roleGuest').classList.remove('hide'); }
+  setStatus('offline','');
+})();
+</script>
+</body>
+</html>
