@@ -35,6 +35,8 @@
     <p>Carregue sua ROM do Emerald (.gba). Ela fica só no seu aparelho.</p>
     <input type="file" id="rom" accept=".gba">
     <p><input type="file" id="sav" accept=".sav"> (opcional: carregar save)</p>
+    <p><input id="nick" placeholder="seu nome" maxlength="6" style="padding:8px;border-radius:8px;border:1px solid #2b3a4a;background:#16202b;color:#cfe"></p>
+    <p><input id="room" placeholder="código do amigo (vazio = criar sala)" style="padding:8px;border-radius:8px;border:1px solid #2b3a4a;background:#16202b;color:#cfe;width:260px"></p>
     <button class="big" id="go">Começar</button>
     <div id="hud"></div>
   </div>
@@ -42,6 +44,7 @@
   <div id="screen" hidden>
     <canvas id="game" width="240" height="160"></canvas>
     <canvas id="overlay" width="240" height="160"></canvas>
+    <div id="netinfo" style="position:absolute;left:0;right:0;top:0;padding:4px 6px;font-size:11px;background:rgba(0,0,0,.5);color:#cfe;pointer-events:none"></div>
   </div>
 
   <div id="pad" hidden>
@@ -66,6 +69,7 @@
 </div>
 
 <script src="core/emerald-core.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
 <script>
 // ---- GBA key bitmask (mGBA order) ----
 const KEY = { A:1, B:2, SELECT:4, START:8, RIGHT:16, LEFT:32, UP:64, DOWN:128, R:256, L:512 };
@@ -157,13 +161,54 @@ function drawOverlay() {
   }
 }
 
+// ---- P2P position sync (PeerJS mesh, up to 4) ----
+const COLORS = ['#3da5ff','#ff5db1','#ffd23d','#6bff8c'];
+const net = {
+  peer:null, conns:{}, myName:'EU', MAX:4,
+  colorFor(id){ let h=0; for(const c of id) h=(h*31+c.charCodeAt(0))>>>0; return COLORS[h%COLORS.length]; },
+  count(){ return Object.keys(this.conns).length; },
+  canAdd(id){ return !this.conns[id] && this.count() < this.MAX-1; },
+  register(conn){
+    if(!this.canAdd(conn.peer)){ try{conn.close();}catch(e){} return; }
+    this.conns[conn.peer]=conn;
+    conn.on('data', d=>{
+      if(d && d.t==='pos'){
+        remotePlayers[conn.peer] = { x:d.x, y:d.y, mapGroup:d.mg, mapNum:d.mn,
+                                     facing:d.f, name:d.n, color:this.colorFor(conn.peer) };
+      }
+    });
+    conn.on('close', ()=>{ delete this.conns[conn.peer]; delete remotePlayers[conn.peer]; });
+    conn.on('error', ()=>{ delete this.conns[conn.peer]; delete remotePlayers[conn.peer]; });
+  },
+  start(roomCode, name, onReady){
+    this.myName = (name||'EU').slice(0,6);
+    this.peer = new Peer();
+    this.peer.on('open', id=>{
+      onReady(id);
+      if(roomCode){ // join someone
+        const c = this.peer.connect(roomCode, {reliable:false});
+        c.on('open', ()=> this.register(c));
+      }
+    });
+    this.peer.on('connection', c=>{ c.on('open', ()=> this.register(c)); });
+    this.peer.on('error', e=>{ hud.textContent='rede: '+e.type; });
+  },
+  broadcast(me){
+    if(!me) return;
+    const msg={t:'pos', x:me.x, y:me.y, mg:me.mapGroup, mn:me.mapNum, f:me.facing, n:this.myName};
+    for(const id in this.conns){ const c=this.conns[id]; if(c.open){ try{c.send(msg);}catch(e){} } }
+  }
+};
+
 // ---- main loop ----
+let fcount=0;
 function loop(){
   if(!running) return;
   fns.keys(keymask);
   fns.frame();
   draw();
   drawOverlay();
+  if((++fcount & 3)===0){ net.broadcast(readLocalPlayer()); } // ~15 Hz position updates
   requestAnimationFrame(loop);
 }
 
@@ -190,7 +235,19 @@ document.getElementById('go').addEventListener('click', async ()=>{
     const rom = await readFile(document.getElementById('rom'));
     if(!rom){ hud.textContent='escolha a ROM .gba primeiro'; return; }
     const sav = await readFile(document.getElementById('sav'));
+    // room code: field, or #join=<id> in the URL
+    const hashJoin = (location.hash.match(/join=([^&]+)/)||[])[1];
+    const room = (document.getElementById('room').value.trim() || hashJoin || '');
+    const name = document.getElementById('nick').value.trim();
     await boot(rom, sav);
+    const netinfo = document.getElementById('netinfo');
+    if (typeof Peer !== 'undefined') {
+      net.start(room, name, (id)=>{
+        netinfo.textContent = room ? ('conectando ao amigo '+room+'…')
+                                   : ('sua sala: '+id+' — mande pros amigos');
+      });
+      setInterval(()=>{ const n=net.count(); if(n>0) netinfo.textContent='conectado: '+n+' amigo(s)'; }, 2000);
+    } else { netinfo.textContent = 'offline (rede indisponível)'; }
   }catch(err){ hud.textContent='erro: '+err.message; }
 });
 // expose for headless test
