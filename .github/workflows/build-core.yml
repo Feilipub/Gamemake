@@ -31,8 +31,12 @@ jobs:
           emmake make -C build-wasm -j"$(nproc)" mgba
       - name: Link emerald-core.wasm
         run: |
-          DEFINES="-DBUILD_STATIC -DENABLE_DIRECTORIES -DENABLE_VFS -DENABLE_VFS_FD -DHAVE_LOCALTIME_R -DHAVE_STRDUP -DHAVE_STRLCPY -DHAVE_STRTOF_L -DHAVE_XLOCALE -DM_CORE_GB -DM_CORE_GBA -D_GNU_SOURCE -DNDEBUG"
-          emcc -O3 $DEFINES \
+          # Compile our bridge with the EXACT same -D defines libmgba was built
+          # with, or struct layouts (e.g. mCore) diverge and vtable calls trap
+          # on the first runFrame. Pull them straight from the cmake flags file.
+          MGBA_DEFS=$(grep -h '^C_DEFINES' mgba-src/build-wasm/CMakeFiles/mgba.dir/flags.make | head -1 | sed 's/^C_DEFINES *= *//')
+          echo "Using mGBA defines: $MGBA_DEFS"
+          emcc -O3 -D_GNU_SOURCE -DNDEBUG $MGBA_DEFS \
             -Imgba-src/include -Imgba-src/build-wasm/include -Imgba-src/build-wasm \
             -sENVIRONMENT=web \
             -sEXPORTED_FUNCTIONS=_ec_init,_ec_load_rom,_ec_run_frame,_ec_video_ptr,_ec_width,_ec_height,_ec_set_keys,_ec_read8,_ec_read16,_ec_read32,_malloc,_free \
