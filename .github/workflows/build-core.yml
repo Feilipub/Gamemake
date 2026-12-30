@@ -38,7 +38,7 @@ jobs:
           echo "Using mGBA defines: $MGBA_DEFS"
           emcc -O3 -D_GNU_SOURCE -DNDEBUG $MGBA_DEFS \
             -Imgba-src/include -Imgba-src/build-wasm/include -Imgba-src/build-wasm \
-            -sENVIRONMENT=web \
+            -sENVIRONMENT=web,node \
             -sEXPORTED_FUNCTIONS=_ec_init,_ec_load_rom,_ec_run_frame,_ec_video_ptr,_ec_width,_ec_height,_ec_set_keys,_ec_read8,_ec_read16,_ec_read32,_malloc,_free \
             -sEXPORTED_RUNTIME_METHODS=ccall,cwrap,HEAPU8,HEAPU32 \
             -sALLOW_MEMORY_GROWTH=0 -sINITIAL_MEMORY=268435456 -sSTACK_SIZE=1048576 \
