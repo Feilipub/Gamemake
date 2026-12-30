@@ -41,8 +41,9 @@ jobs:
             -sENVIRONMENT=web \
             -sEXPORTED_FUNCTIONS=_ec_init,_ec_load_rom,_ec_run_frame,_ec_video_ptr,_ec_width,_ec_height,_ec_set_keys,_ec_read8,_ec_read16,_ec_read32,_malloc,_free \
             -sEXPORTED_RUNTIME_METHODS=ccall,cwrap,HEAPU8,HEAPU32 \
-            -sALLOW_MEMORY_GROWTH=1 -sMODULARIZE=1 -sEXPORT_NAME=EmeraldCore \
-            -sNO_EXIT_RUNTIME=1 -sASSERTIONS=2 -sERROR_ON_UNDEFINED_SYMBOLS=1 \
+            -sALLOW_MEMORY_GROWTH=0 -sINITIAL_MEMORY=268435456 -sSTACK_SIZE=1048576 \
+            -sMODULARIZE=1 -sEXPORT_NAME=EmeraldCore \
+            -sNO_EXIT_RUNTIME=1 -sASSERTIONS=1 -sERROR_ON_UNDEFINED_SYMBOLS=1 \
             tools/emerald-core/emerald_core.c mgba-src/build-wasm/libmgba.a \
             -o emerald-core.js
           ls -lh emerald-core.js emerald-core.wasm

@@ -24,8 +24,13 @@ int ec_init(void) {
     if (!core) return 0;
     mCoreInitConfig(core, NULL);
     if (!core->init(core)) return 0;
-    videoBuf = (uint32_t*) malloc(EC_W * EC_H * sizeof(uint32_t));
-    memset(videoBuf, 0xFF, EC_W * EC_H * sizeof(uint32_t));
+    /* Over-allocate: mGBA master's mColor can be wider than 4 bytes depending
+       on the color-format build flags, and the software renderer writes
+       width*height mColors. Exact-fit (w*h*4) risks an out-of-bounds write on
+       the first runFrame -> hard renderer crash. 8 bytes/pixel is a safe cap;
+       the extra bytes are harmless if mColor is 4. */
+    videoBuf = (uint32_t*) malloc(EC_W * EC_H * 8);
+    memset(videoBuf, 0xFF, EC_W * EC_H * 8);
     core->setVideoBuffer(core, (mColor*) videoBuf, EC_W);
     /* Audio must be sized before runFrame, or the core writes into a
        zero-capacity buffer. 2048 samples is plenty for a 60fps frame. */
