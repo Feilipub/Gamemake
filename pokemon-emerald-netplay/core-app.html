@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Emerald — nosso core</title>
+<style>
+  :root { --gba-w: 240; --gba-h: 160; }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html,body { margin:0; height:100%; background:#0b0f14; color:#cfe; font-family:system-ui,sans-serif; overscroll-behavior:none; }
+  #wrap { display:flex; flex-direction:column; align-items:center; gap:10px; padding:10px; min-height:100%; }
+  #screen { position:relative; width:100%; max-width:480px; aspect-ratio:240/160; background:#000; border-radius:8px; overflow:hidden; }
+  canvas { position:absolute; inset:0; width:100%; height:100%; image-rendering:pixelated; }
+  #overlay { pointer-events:none; }
+  #start-panel { text-align:center; max-width:480px; }
+  button.big { font-size:16px; padding:12px 16px; border-radius:10px; border:1px solid #2b3a4a; background:#16202b; color:#cfe; }
+  /* touch controls */
+  #pad { width:100%; max-width:480px; display:flex; justify-content:space-between; align-items:flex-end; margin-top:auto; padding:8px; }
+  .dpad { display:grid; grid-template-columns:repeat(3,52px); grid-template-rows:repeat(3,52px); }
+  .dpad button, .btn { user-select:none; touch-action:none; border:none; color:#fff; font-weight:700; }
+  .dpad button { background:#1c2733; border:1px solid #2b3a4a; }
+  .dpad .u{grid-area:1/2} .dpad .l{grid-area:2/1} .dpad .c{grid-area:2/2;background:#0b1118} .dpad .r{grid-area:2/3} .dpad .d{grid-area:3/2}
+  .ab { display:flex; gap:14px; align-items:center; }
+  .btn.round { width:60px; height:60px; border-radius:50%; background:#3a2b4a; font-size:20px; }
+  .se { display:flex; gap:10px; }
+  .btn.pill { padding:8px 12px; border-radius:16px; background:#223; font-size:12px; }
+  #hud { font-size:12px; opacity:.8; min-height:16px; }
+  .pressed { filter:brightness(1.6); }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <div id="start-panel">
+    <h2>Pokémon Emerald — nosso motor</h2>
+    <p>Carregue sua ROM do Emerald (.gba). Ela fica só no seu aparelho.</p>
+    <input type="file" id="rom" accept=".gba">
+    <p><input type="file" id="sav" accept=".sav"> (opcional: carregar save)</p>
+    <button class="big" id="go">Começar</button>
+    <div id="hud"></div>
+  </div>
+
+  <div id="screen" hidden>
+    <canvas id="game" width="240" height="160"></canvas>
+    <canvas id="overlay" width="240" height="160"></canvas>
+  </div>
+
+  <div id="pad" hidden>
+    <div class="dpad">
+      <button class="u" data-k="UP">▲</button>
+      <button class="l" data-k="LEFT">◀</button>
+      <button class="c"></button>
+      <button class="r" data-k="RIGHT">▶</button>
+      <button class="d" data-k="DOWN">▼</button>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;align-items:center">
+      <div class="se">
+        <button class="btn pill" data-k="SELECT">SELECT</button>
+        <button class="btn pill" data-k="START">START</button>
+      </div>
+      <div class="ab">
+        <button class="btn round" data-k="B">B</button>
+        <button class="btn round" data-k="A">A</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="core/emerald-core.js"></script>
+<script>
+// ---- GBA key bitmask (mGBA order) ----
+const KEY = { A:1, B:2, SELECT:4, START:8, RIGHT:16, LEFT:32, UP:64, DOWN:128, R:256, L:512 };
+// keyboard map
+const KB = { KeyX:'A', KeyZ:'B', Enter:'START', ShiftRight:'SELECT', Backspace:'SELECT',
+             ArrowUp:'UP', ArrowDown:'DOWN', ArrowLeft:'LEFT', ArrowRight:'RIGHT',
+             KeyA:'LEFT', KeyD:'RIGHT', KeyW:'UP', KeyS:'DOWN' };
+
+let M, fns = {}, keymask = 0, running = false;
+const hud = document.getElementById('hud');
+
+async function boot(romBytes, savBytes) {
+  M = await EmeraldCore();
+  fns.init    = M.cwrap('ec_init','number',[]);
+  fns.loadrom = M.cwrap('ec_load_rom','number',['number','number']);
+  fns.loadsav = M.cwrap('ec_load_save','number',['number','number']);
+  fns.frame   = M.cwrap('ec_run_frame',null,[]);
+  fns.vptr    = M.cwrap('ec_video_ptr','number',[]);
+  fns.keys    = M.cwrap('ec_set_keys',null,['number']);
+  fns.r8      = M.cwrap('ec_read8','number',['number']);
+  fns.r16     = M.cwrap('ec_read16','number',['number']);
+
+  if (!fns.init()) throw new Error('ec_init falhou');
+  const rp = M._malloc(romBytes.length); M.HEAPU8.set(romBytes, rp);
+  if (!fns.loadrom(rp, romBytes.length)) throw new Error('ec_load_rom falhou');
+  if (savBytes) {
+    const sp = M._malloc(savBytes.length); M.HEAPU8.set(savBytes, sp);
+    fns.loadsav(sp, savBytes.length);
+  }
+  document.getElementById('start-panel').hidden = true;
+  document.getElementById('screen').hidden = false;
+  document.getElementById('pad').hidden = false;
+  running = true;
+  loop();
+}
+
+// ---- render ----
+const gctx = document.getElementById('game').getContext('2d');
+const octx = document.getElementById('overlay').getContext('2d');
+const img = gctx.createImageData(240,160);
+function draw() {
+  const u = new Uint32Array(M.HEAPU8.buffer, fns.vptr(), 240*160);
+  const d = img.data;
+  for (let i=0;i<240*160;i++){ const v=u[i]>>>0; const j=i*4;
+    d[j]=v&0xff; d[j+1]=(v>>8)&0xff; d[j+2]=(v>>16)&0xff; d[j+3]=255; }
+  gctx.putImageData(img,0,0);
+}
+
+// ---- player position (Emerald US/BPEE) ----
+// Find the player by scanning gObjectEvents for the slot with active+isPlayer bits.
+// (gPlayerAvatar.objectEventId is unreliable here — it pointed at a box decoration.)
+const OE=0x02037350, STRIDE=0x24;
+function readLocalPlayer() {
+  const s16 = (a)=> (fns.r16(a)<<16>>16);
+  for (let i=0;i<16;i++){
+    const base = OE + i*STRIDE;
+    const b0 = fns.r8(base);
+    if (!(b0 & 1)) continue;                 // not active
+    if (!(fns.r8(base+0x02) & 1)) continue;  // not the player
+    return { idx:i, x:s16(base+0x10), y:s16(base+0x12),
+             mapNum:fns.r8(base+0x09), mapGroup:fns.r8(base+0x0A),
+             facing:fns.r16(base+0x18)&0xf };
+  }
+  return null; // mid-transition (object table cleared)
+}
+
+// ---- remote players overlay (fed by netcode later) ----
+// remotePlayers: { id: {x,y,mapGroup,mapNum,name,facing} }
+const remotePlayers = window.remotePlayers = {};
+const TILE = 16; // GBA tile px; overlay canvas is native 240x160 so 1:1 with game px
+function drawOverlay() {
+  octx.clearRect(0,0,240,160);
+  const me = readLocalPlayer();
+  if (!me) return;
+  for (const id in remotePlayers) {
+    const r = remotePlayers[id];
+    if (r.mapGroup!==me.mapGroup || r.mapNum!==me.mapNum) continue; // only same map
+    // local player sits at screen center (~120,72 — GBA camera centers player a bit above middle)
+    const sx = 120 + (r.x - me.x)*TILE;
+    const sy = 72  + (r.y - me.y)*TILE;
+    if (sx<-16||sx>256||sy<-16||sy>176) continue;
+    // simple avatar: colored body + name tag (real sprite comes later)
+    octx.fillStyle = r.color || '#ff4d6d';
+    octx.fillRect(sx-7, sy-13, 14, 16);
+    octx.fillStyle = '#fff'; octx.fillRect(sx-7, sy-13, 14, 4);
+    if (r.name){ octx.font='8px sans-serif'; octx.textAlign='center';
+      octx.fillStyle='#000'; octx.fillRect(sx-14, sy-24, 28, 9);
+      octx.fillStyle='#fff'; octx.fillText(r.name.slice(0,6), sx, sy-17); }
+  }
+}
+
+// ---- main loop ----
+function loop(){
+  if(!running) return;
+  fns.keys(keymask);
+  fns.frame();
+  draw();
+  drawOverlay();
+  requestAnimationFrame(loop);
+}
+
+// ---- input: keyboard ----
+addEventListener('keydown', e=>{ const k=KB[e.code]; if(k){ keymask|=KEY[k]; e.preventDefault(); }});
+addEventListener('keyup',   e=>{ const k=KB[e.code]; if(k){ keymask&=~KEY[k]; e.preventDefault(); }});
+// ---- input: touch/mouse on pad buttons ----
+document.querySelectorAll('[data-k]').forEach(btn=>{
+  const k = KEY[btn.dataset.k];
+  const on =(e)=>{ keymask|=k; btn.classList.add('pressed'); e.preventDefault(); };
+  const off=(e)=>{ keymask&=~k; btn.classList.remove('pressed'); e.preventDefault(); };
+  btn.addEventListener('touchstart',on,{passive:false});
+  btn.addEventListener('touchend',off,{passive:false});
+  btn.addEventListener('touchcancel',off,{passive:false});
+  btn.addEventListener('mousedown',on); btn.addEventListener('mouseup',off); btn.addEventListener('mouseleave',off);
+});
+
+// ---- start ----
+const readFile = (input)=> new Promise((res)=>{ const f=input.files[0]; if(!f){res(null);return;}
+  const r=new FileReader(); r.onload=()=>res(new Uint8Array(r.result)); r.readAsArrayBuffer(f); });
+document.getElementById('go').addEventListener('click', async ()=>{
+  try{
+    hud.textContent='carregando…';
+    const rom = await readFile(document.getElementById('rom'));
+    if(!rom){ hud.textContent='escolha a ROM .gba primeiro'; return; }
+    const sav = await readFile(document.getElementById('sav'));
+    await boot(rom, sav);
+  }catch(err){ hud.textContent='erro: '+err.message; }
+});
+// expose for headless test
+window.__boot = boot;
+window.__readLocalPlayer = ()=>readLocalPlayer();
+</script>
+</body>
+</html>
