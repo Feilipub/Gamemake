@@ -5,11 +5,23 @@
 #include <mgba/core/core.h>
 #include <mgba/gba/core.h>
 #include <mgba/core/interface.h>
+#include <mgba/core/log.h>
 #include <mgba-util/vfs.h>
 #include <emscripten.h>
+#include <stdarg.h>
 #include <stdlib.h>
 #include <string.h>
 #include <stdint.h>
+
+/* mGBA's HLE BIOS logs during boot (Emerald fires CpuFastSet / decompression
+   SWIs immediately on reset). mLog() dereferences the default logger; if none
+   is set it reads a null/invalid pointer -> "memory access out of bounds" on
+   the first frame. A no-op logger with a zeroed filter satisfies it. */
+static struct mLogger ec_logger;
+static void ec_log(struct mLogger* l, int cat, enum mLogLevel level,
+                   const char* fmt, va_list args) {
+    (void) l; (void) cat; (void) level; (void) fmt; (void) args;
+}
 
 #define EC_W 240
 #define EC_H 160
@@ -20,6 +32,9 @@ static uint32_t* videoBuf = NULL;
 
 EMSCRIPTEN_KEEPALIVE
 int ec_init(void) {
+    memset(&ec_logger, 0, sizeof(ec_logger));
+    ec_logger.log = ec_log;
+    mLogSetDefaultLogger(&ec_logger);
     core = GBACoreCreate();
     if (!core) return 0;
     mCoreInitConfig(core, NULL);
